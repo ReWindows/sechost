@@ -1,16 +1,16 @@
-{"/rva":388996,"/size":404,"/vaddr":6442839940,"@id":"??$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
+{"/rva":389268,"/size":404,"/vaddr":6442840212,"@id":"??$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
 {"/rva":90428,"/size":180,"/vaddr":6442541372,"@id":"??$insert@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@1@@Z"}
 {"/rva":88496,"/size":152,"/vaddr":6442539440,"@id":"??1PredefinedIsolationManifests@@QEAA@XZ"}
-{"/rva":474960,"/size":0,"/vaddr":6442925904,"@id":"??_7FtmBase@WRL@Microsoft@@6B@"}
-{"/rva":530528,"/size":0,"/vaddr":6442981472,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu@"}
-{"/rva":400416,"/size":96,"/vaddr":6442851360,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
+{"/rva":479056,"/size":0,"/vaddr":6442930000,"@id":"??_7FtmBase@WRL@Microsoft@@6B@"}
+{"/rva":534640,"/size":0,"/vaddr":6442985584,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu@"}
+{"/rva":400688,"/size":96,"/vaddr":6442851632,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/rva":97464,"/size":76,"/vaddr":6442548408,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":336896,"/size":97,"/vaddr":6442787840,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":337168,"/size":97,"/vaddr":6442788112,"@id":"AuditEnumeratePerUserPolicy"}
 {"/rva":106992,"/size":304,"/vaddr":6442557936,"@id":"EnumDependentServicesW"}
 {"/procedure_size":1509,"/rva":49728,"/size":1509,"/vaddr":6442500672,"@id":"EtwpMapEventToEventRecord"}
-{"/rva":532256,"/size":0,"/vaddr":6442983200,"@id":"RTLostEventsGuid"}
-{"/rva":630968,"/size":0,"/vaddr":6443081912,"@id":"__imp_WindowsCreateString"}
+{"/rva":536368,"/size":0,"/vaddr":6442987312,"@id":"RTLostEventsGuid"}
+{"/rva":635064,"/size":0,"/vaddr":6443086008,"@id":"__imp_WindowsCreateString"}
 {"/rva":120437,"/size":139,"/vaddr":6442571381,"@id":"__imp_load_AppContainerDeriveSidFromMoniker"}
-{"/rva":385160,"/size":12,"/vaddr":6442836104,"@id":"_tlgDefineProvider_annotation__Tlgg_mitigationPolicyTelemetryProviderProv"}
+{"/rva":385432,"/size":12,"/vaddr":6442836376,"@id":"_tlgDefineProvider_annotation__Tlgg_mitigationPolicyTelemetryProviderProv"}
 {"/procedure_size":271,"/rva":51628,"/size":271,"/vaddr":6442502572,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > > > > >::_Insert_n"}
-{"/rva":630912,"/size":0,"/vaddr":6443081856,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":635008,"/size":0,"/vaddr":6443085952,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLA"}

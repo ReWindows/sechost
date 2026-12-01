@@ -1,12 +1,10 @@
-{"/rva":505396,"/size":0,"/vaddr":6442956340,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
-{"/rva":131408,"/size":0,"/vaddr":6442582352,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
-{"/rva":347872,"/size":0,"/vaddr":6442798816,"@id":"?GetThreadDesktop@WARBIRD_DELAY_LOAD@@YAPEAUHDESK__@@K@Z"}
-{"/rva":314524,"/size":296,"/vaddr":6442765468,"@id":"?_FindKey@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NV?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_GUID@@_KPEAPEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
-{"/rva":381820,"/size":64,"/vaddr":6442832764,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEBA_KAEBW4OptionIds@@@Z"}
-{"/rva":295056,"/size":687,"/vaddr":6442746000,"@id":"ChangeServiceConfigA"}
+{"/rva":509508,"/size":0,"/vaddr":6442960452,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
+{"/rva":131680,"/size":0,"/vaddr":6442582624,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/rva":314796,"/size":296,"/vaddr":6442765740,"@id":"?_FindKey@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NV?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_GUID@@_KPEAPEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
+{"/rva":382092,"/size":64,"/vaddr":6442833036,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEBA_KAEBW4OptionIds@@@Z"}
+{"/rva":295328,"/size":687,"/vaddr":6442746272,"@id":"ChangeServiceConfigA"}
 {"/procedure_size":42,"/rva":18844,"/size":42,"/vaddr":6442469788,"@id":"EtwpValidateBuffer"}
-{"/procedure_size":34,"/rva":133956,"/size":34,"/vaddr":6442584900,"@id":"LsaICLookupNames$filt$2"}
-{"/procedure_size":39,"/rva":402756,"/size":39,"/vaddr":6442853700,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>::InternalRelease"}
-{"/rva":579940,"/size":0,"/vaddr":6443030884,"@id":"__IMPORT_DESCRIPTOR_bcrypt"}
-{"/rva":478768,"/size":0,"/vaddr":6442929712,"@id":"__imp_EtwProcessPrivateLoggerRequest"}
-{"/rva":607064,"/size":0,"/vaddr":6443058008,"@id":"g_WarbirdSecureFunctionsRefCount"}
+{"/procedure_size":34,"/rva":134228,"/size":34,"/vaddr":6442585172,"@id":"LsaICLookupNames$filt$2"}
+{"/procedure_size":39,"/rva":403028,"/size":39,"/vaddr":6442853972,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>::InternalRelease"}
+{"/rva":584084,"/size":0,"/vaddr":6443035028,"@id":"__IMPORT_DESCRIPTOR_bcrypt"}
+{"/rva":482864,"/size":0,"/vaddr":6442933808,"@id":"__imp_EtwProcessPrivateLoggerRequest"}

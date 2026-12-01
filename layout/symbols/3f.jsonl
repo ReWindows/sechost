@@ -1,12 +1,11 @@
-{"/rva":541480,"/size":0,"/vaddr":6442992424,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
-{"/rva":545520,"/size":0,"/vaddr":6442996464,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
-{"/rva":532840,"/size":0,"/vaddr":6442983784,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
-{"/rva":411952,"/size":96,"/vaddr":6442862896,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
+{"/rva":545592,"/size":0,"/vaddr":6442996536,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
+{"/rva":549632,"/size":0,"/vaddr":6443000576,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
+{"/rva":536952,"/size":0,"/vaddr":6442987896,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
+{"/rva":412224,"/size":96,"/vaddr":6442863168,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
 {"/rva":43776,"/size":0,"/vaddr":6442494720,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":347872,"/size":0,"/vaddr":6442798816,"@id":"?GetDC@WARBIRD_DELAY_LOAD@@YAPEAUHDC__@@PEAUHWND__@@@Z"}
 {"/rva":106136,"/size":0,"/vaddr":6442557080,"@id":"?ScNotifyNdr@@YAKXZ"}
-{"/rva":606888,"/size":0,"/vaddr":6443057832,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
-{"/rva":184444,"/size":176,"/vaddr":6442635388,"@id":"LsaLookupClientRtlSplitNames"}
-{"/rva":579760,"/size":0,"/vaddr":6443030704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":610984,"/size":0,"/vaddr":6443061928,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
+{"/rva":184716,"/size":176,"/vaddr":6442635660,"@id":"LsaLookupClientRtlSplitNames"}
+{"/rva":583904,"/size":0,"/vaddr":6443034848,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":121052,"/size":18,"/vaddr":6442571996,"@id":"__imp_load_SystemFunction004"}
 {"/procedure_size":575,"/rva":95040,"/size":575,"/vaddr":6442545984,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > >::operator[]"}
