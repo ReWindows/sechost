@@ -1,10 +1,10 @@
-{"/rva":543844,"/size":0,"/vaddr":6442994788,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
-{"/rva":189988,"/size":220,"/vaddr":6442640932,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/rva":350576,"/size":280,"/vaddr":6442801520,"@id":"CredReadW"}
+{"/rva":543828,"/size":0,"/vaddr":6442994772,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
+{"/rva":189812,"/size":220,"/vaddr":6442640756,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/rva":350352,"/size":280,"/vaddr":6442801296,"@id":"CredReadW"}
 {"/procedure_size":1165,"/rva":31856,"/size":1165,"/vaddr":6442482800,"@id":"EtwpLoadEventTrigger"}
-{"/rva":122390,"/size":12,"/vaddr":6442573334,"@id":"RtlUnhandledExceptionFilter"}
+{"/rva":122374,"/size":12,"/vaddr":6442573318,"@id":"RtlUnhandledExceptionFilter"}
 {"/procedure_size":481,"/rva":10408,"/size":481,"/vaddr":6442461352,"@id":"ScNotifyServiceStatusChange"}
-{"/rva":582832,"/size":0,"/vaddr":6443033776,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_identity_l1_2_0_dll"}
+{"/rva":582784,"/size":0,"/vaddr":6443033728,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_identity_l1_2_0_dll"}
 {"/rva":491136,"/size":0,"/vaddr":6442942080,"@id":"__imp_NtOpenProcessTokenEx"}
 {"/rva":489640,"/size":0,"/vaddr":6442940584,"@id":"__imp_ReleaseSRWLockShared"}
 {"/rva":490168,"/size":0,"/vaddr":6442941112,"@id":"__imp_RtlInitializeSid"}

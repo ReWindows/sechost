@@ -1,8 +1,8 @@
-{"/rva":397284,"/size":76,"/vaddr":6442848228,"@id":"??1FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAA@XZ"}
+{"/rva":397060,"/size":76,"/vaddr":6442848004,"@id":"??1FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAA@XZ"}
 {"/rva":85248,"/size":144,"/vaddr":6442536192,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KU?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAAEA_K$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
 {"/rva":45512,"/size":0,"/vaddr":6442496456,"@id":"?EtwpCopyFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAU_WMI_LOGGER_INFORMATION@@K@Z"}
-{"/procedure_size":34,"/rva":138274,"/size":34,"/vaddr":6442589218,"@id":"ControlService$filt$0"}
+{"/procedure_size":34,"/rva":138098,"/size":34,"/vaddr":6442589042,"@id":"ControlService$filt$0"}
 {"/rva":608192,"/size":0,"/vaddr":6443059136,"@id":"SddlSidLookupCritical_DEBUG"}
 {"/rva":18144,"/size":256,"/vaddr":6442469088,"@id":"SubscribeServiceChangeNotifications"}
-{"/rva":593612,"/size":0,"/vaddr":6443044556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":593564,"/size":0,"/vaddr":6443044508,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":488432,"/size":0,"/vaddr":6442939376,"@id":"__imp_ApiSetQueryApiSetPresence"}
