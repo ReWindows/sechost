@@ -1,9 +1,9 @@
 {"/rva":487816,"/size":0,"/vaddr":6442938760,"@id":"??_C@_13HADIAKP@?$AAS@"}
 {"/rva":540800,"/size":0,"/vaddr":6442991744,"@id":"??_C@_1BA@NMADCPAH@?$AAv?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl@"}
 {"/rva":488160,"/size":0,"/vaddr":6442939104,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3@"}
-{"/rva":131376,"/size":0,"/vaddr":6442582320,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
-{"/rva":131456,"/size":0,"/vaddr":6442582400,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":335760,"/size":160,"/vaddr":6442786704,"@id":"AuditQuerySecurity"}
+{"/rva":131392,"/size":0,"/vaddr":6442582336,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/rva":131472,"/size":0,"/vaddr":6442582416,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":335776,"/size":160,"/vaddr":6442786720,"@id":"AuditQuerySecurity"}
 {"/rva":82688,"/size":848,"/vaddr":6442533632,"@id":"InitializeSidLookupTable"}
 {"/rva":607560,"/size":0,"/vaddr":6443058504,"@id":"LocalSystemSid"}
 {"/rva":119354,"/size":12,"/vaddr":6442570298,"@id":"RtlVirtualUnwind"}
@@ -11,4 +11,4 @@
 {"/procedure_size":128,"/rva":26824,"/size":128,"/vaddr":6442477768,"@id":"StringCbCopyW"}
 {"/rva":570632,"/size":0,"/vaddr":6443021576,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
 {"/rva":478320,"/size":0,"/vaddr":6442929264,"@id":"__imp_RtlAddMandatoryAce"}
-{"/procedure_size":34,"/rva":307191,"/size":34,"/vaddr":6442758135,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":307207,"/size":34,"/vaddr":6442758151,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

@@ -1,10 +1,10 @@
 {"/rva":527904,"/size":0,"/vaddr":6442978848,"@id":"??_C@_15JMMBCOHI@?$AAW?$AAO@"}
-{"/rva":125336,"/size":404,"/vaddr":6442576280,"@id":"?CreateAcProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/rva":353532,"/size":0,"/vaddr":6442804476,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@@Z"}
+{"/rva":125340,"/size":404,"/vaddr":6442576284,"@id":"?CreateAcProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/rva":353548,"/size":0,"/vaddr":6442804492,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@@Z"}
 {"/rva":607448,"/size":0,"/vaddr":6443058392,"@id":"?id@?$num_put@DV?$back_insert_iterator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@@std@@2V0locale@2@A"}
-{"/procedure_size":34,"/rva":342205,"/size":34,"/vaddr":6442793149,"@id":"CredRestoreCredentials$filt$0"}
-{"/procedure_size":34,"/rva":331914,"/size":34,"/vaddr":6442782858,"@id":"LsaRetrievePrivateData_Old$filt$1"}
-{"/rva":329168,"/size":300,"/vaddr":6442780112,"@id":"LsapCreateBindingHandleForLookup"}
+{"/procedure_size":34,"/rva":342221,"/size":34,"/vaddr":6442793165,"@id":"CredRestoreCredentials$filt$0"}
+{"/procedure_size":34,"/rva":331930,"/size":34,"/vaddr":6442782874,"@id":"LsaRetrievePrivateData_Old$filt$1"}
+{"/rva":329184,"/size":300,"/vaddr":6442780128,"@id":"LsapCreateBindingHandleForLookup"}
 {"/rva":608160,"/size":0,"/vaddr":6443059104,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUhvxfirgbUrhlozgrlmUoryUrhlozgrlmklorxbUlyquivUznwGEUrhlozgrlmkxsOlyq@IsolationPolicy"}
 {"/rva":476704,"/size":0,"/vaddr":6442927648,"@id":"__imp__initterm_e"}
 {"/rva":119625,"/size":18,"/vaddr":6442570569,"@id":"__imp_load_SystemFunction041"}
