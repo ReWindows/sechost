@@ -1,7 +1,7 @@
 {"/rva":531844,"/size":0,"/vaddr":6442982788,"@id":"??_C@_15EMOABJHF@?$AAO?$AAU?$AA?$AA@"}
 {"/rva":7312,"/size":380,"/vaddr":6442458256,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
-{"/procedure_size":604,"/rva":77964,"/size":604,"/vaddr":6442528908,"@id":"EtwpMapEventToEventTrace"}
-{"/procedure_size":132,"/rva":80560,"/size":132,"/vaddr":6442531504,"@id":"ScLowerThreadPriorityAndResume"}
+{"/procedure_size":604,"/rva":77980,"/size":604,"/vaddr":6442528924,"@id":"EtwpMapEventToEventTrace"}
+{"/procedure_size":132,"/rva":80576,"/size":132,"/vaddr":6442531520,"@id":"ScLowerThreadPriorityAndResume"}
 {"/rva":483448,"/size":0,"/vaddr":6442934392,"@id":"__imp_OpenThread"}
 {"/rva":485096,"/size":0,"/vaddr":6442936040,"@id":"__imp_RtlGetNtProductType"}
 {"/rva":482784,"/size":0,"/vaddr":6442933728,"@id":"__imp__stricmp"}

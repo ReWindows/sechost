@@ -1,9 +1,9 @@
 {"/rva":54004,"/size":0,"/vaddr":6442504948,"@id":"??2@YAPEAX_KUzerofill_t@@@Z"}
 {"/rva":533976,"/size":0,"/vaddr":6442984920,"@id":"??_C@_1BC@KAKNLOAO@?$AAS?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA0?$AA?$AA?$AA?$AA@"}
-{"/rva":80260,"/size":0,"/vaddr":6442531204,"@id":"?EtwpCalculateTimeMultipler@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":80276,"/size":0,"/vaddr":6442531220,"@id":"?EtwpCalculateTimeMultipler@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":37736,"/size":0,"/vaddr":6442488680,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/rva":133680,"/size":0,"/vaddr":6442584624,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":130386,"/size":12,"/vaddr":6442581330,"@id":"HeapFree"}
-{"/rva":342960,"/size":64,"/vaddr":6442793904,"@id":"PSECURITY_SOURCE_NAME_bind"}
-{"/rva":101904,"/size":0,"/vaddr":6442552848,"@id":"PSECURITY_SOURCE_NAME_unbind"}
-{"/rva":98868,"/size":152,"/vaddr":6442549812,"@id":"TraceLoggingRegisterEx"}
+{"/rva":133696,"/size":0,"/vaddr":6442584640,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":130402,"/size":12,"/vaddr":6442581346,"@id":"HeapFree"}
+{"/rva":342992,"/size":64,"/vaddr":6442793936,"@id":"PSECURITY_SOURCE_NAME_bind"}
+{"/rva":101920,"/size":0,"/vaddr":6442552864,"@id":"PSECURITY_SOURCE_NAME_unbind"}
+{"/rva":98884,"/size":152,"/vaddr":6442549828,"@id":"TraceLoggingRegisterEx"}

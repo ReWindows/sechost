@@ -1,9 +1,9 @@
 {"/rva":533896,"/size":0,"/vaddr":6442984840,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb?$AA@"}
 {"/rva":551236,"/size":0,"/vaddr":6443002180,"@id":"??_C@_13NEIAEHFG@?$AA?$CC?$AA?$AA@"}
 {"/rva":545616,"/size":0,"/vaddr":6442996560,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl?$AA?$AA@"}
-{"/rva":78628,"/size":0,"/vaddr":6442529572,"@id":"?EtwpPacketToGuid@@YAPEBU_GUID@@PEAU_WMI_TRACE_PACKET@@@Z"}
+{"/rva":78644,"/size":0,"/vaddr":6442529588,"@id":"?EtwpPacketToGuid@@YAPEBU_GUID@@PEAU_WMI_TRACE_PACKET@@@Z"}
 {"/rva":55552,"/size":0,"/vaddr":6442506496,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
-{"/rva":178756,"/size":28,"/vaddr":6442629700,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/rva":178772,"/size":28,"/vaddr":6442629716,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":612024,"/size":0,"/vaddr":6443062968,"@id":"AnyPackageSid"}
-{"/procedure_size":28,"/rva":134148,"/size":28,"/vaddr":6442585092,"@id":"I_ScSendPnPMessage$filt$0"}
-{"/rva":124976,"/size":688,"/vaddr":6442575920,"@id":"ScCreateAndSetSD"}
+{"/procedure_size":28,"/rva":134164,"/size":28,"/vaddr":6442585108,"@id":"I_ScSendPnPMessage$filt$0"}
+{"/rva":124992,"/size":688,"/vaddr":6442575936,"@id":"ScCreateAndSetSD"}

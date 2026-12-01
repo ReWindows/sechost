@@ -1,20 +1,20 @@
 {"/rva":499464,"/size":0,"/vaddr":6442950408,"@id":"??_C@_0BP@IKPJGMBG@internal?2sdk?2inc?2wil?2staging?4h?$AA@"}
 {"/rva":494832,"/size":0,"/vaddr":6442945776,"@id":"??_C@_1DA@LDIDOEIL@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAl?$AAo?$AAw?$AAl?$AAa?$AAb?$AAe?$AAl?$AAi?$AAm?$AAa?$AAg?$AAe?$AAl?$AAo?$AAa?$AAd?$AAs?$AA?$AA@"}
-{"/rva":408272,"/size":448,"/vaddr":6442859216,"@id":"?GetMany@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/rva":411856,"/size":104,"/vaddr":6442862800,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":408304,"/size":448,"/vaddr":6442859248,"@id":"?GetMany@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/rva":411888,"/size":104,"/vaddr":6442862832,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":48772,"/size":0,"/vaddr":6442499716,"@id":"?ScWaitForStart@@YAKXZ"}
 {"/rva":612208,"/size":0,"/vaddr":6443063152,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
 {"/rva":612280,"/size":0,"/vaddr":6443063224,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/procedure_size":28,"/rva":309395,"/size":28,"/vaddr":6442760339,"@id":"ControlServiceExA$filt$0"}
-{"/rva":127344,"/size":0,"/vaddr":6442578288,"@id":"CredFree"}
-{"/procedure_size":378,"/rva":83848,"/size":378,"/vaddr":6442534792,"@id":"EtwpCleanupTraceLog"}
-{"/rva":328112,"/size":528,"/vaddr":6442779056,"@id":"EventAccessQuery"}
-{"/rva":109408,"/size":16,"/vaddr":6442560352,"@id":"I_RegisterSvchostNotificationCallback"}
-{"/procedure_size":28,"/rva":134312,"/size":28,"/vaddr":6442585256,"@id":"OpenSCManagerA$filt$0"}
-{"/procedure_size":90,"/rva":114600,"/size":90,"/vaddr":6442565544,"@id":"ScMapRpcError"}
+{"/procedure_size":28,"/rva":309411,"/size":28,"/vaddr":6442760355,"@id":"ControlServiceExA$filt$0"}
+{"/rva":127360,"/size":0,"/vaddr":6442578304,"@id":"CredFree"}
+{"/procedure_size":378,"/rva":83864,"/size":378,"/vaddr":6442534808,"@id":"EtwpCleanupTraceLog"}
+{"/rva":328128,"/size":528,"/vaddr":6442779072,"@id":"EventAccessQuery"}
+{"/rva":109424,"/size":16,"/vaddr":6442560368,"@id":"I_RegisterSvchostNotificationCallback"}
+{"/procedure_size":28,"/rva":134328,"/size":28,"/vaddr":6442585272,"@id":"OpenSCManagerA$filt$0"}
+{"/procedure_size":90,"/rva":114616,"/size":90,"/vaddr":6442565560,"@id":"ScMapRpcError"}
 {"/rva":549216,"/size":0,"/vaddr":6443000160,"@id":"_GUID_07e1dc01_18ba_596a_b745_79f9cde44ccc"}
 {"/rva":482808,"/size":0,"/vaddr":6442933752,"@id":"__imp_strstr"}
-{"/rva":132882,"/size":14,"/vaddr":6442583826,"@id":"wcscmp"}
-{"/procedure_size":256,"/rva":106028,"/size":256,"/vaddr":6442556972,"@id":"wil::details_abi::SemaphoreValue::GetValueFromSemaphore"}
+{"/rva":132898,"/size":14,"/vaddr":6442583842,"@id":"wcscmp"}
+{"/procedure_size":256,"/rva":106044,"/size":256,"/vaddr":6442556988,"@id":"wil::details_abi::SemaphoreValue::GetValueFromSemaphore"}
 {"/procedure_size":365,"/rva":34312,"/size":365,"/vaddr":6442485256,"@id":"wil_details_StagingConfig_Load"}
-{"/procedure_size":5,"/rva":113536,"/size":5,"/vaddr":6442564480,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}
+{"/procedure_size":5,"/rva":113552,"/size":5,"/vaddr":6442564496,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}
