@@ -1,9 +1,9 @@
-{"/rva":353300,"/size":44,"/vaddr":6442804244,"@id":"?Attach@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXPEAE@Z"}
-{"/rva":373460,"/size":72,"/vaddr":6442824404,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":360020,"/size":156,"/vaddr":6442810964,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
-{"/procedure_size":28,"/rva":132204,"/size":28,"/vaddr":6442583148,"@id":"ControlServiceExW$filt$0"}
-{"/rva":116512,"/size":204,"/vaddr":6442567456,"@id":"LsaRetrievePrivateData"}
+{"/rva":352772,"/size":44,"/vaddr":6442803716,"@id":"?Attach@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXPEAE@Z"}
+{"/rva":372932,"/size":72,"/vaddr":6442823876,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":359492,"/size":156,"/vaddr":6442810436,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/procedure_size":28,"/rva":134764,"/size":28,"/vaddr":6442585708,"@id":"ControlServiceExW$filt$0"}
+{"/rva":119072,"/size":204,"/vaddr":6442570016,"@id":"LsaRetrievePrivateData"}
 {"/procedure_size":105,"/rva":45820,"/size":105,"/vaddr":6442496764,"@id":"NotifyEventSubscriber"}
 {"/procedure_size":117,"/rva":10064,"/size":117,"/vaddr":6442461008,"@id":"RtlStringCopyWorkerW"}
 {"/rva":481424,"/size":0,"/vaddr":6442932368,"@id":"__imp_CloseThreadpoolWork"}
-{"/rva":573728,"/size":0,"/vaddr":6443024672,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":573400,"/size":0,"/vaddr":6443024344,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}

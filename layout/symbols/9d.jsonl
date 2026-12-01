@@ -1,13 +1,13 @@
-{"/rva":401552,"/size":0,"/vaddr":6442852496,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
-{"/rva":130416,"/size":0,"/vaddr":6442581360,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":353372,"/size":40,"/vaddr":6442804316,"@id":"?Reset@?$SH@PEAXVSH_HANDLE@@@@QEAAXXZ"}
-{"/rva":377948,"/size":84,"/vaddr":6442828892,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/rva":429600,"/size":68,"/vaddr":6442880544,"@id":"?deleteList@XmlListNode@@QEAAXXZ"}
+{"/rva":401024,"/size":0,"/vaddr":6442851968,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
+{"/rva":132976,"/size":0,"/vaddr":6442583920,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":352844,"/size":40,"/vaddr":6442803788,"@id":"?Reset@?$SH@PEAXVSH_HANDLE@@@@QEAAXXZ"}
+{"/rva":377420,"/size":84,"/vaddr":6442828364,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/rva":429072,"/size":68,"/vaddr":6442880016,"@id":"?deleteList@XmlListNode@@QEAAXXZ"}
 {"/rva":606936,"/size":0,"/vaddr":6443057880,"@id":"?g_wil_details_pfnRtlSubscribeWnfStateChangeNotification@@3P6AJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@ZEA"}
-{"/rva":187220,"/size":516,"/vaddr":6442638164,"@id":"GtbpDeleteFromSubTree"}
-{"/rva":108432,"/size":128,"/vaddr":6442559376,"@id":"LsaClose"}
-{"/procedure_size":183,"/rva":395728,"/size":183,"/vaddr":6442846672,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_64545435d07db0a0d6bc5959ef40a139>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}
-{"/rva":572432,"/size":0,"/vaddr":6443023376,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":186692,"/size":516,"/vaddr":6442637636,"@id":"GtbpDeleteFromSubTree"}
+{"/rva":110992,"/size":128,"/vaddr":6442561936,"@id":"LsaClose"}
+{"/procedure_size":183,"/rva":395200,"/size":183,"/vaddr":6442846144,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_64545435d07db0a0d6bc5959ef40a139>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}
+{"/rva":572104,"/size":0,"/vaddr":6443023048,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":482592,"/size":0,"/vaddr":6442933536,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":608304,"/size":0,"/vaddr":6443059248,"@id":"g_wil_details_recordFeatureUsage"}
 {"/procedure_size":263,"/rva":39452,"/size":263,"/vaddr":6442490396,"@id":"wil::details_abi::RawUsageIndex::SetBuffer"}

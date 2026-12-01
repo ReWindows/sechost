@@ -1,7 +1,7 @@
 {"/rva":529888,"/size":0,"/vaddr":6442980832,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
 {"/rva":39756,"/size":164,"/vaddr":6442490700,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
-{"/rva":328176,"/size":80,"/vaddr":6442779120,"@id":"EventAccessControl"}
+{"/rva":327648,"/size":80,"/vaddr":6442778592,"@id":"EventAccessControl"}
 {"/rva":482440,"/size":0,"/vaddr":6442933384,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":28,"/rva":131863,"/size":28,"/vaddr":6442582807,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/procedure_size":25,"/rva":411088,"/size":25,"/vaddr":6442862032,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::Invoke"}
-{"/rva":573632,"/size":0,"/vaddr":6443024576,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":28,"/rva":134423,"/size":28,"/vaddr":6442585367,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/procedure_size":25,"/rva":410560,"/size":25,"/vaddr":6442861504,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::Invoke"}
+{"/rva":573304,"/size":0,"/vaddr":6443024248,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

@@ -2,8 +2,8 @@
 {"/rva":530200,"/size":0,"/vaddr":6442981144,"@id":"??_C@_1BC@EPGPNFDA@?$AAS?$AA?9?$AA1?$AA?9?$AA4?$AA?9?$AA0?$AA?$AA?$AA?$AA@"}
 {"/rva":530128,"/size":0,"/vaddr":6442981072,"@id":"??_C@_1BC@KJEGBOHE@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA?$AA?$AA@"}
 {"/rva":544160,"/size":0,"/vaddr":6442995104,"@id":"??_C@_1GE@LMKLFLDP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAF?$AAa?$AAc?$AAt?$AAo?$AAr?$AAy?$AA?$CI?$AA?$CJ?$AA?5?$AAf?$AAo?$AAr@"}
-{"/rva":410920,"/size":44,"/vaddr":6442861864,"@id":"?InternalRelease@?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":419552,"/size":60,"/vaddr":6442870496,"@id":"?IsTextChar@@YAHG@Z"}
+{"/rva":410392,"/size":44,"/vaddr":6442861336,"@id":"?InternalRelease@?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":419024,"/size":60,"/vaddr":6442869968,"@id":"?IsTextChar@@YAHG@Z"}
 {"/rva":34908,"/size":196,"/vaddr":6442485852,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/rva":375396,"/size":60,"/vaddr":6442826340,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@@std@@QEAAX_K@Z"}
-{"/rva":430832,"/size":112,"/vaddr":6442881776,"@id":"?shallowCopy@XmlComment@@UEAAPEAVXmlNode@@XZ"}
+{"/rva":374868,"/size":60,"/vaddr":6442825812,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":430304,"/size":112,"/vaddr":6442881248,"@id":"?shallowCopy@XmlComment@@UEAAPEAVXmlNode@@XZ"}

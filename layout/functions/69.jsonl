@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59216,"/size":593,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406696,"/size":520,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_STARTUPINFOEXW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372680,"/size":320,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380460,"/size":252,"@id":"?insert@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313604,"/size":34,"@id":"CreateServiceW$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121252,"/size":484,"@id":"CredpDecodeSecretEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60432,"/size":768,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406168,"/size":520,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_STARTUPINFOEXW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372152,"/size":320,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379932,"/size":252,"@id":"?insert@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313076,"/size":34,"@id":"CreateServiceW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123812,"/size":484,"@id":"CredpDecodeSecretEx"}
