@@ -11,7 +11,7 @@
 {"/rva":99420,"/size":84,"/vaddr":6442550364,"@id":"IsEtwLogSysConfigRundownPresent"}
 {"/rva":73648,"/size":44,"/vaddr":6442524592,"@id":"LsaLookupSids"}
 {"/procedure_size":34,"/rva":106299,"/size":34,"/vaddr":6442557243,"@id":"LsaLookupUserAccountType$filt$0"}
-{"/rva":530168,"/size":0,"/vaddr":6442981112,"@id":"ProcessGuid"}
+{"/rva":530376,"/size":0,"/vaddr":6442981320,"@id":"ProcessGuid"}
 {"/rva":102992,"/size":36,"/vaddr":6442553936,"@id":"__GSHandlerCheck"}
 {"/rva":506112,"/size":0,"/vaddr":6442957056,"@id":"__imp_NtOpenThreadToken"}
 {"/rva":659512,"/size":0,"/vaddr":6443110456,"@id":"__imp_RpcBindingFree"}

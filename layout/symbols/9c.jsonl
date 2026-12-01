@@ -7,8 +7,8 @@
 {"/rva":188208,"/size":72,"/vaddr":6442639152,"@id":"IsArrayType"}
 {"/rva":346032,"/size":116,"/vaddr":6442796976,"@id":"LsaDelete"}
 {"/rva":351972,"/size":300,"/vaddr":6442802916,"@id":"LsapDuplicateSecretName"}
-{"/rva":530360,"/size":0,"/vaddr":6442981304,"@id":"PerfinfoGuid"}
-{"/rva":530344,"/size":0,"/vaddr":6442981288,"@id":"PoolGuid"}
+{"/rva":530552,"/size":0,"/vaddr":6442981496,"@id":"PerfinfoGuid"}
+{"/rva":530152,"/size":0,"/vaddr":6442981096,"@id":"PoolGuid"}
 {"/rva":308064,"/size":128,"/vaddr":6442759008,"@id":"RegisterServiceCtrlHandlerExA"}
 {"/procedure_size":102,"/rva":46560,"/size":102,"/vaddr":6442497504,"@id":"ScMonitorHandler"}
 {"/procedure_size":24,"/rva":327787,"/size":24,"/vaddr":6442778731,"@id":"TraceSetInformation$fin$0"}

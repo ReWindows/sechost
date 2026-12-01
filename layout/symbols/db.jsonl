@@ -5,7 +5,7 @@
 {"/rva":311008,"/size":208,"/vaddr":6442761952,"@id":"?ScClientRetrieveTCPConnectTimeoutOnceCallback@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
 {"/rva":173904,"/size":312,"/vaddr":6442624848,"@id":"LsaLookupClientUpdateCacheUsingSids"}
 {"/procedure_size":37,"/rva":85216,"/size":37,"/vaddr":6442536160,"@id":"PSECURITY_SOURCE_NAME_unbind_XFG"}
-{"/rva":75432,"/size":100,"/vaddr":6442526376,"@id":"SddlBaseInitialize"}
-{"/rva":530248,"/size":0,"/vaddr":6442981192,"@id":"UdpIpGuid"}
+{"/rva":75340,"/size":100,"/vaddr":6442526284,"@id":"SddlBaseInitialize"}
+{"/rva":530504,"/size":0,"/vaddr":6442981448,"@id":"UdpIpGuid"}
 {"/rva":517664,"/size":0,"/vaddr":6442968608,"@id":"__sz_ext_ms_win_security_chambers_l1_1_0_dll"}
 {"/procedure_size":25,"/rva":4992,"/size":25,"/vaddr":6442455936,"@id":"`dynamic initializer for 'PredefinedIsolationManifests::m_singleton''"}

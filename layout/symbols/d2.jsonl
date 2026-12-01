@@ -9,7 +9,7 @@
 {"/rva":94976,"/size":16,"/vaddr":6442545920,"@id":"?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"}
 {"/procedure_size":195,"/rva":68812,"/size":195,"/vaddr":6442519756,"@id":"EtwpQueryRealTimeTraceProperties"}
 {"/rva":294332,"/size":388,"/vaddr":6442745276,"@id":"IsTokenUserGrantedCapability"}
-{"/rva":530312,"/size":0,"/vaddr":6442981256,"@id":"LbrGuid"}
+{"/rva":530392,"/size":0,"/vaddr":6442981336,"@id":"LbrGuid"}
 {"/rva":76352,"/size":48,"/vaddr":6442527296,"@id":"LsaLookupClientFreeMemory"}
 {"/procedure_size":71,"/rva":90352,"/size":71,"/vaddr":6442541296,"@id":"ScServiceChangeNotificationCallback"}
 {"/procedure_size":41,"/rva":49056,"/size":41,"/vaddr":6442500000,"@id":"_TRACE_STREAM_CONTEXT::`scalar deleting destructor'"}

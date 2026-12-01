@@ -7,5 +7,5 @@
 {"/rva":199668,"/size":65536,"/vaddr":6442650612,"@id":"CreateSystemCapabilitySecurityDescriptor"}
 {"/procedure_size":34,"/rva":304003,"/size":34,"/vaddr":6442754947,"@id":"GetSharedServiceDirectory$filt$0"}
 {"/rva":345632,"/size":178,"/vaddr":6442796576,"@id":"LsaEnumerateAccountsWithUserRight"}
-{"/rva":530488,"/size":0,"/vaddr":6442981432,"@id":"StackWalkGuid"}
+{"/rva":530168,"/size":0,"/vaddr":6442981112,"@id":"StackWalkGuid"}
 {"/rva":507072,"/size":0,"/vaddr":6442958016,"@id":"__imp_RtlAllocateHeap"}
