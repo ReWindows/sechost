@@ -1,7 +1,7 @@
-{"/rva":543004,"/size":0,"/vaddr":6442993948,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL?$AA?$AA@"}
+{"/rva":542908,"/size":0,"/vaddr":6442993852,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL?$AA?$AA@"}
 {"/rva":112592,"/size":0,"/vaddr":6442563536,"@id":"?MonitorFromWindow@WARBIRD_DELAY_LOAD@@YAPEAUHMONITOR__@@PEAUHWND__@@K@Z"}
-{"/procedure_size":28,"/rva":355611,"/size":28,"/vaddr":6442806555,"@id":"CredReadDomainCredentialsA$filt$0"}
-{"/rva":324720,"/size":12,"/vaddr":6442775664,"@id":"I_ScRpcBindA"}
+{"/procedure_size":28,"/rva":354859,"/size":28,"/vaddr":6442805803,"@id":"CredReadDomainCredentialsA$filt$0"}
+{"/rva":323968,"/size":12,"/vaddr":6442774912,"@id":"I_ScRpcBindA"}
 {"/rva":100288,"/size":192,"/vaddr":6442551232,"@id":"RpcClientCapabilityCheck"}
 {"/rva":493552,"/size":0,"/vaddr":6442944496,"@id":"__imp_CompareStringW"}
-{"/procedure_size":28,"/rva":140960,"/size":28,"/vaddr":6442591904,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":140208,"/size":28,"/vaddr":6442591152,"@id":"`ScConvertOffsets64'::`1'::filt$0"}

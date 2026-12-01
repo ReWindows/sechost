@@ -1,7 +1,6 @@
-{"/rva":510088,"/size":0,"/vaddr":6442961032,"@id":"??_C@_17IJMNDCL@?$AA?$CF?$AAl?$AAu?$AA?$AA@"}
-{"/rva":354048,"/size":243,"/vaddr":6442804992,"@id":"CredGetTargetInfoA"}
+{"/rva":353296,"/size":243,"/vaddr":6442804240,"@id":"CredGetTargetInfoA"}
 {"/rva":97728,"/size":376,"/vaddr":6442548672,"@id":"LsaOpenPolicy"}
-{"/procedure_size":28,"/rva":140358,"/size":28,"/vaddr":6442591302,"@id":"QueryUserServiceName$filt$0"}
+{"/procedure_size":28,"/rva":139606,"/size":28,"/vaddr":6442590550,"@id":"QueryUserServiceName$filt$0"}
 {"/rva":130576,"/size":18,"/vaddr":6442581520,"@id":"__imp_load_WindowsDuplicateString"}
 {"/rva":492752,"/size":0,"/vaddr":6442943696,"@id":"__imp_wcscmp"}
 {"/rva":130817,"/size":0,"/vaddr":6442581761,"@id":"__tailMerge_api_ms_win_appmodel_identity_l1_2_0_dll"}
