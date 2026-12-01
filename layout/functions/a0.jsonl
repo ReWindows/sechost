@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200508,"/size":28,"@id":"CredEnumerateA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202206,"/size":28,"@id":"CredReadA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97680,"/size":252,"@id":"EnumerateIdentityProviders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200540,"/size":28,"@id":"CredEnumerateA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202238,"/size":28,"@id":"CredReadA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97696,"/size":252,"@id":"EnumerateIdentityProviders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17108,"/size":44,"@id":"GetOperatorIndexByToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102800,"/size":32,"@id":"StopTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102112,"/size":352,"@id":"TraceSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102816,"/size":32,"@id":"StopTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102128,"/size":352,"@id":"TraceSetInformation"}

@@ -2,11 +2,11 @@
 {"/rva":231388,"/size":0,"/vaddr":6442682332,"@id":"??_C@_13MOEPKPHB@?$AA?$DO?$AA?$AA@"}
 {"/rva":213856,"/size":0,"/vaddr":6442664800,"@id":"??_C@_1BK@EFFENDMO@?$AAc?$AAf?$AAg?$AAm?$AAg?$AAr?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":298192,"/size":0,"/vaddr":6442749136,"@id":"??_C@_1GC@MIJCAPDC@?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA2?$AAx?$AA?$CF?$AA0?$AA2?$AAx?$AA?9?$AA?$CF?$AA0?$AA2?$AAx?$AA?$CF?$AA0?$AA2?$AAx@"}
-{"/rva":201552,"/size":243,"/vaddr":6442652496,"@id":"CredGetTargetInfoW"}
-{"/rva":206000,"/size":36,"/vaddr":6442656944,"@id":"CredpEncodeSecret"}
+{"/rva":201584,"/size":243,"/vaddr":6442652528,"@id":"CredGetTargetInfoW"}
+{"/rva":206032,"/size":36,"/vaddr":6442656976,"@id":"CredpEncodeSecret"}
 {"/rva":213208,"/size":0,"/vaddr":6442664152,"@id":"HeapSummaryGuid"}
-{"/rva":151620,"/size":40,"/vaddr":6442602564,"@id":"RtlRestartKeyByIndexGenericTable2"}
-{"/procedure_size":329,"/rva":85488,"/size":329,"/vaddr":6442536432,"@id":"ScCloseNotifyServiceStatusChangeLight"}
+{"/rva":151636,"/size":40,"/vaddr":6442602580,"@id":"RtlRestartKeyByIndexGenericTable2"}
+{"/procedure_size":329,"/rva":85504,"/size":329,"/vaddr":6442536448,"@id":"ScCloseNotifyServiceStatusChangeLight"}
 {"/rva":7328,"/size":304,"/vaddr":6442458272,"@id":"ScEncryptPassword"}
 {"/rva":30672,"/size":272,"/vaddr":6442481616,"@id":"SddlFilterSacl"}
 {"/rva":325080,"/size":0,"/vaddr":6442776024,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}

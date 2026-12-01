@@ -1,5 +1,5 @@
-{"/procedure_size":28,"/rva":108829,"/size":28,"/vaddr":6442559773,"@id":"ControlService$filt$0"}
+{"/procedure_size":28,"/rva":108845,"/size":28,"/vaddr":6442559789,"@id":"ControlService$filt$0"}
 {"/rva":343872,"/size":0,"/vaddr":6442794816,"@id":"SddlSidLookupCritical_DEBUG"}
-{"/rva":70544,"/size":240,"/vaddr":6442521488,"@id":"SubscribeServiceChangeNotifications"}
+{"/rva":70560,"/size":240,"/vaddr":6442521504,"@id":"SubscribeServiceChangeNotifications"}
 {"/rva":209160,"/size":0,"/vaddr":6442660104,"@id":"__imp_ApiSetQueryApiSetPresence"}
 {"/rva":209952,"/size":0,"/vaddr":6442660896,"@id":"__imp_RegEnumValueW"}

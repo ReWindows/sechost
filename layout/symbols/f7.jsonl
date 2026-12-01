@@ -1,8 +1,8 @@
-{"/procedure_size":28,"/rva":203955,"/size":28,"/vaddr":6442654899,"@id":"CredWriteDomainCredentialsA$filt$0"}
+{"/procedure_size":28,"/rva":203987,"/size":28,"/vaddr":6442654931,"@id":"CredWriteDomainCredentialsA$filt$0"}
 {"/rva":61872,"/size":1168,"/vaddr":6442512816,"@id":"EtwpAdvanceToNewEvent"}
-{"/rva":100480,"/size":0,"/vaddr":6442551424,"@id":"LsaFreeMemory"}
-{"/procedure_size":28,"/rva":108162,"/size":28,"/vaddr":6442559106,"@id":"LsapFreePrivateHandle$filt$0"}
-{"/procedure_size":1563,"/rva":87676,"/size":1563,"/vaddr":6442538620,"@id":"ScConvertOffsets64"}
+{"/rva":100496,"/size":0,"/vaddr":6442551440,"@id":"LsaFreeMemory"}
+{"/procedure_size":28,"/rva":108178,"/size":28,"/vaddr":6442559122,"@id":"LsapFreePrivateHandle$filt$0"}
+{"/procedure_size":1563,"/rva":87692,"/size":1563,"/vaddr":6442538636,"@id":"ScConvertOffsets64"}
 {"/rva":210392,"/size":0,"/vaddr":6442661336,"@id":"__imp_GetLengthSid"}
 {"/rva":211096,"/size":0,"/vaddr":6442662040,"@id":"__imp_NtTraceEvent"}
 {"/rva":211144,"/size":0,"/vaddr":6442662088,"@id":"__imp_RtlQueryTimeZoneInformation"}

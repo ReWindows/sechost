@@ -1,7 +1,7 @@
 {"/rva":296776,"/size":0,"/vaddr":6442747720,"@id":"??_C@_15DPDOADAK@?$AAT?$AAI?$AA?$AA@"}
 {"/rva":231412,"/size":0,"/vaddr":6442682356,"@id":"??_C@_15DPMELJPG@?$AA?$DM?$AA?$DN?$AA?$AA@"}
-{"/procedure_size":28,"/rva":199613,"/size":28,"/vaddr":6442650557,"@id":"AuditpSetGlobalSacl$filt$0"}
-{"/rva":144016,"/size":148,"/vaddr":6442594960,"@id":"LsaLookupClientFreeReferencedDomains"}
+{"/procedure_size":28,"/rva":199645,"/size":28,"/vaddr":6442650589,"@id":"AuditpSetGlobalSacl$filt$0"}
+{"/rva":144032,"/size":148,"/vaddr":6442594976,"@id":"LsaLookupClientFreeReferencedDomains"}
 {"/rva":13216,"/size":104,"/vaddr":6442464160,"@id":"LsapFreePrivateHandle"}
-{"/rva":151384,"/size":236,"/vaddr":6442602328,"@id":"RtlLookupElementGenericTable2"}
+{"/rva":151400,"/size":236,"/vaddr":6442602344,"@id":"RtlLookupElementGenericTable2"}
 {"/rva":211160,"/size":0,"/vaddr":6442662104,"@id":"__imp_RtlQueryPerformanceFrequency"}
