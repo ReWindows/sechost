@@ -5,6 +5,7 @@
 {"/rva":176756,"/size":712,"/vaddr":6442627700,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/rva":103168,"/size":1732,"/vaddr":6442554112,"@id":"?ScConvertOffsets64@@YAHW4SC_API_NUMBER@@PEAUSC_HANDLE__@@KKPEAEKPEAK33PEAX3@Z"}
 {"/rva":180552,"/size":256,"/vaddr":6442631496,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
+{"/rva":637760,"/size":0,"/vaddr":6443088704,"@id":"?nEncryptionKey@?1??WarbirdUmGetEncryptionKey@@9@4_KA"}
 {"/rva":109728,"/size":328,"/vaddr":6442560672,"@id":"CredEnumerateW"}
 {"/procedure_size":34,"/rva":450235,"/size":34,"/vaddr":6442901179,"@id":"LsaStorePrivateDataAes$filt$0"}
 {"/rva":294440,"/size":448,"/vaddr":6442745384,"@id":"RtlStringCbPrintfExW"}

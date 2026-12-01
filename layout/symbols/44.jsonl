@@ -3,6 +3,8 @@
 {"/rva":51184,"/size":708,"/vaddr":6442502128,"@id":"?EtwpCheckForEnoughFreeSpace@@YAKPEBGKKKK@Z"}
 {"/rva":22512,"/size":444,"/vaddr":6442473456,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":29184,"/size":368,"/vaddr":6442480128,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
+{"/rva":382192,"/size":0,"/vaddr":6442833136,"@id":"?SetBkMode@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
+{"/rva":626688,"/size":0,"/vaddr":6443077632,"@id":"?g_FuncAddress@WARBIRD@@3PAPEAXA"}
 {"/rva":382192,"/size":0,"/vaddr":6442833136,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
 {"/rva":511376,"/size":0,"/vaddr":6442962320,"@id":"__imp_NtOpenKey"}
 {"/rva":511464,"/size":0,"/vaddr":6442962408,"@id":"__imp_NtSetInformationThread"}
