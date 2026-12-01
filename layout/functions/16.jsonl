@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":405752,"/size":196,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408048,"/size":96,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380804,"/size":156,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387664,"/size":120,"@id":"?stoul@std@@YAKAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@PEA_KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199612,"/size":68,"@id":"GetDigitFromChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140404,"/size":28,"@id":"LsaInternalClientLookupSids$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31860,"/size":108,"@id":"LsapLookupVerifyReturnedNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80576,"/size":644,"@id":"ProcessTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363224,"/size":196,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40984,"/size":208,"@id":"??0PredefinedIsolationManifests@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353844,"/size":156,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355220,"/size":108,"@id":"?stoul@std@@YAKAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@PEA_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174668,"/size":68,"@id":"GetDigitFromChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115306,"/size":28,"@id":"LsaInternalClientLookupSids$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17760,"/size":96,"@id":"LsapLookupVerifyReturnedNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94432,"/size":640,"@id":"ProcessTrace"}

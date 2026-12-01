@@ -1,10 +1,6 @@
-{"/rva":508080,"/size":0,"/vaddr":6442959024,"@id":"??_C@_08KFPKLAKH@ReturnHr?$AA@"}
-{"/rva":510296,"/size":0,"/vaddr":6442961240,"@id":"??_C@_0CP@IJFJHHED@RtlUnsubscribeWnfNotificationWai@"}
-{"/rva":559056,"/size":0,"/vaddr":6443010000,"@id":"??_C@_1EM@BBFLJDLN@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAB?$AAl?$AAo?$AAc?$AAk?$AAO?$AAn?$AAC?$AAo?$AAm?$AAp?$AAl?$AAe?$AAt?$AAi?$AAo?$AAn?$AA?$CI?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAA?$AAs@"}
-{"/rva":413856,"/size":112,"/vaddr":6442864800,"@id":"?GetIids@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/rva":417352,"/size":0,"/vaddr":6442868296,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@PEAVComponentActivationResultPrivate@Activation@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":423368,"/size":172,"/vaddr":6442874312,"@id":"?LogRestrictedAppContainerCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/rva":324296,"/size":164,"/vaddr":6442775240,"@id":"?ScLookupServerName@@YAHPEBG@Z"}
-{"/rva":624792,"/size":0,"/vaddr":6443075736,"@id":"?g_wil_details_apiRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
-{"/rva":543136,"/size":0,"/vaddr":6442994080,"@id":"ObjectGuid"}
-{"/rva":494488,"/size":0,"/vaddr":6442945432,"@id":"__imp_SleepEx"}
+{"/rva":371392,"/size":112,"/vaddr":6442822336,"@id":"?GetIids@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/rva":326912,"/size":0,"/vaddr":6442777856,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@PEAVComponentActivationResultPrivate@Activation@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":381704,"/size":172,"/vaddr":6442832648,"@id":"?LogRestrictedAppContainerCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":284620,"/size":164,"/vaddr":6442735564,"@id":"?ScLookupServerName@@YAHPEBG@Z"}
+{"/rva":494000,"/size":0,"/vaddr":6442944944,"@id":"ObjectGuid"}
+{"/rva":448736,"/size":0,"/vaddr":6442899680,"@id":"__imp_SleepEx"}

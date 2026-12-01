@@ -1,7 +1,4 @@
-{"@id":"<lambda_74900582371bb26b135d7f7a3ba0da76>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_74900582371bb26b135d7f7a3ba0da76>::<lambda_invoker_cdecl>"]}
-{"@id":"?CloseHandle@details@wil@@YAXPEAX@Z","symbol_ids":["?CloseHandle@details@wil@@YAXPEAX@Z","wil::details::CloseHandle"]}
-{"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z","symbol_ids":["?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z","wil::details_abi::UsageIndexProperty::Read"]}
-{"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","wil::details::WilApiImpl_RecordFeatureUsage"]}
+{"@id":"?CloseHandle@details@wil@@YAXPEAX@Z","symbol_ids":["?CloseHandle@details@wil@@YAXPEAX@Z"]}
 {"@id":"?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ","symbol_ids":["?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ"]}
 {"@id":"AuditEnumerateSubCategories$filt$0","symbol_ids":["AuditEnumerateSubCategories$filt$0"]}
 {"@id":"CredProfileLoaded","symbol_ids":["CredProfileLoaded"]}
@@ -9,6 +6,5 @@
 {"@id":"DeferredUnregisterCallback","symbol_ids":["DeferredUnregisterCallback"]}
 {"@id":"LsaLookupClientDeleteSidCache","symbol_ids":["LsaLookupClientDeleteSidCache"]}
 {"@id":"QueryLocalUserServiceName","symbol_ids":["QueryLocalUserServiceName"]}
-{"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_fd597066dd6cb9637b3c933fd0cb151d>,<lambda_1e83f2921c3f0da112e7c53d86c8c8fe> >","symbol_ids":["XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_fd597066dd6cb9637b3c933fd0cb151d>,<lambda_1e83f2921c3f0da112e7c53d86c8c8fe> >"]}
 {"@id":"_CRT_INIT","symbol_ids":["_CRT_INIT"]}
 {"@id":"__DllMainCRTStartup$fin$5","symbol_ids":["__DllMainCRTStartup$fin$5"]}

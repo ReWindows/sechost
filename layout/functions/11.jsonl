@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355643,"/size":28,"@id":"CredReadDomainCredentialsA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324688,"/size":12,"@id":"I_ScRpcBindA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100496,"/size":192,"@id":"RpcClientCapabilityCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141136,"/size":28,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317291,"/size":28,"@id":"CredReadDomainCredentialsA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285008,"/size":16,"@id":"I_ScRpcBindA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10176,"/size":192,"@id":"RpcClientCapabilityCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116752,"/size":28,"@id":"`ScConvertOffsets64'::`1'::filt$0"}

@@ -5,3 +5,4 @@
 {"@id":"IsTokenUserGrantedCapability","symbol_ids":["IsTokenUserGrantedCapability"]}
 {"@id":"LsaLookupClientFreeMemory","symbol_ids":["LsaLookupClientFreeMemory"]}
 {"@id":"ScServiceChangeNotificationCallback","symbol_ids":["ScServiceChangeNotificationCallback"]}
+{"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::`scalar deleting destructor'","symbol_ids":["`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"]}

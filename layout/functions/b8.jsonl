@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":359840,"/size":12,"@id":"<lambda_694cf3250e255c878c64dabf1ae2e40c>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183644,"/size":224,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13340,"/size":444,"@id":"GetAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129758,"/size":12,"@id":"GetProcessHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102704,"/size":640,"@id":"I_ScRegisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348463,"/size":28,"@id":"LsaStorePrivateData_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130120,"/size":139,"@id":"__imp_load_WindowsCreateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158504,"/size":224,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323792,"/size":80,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21684,"/size":436,"@id":"GetAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111678,"/size":12,"@id":"GetProcessHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56896,"/size":640,"@id":"I_ScRegisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310115,"/size":28,"@id":"LsaStorePrivateData_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112058,"/size":139,"@id":"__imp_load_WindowsCreateString"}

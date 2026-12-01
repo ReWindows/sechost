@@ -1,11 +1,10 @@
-{"/rva":508352,"/size":0,"/vaddr":6442959296,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6?$AA?$AA@"}
-{"/rva":409608,"/size":180,"/vaddr":6442860552,"@id":"?CreateIsolatedProcessToken@@YAJPEAU_ISOLATION_CONTAINER@@PEAPEAX@Z"}
-{"/rva":361140,"/size":520,"/vaddr":6442812084,"@id":"?ExtractIsolationManifestFromImage@@YAJPEBGAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAH@Z"}
-{"/rva":412844,"/size":220,"/vaddr":6442863788,"@id":"?GenerateStringCapabilityVector@@YAJPEAU_ISOLATION_CONTAINER@@AEAV?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@@Z"}
-{"/rva":417352,"/size":0,"/vaddr":6442868296,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerPrivate@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":623268,"/size":0,"/vaddr":6443074212,"@id":"?g_allApplicationPackagesPolicy@@3KA"}
-{"/rva":430700,"/size":1808,"/vaddr":6442881644,"@id":"?parsePassive@XmlTagPair@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
-{"/rva":624428,"/size":0,"/vaddr":6443075372,"@id":"Feature_SystemCapability__private_propertyCache"}
-{"/procedure_size":187,"/rva":402224,"/size":187,"/vaddr":6442853168,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_94d0f2b31ee651cedb9da060a2225dd6>,<lambda_733c2e4cfdf718b1cf39189056f9595e> >"}
-{"/rva":647192,"/size":0,"/vaddr":6443098136,"@id":"__imp_SystemFunction040"}
-{"/rva":129496,"/size":16,"/vaddr":6442580440,"@id":"_decode_pointer"}
+{"/rva":461984,"/size":0,"/vaddr":6442912928,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
+{"/rva":511344,"/size":0,"/vaddr":6442962288,"@id":"??_C@_1GE@LMKLFLDP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
+{"/rva":367136,"/size":272,"/vaddr":6442818080,"@id":"?CreateIsolatedProcessToken@@YAJPEAU_ISOLATION_CONTAINER@@PEAPEAX@Z"}
+{"/rva":370380,"/size":224,"/vaddr":6442821324,"@id":"?GenerateStringCapabilityVector@@YAJPEAU_ISOLATION_CONTAINER@@AEAV?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@@Z"}
+{"/rva":326912,"/size":0,"/vaddr":6442777856,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerPrivate@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":574092,"/size":0,"/vaddr":6443025036,"@id":"?g_allApplicationPackagesPolicy@@3KA"}
+{"/rva":389128,"/size":1808,"/vaddr":6442840072,"@id":"?parsePassive@XmlTagPair@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
+{"/rva":574312,"/size":0,"/vaddr":6443025256,"@id":"Feature_SystemCapability__private_propertyCache"}
+{"/rva":598040,"/size":0,"/vaddr":6443048984,"@id":"__imp_SystemFunction040"}
+{"/rva":111412,"/size":16,"/vaddr":6442562356,"@id":"_decode_pointer"}

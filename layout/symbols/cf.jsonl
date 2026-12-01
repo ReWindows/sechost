@@ -1,9 +1,11 @@
-{"/rva":510240,"/size":0,"/vaddr":6442961184,"@id":"??_C@_0BJ@NDLOPGCH@NtQuerySystemInformation?$AA@"}
-{"/rva":557632,"/size":0,"/vaddr":6443008576,"@id":"??_C@_17CDLNIICD@?$AAs?$AAi?$AAd?$AA?$AA@"}
-{"/rva":624432,"/size":0,"/vaddr":6443075376,"@id":"?g_fNotificationInitialized@@3HA"}
-{"/rva":127124,"/size":180,"/vaddr":6442578068,"@id":"CredpAllocStrFromStr"}
-{"/rva":71776,"/size":168,"/vaddr":6442522720,"@id":"StartServiceCtrlDispatcherW"}
-{"/rva":493736,"/size":0,"/vaddr":6442944680,"@id":"__imp_GetDiskFreeSpaceExW"}
-{"/rva":493520,"/size":0,"/vaddr":6442944464,"@id":"__imp_swprintf_s"}
-{"/rva":496128,"/size":0,"/vaddr":6442947072,"@id":"__xi_a"}
-{"/rva":589224,"/size":0,"/vaddr":6443040168,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":507556,"/size":0,"/vaddr":6442958500,"@id":"??_C@_13JGCMLPCH@?$AA1@"}
+{"/rva":514532,"/size":0,"/vaddr":6442965476,"@id":"??_C@_13NEIAEHFG@?$AA?$CC@"}
+{"/rva":497192,"/size":0,"/vaddr":6442948136,"@id":"??_C@_1BC@KJEGBOHE@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":574872,"/size":0,"/vaddr":6443025816,"@id":"?g_fNotificationInitialized@@3HA"}
+{"/rva":17940,"/size":180,"/vaddr":6442468884,"@id":"CredpAllocStrFromStr"}
+{"/rva":60736,"/size":168,"/vaddr":6442511680,"@id":"StartServiceCtrlDispatcherW"}
+{"/rva":448136,"/size":0,"/vaddr":6442899080,"@id":"__imp_GetDiskFreeSpaceExW"}
+{"/rva":447688,"/size":0,"/vaddr":6442898632,"@id":"__imp_swprintf_s"}
+{"/rva":450328,"/size":0,"/vaddr":6442901272,"@id":"__xi_a"}
+{"/procedure_size":99,"/rva":42040,"/size":99,"/vaddr":6442492984,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Assign_rv"}
+{"/rva":538488,"/size":0,"/vaddr":6442989432,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLN"}

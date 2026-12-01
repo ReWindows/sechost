@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100928,"/size":68,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105312,"/size":256,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70516,"/size":388,"@id":"?ScSendResponseReceiveControls@@YAKPEAX0KK_KKPEAKPEAPEAGPEAU_SC_CONTROL_MESSAGE_OUT_PARAMS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347928,"/size":28,"@id":"LsaSetSecret_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95956,"/size":268,"@id":"SecpLazyInitIdpCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129698,"/size":12,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326588,"/size":324,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63564,"/size":377,"@id":"?ScSendResponseReceiveControls@@YAKPEAX0KK_KKPEAKPEAPEAGPEAU_SC_CONTROL_MESSAGE_OUT_PARAMS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309596,"/size":28,"@id":"LsaSetSecret_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7768,"/size":280,"@id":"SecpLazyInitIdpCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111618,"/size":12,"@id":"__C_specific_handler"}

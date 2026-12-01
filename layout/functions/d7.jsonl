@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":373832,"/size":64,"@id":"??1Capability@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50836,"/size":23,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325264,"/size":152,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365052,"/size":148,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435804,"/size":28,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197224,"/size":240,"@id":"LocalGetStringForSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320880,"/size":1042,"@id":"QueryServiceConfig2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355560,"/size":64,"@id":"??1Capability@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159576,"/size":44,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285840,"/size":152,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394220,"/size":28,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172296,"/size":240,"@id":"LocalGetStringForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280624,"/size":1038,"@id":"QueryServiceConfig2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359512,"/size":183,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_4cfa93e23b0209351033db97acb88f76>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}

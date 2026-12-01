@@ -1,14 +1,13 @@
-{"/rva":402988,"/size":60,"/vaddr":6442853932,"@id":"??$GetActivationFactory@V?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
-{"/rva":563704,"/size":0,"/vaddr":6443014648,"@id":"??_C@_19LCAMPGPM@?$AA?$DM?$AA?$CB?$AA?9?$AA?9?$AA?$AA@"}
-{"/rva":434752,"/size":0,"/vaddr":6442885696,"@id":"??_EXmlProcInst@@UEAAPEAXI@Z"}
-{"/rva":104668,"/size":44,"/vaddr":6442555612,"@id":"?free@XWinRT@@YAXPEAX@Z"}
-{"/procedure_size":28,"/rva":354611,"/size":28,"/vaddr":6442805555,"@id":"CredGetTargetInfoW$filt$0"}
-{"/rva":354768,"/size":254,"/vaddr":6442805712,"@id":"CredReadA"}
-{"/procedure_size":211,"/rva":403268,"/size":211,"/vaddr":6442854212,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>"}
-{"/rva":73184,"/size":32,"/vaddr":6442524128,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/rva":588840,"/size":0,"/vaddr":6443039784,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
-{"/rva":494608,"/size":0,"/vaddr":6442945552,"@id":"__imp_CreateThreadpoolWork"}
-{"/rva":495080,"/size":0,"/vaddr":6442946024,"@id":"__imp_RtlAddAccessAllowedAceEx"}
-{"/rva":495360,"/size":0,"/vaddr":6442946304,"@id":"__imp_RtlRunOnceExecuteOnce"}
-{"/rva":130645,"/size":139,"/vaddr":6442581589,"@id":"__imp_load_RoGetActivationFactory"}
-{"/rva":494288,"/size":0,"/vaddr":6442945232,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":507408,"/size":0,"/vaddr":6442958352,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe@"}
+{"/rva":393168,"/size":0,"/vaddr":6442844112,"@id":"??_EXmlProcInst@@UEAAPEAXI@Z"}
+{"/rva":111368,"/size":44,"/vaddr":6442562312,"@id":"?free@XWinRT@@YAXPEAX@Z"}
+{"/procedure_size":28,"/rva":316259,"/size":28,"/vaddr":6442767203,"@id":"CredGetTargetInfoW$filt$0"}
+{"/rva":316416,"/size":254,"/vaddr":6442767360,"@id":"CredReadA"}
+{"/procedure_size":211,"/rva":360748,"/size":211,"/vaddr":6442811692,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>"}
+{"/rva":59488,"/size":20,"/vaddr":6442510432,"@id":"RegisterServiceCtrlHandlerExW"}
+{"/rva":538104,"/size":0,"/vaddr":6442989048,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
+{"/rva":448944,"/size":0,"/vaddr":6442899888,"@id":"__imp_CreateThreadpoolWork"}
+{"/rva":449424,"/size":0,"/vaddr":6442900368,"@id":"__imp_RtlAddAccessAllowedAceEx"}
+{"/rva":449776,"/size":0,"/vaddr":6442900720,"@id":"__imp_RtlRunOnceExecuteOnce"}
+{"/rva":112565,"/size":139,"/vaddr":6442563509,"@id":"__imp_load_RoGetActivationFactory"}
+{"/rva":448688,"/size":0,"/vaddr":6442899632,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}

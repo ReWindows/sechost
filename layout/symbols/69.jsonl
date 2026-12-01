@@ -1,7 +1,7 @@
-{"/rva":60064,"/size":768,"/vaddr":6442511008,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":413064,"/size":520,"/vaddr":6442864008,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_STARTUPINFOEXW@@@Z"}
-{"/rva":378984,"/size":320,"/vaddr":6442829928,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
-{"/rva":386764,"/size":252,"/vaddr":6442837708,"@id":"?insert@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0G@Z"}
-{"/procedure_size":34,"/rva":319412,"/size":34,"/vaddr":6442770356,"@id":"CreateServiceW$filt$1"}
-{"/rva":123316,"/size":484,"/vaddr":6442574260,"@id":"CredpDecodeSecretEx"}
-{"/rva":494896,"/size":0,"/vaddr":6442945840,"@id":"__imp_BCryptSetProperty"}
+{"/rva":494904,"/size":0,"/vaddr":6442945848,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
+{"/rva":85136,"/size":0,"/vaddr":6442536080,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/rva":370604,"/size":516,"/vaddr":6442821548,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_STARTUPINFOEXW@@@Z"}
+{"/rva":355888,"/size":324,"/vaddr":6442806832,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/procedure_size":34,"/rva":279156,"/size":34,"/vaddr":6442730100,"@id":"CreateServiceW$filt$1"}
+{"/rva":104000,"/size":496,"/vaddr":6442554944,"@id":"CredpDecodeSecretEx"}
+{"/procedure_size":198,"/rva":41340,"/size":198,"/vaddr":6442492284,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Reallocate"}

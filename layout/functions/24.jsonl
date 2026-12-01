@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":419616,"/size":16,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329724,"/size":284,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318310,"/size":34,"@id":"CreateServiceEx$filt$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320052,"/size":28,"@id":"I_ScReparseServiceDatabase$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423868,"/size":644,"@id":"RpcpBindRpc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377104,"/size":16,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291056,"/size":284,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278054,"/size":34,"@id":"CreateServiceEx$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279796,"/size":28,"@id":"I_ScReparseServiceDatabase$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382204,"/size":644,"@id":"RpcpBindRpc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271056,"/size":256,"@id":"wil_details_SetPropertyCacheOpportunityCallback"}

@@ -1,10 +1,6 @@
-{"/rva":544080,"/size":0,"/vaddr":6442995024,"@id":"??_C@_15IGNKAAHD@?$AAR?$AAC?$AA?$AA@"}
-{"/rva":521296,"/size":0,"/vaddr":6442972240,"@id":"??_C@_1BM@FJMGANEC@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
-{"/rva":434304,"/size":0,"/vaddr":6442885248,"@id":"??_EXmlAttr@@UEAAPEAXI@Z"}
-{"/rva":55440,"/size":2784,"/vaddr":6442506384,"@id":"?EtwpLoadEventTrigger@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@_K2@Z"}
-{"/rva":381116,"/size":156,"/vaddr":6442832060,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
-{"/rva":381272,"/size":44,"/vaddr":6442832216,"@id":"?_End@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@_K@Z"}
-{"/rva":33784,"/size":0,"/vaddr":6442484728,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
-{"/rva":111872,"/size":256,"/vaddr":6442562816,"@id":"CredParseUserNameWithType"}
-{"/procedure_size":489,"/rva":58980,"/size":489,"/vaddr":6442509924,"@id":"EtwpHeapResortFromTop"}
-{"/rva":134036,"/size":56,"/vaddr":6442584980,"@id":"LsarCreateSecret2"}
+{"/rva":452848,"/size":0,"/vaddr":6442903792,"@id":"??_C@_15OEMMNBIC@?$AA0?$AAx@"}
+{"/rva":392720,"/size":0,"/vaddr":6442843664,"@id":"??_EXmlAttr@@UEAAPEAXI@Z"}
+{"/rva":82160,"/size":0,"/vaddr":6442533104,"@id":"?EtwpLoadEventTrigger@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@_K2@Z"}
+{"/rva":345208,"/size":156,"/vaddr":6442796152,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
+{"/rva":345364,"/size":44,"/vaddr":6442796308,"@id":"?_End@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@_K@Z"}
+{"/rva":104704,"/size":256,"/vaddr":6442555648,"@id":"CredParseUserNameWithType"}

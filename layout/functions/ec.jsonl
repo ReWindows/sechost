@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":134256,"/size":44,"@id":"?Attach@?$SP@EV?$SP_MEM@E@@@@QEAAXPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414240,"/size":16,"@id":"?GetMany@?$IVectorView_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185864,"/size":40,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108592,"/size":96,"@id":"ControlService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134200,"/size":56,"@id":"LsarOpenSecret2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321200,"/size":76,"@id":"?Attach@?$SP@EV?$SP_MEM@E@@@@QEAAXPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371984,"/size":16,"@id":"?GetMany@?$IVectorView_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160792,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58128,"/size":96,"@id":"ControlService"}

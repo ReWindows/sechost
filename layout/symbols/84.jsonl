@@ -1,7 +1,5 @@
-{"/rva":557024,"/size":0,"/vaddr":6443007968,"@id":"??_C@_19DHKNKHAD@?$AAT?$AAe?$AAx?$AAt?$AA?$AA@"}
-{"/rva":65488,"/size":24,"/vaddr":6442516432,"@id":"?ETL_VER_LESS_THAN_1_3@@YAEPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
-{"/rva":426156,"/size":68,"/vaddr":6442877100,"@id":"?IsValidChar@@YAHG@Z"}
-{"/rva":366592,"/size":428,"/vaddr":6442817536,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
-{"/procedure_size":28,"/rva":142362,"/size":28,"/vaddr":6442593306,"@id":"LsaQueryInformationPolicy$filt$0"}
-{"/rva":495184,"/size":0,"/vaddr":6442946128,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
-{"/procedure_size":57,"/rva":4208,"/size":57,"/vaddr":6442455152,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/rva":89636,"/size":24,"/vaddr":6442540580,"@id":"?ETL_VER_LESS_THAN_1_3@@YAEPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
+{"/rva":384588,"/size":68,"/vaddr":6442835532,"@id":"?IsValidChar@@YAHG@Z"}
+{"/rva":42576,"/size":0,"/vaddr":6442493520,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEBA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
+{"/procedure_size":28,"/rva":115040,"/size":28,"/vaddr":6442565984,"@id":"LsaQueryInformationPolicy$filt$0"}
+{"/rva":449528,"/size":0,"/vaddr":6442900472,"@id":"__imp_RtlGetDaclSecurityDescriptor"}

@@ -1,12 +1,8 @@
-{"/rva":405156,"/size":224,"/vaddr":6442856100,"@id":"??$_VectorGetMany@U?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IVector_impl@PEAUHSTRING__@@$00@123@IIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/rva":544228,"/size":0,"/vaddr":6442995172,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU?$AA?$AA@"}
-{"/rva":544016,"/size":0,"/vaddr":6442994960,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP?$AA?$AA@"}
-{"/rva":557664,"/size":0,"/vaddr":6443008608,"@id":"??_C@_19OEJGHIEG@?$AAn?$AAo?$AAn?$AAe?$AA?$AA@"}
-{"/rva":80256,"/size":0,"/vaddr":6442531200,"@id":"?ScLowerThreadPriorityAndResume@@YAKPEAXPEAU_INTERNAL_DISPATCH_ENTRY@@@Z"}
-{"/rva":117448,"/size":528,"/vaddr":6442568392,"@id":"CredpConvertOneCredential"}
-{"/rva":597352,"/size":0,"/vaddr":6443048296,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
-{"/rva":494400,"/size":0,"/vaddr":6442945344,"@id":"__imp_DeleteCriticalSection"}
-{"/rva":495064,"/size":0,"/vaddr":6442946008,"@id":"__imp_RtlAddAuditAccessAceEx"}
-{"/rva":494040,"/size":0,"/vaddr":6442944984,"@id":"__imp_SetThreadPriority"}
-{"/rva":493432,"/size":0,"/vaddr":6442944376,"@id":"__imp_wcsncmp"}
-{"/procedure_size":45,"/rva":365536,"/size":45,"/vaddr":6442816480,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
+{"/rva":362628,"/size":224,"/vaddr":6442813572,"@id":"??$_VectorGetMany@U?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IVector_impl@PEAUHSTRING__@@$00@123@IIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/rva":452872,"/size":0,"/vaddr":6442903816,"@id":"??_C@_1BA@FDCHGGLD@?$AAb?$AAr?$AAo?$AAw?$AAs?$AAe?$AAr@"}
+{"/rva":56672,"/size":0,"/vaddr":6442507616,"@id":"?ScLowerThreadPriorityAndResume@@YAKPEAXPEAU_INTERNAL_DISPATCH_ENTRY@@@Z"}
+{"/rva":18120,"/size":528,"/vaddr":6442469064,"@id":"CredpConvertOneCredential"}
+{"/rva":546616,"/size":0,"/vaddr":6442997560,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
+{"/rva":449408,"/size":0,"/vaddr":6442900352,"@id":"__imp_RtlAddAuditAccessAceEx"}
+{"/rva":448568,"/size":0,"/vaddr":6442899512,"@id":"__imp_SetThreadPriority"}
+{"/rva":447864,"/size":0,"/vaddr":6442898808,"@id":"__imp_wcsncmp"}

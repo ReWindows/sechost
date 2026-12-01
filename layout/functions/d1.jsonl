@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108880,"/size":82,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377148,"/size":184,"@id":"??AMitigationOptionNames@@QEBA?AW4OptionIds@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412592,"/size":48,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139968,"/size":16,"@id":"?GetRuntimeClassName@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323920,"/size":376,"@id":"?ScInsertServerName@@YAXPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385744,"/size":100,"@id":"?clear@?$list@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16960,"/size":1424,"@id":"LocalConvertStringSDToSD_Rev1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142458,"/size":28,"@id":"LsaClose$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370128,"/size":48,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114208,"/size":16,"@id":"?GetRuntimeClassName@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273372,"/size":193,"@id":"?OpenSCManagerLegacy@@YAKPEBG0KHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25280,"/size":1424,"@id":"LocalConvertStringSDToSD_Rev1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115136,"/size":28,"@id":"LsaClose$filt$0"}

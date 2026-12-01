@@ -1,10 +1,7 @@
-{"/rva":556592,"/size":0,"/vaddr":6443007536,"@id":"??_C@_0BA@JFNIOLAK@string?5too?5long?$AA@"}
-{"/rva":544144,"/size":0,"/vaddr":6442995088,"@id":"??_C@_15LEJEIIHF@?$AAF?$AAA?$AA?$AA@"}
-{"/rva":506192,"/size":0,"/vaddr":6442957136,"@id":"??_C@_1CG@CCEHAMNI@?$AAc?$AAo?$AAd?$AAe?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AAg?$AAu?$AAa?$AAr?$AAd?$AA?$AA@"}
-{"/rva":100928,"/size":68,"/vaddr":6442551872,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
-{"/rva":105312,"/size":0,"/vaddr":6442556256,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
-{"/rva":70516,"/size":0,"/vaddr":6442521460,"@id":"?ScSendResponseReceiveControls@@YAKPEAX0KK_KKPEAKPEAPEAGPEAU_SC_CONTROL_MESSAGE_OUT_PARAMS@@@Z"}
-{"/procedure_size":28,"/rva":347928,"/size":28,"/vaddr":6442798872,"@id":"LsaSetSecret_Old$filt$0"}
-{"/rva":95956,"/size":268,"/vaddr":6442546900,"@id":"SecpLazyInitIdpCache"}
-{"/rva":510512,"/size":0,"/vaddr":6442961456,"@id":"_GUID_5d2ee1bb_ac42_4a34_90ce_52b83440477e"}
-{"/rva":129698,"/size":12,"/vaddr":6442580642,"@id":"__C_specific_handler"}
+{"/rva":452716,"/size":0,"/vaddr":6442903660,"@id":"??_C@_15PCKCLKH@?$AAS?$AAP@"}
+{"/rva":326588,"/size":324,"/vaddr":6442777532,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/rva":63564,"/size":0,"/vaddr":6442514508,"@id":"?ScSendResponseReceiveControls@@YAKPEAX0KK_KKPEAKPEAPEAGPEAU_SC_CONTROL_MESSAGE_OUT_PARAMS@@@Z"}
+{"/procedure_size":28,"/rva":309596,"/size":28,"/vaddr":6442760540,"@id":"LsaSetSecret_Old$filt$0"}
+{"/rva":7768,"/size":280,"/vaddr":6442458712,"@id":"SecpLazyInitIdpCache"}
+{"/rva":464112,"/size":0,"/vaddr":6442915056,"@id":"_GUID_5d2ee1bb_ac42_4a34_90ce_52b83440477e"}
+{"/rva":111618,"/size":12,"/vaddr":6442562562,"@id":"__C_specific_handler"}

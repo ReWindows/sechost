@@ -1,14 +1,11 @@
-{"/rva":371932,"/size":152,"/vaddr":6442822876,"@id":"??$insert@U?$pair@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@1@@Z"}
-{"/rva":408432,"/size":16,"/vaddr":6442859376,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":139952,"/size":0,"/vaddr":6442590896,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/rva":390852,"/size":2608,"/vaddr":6442841796,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
-{"/rva":92288,"/size":0,"/vaddr":6442543232,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
-{"/procedure_size":28,"/rva":320841,"/size":28,"/vaddr":6442771785,"@id":"QueryLocalUserServiceName$filt$0"}
-{"/rva":95604,"/size":352,"/vaddr":6442546548,"@id":"SecpReferenceIdpCache"}
-{"/rva":561520,"/size":0,"/vaddr":6443012464,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
-{"/rva":494976,"/size":0,"/vaddr":6442945920,"@id":"__imp_BCryptGenRandom"}
-{"/rva":128084,"/size":44,"/vaddr":6442579028,"@id":"__raise_securityfailure"}
-{"/rva":619504,"/size":0,"/vaddr":6443070448,"@id":"g_Feature_839810361_cachedvariant"}
-{"/rva":623236,"/size":0,"/vaddr":6443074180,"@id":"gbDomainSidCached"}
-{"/procedure_size":256,"/rva":92016,"/size":256,"/vaddr":6442542960,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >"}
-{"/procedure_size":71,"/rva":36564,"/size":71,"/vaddr":6442487508,"@id":"wil::details_abi::FeatureStateData::RetrieveUsageUnderLock"}
+{"/procedure_size":92,"/rva":364712,"/size":92,"/vaddr":6442815656,"@id":"<lambda_fa64469882e503b6cffad8318f3c52cd>::operator()"}
+{"/rva":97712,"/size":32,"/vaddr":6442548656,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":114192,"/size":0,"/vaddr":6442565136,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/rva":331112,"/size":2540,"/vaddr":6442782056,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/rva":47920,"/size":0,"/vaddr":6442498864,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
+{"/procedure_size":28,"/rva":280585,"/size":28,"/vaddr":6442731529,"@id":"QueryLocalUserServiceName$filt$0"}
+{"/rva":7416,"/size":352,"/vaddr":6442458360,"@id":"SecpReferenceIdpCache"}
+{"/rva":512304,"/size":0,"/vaddr":6442963248,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
+{"/rva":109956,"/size":44,"/vaddr":6442560900,"@id":"__raise_securityfailure"}
+{"/rva":574060,"/size":0,"/vaddr":6443025004,"@id":"gbDomainSidCached"}
+{"/procedure_size":258,"/rva":47648,"/size":258,"/vaddr":6442498592,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >"}

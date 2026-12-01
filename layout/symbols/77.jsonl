@@ -1,10 +1,7 @@
-{"/rva":544152,"/size":0,"/vaddr":6442995096,"@id":"??_C@_15PGDIHAAE@?$AAF?$AAR?$AA?$AA@"}
-{"/rva":557296,"/size":0,"/vaddr":6443008240,"@id":"??_C@_1BG@JOMFBJGL@?$AAS?$AAt?$AAy?$AAl?$AAe?$AAs?$AAh?$AAe?$AAe?$AAt?$AA?$AA@"}
-{"/rva":558016,"/size":0,"/vaddr":6443008960,"@id":"??_C@_1BI@FBCMDIBN@?$AAm?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":557904,"/size":0,"/vaddr":6443008848,"@id":"??_C@_1CG@PHCPDPD@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs?$AA?2?$AAi?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AA?$AA@"}
-{"/rva":624328,"/size":0,"/vaddr":6443075272,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
-{"/procedure_size":672,"/rva":79280,"/size":672,"/vaddr":6442530224,"@id":"EtwpCheckForEnoughFreeSpace"}
-{"/rva":110720,"/size":576,"/vaddr":6442561664,"@id":"LsaICLookupSids"}
-{"/procedure_size":28,"/rva":141756,"/size":28,"/vaddr":6442592700,"@id":"LsaLookupManageSidNameMapping$filt$0"}
-{"/rva":134092,"/size":108,"/vaddr":6442585036,"@id":"LsarOpenPolicy3"}
-{"/rva":589088,"/size":0,"/vaddr":6443040032,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":494888,"/size":0,"/vaddr":6442945832,"@id":"??_C@_15EOFANBEN@?$AAC?$AAC@"}
+{"/rva":511088,"/size":0,"/vaddr":6442962032,"@id":"??_C@_1IE@KJODPOGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo@"}
+{"/rva":574760,"/size":0,"/vaddr":6443025704,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
+{"/procedure_size":656,"/rva":51712,"/size":656,"/vaddr":6442502656,"@id":"EtwpCheckForEnoughFreeSpace"}
+{"/rva":16176,"/size":560,"/vaddr":6442467120,"@id":"LsaICLookupSids"}
+{"/procedure_size":28,"/rva":114610,"/size":28,"/vaddr":6442565554,"@id":"LsaLookupManageSidNameMapping$filt$0"}
+{"/rva":538352,"/size":0,"/vaddr":6442989296,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}

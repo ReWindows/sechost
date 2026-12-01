@@ -8,9 +8,6 @@ pub struct Capability { _opaque: [u8; 0] }
 pub struct DeviceCapabilitySids { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Interface { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct IsolationApi_TelemetryHelper { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -62,6 +59,9 @@ pub struct Microsoft_WRL_ComPtr_struct_Windows__ApplicationModel__ExtendedExecut
 pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__Collections__IIterable_struct_HSTRING { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__IAsyncAction { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_Windows__Foundation__IAsyncOperation_class_Windows__ApplicationModel__Activation__ComponentActivationResultPrivate { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -104,9 +104,6 @@ pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__Runtime
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult___class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_StrongReference { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_Details_WeakReferenceImpl { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -144,6 +141,9 @@ pub struct MitigationOptions { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ObjBase { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct PredefinedIsolationManifests { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SH_void____class_SH_HANDLE { _opaque: [u8; 0] }
@@ -242,13 +242,7 @@ pub struct XmlTagPair { _opaque: [u8; 0] }
 pub struct XmlText { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct long___cdecl_WaitForCompletion_struct_Windows_Foundation_IAsyncActionCompletedHandler__struct_Windows_Foundation_IAsyncAction__struct_Windows_Foundation_IAsyncAction____enum_tagCOWAIT_FLAGS__void______2__FTMEventDelegate { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct long___cdecl_WaitForCompletion_struct_Windows_Foundation_IAsyncOperationCompletedHandler_class_Windows_ApplicationModel_Core_RestrictedAppContainer_____struct_Windows_Foundation_IAsyncOperation_class_Windows_ApplicationModel_Core_RestrictedAppContainer______struct_Windows_Foundation_IAsyncOperation_class_Windows_ApplicationModel_Core_RestrictedAppContainer_______enum_tagCOWAIT_FLAGS__void______2__FTMEventDelegate { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct long___cdecl_WaitForCompletion_struct_Windows_Foundation_IAsyncOperationCompletedHandler_enum_Windows_ApplicationModel_ExtendedExecution_Foreground_ExtendedExecutionForegroundResult___struct_Windows_Foundation_IAsyncOperation_enum_Windows_ApplicationModel_ExtendedExecution_Foreground_ExtendedExecutionForegroundResult____struct_Windows_Foundation_IAsyncOperation_enum_Windows_ApplicationModel_ExtendedExecution_Foreground_ExtendedExecutionForegroundResult_____enum_tagCOWAIT_FLAGS__void______2__FTMEventDelegate { _opaque: [u8; 0] }
+pub struct tlx { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct utl { _opaque: [u8; 0] }
