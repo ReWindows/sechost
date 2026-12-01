@@ -2,3 +2,4 @@
 {"@id":"GetServiceDisplayNameW","symbol_ids":["GetServiceDisplayNameW"]}
 {"@id":"SddlpGetRootDomainSid","symbol_ids":["SddlpGetRootDomainSid"]}
 {"@id":"SetLastError","symbol_ids":["SetLastError"]}
+{"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}

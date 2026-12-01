@@ -1,11 +1,11 @@
 {"/rva":570640,"/size":0,"/vaddr":6443021584,"@id":"??_C@_0GO@MAJNGFIH@?$FLSC?9CLIENT?$FN?5?$CB?$CB?5Service?5timeout?3@"}
 {"/rva":569136,"/size":0,"/vaddr":6443020080,"@id":"??_C@_15DPMELJPG@?$AA?$DM?$AA?$DN@"}
 {"/rva":527712,"/size":0,"/vaddr":6442978656,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
-{"/rva":582288,"/size":0,"/vaddr":6443033232,"@id":"??_C@_1DM@FAPHBKPO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAR?$AAe?$AAs@"}
-{"/rva":582816,"/size":0,"/vaddr":6443033760,"@id":"??_C@_1FA@PKGMFBAM@?$AAa?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?5?$AAb@"}
-{"/rva":434400,"/size":16,"/vaddr":6442885344,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":410976,"/size":88,"/vaddr":6442861920,"@id":"?erase@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@@Z"}
-{"/rva":108092,"/size":1032,"/vaddr":6442559036,"@id":"LsapEncryptUnicodeStringAes"}
+{"/rva":582240,"/size":0,"/vaddr":6443033184,"@id":"??_C@_1DM@FAPHBKPO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAR?$AAe?$AAs@"}
+{"/rva":582768,"/size":0,"/vaddr":6443033712,"@id":"??_C@_1FA@PKGMFBAM@?$AAa?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?5?$AAb@"}
+{"/rva":434320,"/size":16,"/vaddr":6442885264,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":410896,"/size":88,"/vaddr":6442861840,"@id":"?erase@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@@Z"}
+{"/rva":109032,"/size":1032,"/vaddr":6442559976,"@id":"LsapEncryptUnicodeStringAes"}
 {"/rva":640336,"/size":0,"/vaddr":6443091280,"@id":"SidLookupDomOrRootDomRelative"}
 {"/rva":515048,"/size":0,"/vaddr":6442965992,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":515392,"/size":0,"/vaddr":6442966336,"@id":"__imp_GetSecurityDescriptorDacl"}

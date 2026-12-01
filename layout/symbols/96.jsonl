@@ -1,7 +1,7 @@
-{"/rva":171364,"/size":32,"/vaddr":6442622308,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/rva":172180,"/size":32,"/vaddr":6442623124,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/rva":645520,"/size":0,"/vaddr":6443096464,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
-{"/procedure_size":34,"/rva":362748,"/size":34,"/vaddr":6442813692,"@id":"AuditLookupCategoryNameW$filt$0"}
-{"/rva":381284,"/size":36,"/vaddr":6442832228,"@id":"RtlULongLongAdd"}
+{"/procedure_size":34,"/rva":362668,"/size":34,"/vaddr":6442813612,"@id":"AuditLookupCategoryNameW$filt$0"}
+{"/rva":381204,"/size":36,"/vaddr":6442832148,"@id":"RtlULongLongAdd"}
 {"/rva":515208,"/size":0,"/vaddr":6442966152,"@id":"__imp_GetComputerNameExW"}
 {"/rva":514480,"/size":0,"/vaddr":6442965424,"@id":"__imp_HeapReAlloc"}
 {"/rva":516632,"/size":0,"/vaddr":6442967576,"@id":"__imp_RtlInitUnicodeString"}

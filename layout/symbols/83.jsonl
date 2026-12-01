@@ -1,15 +1,15 @@
-{"/rva":96900,"/size":0,"/vaddr":6442547844,"@id":"??3@YAXPEAX@Z"}
+{"/rva":96980,"/size":0,"/vaddr":6442547924,"@id":"??3@YAXPEAX@Z"}
 {"/rva":527528,"/size":0,"/vaddr":6442978472,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":564152,"/size":0,"/vaddr":6443015096,"@id":"??_C@_1BE@KOJKMIGC@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAc?$AAf?$AAg@"}
-{"/rva":584176,"/size":0,"/vaddr":6443035120,"@id":"??_C@_1IM@FDAEEEEH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
+{"/rva":564200,"/size":0,"/vaddr":6443015144,"@id":"??_C@_1BE@KOJKMIGC@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAc?$AAf?$AAg@"}
+{"/rva":584128,"/size":0,"/vaddr":6443035072,"@id":"??_C@_1IM@FDAEEEEH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
 {"/rva":645088,"/size":0,"/vaddr":6443096032,"@id":"?m_singleton@PredefinedIsolationManifests@@0V1@A"}
-{"/rva":458832,"/size":176,"/vaddr":6442909776,"@id":"?shallowCopy@XmlProcInst@@UEAAPEAVXmlNode@@XZ"}
-{"/rva":374952,"/size":292,"/vaddr":6442825896,"@id":"CredpConvertString"}
-{"/procedure_size":37,"/rva":85200,"/size":37,"/vaddr":6442536144,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind_XFG"}
-{"/rva":540840,"/size":0,"/vaddr":6442991784,"@id":"ThreadGuid"}
+{"/rva":458752,"/size":176,"/vaddr":6442909696,"@id":"?shallowCopy@XmlProcInst@@UEAAPEAVXmlNode@@XZ"}
+{"/rva":374872,"/size":292,"/vaddr":6442825816,"@id":"CredpConvertString"}
+{"/procedure_size":37,"/rva":85280,"/size":37,"/vaddr":6442536224,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind_XFG"}
+{"/rva":540872,"/size":0,"/vaddr":6442991816,"@id":"ThreadGuid"}
 {"/rva":514592,"/size":0,"/vaddr":6442965536,"@id":"__imp_GetProcAddress"}
 {"/rva":516584,"/size":0,"/vaddr":6442967528,"@id":"__imp_RtlInitAnsiString"}
 {"/rva":667832,"/size":0,"/vaddr":6443118776,"@id":"__imp_UuidIsNil"}
-{"/rva":99101,"/size":139,"/vaddr":6442550045,"@id":"__imp_load_CreateAppContainerToken"}
+{"/rva":99181,"/size":139,"/vaddr":6442550125,"@id":"__imp_load_CreateAppContainerToken"}
 {"/procedure_size":12,"/rva":4528,"/size":12,"/vaddr":6442455472,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''"}
 {"/rva":668016,"/size":0,"/vaddr":6443118960,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLA"}
