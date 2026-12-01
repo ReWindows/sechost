@@ -4,7 +4,7 @@
 {"/rva":165168,"/size":132,"/vaddr":6442616112,"@id":"I_ScReparseServiceDatabase"}
 {"/rva":47120,"/size":132,"/vaddr":6442498064,"@id":"LsaLookupOpenLocalPolicy"}
 {"/rva":84608,"/size":0,"/vaddr":6442535552,"@id":"MIDL_user_free"}
-{"/rva":296816,"/size":0,"/vaddr":6442747760,"@id":"ThreadPoolGuid"}
-{"/rva":257728,"/size":0,"/vaddr":6442708672,"@id":"__imp_RtlAddAccessDeniedAceEx"}
-{"/rva":257384,"/size":0,"/vaddr":6442708328,"@id":"__imp_SetSecurityDescriptorSacl"}
+{"/rva":297680,"/size":0,"/vaddr":6442748624,"@id":"ThreadPoolGuid"}
+{"/rva":258288,"/size":0,"/vaddr":6442709232,"@id":"__imp_RtlAddAccessDeniedAceEx"}
+{"/rva":257944,"/size":0,"/vaddr":6442708888,"@id":"__imp_SetSecurityDescriptorSacl"}
 {"/rva":102896,"/size":28,"/vaddr":6442553840,"@id":"__report_rangecheckfailure"}

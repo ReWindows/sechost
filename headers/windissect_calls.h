@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1727398452U || rva >= image_size) return nullptr;
+if (live_timestamp != 1742007065U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "71991eeedf77084222bfea7e71ed692e0922cb6587285cf3fe5583b0d53400a4"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "d2fdbed9d5541cf0a9709020efd0cd1c7dc6dabdc6b92f5ff6129154b9c11a45"; }
 
 // RVA 0xE290; ?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScCloseServiceChannelHandle(void* p0) {
