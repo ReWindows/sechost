@@ -1,10 +1,10 @@
 {"/rva":466464,"/size":0,"/vaddr":6442917408,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6BIWeakReferenceSource@@@"}
-{"/rva":386976,"/size":0,"/vaddr":6442837920,"@id":"?AddRef@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
-{"/rva":395604,"/size":40,"/vaddr":6442846548,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":387040,"/size":0,"/vaddr":6442837984,"@id":"?AddRef@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
+{"/rva":395780,"/size":40,"/vaddr":6442846724,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":105216,"/size":0,"/vaddr":6442556160,"@id":"?addContents@XmlNode@@UEAAHPEAVXmlNodeSet@@@Z"}
-{"/rva":343476,"/size":176,"/vaddr":6442794420,"@id":"?erase@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0@Z"}
-{"/procedure_size":65,"/rva":106640,"/size":65,"/vaddr":6442557584,"@id":"EtwpDecompressBufferInPlace"}
-{"/rva":179696,"/size":160,"/vaddr":6442630640,"@id":"LsaLookupClientInvalidateNamesByEntry"}
+{"/rva":343508,"/size":176,"/vaddr":6442794452,"@id":"?erase@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0@Z"}
+{"/procedure_size":65,"/rva":106576,"/size":65,"/vaddr":6442557520,"@id":"EtwpDecompressBufferInPlace"}
+{"/rva":179728,"/size":160,"/vaddr":6442630672,"@id":"LsaLookupClientInvalidateNamesByEntry"}
 {"/rva":55520,"/size":204,"/vaddr":6442506464,"@id":"LsaLookupUserAccountType"}
 {"/rva":470104,"/size":0,"/vaddr":6442921048,"@id":"__imp_RtlCreateAcl"}
 {"/rva":469696,"/size":0,"/vaddr":6442920640,"@id":"__imp_SetSecurityDescriptorDacl"}
