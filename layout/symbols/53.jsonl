@@ -14,6 +14,6 @@
 {"/rva":6368,"/size":344,"/vaddr":6442457312,"@id":"GetPrintableOperandValue"}
 {"/rva":108512,"/size":112,"/vaddr":6442559456,"@id":"GetServiceRegistryStateKey"}
 {"/procedure_size":34,"/rva":128922,"/size":34,"/vaddr":6442579866,"@id":"LsaLookupOpenLocalPolicy$filt$0"}
-{"/rva":577216,"/size":0,"/vaddr":6443028160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":577232,"/size":0,"/vaddr":6443028176,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":476488,"/size":0,"/vaddr":6442927432,"@id":"__imp_NtQueryValueKey"}
 {"/rva":627008,"/size":0,"/vaddr":6443077952,"@id":"RPCRT4_NULL_THUNK_DATA_DLA"}

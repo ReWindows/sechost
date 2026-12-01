@@ -7,6 +7,6 @@
 {"/rva":107984,"/size":384,"/vaddr":6442558928,"@id":"ChangeServiceConfigW"}
 {"/rva":58112,"/size":116,"/vaddr":6442509056,"@id":"LsapCreatePrivateHandleFromString"}
 {"/rva":11456,"/size":112,"/vaddr":6442462400,"@id":"StartServiceW"}
-{"/rva":577636,"/size":0,"/vaddr":6443028580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":577652,"/size":0,"/vaddr":6443028596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":475120,"/size":0,"/vaddr":6442926064,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":124621,"/size":139,"/vaddr":6442575565,"@id":"__imp_load_GetCapabilitySidsEx"}

@@ -7,7 +7,7 @@
 {"/rva":137584,"/size":488,"/vaddr":6442588528,"@id":"LookupAccountSidLocalA"}
 {"/rva":191900,"/size":160,"/vaddr":6442642844,"@id":"LsaLookupClientGrowTranslatedSidsList"}
 {"/rva":92912,"/size":576,"/vaddr":6442543856,"@id":"QuerySecurityDescriptorValue"}
-{"/rva":566760,"/size":0,"/vaddr":6443017704,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_l1_1_0_dll"}
+{"/rva":566768,"/size":0,"/vaddr":6443017712,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_l1_1_0_dll"}
 {"/rva":474664,"/size":0,"/vaddr":6442925608,"@id":"__imp__i64tow_s"}
 {"/rva":124464,"/size":139,"/vaddr":6442575408,"@id":"__imp_load_EtwLogSysConfigRundown"}
 {"/rva":124071,"/size":18,"/vaddr":6442575015,"@id":"__imp_load_WindowsGetStringRawBuffer"}

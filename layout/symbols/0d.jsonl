@@ -1,7 +1,7 @@
 {"/rva":316120,"/size":208,"/vaddr":6442767064,"@id":"??$_TryEmplace@AEBU_GUID@@AEBU1@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA?AU?$pair@V?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@utl@@_N@1@V?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@1@AEBU_GUID@@1@Z"}
 {"/rva":473944,"/size":0,"/vaddr":6442924888,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B@"}
 {"/rva":473728,"/size":0,"/vaddr":6442924672,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIWeakReference@@@WRL@Microsoft@@6B@"}
-{"/rva":538704,"/size":0,"/vaddr":6442989648,"@id":"??_C@_1EK@IIHDMLOH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAn?$AAe?$AAr?$AAa?$AAt?$AAe?$AAS@"}
+{"/rva":539040,"/size":0,"/vaddr":6442989984,"@id":"??_C@_1EK@IIHDMLOH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAn?$AAe?$AAr?$AAa?$AAt?$AAe?$AAS@"}
 {"/rva":388880,"/size":0,"/vaddr":6442839824,"@id":"??_E?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":375356,"/size":168,"/vaddr":6442826300,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
 {"/rva":86264,"/size":0,"/vaddr":6442537208,"@id":"?assign@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@PEBG_K@Z"}
@@ -15,7 +15,7 @@
 {"/rva":22480,"/size":288,"/vaddr":6442473424,"@id":"QueryServiceConfigW"}
 {"/rva":523264,"/size":0,"/vaddr":6442974208,"@id":"RegistryGuid"}
 {"/rva":5888,"/size":112,"/vaddr":6442456832,"@id":"RtlStringCchPrintfW"}
-{"/rva":577236,"/size":0,"/vaddr":6443028180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":577252,"/size":0,"/vaddr":6443028196,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":627016,"/size":0,"/vaddr":6443077960,"@id":"__imp_CreateAppContainerProfile"}
 {"/rva":476792,"/size":0,"/vaddr":6442927736,"@id":"__imp_NtQueryIntervalProfile"}
 {"/rva":476704,"/size":0,"/vaddr":6442927648,"@id":"__imp_NtTraceControl"}

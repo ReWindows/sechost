@@ -6,7 +6,7 @@
 {"/rva":523248,"/size":0,"/vaddr":6442974192,"@id":"DbgPrintGuid"}
 {"/rva":330704,"/size":520,"/vaddr":6442781648,"@id":"LsaQuerySecret_Old"}
 {"/procedure_size":205,"/rva":7108,"/size":205,"/vaddr":6442458052,"@id":"ScConvertToUnicode"}
-{"/rva":577496,"/size":0,"/vaddr":6443028440,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":577512,"/size":0,"/vaddr":6443028456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":476896,"/size":0,"/vaddr":6442927840,"@id":"__imp_RtlDecompressBufferEx"}
 {"/rva":474712,"/size":0,"/vaddr":6442925656,"@id":"__imp_wcsncpy_s"}
 {"/rva":493232,"/size":0,"/vaddr":6442944176,"@id":"__real@0000000000000000"}

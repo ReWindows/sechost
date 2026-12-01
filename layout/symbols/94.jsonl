@@ -4,7 +4,7 @@
 {"/rva":602936,"/size":0,"/vaddr":6443053880,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA"}
 {"/rva":336760,"/size":295,"/vaddr":6442787704,"@id":"AuditpSetGlobalSacl"}
 {"/rva":602784,"/size":0,"/vaddr":6443053728,"@id":"HotPatchSpareGlobals"}
-{"/rva":542388,"/size":0,"/vaddr":6442993332,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":542400,"/size":0,"/vaddr":6442993344,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":476872,"/size":0,"/vaddr":6442927816,"@id":"__imp_NtQueryPerformanceCounter"}
 {"/rva":476720,"/size":0,"/vaddr":6442927664,"@id":"__imp_RtlGetPersistedStateLocation"}
 {"/rva":476400,"/size":0,"/vaddr":6442927344,"@id":"__imp_RtlInitializeCriticalSectionEx"}

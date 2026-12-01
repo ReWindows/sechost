@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1825280432U || rva >= image_size) return nullptr;
+if (live_timestamp != 1657512826U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1534c1ee31dc1bbe11f2b39d9e13adefc6ecaaea339d7cbcbc2b490dd01e0b51"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "880c502758d5141bf6caf369a71474ba92cfa5eae6bf06100a3145a6c1c85b68"; }
 
 // RVA 0x1A38; ?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
 inline void global_EtwpCleanupRealTimeState(void* p0) {

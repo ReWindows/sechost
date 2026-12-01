@@ -10,10 +10,10 @@
 {"/rva":4384,"/size":60,"/vaddr":6442455328,"@id":"LocalGetStringForCondition"}
 {"/procedure_size":34,"/rva":127584,"/size":34,"/vaddr":6442578528,"@id":"OpenServiceW$filt$0"}
 {"/procedure_size":251,"/rva":12408,"/size":251,"/vaddr":6442463352,"@id":"ResolveCfgmgr32Imports"}
-{"/rva":577656,"/size":0,"/vaddr":6443028600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":577356,"/size":0,"/vaddr":6443028300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":577672,"/size":0,"/vaddr":6443028616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":577372,"/size":0,"/vaddr":6443028316,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":626824,"/size":0,"/vaddr":6443077768,"@id":"__imp_RpcBindingFromStringBindingW"}
 {"/rva":476216,"/size":0,"/vaddr":6442927160,"@id":"__imp_RtlAddAuditAccessObjectAce"}
 {"/rva":123824,"/size":18,"/vaddr":6442574768,"@id":"__imp_load_DeleteAppContainerProfile"}
 {"/rva":426544,"/size":0,"/vaddr":6442877488,"@id":"g_LsapBindingHandleSecurity"}
-{"/rva":569216,"/size":0,"/vaddr":6443020160,"@id":"USERENV_NULL_THUNK_DATA_DLB"}
+{"/rva":569224,"/size":0,"/vaddr":6443020168,"@id":"USERENV_NULL_THUNK_DATA_DLB"}
