@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":352616,"/size":144,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352648,"/size":144,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76404,"/size":136,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381668,"/size":156,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161896,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381700,"/size":156,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161912,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10600,"/size":424,"@id":"GetOperatorIndexByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66128,"/size":88,"@id":"I_QueryTagInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283600,"/size":144,"@id":"QueryServiceDynamicInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283616,"/size":144,"@id":"QueryServiceDynamicInformation"}

@@ -1,10 +1,10 @@
 {"/rva":464432,"/size":0,"/vaddr":6442915376,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
 {"/rva":515184,"/size":0,"/vaddr":6442966128,"@id":"??_C@_1GE@LMKLFLDP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
-{"/rva":368060,"/size":272,"/vaddr":6442819004,"@id":"?CreateIsolatedProcessToken@@YAJPEAU_ISOLATION_CONTAINER@@PEAPEAX@Z"}
-{"/rva":371308,"/size":228,"/vaddr":6442822252,"@id":"?GenerateStringCapabilityVector@@YAJPEAU_ISOLATION_CONTAINER@@AEAV?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@@Z"}
-{"/rva":328064,"/size":0,"/vaddr":6442779008,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerPrivate@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":368092,"/size":272,"/vaddr":6442819036,"@id":"?CreateIsolatedProcessToken@@YAJPEAU_ISOLATION_CONTAINER@@PEAPEAX@Z"}
+{"/rva":371340,"/size":228,"/vaddr":6442822284,"@id":"?GenerateStringCapabilityVector@@YAJPEAU_ISOLATION_CONTAINER@@AEAV?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@@Z"}
+{"/rva":328096,"/size":0,"/vaddr":6442779040,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerPrivate@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":578188,"/size":0,"/vaddr":6443029132,"@id":"?g_allApplicationPackagesPolicy@@3KA"}
-{"/rva":389720,"/size":1808,"/vaddr":6442840664,"@id":"?parsePassive@XmlTagPair@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
+{"/rva":389752,"/size":1808,"/vaddr":6442840696,"@id":"?parsePassive@XmlTagPair@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
 {"/rva":578408,"/size":0,"/vaddr":6443029352,"@id":"Feature_SystemCapability__private_propertyCache"}
 {"/rva":602136,"/size":0,"/vaddr":6443053080,"@id":"__imp_SystemFunction040"}
-{"/rva":113476,"/size":16,"/vaddr":6442564420,"@id":"_decode_pointer"}
+{"/rva":113492,"/size":16,"/vaddr":6442564436,"@id":"_decode_pointer"}

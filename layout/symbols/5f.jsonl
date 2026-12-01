@@ -1,8 +1,8 @@
 {"/rva":449456,"/size":0,"/vaddr":6442900400,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@@"}
-{"/rva":366160,"/size":64,"/vaddr":6442817104,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":373568,"/size":0,"/vaddr":6442824512,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":366192,"/size":64,"/vaddr":6442817136,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":373600,"/size":0,"/vaddr":6442824544,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
 {"/rva":33016,"/size":0,"/vaddr":6442483960,"@id":"?_Init@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/rva":320304,"/size":128,"/vaddr":6442771248,"@id":"CredIsProtectedA"}
-{"/rva":179024,"/size":76,"/vaddr":6442629968,"@id":"LocalGetReferencedTokenTypesForCondition"}
-{"/rva":311588,"/size":176,"/vaddr":6442762532,"@id":"LsapFallBackIsAllowed"}
+{"/rva":320336,"/size":128,"/vaddr":6442771280,"@id":"CredIsProtectedA"}
+{"/rva":179040,"/size":76,"/vaddr":6442629984,"@id":"LocalGetReferencedTokenTypesForCondition"}
+{"/rva":311620,"/size":176,"/vaddr":6442762564,"@id":"LsapFallBackIsAllowed"}
 {"/rva":450296,"/size":0,"/vaddr":6442901240,"@id":"__imp_wcsrchr"}

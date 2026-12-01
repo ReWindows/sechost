@@ -1,6 +1,7 @@
 {"/rva":499480,"/size":0,"/vaddr":6442950424,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
 {"/rva":85344,"/size":768,"/vaddr":6442536288,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":357040,"/size":324,"/vaddr":6442807984,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
-{"/procedure_size":34,"/rva":280292,"/size":34,"/vaddr":6442731236,"@id":"CreateServiceW$filt$1"}
-{"/rva":106064,"/size":496,"/vaddr":6442557008,"@id":"CredpDecodeSecretEx"}
+{"/rva":322432,"/size":0,"/vaddr":6442773376,"@id":"?SetTextColor@WARBIRD_DELAY_LOAD@@YAKPEAUHDC__@@K@Z"}
+{"/rva":357072,"/size":324,"/vaddr":6442808016,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/procedure_size":34,"/rva":280308,"/size":34,"/vaddr":6442731252,"@id":"CreateServiceW$filt$1"}
+{"/rva":106080,"/size":496,"/vaddr":6442557024,"@id":"CredpDecodeSecretEx"}
 {"/procedure_size":198,"/rva":33164,"/size":198,"/vaddr":6442484108,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Reallocate"}
