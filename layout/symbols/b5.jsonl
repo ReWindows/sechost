@@ -1,16 +1,17 @@
-{"/rva":490192,"/size":0,"/vaddr":6442941136,"@id":"??_C@_1CA@OPLIMBGJ@?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn?$AAf?$AAl?$AAo?$AAw?$AAg?$AAu?$AAa?$AAr?$AAd@"}
-{"/rva":392792,"/size":148,"/vaddr":6442843736,"@id":"?CreateIsolationContainerInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
-{"/rva":310904,"/size":196,"/vaddr":6442761848,"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"}
-{"/rva":311100,"/size":24,"/vaddr":6442762044,"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"}
-{"/rva":365916,"/size":816,"/vaddr":6442816860,"@id":"?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z"}
-{"/rva":89284,"/size":0,"/vaddr":6442540228,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
-{"/rva":412312,"/size":520,"/vaddr":6442863256,"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/procedure_size":40,"/rva":293263,"/size":40,"/vaddr":6442744207,"@id":"ChangeServiceConfigA$filt$0"}
-{"/rva":296832,"/size":1075,"/vaddr":6442747776,"@id":"CreateServiceW"}
-{"/rva":528256,"/size":0,"/vaddr":6442979200,"@id":"FileIoGuid"}
-{"/rva":496288,"/size":0,"/vaddr":6442947232,"@id":"LegalAttributeChar"}
-{"/rva":327424,"/size":132,"/vaddr":6442778368,"@id":"LsaRemoveAccountRights"}
-{"/rva":580464,"/size":0,"/vaddr":6443031408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
-{"/rva":479432,"/size":0,"/vaddr":6442930376,"@id":"__imp_RtlGetNativeSystemInformation"}
-{"/rva":479760,"/size":0,"/vaddr":6442930704,"@id":"__imp_RtlUnicodeStringToAnsiString"}
-{"/procedure_size":96,"/rva":391120,"/size":96,"/vaddr":6442842064,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
+{"/rva":479488,"/size":0,"/vaddr":6442930432,"@id":"??_C@_1CA@OPLIMBGJ@?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn?$AAf?$AAl?$AAo?$AAw?$AAg?$AAu?$AAa?$AAr?$AAd@"}
+{"/rva":386200,"/size":148,"/vaddr":6442837144,"@id":"?CreateIsolationContainerInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
+{"/rva":304616,"/size":196,"/vaddr":6442755560,"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"}
+{"/rva":304812,"/size":24,"/vaddr":6442755756,"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"}
+{"/rva":359324,"/size":816,"/vaddr":6442810268,"@id":"?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z"}
+{"/rva":89188,"/size":0,"/vaddr":6442540132,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
+{"/rva":590464,"/size":0,"/vaddr":6443041408,"@id":"?nDecryptionKey@?1??WarbirdUmGetDecryptionKey@@9@4_KA"}
+{"/rva":405720,"/size":520,"/vaddr":6442856664,"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/procedure_size":40,"/rva":286975,"/size":40,"/vaddr":6442737919,"@id":"ChangeServiceConfigA$filt$0"}
+{"/rva":290544,"/size":1075,"/vaddr":6442741488,"@id":"CreateServiceW"}
+{"/rva":516048,"/size":0,"/vaddr":6442966992,"@id":"FileIoGuid"}
+{"/rva":485424,"/size":0,"/vaddr":6442936368,"@id":"LegalAttributeChar"}
+{"/rva":321136,"/size":132,"/vaddr":6442772080,"@id":"LsaRemoveAccountRights"}
+{"/rva":567632,"/size":0,"/vaddr":6443018576,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":468840,"/size":0,"/vaddr":6442919784,"@id":"__imp_RtlGetNativeSystemInformation"}
+{"/rva":469088,"/size":0,"/vaddr":6442920032,"@id":"__imp_RtlUnicodeStringToAnsiString"}
+{"/procedure_size":96,"/rva":384528,"/size":96,"/vaddr":6442835472,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
