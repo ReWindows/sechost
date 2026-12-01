@@ -1,6 +1,7 @@
-{"/rva":384908,"/size":0,"/vaddr":6442835852,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@PEAVComponentActivationResultPrivate@Activation@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":425444,"/size":120,"/vaddr":6442876388,"@id":"?LogRestrictedAppContainerCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/rva":308868,"/size":168,"/vaddr":6442759812,"@id":"?ScLookupServerName@@YAHPEBG@Z"}
-{"/rva":645600,"/size":0,"/vaddr":6443096544,"@id":"Feature_2276433208__private_reporting"}
-{"/rva":522840,"/size":0,"/vaddr":6442973784,"@id":"ObjectGuid"}
-{"/rva":511784,"/size":0,"/vaddr":6442962728,"@id":"__imp_SleepEx"}
+{"/rva":390652,"/size":0,"/vaddr":6442841596,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@PEAVComponentActivationResultPrivate@Activation@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":183948,"/size":132,"/vaddr":6442634892,"@id":"?LogRestrictedAppContainerCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":324092,"/size":164,"/vaddr":6442775036,"@id":"?ScLookupServerName@@YAHPEBG@Z"}
+{"/rva":641360,"/size":0,"/vaddr":6443092304,"@id":"?g_WarbirdPaintInitTime@@3_KA"}
+{"/rva":641440,"/size":0,"/vaddr":6443092384,"@id":"Feature_2276433208__private_reporting"}
+{"/rva":519176,"/size":0,"/vaddr":6442970120,"@id":"ObjectGuid"}
+{"/rva":508280,"/size":0,"/vaddr":6442959224,"@id":"__imp_SleepEx"}

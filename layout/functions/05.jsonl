@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176552,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444240,"/size":64,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424700,"/size":96,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324992,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330624,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447872,"/size":148,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121360,"/size":32,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341332,"/size":144,"@id":"wil_details_NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186012,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439840,"/size":64,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421476,"/size":96,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339852,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344016,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443360,"/size":148,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123428,"/size":32,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353544,"/size":144,"@id":"wil_details_NtUpdateWnfStateData"}

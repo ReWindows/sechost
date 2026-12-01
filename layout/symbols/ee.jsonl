@@ -1,7 +1,6 @@
-{"/rva":579504,"/size":0,"/vaddr":6443030448,"@id":"??_C@_1FG@BAECOMFL@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
-{"/rva":324084,"/size":320,"/vaddr":6442775028,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/rva":352536,"/size":144,"/vaddr":6442803480,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ProcessTraceZeroFillPartialReads@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":342944,"/size":544,"/vaddr":6442793888,"@id":"EventAccessControl"}
-{"/rva":513136,"/size":0,"/vaddr":6442964080,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":34,"/rva":451666,"/size":34,"/vaddr":6442902610,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/rva":608984,"/size":0,"/vaddr":6443059928,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/rva":339008,"/size":300,"/vaddr":6442789952,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/rva":360212,"/size":144,"/vaddr":6442811156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ProcessTraceZeroFillPartialReads@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":178608,"/size":536,"/vaddr":6442629552,"@id":"EventAccessControl"}
+{"/rva":509528,"/size":0,"/vaddr":6442960472,"@id":"__imp_NtWaitForMultipleObjects"}
+{"/procedure_size":34,"/rva":447426,"/size":34,"/vaddr":6442898370,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/rva":604528,"/size":0,"/vaddr":6443055472,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

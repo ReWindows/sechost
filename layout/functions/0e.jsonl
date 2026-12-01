@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13392,"/size":400,"@id":"?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173658,"/size":12,"@id":"GetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366908,"/size":88,"@id":"LsarQueryAuditPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314948,"/size":108,"@id":"REnumServicesStatusW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140640,"/size":64,"@id":"UnsubscribeServiceChangeNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13508,"/size":388,"@id":"?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194074,"/size":12,"@id":"GetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373252,"/size":88,"@id":"LsarQueryAuditPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330052,"/size":108,"@id":"REnumServicesStatusW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142384,"/size":64,"@id":"UnsubscribeServiceChangeNotifications"}
