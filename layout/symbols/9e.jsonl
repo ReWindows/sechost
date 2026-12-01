@@ -1,6 +1,6 @@
 {"/rva":21652,"/size":60,"/vaddr":6442472596,"@id":"EtwpCalculateTimeMultipler"}
-{"/procedure_size":157,"/rva":61420,"/size":157,"/vaddr":6442512364,"@id":"ScCreateDispatchTableW"}
+{"/procedure_size":157,"/rva":61484,"/size":157,"/vaddr":6442512428,"@id":"ScCreateDispatchTableW"}
 {"/rva":149092,"/size":352,"/vaddr":6442600036,"@id":"SddlAddScopedPolicyIDAce"}
-{"/rva":312712,"/size":0,"/vaddr":6442763656,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_chambers_l1_1_0_dll"}
-{"/rva":251360,"/size":0,"/vaddr":6442702304,"@id":"__imp_FreeSid"}
-{"/rva":250056,"/size":0,"/vaddr":6442701000,"@id":"__imp_RpcBindingBind"}
+{"/rva":313152,"/size":0,"/vaddr":6442764096,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_chambers_l1_1_0_dll"}
+{"/rva":251776,"/size":0,"/vaddr":6442702720,"@id":"__imp_FreeSid"}
+{"/rva":250472,"/size":0,"/vaddr":6442701416,"@id":"__imp_RpcBindingBind"}

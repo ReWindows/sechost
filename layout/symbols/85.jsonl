@@ -1,7 +1,7 @@
 {"/rva":162992,"/size":979,"/vaddr":6442613936,"@id":"CreateServiceA"}
 {"/rva":185872,"/size":209,"/vaddr":6442636816,"@id":"LsaOpenSecret"}
 {"/rva":201088,"/size":252,"/vaddr":6442652032,"@id":"LsapCrDecryptValue"}
-{"/rva":251416,"/size":0,"/vaddr":6442702360,"@id":"__imp_EqualDomainSid"}
-{"/rva":251624,"/size":0,"/vaddr":6442702568,"@id":"__imp_RtlValidAcl"}
-{"/rva":250536,"/size":0,"/vaddr":6442701480,"@id":"__imp___C_specific_handler"}
-{"/rva":312872,"/size":0,"/vaddr":6442763816,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":251832,"/size":0,"/vaddr":6442702776,"@id":"__imp_EqualDomainSid"}
+{"/rva":252040,"/size":0,"/vaddr":6442702984,"@id":"__imp_RtlValidAcl"}
+{"/rva":250952,"/size":0,"/vaddr":6442701896,"@id":"__imp___C_specific_handler"}
+{"/rva":313312,"/size":0,"/vaddr":6442764256,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLN"}

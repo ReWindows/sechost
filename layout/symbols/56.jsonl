@@ -1,6 +1,6 @@
-{"/rva":293896,"/size":0,"/vaddr":6442744840,"@id":"??_C@_1O@CJFJGHLH@?$AAl?$AAs?$AAa?$AAr?$AAp?$AAc?$AA?$AA@"}
-{"/rva":66104,"/size":0,"/vaddr":6442517048,"@id":"?ScDispatcherLoop@@YAXPEAPEAX@Z"}
-{"/rva":77824,"/size":96,"/vaddr":6442528768,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/rva":294376,"/size":0,"/vaddr":6442745320,"@id":"??_C@_1O@CJFJGHLH@?$AAl?$AAs?$AAa?$AAr?$AAp?$AAc?$AA?$AA@"}
+{"/rva":66168,"/size":0,"/vaddr":6442517112,"@id":"?ScDispatcherLoop@@YAXPEAPEAX@Z"}
+{"/rva":77888,"/size":96,"/vaddr":6442528832,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/rva":178920,"/size":192,"/vaddr":6442629864,"@id":"EtwpDeliverEventsLostEvent"}
 {"/rva":22544,"/size":44,"/vaddr":6442473488,"@id":"EtwpHeapDestroy"}
 {"/rva":21440,"/size":140,"/vaddr":6442472384,"@id":"EtwpHeapPush"}
@@ -8,6 +8,6 @@
 {"/rva":186844,"/size":319,"/vaddr":6442637788,"@id":"LsaRetrievePrivateData_Old"}
 {"/rva":139168,"/size":20,"/vaddr":6442590112,"@id":"LsapApiReturnResult"}
 {"/rva":188724,"/size":144,"/vaddr":6442639668,"@id":"LsapStorePrivateData2"}
-{"/procedure_size":28,"/rva":106433,"/size":28,"/vaddr":6442557377,"@id":"QueryServiceStatusEx$filt$0"}
-{"/rva":103280,"/size":128,"/vaddr":6442554224,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}
-{"/rva":104480,"/size":32,"/vaddr":6442555424,"@id":"_guard_dispatch_icall_nop"}
+{"/procedure_size":28,"/rva":106497,"/size":28,"/vaddr":6442557441,"@id":"QueryServiceStatusEx$filt$0"}
+{"/rva":103344,"/size":128,"/vaddr":6442554288,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}
+{"/rva":104544,"/size":32,"/vaddr":6442555488,"@id":"_guard_dispatch_icall_nop"}

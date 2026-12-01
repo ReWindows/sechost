@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61056,"/size":186,"@id":"?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94040,"/size":156,"@id":"AppendCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94892,"/size":320,"@id":"CredpUnmarshalBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61120,"/size":186,"@id":"?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94104,"/size":156,"@id":"AppendCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94956,"/size":320,"@id":"CredpUnmarshalBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176160,"/size":192,"@id":"EventAccessRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103696,"/size":96,"@id":"IsGetCapabilitySidsExPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82084,"/size":164,"@id":"QueryRegValueHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103760,"/size":96,"@id":"IsGetCapabilitySidsExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82148,"/size":164,"@id":"QueryRegValueHelper"}

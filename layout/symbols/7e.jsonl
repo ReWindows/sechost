@@ -1,7 +1,7 @@
 {"/rva":206016,"/size":0,"/vaddr":6442656960,"@id":"ControlLookup"}
-{"/rva":69824,"/size":612,"/vaddr":6442520768,"@id":"EnumServicesStatusExW"}
+{"/rva":69888,"/size":612,"/vaddr":6442520832,"@id":"EnumServicesStatusExW"}
 {"/rva":139948,"/size":592,"/vaddr":6442590892,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
-{"/rva":250576,"/size":0,"/vaddr":6442701520,"@id":"__imp_IsDebuggerPresent"}
-{"/rva":252264,"/size":0,"/vaddr":6442703208,"@id":"__imp_NtQueueApcThread"}
-{"/rva":252272,"/size":0,"/vaddr":6442703216,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
-{"/rva":313072,"/size":0,"/vaddr":6442764016,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":250992,"/size":0,"/vaddr":6442701936,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":252680,"/size":0,"/vaddr":6442703624,"@id":"__imp_NtQueueApcThread"}
+{"/rva":252688,"/size":0,"/vaddr":6442703632,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
+{"/rva":313512,"/size":0,"/vaddr":6442764456,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLB"}

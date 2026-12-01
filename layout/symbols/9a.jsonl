@@ -1,5 +1,5 @@
 {"/rva":167024,"/size":240,"/vaddr":6442617968,"@id":"?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z"}
-{"/rva":95212,"/size":108,"/vaddr":6442546156,"@id":"CredpUnmarshalChar"}
+{"/rva":95276,"/size":108,"/vaddr":6442546220,"@id":"CredpUnmarshalChar"}
 {"/rva":150492,"/size":84,"/vaddr":6442601436,"@id":"GetBinaryOperandLen"}
-{"/rva":289920,"/size":0,"/vaddr":6442740864,"@id":"JobGuid"}
-{"/procedure_size":28,"/rva":105799,"/size":28,"/vaddr":6442556743,"@id":"LsaLookupClose$filt$1"}
+{"/rva":290400,"/size":0,"/vaddr":6442741344,"@id":"JobGuid"}
+{"/procedure_size":28,"/rva":105863,"/size":28,"/vaddr":6442556807,"@id":"LsaLookupClose$filt$1"}
