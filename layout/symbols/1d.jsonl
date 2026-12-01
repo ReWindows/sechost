@@ -1,5 +1,6 @@
 {"/rva":477940,"/size":0,"/vaddr":6442928884,"@id":"??_C@_15PCKCLKH@?$AAS?$AAP@"}
 {"/rva":339556,"/size":140,"/vaddr":6442790500,"@id":"?CopyAndAllocateString@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAPEAG@Z"}
+{"/rva":338800,"/size":0,"/vaddr":6442789744,"@id":"?GetObjectW@WARBIRD_DELAY_LOAD@@YAHPEAXH0@Z"}
 {"/rva":344480,"/size":376,"/vaddr":6442795424,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
 {"/rva":26140,"/size":0,"/vaddr":6442477084,"@id":"?ScSendResponseReceiveControls@@YAKPEAX0KK_KKPEAKPEAPEAGPEAU_SC_CONTROL_MESSAGE_OUT_PARAMS@@@Z"}
 {"/procedure_size":34,"/rva":325969,"/size":34,"/vaddr":6442776913,"@id":"LsaSetSecret_Old$filt$0"}
