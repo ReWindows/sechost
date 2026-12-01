@@ -1,7 +1,9 @@
-{"/rva":251480,"/size":0,"/vaddr":6442702424,"@id":"??_C@_13BNMMGIII@?$AAO?$AA?$AA@"}
-{"/rva":85968,"/size":384,"/vaddr":6442536912,"@id":"ChangeServiceConfigW"}
-{"/rva":34748,"/size":104,"/vaddr":6442485692,"@id":"LsapCreatePrivateHandleFromString"}
-{"/rva":71456,"/size":84,"/vaddr":6442522400,"@id":"StartServiceW"}
-{"/rva":248152,"/size":0,"/vaddr":6442699096,"@id":"__imp_GetModuleHandleExW"}
-{"/rva":249024,"/size":0,"/vaddr":6442699968,"@id":"__imp_NtQueryInformationProcess"}
-{"/rva":97946,"/size":134,"/vaddr":6442548890,"@id":"__imp_load_GetCapabilitySidsEx"}
+{"/rva":264536,"/size":0,"/vaddr":6442715480,"@id":"??_C@_13BNMMGIII@?$AAO?$AA?$AA@"}
+{"/rva":188808,"/size":340,"/vaddr":6442639752,"@id":"?EtwpGenerateHeaderEventForRealtime@@YAKKPEAU_TRACE_LOGFILE_HEADER@@PEAPEAU_SYSTEM_TRACE_HEADER@@PEAK@Z"}
+{"/rva":76208,"/size":368,"/vaddr":6442527152,"@id":"ChangeServiceConfigW"}
+{"/rva":83700,"/size":104,"/vaddr":6442534644,"@id":"LsapCreatePrivateHandleFromString"}
+{"/rva":21024,"/size":96,"/vaddr":6442471968,"@id":"StartServiceW"}
+{"/rva":326144,"/size":0,"/vaddr":6442777088,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":256360,"/size":0,"/vaddr":6442707304,"@id":"__imp_GetModuleHandleExW"}
+{"/rva":257232,"/size":0,"/vaddr":6442708176,"@id":"__imp_NtQueryInformationProcess"}
+{"/rva":101915,"/size":133,"/vaddr":6442552859,"@id":"__imp_load_GetCapabilitySidsEx"}

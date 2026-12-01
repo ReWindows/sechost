@@ -1,7 +1,7 @@
-{"/rva":287500,"/size":0,"/vaddr":6442738444,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
-{"/rva":184784,"/size":16,"/vaddr":6442635728,"@id":"LsaLookupSids2"}
-{"/rva":257344,"/size":0,"/vaddr":6442708288,"@id":"NullGuid"}
-{"/rva":247984,"/size":0,"/vaddr":6442698928,"@id":"__imp_GetFileAttributesExW"}
-{"/rva":247520,"/size":0,"/vaddr":6442698464,"@id":"__imp_RpcRevertToSelf"}
-{"/rva":249416,"/size":0,"/vaddr":6442700360,"@id":"__imp_RtlInterlockedClearBitRun"}
-{"/rva":247864,"/size":0,"/vaddr":6442698808,"@id":"__imp_memset"}
+{"/rva":296108,"/size":0,"/vaddr":6442747052,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
+{"/rva":194160,"/size":16,"/vaddr":6442645104,"@id":"LsaLookupSids2"}
+{"/rva":265872,"/size":0,"/vaddr":6442716816,"@id":"NullGuid"}
+{"/rva":256208,"/size":0,"/vaddr":6442707152,"@id":"__imp_GetFileAttributesExW"}
+{"/rva":255736,"/size":0,"/vaddr":6442706680,"@id":"__imp_RpcRevertToSelf"}
+{"/rva":257616,"/size":0,"/vaddr":6442708560,"@id":"__imp_RtlInterlockedClearBitRun"}
+{"/rva":256064,"/size":0,"/vaddr":6442707008,"@id":"__imp_memset"}

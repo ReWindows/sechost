@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":192624,"/size":284,"@id":"CredEnumerateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196944,"/size":112,"@id":"CredMarshalCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57308,"/size":612,"@id":"GetNormalizedObjectPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184112,"/size":514,"@id":"LsaICLookupSidsWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21816,"/size":104,"@id":"LsaLookupClientInitializeSidCacheLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101616,"/size":40,"@id":"??2@YAPEAX_KAEBUnothrow_t@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201984,"/size":284,"@id":"CredEnumerateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206304,"/size":112,"@id":"CredMarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68660,"/size":588,"@id":"GetNormalizedObjectPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193600,"/size":514,"@id":"LsaICLookupSidsWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73408,"/size":104,"@id":"LsaLookupClientInitializeSidCacheLock"}

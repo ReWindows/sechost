@@ -1,5 +1,5 @@
-{"/procedure_size":28,"/rva":99347,"/size":28,"/vaddr":6442550291,"@id":"AuditQuerySystemPolicy$filt$0"}
-{"/rva":41904,"/size":2240,"/vaddr":6442492848,"@id":"LocalConvertSDToStringSD_Rev1"}
-{"/rva":4336,"/size":96,"/vaddr":6442455280,"@id":"StartServiceA"}
-{"/rva":249832,"/size":0,"/vaddr":6442700776,"@id":"__guard_ss_verify_failure_fptr"}
-{"/rva":249688,"/size":0,"/vaddr":6442700632,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}
+{"/rva":337328,"/size":0,"/vaddr":6442788272,"@id":"?EtwpEventCallbackList@@3U_LIST_ENTRY@@A"}
+{"/procedure_size":28,"/rva":105977,"/size":28,"/vaddr":6442556921,"@id":"AuditQuerySystemPolicy$filt$0"}
+{"/rva":53104,"/size":2368,"/vaddr":6442504048,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/rva":97920,"/size":96,"/vaddr":6442548864,"@id":"StartServiceA"}
+{"/rva":257496,"/size":0,"/vaddr":6442708440,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}

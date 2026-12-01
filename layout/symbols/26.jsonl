@@ -1,8 +1,7 @@
-{"/rva":256984,"/size":0,"/vaddr":6442707928,"@id":"??_C@_0BA@COKNPACC@I_RpcSNCHOption?$AA@"}
-{"/rva":287280,"/size":0,"/vaddr":6442738224,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW?$AA?$AA@"}
-{"/rva":251456,"/size":0,"/vaddr":6442702400,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA?$AA?$AA@"}
-{"/procedure_size":28,"/rva":191716,"/size":28,"/vaddr":6442642660,"@id":"AuditpQueryGlobalSacl$filt$0"}
-{"/rva":54352,"/size":328,"/vaddr":6442505296,"@id":"LsaLookupTranslateSids"}
-{"/rva":249824,"/size":0,"/vaddr":6442700768,"@id":"__guard_dispatch_icall_fptr"}
-{"/rva":248616,"/size":0,"/vaddr":6442699560,"@id":"__imp_SubmitThreadpoolWork"}
-{"/rva":309040,"/size":0,"/vaddr":6442759984,"@id":"ext-ms-win-security-chambers-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":265328,"/size":0,"/vaddr":6442716272,"@id":"??_C@_0BA@COKNPACC@I_RpcSNCHOption?$AA@"}
+{"/rva":295888,"/size":0,"/vaddr":6442746832,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW?$AA?$AA@"}
+{"/rva":264512,"/size":0,"/vaddr":6442715456,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA?$AA?$AA@"}
+{"/procedure_size":28,"/rva":201079,"/size":28,"/vaddr":6442652023,"@id":"AuditpQueryGlobalSacl$filt$0"}
+{"/rva":69248,"/size":336,"/vaddr":6442520192,"@id":"LsaLookupTranslateSids"}
+{"/rva":258056,"/size":0,"/vaddr":6442709000,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":256832,"/size":0,"/vaddr":6442707776,"@id":"__imp_SubmitThreadpoolWork"}

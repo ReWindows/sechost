@@ -1,5 +1,4 @@
-{"/rva":171632,"/size":1744,"/vaddr":6442622576,"@id":"ControlTraceA"}
-{"/rva":196240,"/size":227,"/vaddr":6442647184,"@id":"CredWriteDomainCredentialsA"}
-{"/rva":178684,"/size":684,"/vaddr":6442629628,"@id":"EtwpSetOrAddAce"}
-{"/rva":247424,"/size":0,"/vaddr":6442698368,"@id":"__imp_I_RpcMapWin32Status"}
-{"/rva":249096,"/size":0,"/vaddr":6442700040,"@id":"__imp_RtlCheckTokenMembershipEx"}
+{"/rva":182752,"/size":1584,"/vaddr":6442633696,"@id":"ControlTraceA"}
+{"/rva":205600,"/size":227,"/vaddr":6442656544,"@id":"CredWriteDomainCredentialsA"}
+{"/rva":255600,"/size":0,"/vaddr":6442706544,"@id":"__imp_I_RpcMapWin32Status"}
+{"/rva":257272,"/size":0,"/vaddr":6442708216,"@id":"__imp_RtlCheckTokenMembershipEx"}

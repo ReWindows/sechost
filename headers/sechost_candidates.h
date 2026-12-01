@@ -6,3 +6,4 @@
 #include "windissect_vcalls.h"
 #include "windissect_calls.h"
 #include "windissect_abi.h"
+#include "utilities/TRACELOG_CONTEXT.h"

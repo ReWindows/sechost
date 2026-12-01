@@ -1,5 +1,5 @@
-{"/rva":17844,"/size":212,"/vaddr":6442468788,"@id":"EtwpAddBufferToStream"}
-{"/procedure_size":28,"/rva":99487,"/size":28,"/vaddr":6442550431,"@id":"LsaICLookupSids$filt$1"}
-{"/procedure_size":28,"/rva":99627,"/size":28,"/vaddr":6442550571,"@id":"LsaInternalClientLookupNames$filt$0"}
-{"/rva":25152,"/size":0,"/vaddr":6442476096,"@id":"SVCCTL_HANDLEA_unbind"}
-{"/rva":315680,"/size":0,"/vaddr":6442766624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
+{"/procedure_size":209,"/rva":19184,"/size":209,"/vaddr":6442470128,"@id":"EtwpAddBufferToStream"}
+{"/procedure_size":28,"/rva":106117,"/size":28,"/vaddr":6442557061,"@id":"LsaICLookupSids$filt$1"}
+{"/procedure_size":28,"/rva":105281,"/size":28,"/vaddr":6442556225,"@id":"LsaInternalClientLookupNames$filt$0"}
+{"/rva":75296,"/size":0,"/vaddr":6442526240,"@id":"SVCCTL_HANDLEA_unbind"}
+{"/rva":325744,"/size":0,"/vaddr":6442776688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}

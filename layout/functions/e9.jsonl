@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38032,"/size":96,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96048,"/size":112,"@id":"CredpEncodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79648,"/size":224,"@id":"OpenSCManagerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151200,"/size":192,"@id":"ConvertStringSDToSDDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49120,"/size":96,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96624,"/size":112,"@id":"CredpEncodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32544,"/size":224,"@id":"OpenSCManagerA"}

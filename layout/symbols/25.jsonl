@@ -1,5 +1,7 @@
-{"/rva":290072,"/size":0,"/vaddr":6442741016,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt?$AA?$AA@"}
-{"/rva":4896,"/size":528,"/vaddr":6442455840,"@id":"EtwpAddFileStream"}
-{"/rva":165312,"/size":96,"/vaddr":6442616256,"@id":"RegisterServiceCtrlHandlerA"}
-{"/rva":22352,"/size":32,"/vaddr":6442473296,"@id":"ReleaseIdentityProviderEnumContext"}
-{"/rva":248224,"/size":0,"/vaddr":6442699168,"@id":"__imp_TerminateThread"}
+{"/rva":298792,"/size":0,"/vaddr":6442749736,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt?$AA?$AA@"}
+{"/rva":151392,"/size":100,"/vaddr":6442602336,"@id":"ConvertStringSDToSDRootDomainW"}
+{"/procedure_size":507,"/rva":4572,"/size":507,"/vaddr":6442455516,"@id":"EtwpAddFileStream"}
+{"/procedure_size":412,"/rva":178952,"/size":412,"/vaddr":6442629896,"@id":"EtwpDoEventRecordCallbacks"}
+{"/rva":100688,"/size":96,"/vaddr":6442551632,"@id":"RegisterServiceCtrlHandlerA"}
+{"/rva":74032,"/size":32,"/vaddr":6442524976,"@id":"ReleaseIdentityProviderEnumContext"}
+{"/rva":256432,"/size":0,"/vaddr":6442707376,"@id":"__imp_TerminateThread"}

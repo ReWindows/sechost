@@ -1,4 +1,5 @@
-{"/rva":286288,"/size":0,"/vaddr":6442737232,"@id":"DpcGuid"}
-{"/procedure_size":28,"/rva":184626,"/size":28,"/vaddr":6442635570,"@id":"LsaICLookupSidsWithCreds$filt$0"}
-{"/rva":184672,"/size":112,"/vaddr":6442635616,"@id":"LsaLookupNames2"}
-{"/procedure_size":28,"/rva":185029,"/size":28,"/vaddr":6442635973,"@id":"LsaSetInformationPolicy$filt$0"}
+{"/rva":294912,"/size":0,"/vaddr":6442745856,"@id":"DpcGuid"}
+{"/procedure_size":28,"/rva":194114,"/size":28,"/vaddr":6442645058,"@id":"LsaICLookupSidsWithCreds$filt$0"}
+{"/rva":98016,"/size":112,"/vaddr":6442548960,"@id":"LsaLookupNames2"}
+{"/procedure_size":28,"/rva":194405,"/size":28,"/vaddr":6442645349,"@id":"LsaSetInformationPolicy$filt$0"}
+{"/rva":318880,"/size":0,"/vaddr":6442769824,"@id":"ext-ms-win-security-chambers-l1-1-0_NULL_THUNK_DATA_DLB"}

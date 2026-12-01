@@ -1,5 +1,8 @@
-{"/rva":252472,"/size":0,"/vaddr":6442703416,"@id":"??_C@_1BK@OMHDGAGF@?$AAw?$AAm?$AAi?$AAp?$AAr?$AAv?$AAs?$AAe?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
-{"/rva":38032,"/size":96,"/vaddr":6442488976,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/rva":96048,"/size":112,"/vaddr":6442546992,"@id":"CredpEncodeCredential"}
-{"/rva":79648,"/size":224,"/vaddr":6442530592,"@id":"OpenSCManagerA"}
-{"/rva":249504,"/size":0,"/vaddr":6442700448,"@id":"__imp_NtSetSystemInformation"}
+{"/rva":259408,"/size":0,"/vaddr":6442710352,"@id":"??_C@_1BK@OMHDGAGF@?$AAw?$AAm?$AAi?$AAp?$AAr?$AAv?$AAs?$AAe?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
+{"/rva":344160,"/size":0,"/vaddr":6442795104,"@id":"?EtwpTracelogHandleNumber@@3KA"}
+{"/rva":151200,"/size":192,"/vaddr":6442602144,"@id":"ConvertStringSDToSDDomainW"}
+{"/rva":49120,"/size":96,"/vaddr":6442500064,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/rva":96624,"/size":112,"/vaddr":6442547568,"@id":"CredpEncodeCredential"}
+{"/rva":32544,"/size":224,"/vaddr":6442483488,"@id":"OpenSCManagerA"}
+{"/rva":257704,"/size":0,"/vaddr":6442708648,"@id":"__imp_NtSetSystemInformation"}
+{"/rva":256400,"/size":0,"/vaddr":6442707344,"@id":"api-ms-win-core-memory-l1-1-0_NULL_THUNK_DATA"}

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":85968,"/size":384,"@id":"ChangeServiceConfigW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34748,"/size":104,"@id":"LsapCreatePrivateHandleFromString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71456,"/size":84,"@id":"StartServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97946,"/size":134,"@id":"__imp_load_GetCapabilitySidsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188808,"/size":340,"@id":"?EtwpGenerateHeaderEventForRealtime@@YAKKPEAU_TRACE_LOGFILE_HEADER@@PEAPEAU_SYSTEM_TRACE_HEADER@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76208,"/size":368,"@id":"ChangeServiceConfigW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83700,"/size":104,"@id":"LsapCreatePrivateHandleFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21024,"/size":96,"@id":"StartServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101915,"/size":133,"@id":"__imp_load_GetCapabilitySidsEx"}

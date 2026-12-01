@@ -1,3 +1,5 @@
-{"@id":"EtwpSetupLogFileStreams","symbol_ids":["EtwpSetupLogFileStreams"]}
+{"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z","symbol_ids":["?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z","EtwpDecompressBufferInPlace"]}
+{"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z","symbol_ids":["?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z","EtwpGetTimeZoneInformation"]}
+{"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z","symbol_ids":["?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"]}
 {"@id":"LsaStorePrivateData","symbol_ids":["LsaStorePrivateData"]}
 {"@id":"LspVerifyResponse_RPC_LspReadPrivateData","symbol_ids":["LspVerifyResponse_RPC_LspReadPrivateData"]}

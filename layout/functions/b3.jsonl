@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":185760,"/size":209,"@id":"LsaCreateSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55024,"/size":96,"@id":"LsaLookupClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187856,"/size":28,"@id":"LsaSetSecret_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66000,"/size":428,"@id":"OpenTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11520,"/size":405,"@id":"?EtwpAddTraceStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@GG_J2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179472,"/size":280,"@id":"?_FindKey@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NV?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@@2@AEBU_GUID@@_KPEAPEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195136,"/size":209,"@id":"LsaCreateSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66240,"/size":96,"@id":"LsaLookupClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197232,"/size":28,"@id":"LsaSetSecret_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46096,"/size":440,"@id":"OpenTraceW"}

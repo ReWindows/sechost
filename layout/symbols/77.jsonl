@@ -1,5 +1,5 @@
-{"/rva":287384,"/size":0,"/vaddr":6442738328,"@id":"??_C@_15PGDIHAAE@?$AAF?$AAR?$AA?$AA@"}
-{"/rva":18056,"/size":140,"/vaddr":6442469000,"@id":"EtwpAdvanceToNextBuffer"}
-{"/rva":58744,"/size":680,"/vaddr":6442509688,"@id":"EtwpCheckForEnoughFreeSpace"}
-{"/rva":33744,"/size":576,"/vaddr":6442484688,"@id":"LsaICLookupSids"}
-{"/procedure_size":28,"/rva":99795,"/size":28,"/vaddr":6442550739,"@id":"LsaLookupManageSidNameMapping$filt$0"}
+{"/rva":295992,"/size":0,"/vaddr":6442746936,"@id":"??_C@_15PGDIHAAE@?$AAF?$AAR?$AA?$AA@"}
+{"/procedure_size":140,"/rva":18932,"/size":140,"/vaddr":6442469876,"@id":"EtwpAdvanceToNextBuffer"}
+{"/procedure_size":672,"/rva":69816,"/size":672,"/vaddr":6442520760,"@id":"EtwpCheckForEnoughFreeSpace"}
+{"/rva":82800,"/size":576,"/vaddr":6442533744,"@id":"LsaICLookupSids"}
+{"/procedure_size":28,"/rva":105421,"/size":28,"/vaddr":6442556365,"@id":"LsaLookupManageSidNameMapping$filt$0"}

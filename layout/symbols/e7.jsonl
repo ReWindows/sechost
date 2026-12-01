@@ -1,5 +1,5 @@
-{"/rva":77200,"/size":0,"/vaddr":6442528144,"@id":"?ScInitOnceSQMServiceList@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/rva":4304,"/size":32,"/vaddr":6442455248,"@id":"NotifyServiceStatusChangeA"}
-{"/rva":248208,"/size":0,"/vaddr":6442699152,"@id":"__imp_CreateThread"}
-{"/procedure_size":28,"/rva":100019,"/size":28,"/vaddr":6442550963,"@id":"`ScSendResponseReceiveControls'::`1'::filt$0"}
-{"/rva":247904,"/size":0,"/vaddr":6442698848,"@id":"api-ms-win-core-debug-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":22560,"/size":0,"/vaddr":6442473504,"@id":"?ScInitOnceSQMServiceList@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/rva":178352,"/size":16,"/vaddr":6442629296,"@id":"NotifyServiceStatusChangeA"}
+{"/rva":167648,"/size":112,"/vaddr":6442618592,"@id":"SetLocalRpcServerProtseqSecurity"}
+{"/rva":256416,"/size":0,"/vaddr":6442707360,"@id":"__imp_CreateThread"}
+{"/procedure_size":28,"/rva":104381,"/size":28,"/vaddr":6442555325,"@id":"`ScSendResponseReceiveControls'::`1'::filt$0"}

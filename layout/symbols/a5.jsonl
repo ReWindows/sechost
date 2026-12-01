@@ -1,6 +1,7 @@
-{"/rva":72216,"/size":0,"/vaddr":6442523160,"@id":"?ScCheckServiceSids@@YAKXZ"}
-{"/rva":85792,"/size":72,"/vaddr":6442536736,"@id":"I_ScPnPGetServiceName"}
-{"/rva":315920,"/size":0,"/vaddr":6442766864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
-{"/rva":98722,"/size":0,"/vaddr":6442549666,"@id":"__guard_ss_verify_failure_r10"}
-{"/rva":249568,"/size":0,"/vaddr":6442700512,"@id":"__imp_RtlQueryWnfStateData"}
-{"/rva":337932,"/size":0,"/vaddr":6442788876,"@id":"gbLookupTableInitialized"}
+{"/rva":190220,"/size":172,"/vaddr":6442641164,"@id":"?EtwpGuidToString@@YAPEAGPEAGKPEBU_GUID@@@Z"}
+{"/rva":78480,"/size":80,"/vaddr":6442529424,"@id":"?EtwpRealTimeDisconnect@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":25036,"/size":0,"/vaddr":6442475980,"@id":"?ScCheckServiceSids@@YAKXZ"}
+{"/rva":40560,"/size":80,"/vaddr":6442491504,"@id":"I_ScPnPGetServiceName"}
+{"/rva":325984,"/size":0,"/vaddr":6442776928,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":257792,"/size":0,"/vaddr":6442708736,"@id":"__imp_RtlQueryWnfStateData"}
+{"/rva":347696,"/size":0,"/vaddr":6442798640,"@id":"gbLookupTableInitialized"}

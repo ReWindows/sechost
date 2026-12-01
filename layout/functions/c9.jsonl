@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9780,"/size":496,"@id":"EtwpSetupLogFileStreams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187904,"/size":144,"@id":"LsaStorePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91668,"/size":220,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18868,"/size":64,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47284,"/size":353,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20648,"/size":144,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197280,"/size":144,"@id":"LsaStorePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93620,"/size":204,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}

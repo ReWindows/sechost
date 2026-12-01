@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164928,"/size":240,"@id":"?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94312,"/size":120,"@id":"CredpUnmarshalChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146608,"/size":76,"@id":"GetBinaryOperandLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99711,"/size":28,"@id":"LsaLookupClose$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172652,"/size":244,"@id":"?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150928,"/size":272,"@id":"ConvertStringSDToSDDomainA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94516,"/size":108,"@id":"CredpUnmarshalChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154168,"/size":76,"@id":"GetBinaryOperandLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105365,"/size":28,"@id":"LsaLookupClose$filt$1"}

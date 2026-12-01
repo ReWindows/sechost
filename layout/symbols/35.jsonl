@@ -1,3 +1,4 @@
-{"/procedure_size":28,"/rva":189421,"/size":28,"/vaddr":6442640365,"@id":"AuditEnumerateCategories$filt$0"}
-{"/rva":247936,"/size":0,"/vaddr":6442698880,"@id":"__imp_GetLastError"}
-{"/rva":248912,"/size":0,"/vaddr":6442699856,"@id":"__imp_RtlGetControlSecurityDescriptor"}
+{"/procedure_size":28,"/rva":198797,"/size":28,"/vaddr":6442649741,"@id":"AuditEnumerateCategories$filt$0"}
+{"/rva":166800,"/size":256,"/vaddr":6442617744,"@id":"LocalRpcBindingSetAuthInfoEx"}
+{"/rva":256144,"/size":0,"/vaddr":6442707088,"@id":"__imp_GetLastError"}
+{"/rva":257128,"/size":0,"/vaddr":6442708072,"@id":"__imp_RtlGetControlSecurityDescriptor"}

@@ -1,6 +1,5 @@
-{"/rva":252440,"/size":0,"/vaddr":6442703384,"@id":"??_C@_1BK@NJLILCKE@?$AAt?$AAa?$AAs?$AAk?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
-{"/rva":189456,"/size":78,"/vaddr":6442640400,"@id":"AuditEnumeratePerUserPolicy"}
-{"/rva":89680,"/size":416,"/vaddr":6442540624,"@id":"EnumDependentServicesW"}
-{"/rva":16128,"/size":1520,"/vaddr":6442467072,"@id":"EtwpMapEventToEventRecord"}
-{"/rva":289504,"/size":0,"/vaddr":6442740448,"@id":"RTLostEventsGuid"}
-{"/rva":98704,"/size":0,"/vaddr":6442549648,"@id":"__guard_ss_verify_failure_rdx"}
+{"/rva":259376,"/size":0,"/vaddr":6442710320,"@id":"??_C@_1BK@NJLILCKE@?$AAt?$AAa?$AAs?$AAk?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
+{"/rva":198832,"/size":78,"/vaddr":6442649776,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":89712,"/size":304,"/vaddr":6442540656,"@id":"EnumDependentServicesW"}
+{"/procedure_size":1540,"/rva":17200,"/size":1540,"/vaddr":6442468144,"@id":"EtwpMapEventToEventRecord"}
+{"/rva":298208,"/size":0,"/vaddr":6442749152,"@id":"RTLostEventsGuid"}

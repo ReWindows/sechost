@@ -1,9 +1,8 @@
-{"/rva":287476,"/size":0,"/vaddr":6442738420,"@id":"??_C@_15EMOABJHF@?$AAO?$AAU?$AA?$AA@"}
-{"/rva":25936,"/size":376,"/vaddr":6442476880,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
-{"/rva":9392,"/size":324,"/vaddr":6442460336,"@id":"EtwpMapEventToEventTrace"}
-{"/procedure_size":132,"/rva":28892,"/size":132,"/vaddr":6442479836,"@id":"ScLowerThreadPriorityAndResume"}
-{"/rva":98736,"/size":80,"/vaddr":6442549680,"@id":"__guard_ss_verify_failure_default"}
-{"/rva":248296,"/size":0,"/vaddr":6442699240,"@id":"__imp_OpenThread"}
-{"/rva":249344,"/size":0,"/vaddr":6442700288,"@id":"__imp_RtlGetNtProductType"}
-{"/rva":247792,"/size":0,"/vaddr":6442698736,"@id":"__imp__stricmp"}
-{"/rva":247736,"/size":0,"/vaddr":6442698680,"@id":"__imp_wcscpy_s"}
+{"/rva":296084,"/size":0,"/vaddr":6442747028,"@id":"??_C@_15EMOABJHF@?$AAO?$AAU?$AA?$AA@"}
+{"/rva":71600,"/size":376,"/vaddr":6442522544,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
+{"/procedure_size":604,"/rva":10328,"/size":604,"/vaddr":6442461272,"@id":"EtwpMapEventToEventTrace"}
+{"/procedure_size":132,"/rva":76740,"/size":132,"/vaddr":6442527684,"@id":"ScLowerThreadPriorityAndResume"}
+{"/rva":256504,"/size":0,"/vaddr":6442707448,"@id":"__imp_OpenThread"}
+{"/rva":257568,"/size":0,"/vaddr":6442708512,"@id":"__imp_RtlGetNtProductType"}
+{"/rva":256000,"/size":0,"/vaddr":6442706944,"@id":"__imp__stricmp"}
+{"/rva":255840,"/size":0,"/vaddr":6442706784,"@id":"__imp_wcscpy_s"}

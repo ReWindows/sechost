@@ -1,5 +1,7 @@
-{"/rva":266368,"/size":0,"/vaddr":6442717312,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf?$AA?$AA@"}
-{"/rva":185312,"/size":148,"/vaddr":6442636256,"@id":"LsapCreateNullTerminatedString"}
-{"/procedure_size":28,"/rva":100443,"/size":28,"/vaddr":6442551387,"@id":"OpenSCManagerW$filt$1"}
-{"/rva":290184,"/size":0,"/vaddr":6442741128,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
-{"/rva":257472,"/size":0,"/vaddr":6442708416,"@id":"__real@43f0000000000000"}
+{"/rva":274896,"/size":0,"/vaddr":6442725840,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf?$AA?$AA@"}
+{"/rva":46536,"/size":136,"/vaddr":6442497480,"@id":"?EtwpFreeTraceHandle@@YAK_K@Z"}
+{"/rva":180224,"/size":304,"/vaddr":6442631168,"@id":"?_Rehash@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NE@Z"}
+{"/rva":194688,"/size":148,"/vaddr":6442645632,"@id":"LsapCreateNullTerminatedString"}
+{"/procedure_size":28,"/rva":104780,"/size":28,"/vaddr":6442555724,"@id":"OpenSCManagerW$filt$1"}
+{"/rva":298904,"/size":0,"/vaddr":6442749848,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":266008,"/size":0,"/vaddr":6442716952,"@id":"__real@43f0000000000000"}

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":84416,"/size":230,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9740,"/size":40,"@id":"EtwpPacketToGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56640,"/size":8,"@id":"FreeTransientObjectSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199228,"/size":116,"@id":"ScAddWStrToWStrArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191924,"/size":540,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189364,"/size":68,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38608,"/size":230,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67952,"/size":8,"@id":"FreeTransientObjectSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99904,"/size":116,"@id":"ScAddWStrToWStrArray"}

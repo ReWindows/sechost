@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193536,"/size":84,"@id":"CredGetSessionTypes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187360,"/size":104,"@id":"LsaSetSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175568,"/size":831,"@id":"TraceQueryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19828,"/size":381,"@id":"?EtwpGetNextBuffer@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202896,"/size":84,"@id":"CredGetSessionTypes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196736,"/size":104,"@id":"LsaSetSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186240,"/size":781,"@id":"TraceQueryInformation"}

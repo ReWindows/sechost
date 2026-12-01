@@ -1,6 +1,5 @@
-{"/rva":266480,"/size":0,"/vaddr":6442717424,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN?$AA?$AA@"}
-{"/rva":169716,"/size":96,"/vaddr":6442620660,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/rva":21392,"/size":64,"/vaddr":6442472336,"@id":"EtwpRealTimeDisconnect"}
-{"/rva":97856,"/size":0,"/vaddr":6442548800,"@id":"IsEtwLogHeapRundownPresent"}
-{"/procedure_size":36,"/rva":158100,"/size":36,"/vaddr":6442609044,"@id":"RtlStringExHandleFillBehindNullW"}
-{"/rva":248272,"/size":0,"/vaddr":6442699216,"@id":"__imp_GetCurrentThread"}
+{"/rva":275008,"/size":0,"/vaddr":6442725952,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN?$AA?$AA@"}
+{"/rva":177428,"/size":96,"/vaddr":6442628372,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/rva":101692,"/size":0,"/vaddr":6442552636,"@id":"IsEtwLogHeapRundownPresent"}
+{"/procedure_size":36,"/rva":165764,"/size":36,"/vaddr":6442616708,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/rva":256480,"/size":0,"/vaddr":6442707424,"@id":"__imp_GetCurrentThread"}

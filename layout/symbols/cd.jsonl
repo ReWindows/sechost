@@ -1,6 +1,6 @@
-{"/rva":288172,"/size":0,"/vaddr":6442739116,"@id":"??_C@_15MNFENLNH@?$AAT?$AAD?$AA?$AA@"}
-{"/procedure_size":28,"/rva":189534,"/size":28,"/vaddr":6442640478,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
-{"/rva":27936,"/size":368,"/vaddr":6442478880,"@id":"EtwpGetTimeZoneInformation"}
-{"/rva":36796,"/size":40,"/vaddr":6442487740,"@id":"IsValueSizeFixed"}
-{"/rva":137736,"/size":368,"/vaddr":6442588680,"@id":"LsaLookupClientInitializeSidCache"}
-{"/rva":248288,"/size":0,"/vaddr":6442699232,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":296764,"/size":0,"/vaddr":6442747708,"@id":"??_C@_15MNFENLNH@?$AAT?$AAD?$AA?$AA@"}
+{"/procedure_size":28,"/rva":198910,"/size":28,"/vaddr":6442649854,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
+{"/procedure_size":353,"/rva":47284,"/size":353,"/vaddr":6442498228,"@id":"EtwpGetTimeZoneInformation"}
+{"/rva":85768,"/size":40,"/vaddr":6442536712,"@id":"IsValueSizeFixed"}
+{"/rva":144344,"/size":368,"/vaddr":6442595288,"@id":"LsaLookupClientInitializeSidCache"}
+{"/rva":256496,"/size":0,"/vaddr":6442707440,"@id":"__imp_GetCurrentThreadId"}

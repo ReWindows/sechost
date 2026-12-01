@@ -1,5 +1,6 @@
-{"/rva":82904,"/size":0,"/vaddr":6442533848,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/rva":35052,"/size":264,"/vaddr":6442485996,"@id":"LsapIsLocalServerName"}
-{"/rva":96928,"/size":24,"/vaddr":6442547872,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":315620,"/size":0,"/vaddr":6442766564,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":316060,"/size":0,"/vaddr":6442767004,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":36228,"/size":0,"/vaddr":6442487172,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/procedure_size":34,"/rva":170427,"/size":34,"/vaddr":6442621371,"@id":"CreateServiceA$filt$2"}
+{"/rva":84008,"/size":264,"/vaddr":6442534952,"@id":"LsapIsLocalServerName"}
+{"/rva":100816,"/size":24,"/vaddr":6442551760,"@id":"_DllMainCRTStartupForGS2"}
+{"/rva":325684,"/size":0,"/vaddr":6442776628,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":326164,"/size":0,"/vaddr":6442777108,"@id":"__NULL_IMPORT_DESCRIPTOR"}

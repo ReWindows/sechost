@@ -1,4 +1,5 @@
-{"/rva":252160,"/size":0,"/vaddr":6442703104,"@id":"HeapGuid"}
-{"/rva":52496,"/size":44,"/vaddr":6442503440,"@id":"LookupAccountNameLocalW"}
-{"/rva":188484,"/size":160,"/vaddr":6442639428,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
-{"/rva":249456,"/size":0,"/vaddr":6442700400,"@id":"__imp_EtwDeliverDataBlock"}
+{"/rva":191868,"/size":56,"/vaddr":6442642812,"@id":"?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z"}
+{"/rva":264320,"/size":0,"/vaddr":6442715264,"@id":"HeapGuid"}
+{"/rva":64000,"/size":44,"/vaddr":6442514944,"@id":"LookupAccountNameLocalW"}
+{"/rva":197860,"/size":160,"/vaddr":6442648804,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
+{"/rva":257728,"/size":0,"/vaddr":6442708672,"@id":"__imp_EtwDeliverDataBlock"}

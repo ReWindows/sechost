@@ -1,5 +1,6 @@
-{"/procedure_size":28,"/rva":100910,"/size":28,"/vaddr":6442551854,"@id":"ChangeServiceConfig2W$filt$0"}
-{"/rva":135084,"/size":84,"/vaddr":6442586028,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
-{"/procedure_size":28,"/rva":100387,"/size":28,"/vaddr":6442551331,"@id":"QueryServiceConfigW$filt$1"}
-{"/rva":97696,"/size":6,"/vaddr":6442548640,"@id":"RtlLookupFunctionEntry"}
-{"/rva":21456,"/size":220,"/vaddr":6442472400,"@id":"SDllBaseInitialize"}
+{"/rva":87648,"/size":0,"/vaddr":6442538592,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
+{"/procedure_size":28,"/rva":106341,"/size":28,"/vaddr":6442557285,"@id":"ChangeServiceConfig2W$filt$0"}
+{"/rva":141692,"/size":84,"/vaddr":6442592636,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
+{"/procedure_size":28,"/rva":104637,"/size":28,"/vaddr":6442555581,"@id":"QueryServiceConfigW$filt$1"}
+{"/rva":101584,"/size":6,"/vaddr":6442552528,"@id":"RtlLookupFunctionEntry"}
+{"/rva":73152,"/size":256,"/vaddr":6442524096,"@id":"SDllBaseInitialize"}

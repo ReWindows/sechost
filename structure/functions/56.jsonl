@@ -1,7 +1,7 @@
+{"@id":"?EtwpDeliverEventsLostEvent@@YAXPEAU_TRACELOG_CONTEXT@@_K@Z","symbol_ids":["?EtwpDeliverEventsLostEvent@@YAXPEAU_TRACELOG_CONTEXT@@_K@Z"]}
+{"@id":"?EtwpSetupLogFileStreams@@YAKPEAU_TRACE_STREAM_HEAP@@KPEAPEAU_TRACELOG_CONTEXT@@_J2@Z","symbol_ids":["?EtwpSetupLogFileStreams@@YAKPEAU_TRACE_STREAM_HEAP@@KPEAPEAU_TRACELOG_CONTEXT@@_J2@Z","EtwpSetupLogFileStreams"]}
 {"@id":"?ScDispatcherLoop@@YAXPEAPEAX@Z","symbol_ids":["?ScDispatcherLoop@@YAXPEAPEAX@Z","ScDispatcherLoop"]}
 {"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z"]}
-{"@id":"EtwpDeliverEventsLostEvent","symbol_ids":["EtwpDeliverEventsLostEvent"]}
-{"@id":"EtwpHeapPush","symbol_ids":["EtwpHeapPush"]}
 {"@id":"LsaLookupClientIsWellKnownSid","symbol_ids":["LsaLookupClientIsWellKnownSid"]}
 {"@id":"LsaRetrievePrivateData_Old","symbol_ids":["LsaRetrievePrivateData_Old"]}
 {"@id":"LsapStorePrivateData2","symbol_ids":["LsapStorePrivateData2"]}

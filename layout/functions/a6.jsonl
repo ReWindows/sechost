@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":201224,"/size":100,"@id":"?ScConvertUnicodeToAnsi@@YAHPEAD_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21076,"/size":316,"@id":"EtwpCleanupRealTimeState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135352,"/size":208,"@id":"LsaLookupClientFillDomainInfoFromCacheEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137516,"/size":152,"@id":"LsaLookupClientGrowReferencedDomainList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100580,"/size":108,"@id":"?ScConvertUnicodeToAnsi@@YAHPEAD_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180080,"/size":144,"@id":"?_InsertNode@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@@2@PEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@0_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141960,"/size":208,"@id":"LsaLookupClientFillDomainInfoFromCacheEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143976,"/size":152,"@id":"LsaLookupClientGrowReferencedDomainList"}

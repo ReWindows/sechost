@@ -1,7 +1,10 @@
-{"/rva":286448,"/size":0,"/vaddr":6442737392,"@id":"DbgPrintGuid"}
-{"/rva":186424,"/size":495,"/vaddr":6442637368,"@id":"LsaQuerySecret_Old"}
-{"/procedure_size":186,"/rva":4696,"/size":186,"/vaddr":6442455640,"@id":"ScConvertToUnicode"}
-{"/rva":249376,"/size":0,"/vaddr":6442700320,"@id":"__imp_RtlDecompressBufferEx"}
-{"/rva":247704,"/size":0,"/vaddr":6442698648,"@id":"__imp_wcsncpy_s"}
-{"/rva":257464,"/size":0,"/vaddr":6442708408,"@id":"__real@0000000000000000"}
-{"/procedure_size":28,"/rva":100882,"/size":28,"/vaddr":6442551826,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}
+{"/rva":19532,"/size":32,"/vaddr":6442470476,"@id":"?EtwpHeapPop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
+{"/rva":6672,"/size":0,"/vaddr":6442457616,"@id":"?_ClearList@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
+{"/rva":295072,"/size":0,"/vaddr":6442746016,"@id":"DbgPrintGuid"}
+{"/rva":195800,"/size":495,"/vaddr":6442646744,"@id":"LsaQuerySecret_Old"}
+{"/procedure_size":186,"/rva":97728,"/size":186,"/vaddr":6442548672,"@id":"ScConvertToUnicode"}
+{"/rva":325784,"/size":0,"/vaddr":6442776728,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":257600,"/size":0,"/vaddr":6442708544,"@id":"__imp_RtlDecompressBufferEx"}
+{"/rva":255912,"/size":0,"/vaddr":6442706856,"@id":"__imp_wcsncpy_s"}
+{"/rva":266000,"/size":0,"/vaddr":6442716944,"@id":"__real@0000000000000000"}
+{"/procedure_size":28,"/rva":106313,"/size":28,"/vaddr":6442557257,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}

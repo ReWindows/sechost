@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197056,"/size":336,"@id":"CredProtectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33368,"/size":376,"@id":"LsapLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144944,"/size":340,"@id":"SddlAddProcessTrustLabelAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175328,"/size":72,"@id":"StringCchCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5352,"/size":64,"@id":"?EtwpQueryMaximumProcessors@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182592,"/size":80,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206416,"/size":336,"@id":"CredProtectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82424,"/size":376,"@id":"LsapLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152264,"/size":340,"@id":"SddlAddProcessTrustLabelAce"}
