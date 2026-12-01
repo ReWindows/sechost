@@ -1,8 +1,8 @@
-{"/rva":385540,"/size":420,"/vaddr":6442836484,"@id":"?CreateIsolatedProcessInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/rva":385476,"/size":420,"/vaddr":6442836420,"@id":"?CreateIsolatedProcessInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":49632,"/size":0,"/vaddr":6442500576,"@id":"?EtwpMapEventToEventRecord@@YAKPEAU_TRACELOG_CONTEXT@@PEAXPEAU_ETW_EVENT_INFO@@KPEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":375432,"/size":264,"/vaddr":6442826376,"@id":"?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
+{"/rva":375368,"/size":264,"/vaddr":6442826312,"@id":"?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
 {"/rva":595872,"/size":0,"/vaddr":6443046816,"@id":"?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA"}
-{"/rva":174120,"/size":124,"/vaddr":6442625064,"@id":"LsaLookupClientFindCacheEntryByName"}
+{"/rva":174056,"/size":124,"/vaddr":6442625000,"@id":"LsaLookupClientFindCacheEntryByName"}
 {"/rva":533440,"/size":0,"/vaddr":6442984384,"@id":"_GUID_00000037_0000_0000_c000_000000000046"}
 {"/rva":467320,"/size":0,"/vaddr":6442918264,"@id":"__imp_InitializeProcThreadAttributeList"}
 {"/rva":468584,"/size":0,"/vaddr":6442919528,"@id":"__imp_LdrQueryModuleServiceTags"}

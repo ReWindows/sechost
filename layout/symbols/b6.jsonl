@@ -1,12 +1,13 @@
 {"/rva":21620,"/size":44,"/vaddr":6442472564,"@id":"?EtwpHeapPop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
+{"/rva":105456,"/size":0,"/vaddr":6442556400,"@id":"?GetMonitorInfoW@WARBIRD_DELAY_LOAD@@YAHPEAUHMONITOR__@@PEAUtagMONITORINFO@@@Z"}
 {"/rva":7892,"/size":0,"/vaddr":6442458836,"@id":"?_ClearList@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
 {"/rva":89848,"/size":0,"/vaddr":6442540792,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
 {"/rva":515952,"/size":0,"/vaddr":6442966896,"@id":"DbgPrintGuid"}
-{"/rva":324464,"/size":520,"/vaddr":6442775408,"@id":"LsaQuerySecret_Old"}
+{"/rva":324400,"/size":520,"/vaddr":6442775344,"@id":"LsaQuerySecret_Old"}
 {"/procedure_size":205,"/rva":106276,"/size":205,"/vaddr":6442557220,"@id":"ScConvertToUnicode"}
 {"/rva":567992,"/size":0,"/vaddr":6443018936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":468880,"/size":0,"/vaddr":6442919824,"@id":"__imp_RtlDecompressBufferEx"}
 {"/rva":466648,"/size":0,"/vaddr":6442917592,"@id":"__imp_wcsncpy_s"}
 {"/rva":485392,"/size":0,"/vaddr":6442936336,"@id":"__real@0000000000000000"}
 {"/rva":119921,"/size":0,"/vaddr":6442570865,"@id":"__tailMerge_api_ms_win_core_winrt_l1_1_0_dll"}
-{"/procedure_size":34,"/rva":127776,"/size":34,"/vaddr":6442578720,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":127712,"/size":34,"/vaddr":6442578656,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}

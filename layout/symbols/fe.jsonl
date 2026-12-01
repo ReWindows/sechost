@@ -1,9 +1,9 @@
-{"/rva":394448,"/size":160,"/vaddr":6442845392,"@id":"?QueryInterface@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":401932,"/size":104,"/vaddr":6442852876,"@id":"?ScMapRpcError@@YAKKK@Z"}
-{"/rva":416096,"/size":272,"/vaddr":6442867040,"@id":"?syncParent@XmlTagPair@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/rva":394384,"/size":160,"/vaddr":6442845328,"@id":"?QueryInterface@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":401868,"/size":104,"/vaddr":6442852812,"@id":"?ScMapRpcError@@YAKKK@Z"}
+{"/rva":416032,"/size":272,"/vaddr":6442866976,"@id":"?syncParent@XmlTagPair@@UEAAPEAVXmlNode@@PEAV2@@Z"}
 {"/rva":114144,"/size":448,"/vaddr":6442565088,"@id":"AuditComputeEffectivePolicyBySid"}
-{"/procedure_size":34,"/rva":332849,"/size":34,"/vaddr":6442783793,"@id":"CredGetSessionTypes$filt$0"}
-{"/rva":336608,"/size":64,"/vaddr":6442787552,"@id":"CredIsMarshaledCredentialW"}
+{"/procedure_size":34,"/rva":332785,"/size":34,"/vaddr":6442783729,"@id":"CredGetSessionTypes$filt$0"}
+{"/rva":336544,"/size":64,"/vaddr":6442787488,"@id":"CredIsMarshaledCredentialW"}
 {"/rva":468152,"/size":0,"/vaddr":6442919096,"@id":"__imp_RtlCompareUnicodeString"}
 {"/rva":469048,"/size":0,"/vaddr":6442919992,"@id":"__imp_RtlDllShutdownInProgress"}
 {"/rva":469104,"/size":0,"/vaddr":6442920048,"@id":"__imp_RtlGetSaclSecurityDescriptor"}

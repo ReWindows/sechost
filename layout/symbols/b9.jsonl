@@ -3,7 +3,7 @@
 {"/rva":44428,"/size":0,"/vaddr":6442495372,"@id":"?EtwpCheckFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAK@Z"}
 {"/rva":46792,"/size":56,"/vaddr":6442497736,"@id":"?EtwpHeapCreate@@YAPEAU_TRACE_STREAM_HEAP@@K@Z"}
 {"/rva":28664,"/size":0,"/vaddr":6442479608,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
-{"/rva":171712,"/size":108,"/vaddr":6442622656,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":410856,"/size":152,"/vaddr":6442861800,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
-{"/procedure_size":34,"/rva":127188,"/size":34,"/vaddr":6442578132,"@id":"LsaICLookupSids$filt$0"}
+{"/rva":171648,"/size":108,"/vaddr":6442622592,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":410792,"/size":152,"/vaddr":6442861736,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
+{"/procedure_size":34,"/rva":127124,"/size":34,"/vaddr":6442578068,"@id":"LsaICLookupSids$filt$0"}
 {"/rva":99792,"/size":120,"/vaddr":6442550736,"@id":"RtlStringCbLengthW"}
