@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":68,"@id":"??$Write@$$V@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303392,"/size":208,"@id":"GetServiceDisplayNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200384,"/size":444,"@id":"SddlpGetRootDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169534,"/size":12,"@id":"SetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344680,"/size":108,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303360,"/size":208,"@id":"GetServiceDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200352,"/size":444,"@id":"SddlpGetRootDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169502,"/size":12,"@id":"SetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344588,"/size":108,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

@@ -1,13 +1,13 @@
-{"/procedure_size":105,"/rva":69916,"/size":105,"/vaddr":6442520860,"@id":"<lambda_f6d2196102374a5211b685a5c862fc2a>::operator()"}
-{"/rva":130752,"/size":28,"/vaddr":6442581696,"@id":"??0?$unordered_map@PEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@U?$hash@PEBUETW_BUFFER_HEADER@@@utl@@U?$equal_to@PEBUETW_BUFFER_HEADER@@@4@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@4@@utl@@QEAA@XZ"}
-{"/rva":448752,"/size":24,"/vaddr":6442899696,"@id":"??1XmlListNode@@QEAA@XZ"}
-{"/rva":167832,"/size":28,"/vaddr":6442618776,"@id":"?ETL_VER_LESS_THAN_1_3@@YAEPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
-{"/rva":119728,"/size":32,"/vaddr":6442570672,"@id":"?EtwGetExtendedSystemHeaderSize@@YAKK@Z"}
-{"/rva":440456,"/size":68,"/vaddr":6442891400,"@id":"?IsValidChar@@YAHG@Z"}
-{"/rva":135196,"/size":116,"/vaddr":6442586140,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEBA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
-{"/rva":180956,"/size":88,"/vaddr":6442631900,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/procedure_size":34,"/rva":456988,"/size":34,"/vaddr":6442907932,"@id":"GetSharedServiceRegistryStateKey$filt$0"}
-{"/procedure_size":34,"/rva":456714,"/size":34,"/vaddr":6442907658,"@id":"LsaQueryInformationPolicy$filt$0"}
-{"/rva":363672,"/size":300,"/vaddr":6442814616,"@id":"LsapCreateBindingHandleWithCreds"}
+{"/procedure_size":105,"/rva":69884,"/size":105,"/vaddr":6442520828,"@id":"<lambda_f6d2196102374a5211b685a5c862fc2a>::operator()"}
+{"/rva":130720,"/size":28,"/vaddr":6442581664,"@id":"??0?$unordered_map@PEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@U?$hash@PEBUETW_BUFFER_HEADER@@@utl@@U?$equal_to@PEBUETW_BUFFER_HEADER@@@4@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@4@@utl@@QEAA@XZ"}
+{"/rva":447360,"/size":24,"/vaddr":6442898304,"@id":"??1XmlListNode@@QEAA@XZ"}
+{"/rva":167800,"/size":28,"/vaddr":6442618744,"@id":"?ETL_VER_LESS_THAN_1_3@@YAEPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
+{"/rva":119696,"/size":32,"/vaddr":6442570640,"@id":"?EtwGetExtendedSystemHeaderSize@@YAKK@Z"}
+{"/rva":439064,"/size":68,"/vaddr":6442890008,"@id":"?IsValidChar@@YAHG@Z"}
+{"/rva":135164,"/size":116,"/vaddr":6442586108,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEBA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
+{"/rva":180924,"/size":88,"/vaddr":6442631868,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/procedure_size":34,"/rva":455596,"/size":34,"/vaddr":6442906540,"@id":"GetSharedServiceRegistryStateKey$filt$0"}
+{"/procedure_size":34,"/rva":455322,"/size":34,"/vaddr":6442906266,"@id":"LsaQueryInformationPolicy$filt$0"}
+{"/rva":363576,"/size":300,"/vaddr":6442814520,"@id":"LsapCreateBindingHandleWithCreds"}
 {"/rva":517304,"/size":0,"/vaddr":6442968248,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
-{"/procedure_size":114,"/rva":9008,"/size":114,"/vaddr":6442459952,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/procedure_size":86,"/rva":9008,"/size":86,"/vaddr":6442459952,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

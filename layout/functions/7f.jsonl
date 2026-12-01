@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59516,"/size":68,"@id":"?EtwpValidateBuffer@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425980,"/size":656,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_STARTUPINFOEXW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32304,"/size":224,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457266,"/size":40,"@id":"CreateServiceA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127756,"/size":108,"@id":"LsapVerifyReturnedNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131824,"/size":104,"@id":"QueryServiceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316740,"/size":204,"@id":"RCreateServiceWOW64W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59484,"/size":68,"@id":"?EtwpValidateBuffer@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425884,"/size":656,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_STARTUPINFOEXW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32272,"/size":224,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455874,"/size":40,"@id":"CreateServiceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127724,"/size":108,"@id":"LsapVerifyReturnedNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131792,"/size":104,"@id":"QueryServiceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316708,"/size":204,"@id":"RCreateServiceWOW64W"}

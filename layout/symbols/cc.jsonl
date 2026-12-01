@@ -1,11 +1,11 @@
-{"/rva":321032,"/size":36,"/vaddr":6442771976,"@id":"??1?$_UninitializedAllocation@V?$allocator@U?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@utl@@@utl@@@utl@@QEAA@XZ"}
-{"/rva":521016,"/size":0,"/vaddr":6442971960,"@id":"??_C@_13BNMMGIII@?$AAO@"}
-{"/rva":577064,"/size":0,"/vaddr":6443028008,"@id":"??_C@_1BA@BCPHNIGF@?$AAC?$AAo?$AAm?$AAm?$AAe?$AAn?$AAt@"}
-{"/rva":527944,"/size":0,"/vaddr":6442978888,"@id":"??_C@_1CA@GIFHGMIH@?$AAl?$AAs?$AAa?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAl?$AAo?$AAo?$AAk?$AAu?$AAp@"}
-{"/rva":174320,"/size":192,"/vaddr":6442625264,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/rva":374912,"/size":320,"/vaddr":6442825856,"@id":"AuditSetSecurity"}
-{"/procedure_size":34,"/rva":456988,"/size":34,"/vaddr":6442907932,"@id":"GetServiceDisplayNameW$filt$0"}
-{"/rva":533776,"/size":0,"/vaddr":6442984720,"@id":"NotEncodedAttributeChar"}
-{"/rva":295328,"/size":224,"/vaddr":6442746272,"@id":"SetLocalRpcServerInterfaceSecurity"}
+{"/rva":321000,"/size":36,"/vaddr":6442771944,"@id":"??1?$_UninitializedAllocation@V?$allocator@U?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@utl@@@utl@@@utl@@QEAA@XZ"}
+{"/rva":521000,"/size":0,"/vaddr":6442971944,"@id":"??_C@_13BNMMGIII@?$AAO@"}
+{"/rva":577056,"/size":0,"/vaddr":6443028000,"@id":"??_C@_1BA@BCPHNIGF@?$AAC?$AAo?$AAm?$AAm?$AAe?$AAn?$AAt@"}
+{"/rva":527928,"/size":0,"/vaddr":6442978872,"@id":"??_C@_1CA@GIFHGMIH@?$AAl?$AAs?$AAa?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAl?$AAo?$AAo?$AAk?$AAu?$AAp@"}
+{"/rva":174288,"/size":192,"/vaddr":6442625232,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/rva":374816,"/size":320,"/vaddr":6442825760,"@id":"AuditSetSecurity"}
+{"/procedure_size":34,"/rva":455596,"/size":34,"/vaddr":6442906540,"@id":"GetServiceDisplayNameW$filt$0"}
+{"/rva":533760,"/size":0,"/vaddr":6442984704,"@id":"NotEncodedAttributeChar"}
+{"/rva":295296,"/size":224,"/vaddr":6442746240,"@id":"SetLocalRpcServerInterfaceSecurity"}
 {"/rva":667848,"/size":0,"/vaddr":6443118792,"@id":"__imp_UuidCreate"}
-{"/procedure_size":16,"/rva":166252,"/size":16,"/vaddr":6442617196,"@id":"tlx::make_undo<<lambda_b1e5182d2cc269ceadd9f9329cd3dffb> >"}
+{"/procedure_size":16,"/rva":166220,"/size":16,"/vaddr":6442617164,"@id":"tlx::make_undo<<lambda_b1e5182d2cc269ceadd9f9329cd3dffb> >"}
