@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":161060,"/size":164,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423164,"/size":100,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373056,"/size":320,"@id":"CredReadByTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449669,"/size":34,"@id":"LsaOpenPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310528,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448160,"/size":34,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157796,"/size":164,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433052,"/size":100,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382944,"/size":320,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459557,"/size":34,"@id":"LsaOpenPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309520,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458048,"/size":34,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}

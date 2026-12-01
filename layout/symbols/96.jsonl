@@ -1,7 +1,8 @@
-{"/rva":179604,"/size":32,"/vaddr":6442630548,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/rva":643916,"/size":0,"/vaddr":6443094860,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
-{"/procedure_size":34,"/rva":450299,"/size":34,"/vaddr":6442901243,"@id":"AuditLookupCategoryNameW$filt$0"}
-{"/rva":382500,"/size":36,"/vaddr":6442833444,"@id":"RtlULongLongAdd"}
-{"/rva":511864,"/size":0,"/vaddr":6442962808,"@id":"__imp_GetComputerNameExW"}
-{"/rva":513248,"/size":0,"/vaddr":6442964192,"@id":"__imp_RtlInitUnicodeString"}
-{"/rva":512440,"/size":0,"/vaddr":6442963384,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}
+{"/rva":178596,"/size":32,"/vaddr":6442629540,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/rva":354888,"/size":140,"/vaddr":6442805832,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc02@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":652108,"/size":0,"/vaddr":6443103052,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
+{"/procedure_size":34,"/rva":460187,"/size":34,"/vaddr":6442911131,"@id":"AuditLookupCategoryNameW$filt$0"}
+{"/rva":392388,"/size":36,"/vaddr":6442843332,"@id":"RtlULongLongAdd"}
+{"/rva":520056,"/size":0,"/vaddr":6442971000,"@id":"__imp_GetComputerNameExW"}
+{"/rva":521440,"/size":0,"/vaddr":6442972384,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":520632,"/size":0,"/vaddr":6442971576,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}

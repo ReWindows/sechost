@@ -1,11 +1,13 @@
 {"/rva":5316,"/size":200,"/vaddr":6442456260,"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@@Z"}
-{"/rva":461944,"/size":0,"/vaddr":6442912888,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@@"}
-{"/rva":415792,"/size":80,"/vaddr":6442866736,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":345552,"/size":256,"/vaddr":6442796496,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
-{"/rva":643808,"/size":0,"/vaddr":6443094752,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
-{"/rva":375024,"/size":160,"/vaddr":6442825968,"@id":"CredIsProtectedA"}
-{"/rva":197824,"/size":84,"/vaddr":6442648768,"@id":"LocalGetReferencedTokenTypesForCondition"}
-{"/rva":364056,"/size":204,"/vaddr":6442815000,"@id":"LsapFallBackIsAllowed"}
-{"/rva":327072,"/size":752,"/vaddr":6442778016,"@id":"OpenTraceFromRealTimeLoggerWithAllocationOptions"}
-{"/rva":510680,"/size":0,"/vaddr":6442961624,"@id":"__imp_wcsrchr"}
-{"/procedure_size":21,"/rva":161252,"/size":21,"/vaddr":6442612196,"@id":"tlx::_UndoSolo<<lambda_1c10e71ab1c33edb87105192d50d5937> >::~_UndoSolo<<lambda_1c10e71ab1c33edb87105192d50d5937> >"}
+{"/rva":470136,"/size":0,"/vaddr":6442921080,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@@"}
+{"/rva":425680,"/size":80,"/vaddr":6442876624,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":347452,"/size":132,"/vaddr":6442798396,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":350268,"/size":256,"/vaddr":6442801212,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/rva":355168,"/size":140,"/vaddr":6442806112,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":652000,"/size":0,"/vaddr":6443102944,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":384912,"/size":160,"/vaddr":6442835856,"@id":"CredIsProtectedA"}
+{"/rva":196816,"/size":84,"/vaddr":6442647760,"@id":"LocalGetReferencedTokenTypesForCondition"}
+{"/rva":373944,"/size":204,"/vaddr":6442824888,"@id":"LsapFallBackIsAllowed"}
+{"/rva":326064,"/size":752,"/vaddr":6442777008,"@id":"OpenTraceFromRealTimeLoggerWithAllocationOptions"}
+{"/rva":518872,"/size":0,"/vaddr":6442969816,"@id":"__imp_wcsrchr"}
+{"/procedure_size":21,"/rva":157988,"/size":21,"/vaddr":6442608932,"@id":"tlx::_UndoSolo<<lambda_1c10e71ab1c33edb87105192d50d5937> >::~_UndoSolo<<lambda_1c10e71ab1c33edb87105192d50d5937> >"}

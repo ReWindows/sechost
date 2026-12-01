@@ -1,11 +1,12 @@
-{"/rva":522632,"/size":0,"/vaddr":6442973576,"@id":"??_C@_13FLOCNAAB@?$AA?$CG@"}
-{"/rva":528540,"/size":0,"/vaddr":6442979484,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD@"}
-{"/rva":161280,"/size":112,"/vaddr":6442612224,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
-{"/rva":440460,"/size":128,"/vaddr":6442891404,"@id":"?popMode@XmlParserState@@QEAAXXZ"}
-{"/rva":155072,"/size":240,"/vaddr":6442606016,"@id":"GetIdentityProviderInfoByName"}
-{"/procedure_size":34,"/rva":450491,"/size":34,"/vaddr":6442901435,"@id":"LsaDelete$filt$0"}
-{"/rva":334864,"/size":416,"/vaddr":6442785808,"@id":"TraceConfigureLastBranchRecord"}
-{"/rva":663704,"/size":0,"/vaddr":6443114648,"@id":"__imp_RpcAsyncInitializeHandle"}
-{"/rva":511896,"/size":0,"/vaddr":6442962840,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
-{"/rva":338376,"/size":0,"/vaddr":6442789320,"@id":"_tlgDefineProvider_annotation__Tlgg_hEtwUmDiagnosticProviderProv"}
-{"/procedure_size":21,"/rva":320924,"/size":21,"/vaddr":6442771868,"@id":"tlx::_UndoSolo<<lambda_2be062d7e9df5e6b0b0d8fd84f9ab933> >::~_UndoSolo<<lambda_2be062d7e9df5e6b0b0d8fd84f9ab933> >"}
+{"/rva":530872,"/size":0,"/vaddr":6442981816,"@id":"??_C@_13FLOCNAAB@?$AA?$CG@"}
+{"/rva":536780,"/size":0,"/vaddr":6442987724,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD@"}
+{"/rva":355028,"/size":140,"/vaddr":6442805972,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":158016,"/size":112,"/vaddr":6442608960,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
+{"/rva":450348,"/size":128,"/vaddr":6442901292,"@id":"?popMode@XmlParserState@@QEAAXXZ"}
+{"/rva":151872,"/size":236,"/vaddr":6442602816,"@id":"GetIdentityProviderInfoByName"}
+{"/procedure_size":34,"/rva":460379,"/size":34,"/vaddr":6442911323,"@id":"LsaDelete$filt$0"}
+{"/rva":333856,"/size":416,"/vaddr":6442784800,"@id":"TraceConfigureLastBranchRecord"}
+{"/rva":675992,"/size":0,"/vaddr":6443126936,"@id":"__imp_RpcAsyncInitializeHandle"}
+{"/rva":520088,"/size":0,"/vaddr":6442971032,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
+{"/rva":337368,"/size":0,"/vaddr":6442788312,"@id":"_tlgDefineProvider_annotation__Tlgg_hEtwUmDiagnosticProviderProv"}
+{"/procedure_size":21,"/rva":319916,"/size":21,"/vaddr":6442770860,"@id":"tlx::_UndoSolo<<lambda_2be062d7e9df5e6b0b0d8fd84f9ab933> >::~_UndoSolo<<lambda_2be062d7e9df5e6b0b0d8fd84f9ab933> >"}
