@@ -1,10 +1,10 @@
-{"/rva":338760,"/size":148,"/vaddr":6442789704,"@id":"??$?0PEAG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0PEAPEAX@Z"}
+{"/rva":338792,"/size":148,"/vaddr":6442789736,"@id":"??$?0PEAG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0PEAPEAX@Z"}
 {"/rva":479032,"/size":0,"/vaddr":6442929976,"@id":"??_C@_08IAOKKAJK@FailFast@"}
 {"/rva":531216,"/size":0,"/vaddr":6442982160,"@id":"??_C@_1FE@EBNAHJCA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAi?$AAn@"}
-{"/rva":370900,"/size":192,"/vaddr":6442821844,"@id":"?AddOptionStateOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
-{"/rva":372536,"/size":56,"/vaddr":6442823480,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
-{"/procedure_size":34,"/rva":126988,"/size":34,"/vaddr":6442577932,"@id":"LsaLookupGetDomainInfo$filt$0"}
-{"/rva":114472,"/size":568,"/vaddr":6442565416,"@id":"ScCreateStartEventSD"}
-{"/procedure_size":138,"/rva":28632,"/size":138,"/vaddr":6442479576,"@id":"ScGetClientProcessIdentifier"}
-{"/procedure_size":34,"/rva":127496,"/size":34,"/vaddr":6442578440,"@id":"__DllMainCRTStartup$filt$1"}
+{"/rva":370932,"/size":192,"/vaddr":6442821876,"@id":"?AddOptionStateOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
+{"/rva":372568,"/size":56,"/vaddr":6442823512,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
+{"/procedure_size":34,"/rva":127004,"/size":34,"/vaddr":6442577948,"@id":"LsaLookupGetDomainInfo$filt$0"}
+{"/rva":114488,"/size":568,"/vaddr":6442565432,"@id":"ScCreateStartEventSD"}
+{"/procedure_size":138,"/rva":28648,"/size":138,"/vaddr":6442479592,"@id":"ScGetClientProcessIdentifier"}
+{"/procedure_size":34,"/rva":127512,"/size":34,"/vaddr":6442578456,"@id":"__DllMainCRTStartup$filt$1"}
 {"/rva":466184,"/size":0,"/vaddr":6442917128,"@id":"__imp_RtlReleaseSRWLockShared"}
