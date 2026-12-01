@@ -1,7 +1,7 @@
 {"/rva":260456,"/size":0,"/vaddr":6442711400,"@id":"??_C@_13BNMMGIII@?$AAO?$AA?$AA@"}
-{"/rva":78608,"/size":384,"/vaddr":6442529552,"@id":"ChangeServiceConfigW"}
-{"/rva":24904,"/size":108,"/vaddr":6442475848,"@id":"LsapCreatePrivateHandleFromString"}
-{"/rva":66048,"/size":92,"/vaddr":6442516992,"@id":"StartServiceW"}
+{"/rva":78592,"/size":384,"/vaddr":6442529536,"@id":"ChangeServiceConfigW"}
+{"/rva":24888,"/size":108,"/vaddr":6442475832,"@id":"LsapCreatePrivateHandleFromString"}
+{"/rva":66032,"/size":92,"/vaddr":6442516976,"@id":"StartServiceW"}
 {"/rva":257304,"/size":0,"/vaddr":6442708248,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":258520,"/size":0,"/vaddr":6442709464,"@id":"__imp_NtQueryInformationProcess"}
-{"/rva":103936,"/size":32,"/vaddr":6442554880,"@id":"__imp_load_GetCapabilitySidsEx"}
+{"/rva":103920,"/size":32,"/vaddr":6442554864,"@id":"__imp_load_GetCapabilitySidsEx"}
