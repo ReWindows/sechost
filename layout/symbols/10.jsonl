@@ -1,0 +1,9 @@
+{"/procedure_size":28,"/rva":199228,"/size":28,"/vaddr":6442650172,"@id":"AuditEnumerateSubCategories$filt$0"}
+{"/rva":203600,"/size":75,"/vaddr":6442654544,"@id":"CredProfileLoaded"}
+{"/rva":204416,"/size":283,"/vaddr":6442655360,"@id":"CredReadDomainCredentialsA"}
+{"/procedure_size":39,"/rva":44928,"/size":39,"/vaddr":6442495872,"@id":"DeferredUnregisterCallback"}
+{"/rva":73512,"/size":84,"/vaddr":6442524456,"@id":"LsaLookupClientDeleteSidCache"}
+{"/rva":47648,"/size":704,"/vaddr":6442498592,"@id":"QueryLocalUserServiceName"}
+{"/rva":257208,"/size":0,"/vaddr":6442708152,"@id":"__imp_DbgPrintEx"}
+{"/rva":298912,"/size":0,"/vaddr":6442749856,"@id":"__pfnDliFailureHook2"}
+{"/rva":256104,"/size":0,"/vaddr":6442707048,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

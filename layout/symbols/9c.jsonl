@@ -1,0 +1,12 @@
+{"/rva":296936,"/size":0,"/vaddr":6442747880,"@id":"??_C@_1BE@KAFBMKIO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
+{"/rva":84272,"/size":68,"/vaddr":6442535216,"@id":"CredpNtStatusToWinStatus"}
+{"/rva":192960,"/size":103,"/vaddr":6442643904,"@id":"LsaDelete"}
+{"/rva":93860,"/size":224,"/vaddr":6442544804,"@id":"LsapDuplicateSecretName"}
+{"/rva":294992,"/size":0,"/vaddr":6442745936,"@id":"PerfinfoGuid"}
+{"/rva":295008,"/size":0,"/vaddr":6442745952,"@id":"PoolGuid"}
+{"/rva":173040,"/size":96,"/vaddr":6442623984,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/procedure_size":121,"/rva":28240,"/size":121,"/vaddr":6442479184,"@id":"ScMonitorHandler"}
+{"/procedure_size":24,"/rva":188571,"/size":24,"/vaddr":6442639515,"@id":"TraceSetInformation$fin$0"}
+{"/rva":256328,"/size":0,"/vaddr":6442707272,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":257296,"/size":0,"/vaddr":6442708240,"@id":"__imp_NtQueryInformationToken"}
+{"/rva":256928,"/size":0,"/vaddr":6442707872,"@id":"__imp_SetKernelObjectSecurity"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":188620,"/size":188,"@id":"?EtwpDeliverEventsLostEvent@@YAXPEAU_TRACELOG_CONTEXT@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11016,"/size":502,"@id":"?EtwpSetupLogFileStreams@@YAKPEAU_TRACE_STREAM_HEAP@@KPEAPEAU_TRACELOG_CONTEXT@@_J2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25852,"/size":1856,"@id":"?ScDispatcherLoop@@YAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43208,"/size":140,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145248,"/size":188,"@id":"LsaLookupClientIsWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196352,"/size":319,"@id":"LsaRetrievePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198188,"/size":136,"@id":"LsapStorePrivateData2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104693,"/size":28,"@id":"QueryServiceStatusEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104048,"/size":32,"@id":"_guard_dispatch_icall_nop"}

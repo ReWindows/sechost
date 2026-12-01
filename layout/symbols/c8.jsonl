@@ -1,0 +1,8 @@
+{"/procedure_size":28,"/rva":105781,"/size":28,"/vaddr":6442556725,"@id":"AuditQueryPerUserPolicy$filt$0"}
+{"/rva":101692,"/size":78,"/vaddr":6442552636,"@id":"IsEtwLogSysConfigRundownPresent"}
+{"/rva":82384,"/size":40,"/vaddr":6442533328,"@id":"LsaLookupSids"}
+{"/procedure_size":28,"/rva":105449,"/size":28,"/vaddr":6442556393,"@id":"LsaLookupUserAccountType$filt$0"}
+{"/rva":295184,"/size":0,"/vaddr":6442746128,"@id":"ProcessGuid"}
+{"/rva":103764,"/size":32,"/vaddr":6442554708,"@id":"__GSHandlerCheck"}
+{"/rva":257280,"/size":0,"/vaddr":6442708224,"@id":"__imp_NtOpenThreadToken"}
+{"/rva":255648,"/size":0,"/vaddr":6442706592,"@id":"__imp_RpcBindingFree"}
