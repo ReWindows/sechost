@@ -1,5 +1,5 @@
 {"/rva":367892,"/size":204,"/vaddr":6442818836,"@id":"??0IsolationContainer@@QEAA@AEBV0@@Z"}
-{"/rva":549872,"/size":0,"/vaddr":6443000816,"@id":"??_C@_1GA@GGFMDDAB@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5@"}
+{"/rva":550048,"/size":0,"/vaddr":6443000992,"@id":"??_C@_1GA@GGFMDDAB@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5@"}
 {"/rva":497856,"/size":0,"/vaddr":6442948800,"@id":"??_C@_1NE@GOINDEJD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz@"}
 {"/rva":119084,"/size":0,"/vaddr":6442570028,"@id":"??_U@YAPEAX_K@Z"}
 {"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
@@ -12,7 +12,7 @@
 {"/rva":425152,"/size":256,"/vaddr":6442876096,"@id":"?syncParent@XmlNodeSet@@QEAAPEAV1@PEAVXmlNode@@@Z"}
 {"/rva":408048,"/size":144,"/vaddr":6442858992,"@id":"CreateIsolatedProcess"}
 {"/rva":296656,"/size":1752,"/vaddr":6442747600,"@id":"CreateServiceA"}
-{"/rva":574976,"/size":0,"/vaddr":6443025920,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_descriptor"}
+{"/rva":574968,"/size":0,"/vaddr":6443025912,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_descriptor"}
 {"/rva":333312,"/size":294,"/vaddr":6442784256,"@id":"LsaOpenSecret"}
 {"/rva":411764,"/size":280,"/vaddr":6442862708,"@id":"LsapCrDecryptValue"}
 {"/rva":498864,"/size":0,"/vaddr":6442949808,"@id":"_GUID_0aacf7a4_5e1d_49df_8034_fb6a68bc5ed1"}
@@ -20,4 +20,4 @@
 {"/rva":483000,"/size":0,"/vaddr":6442933944,"@id":"__imp_RtlValidAcl"}
 {"/rva":483104,"/size":0,"/vaddr":6442934048,"@id":"__imp___C_specific_handler"}
 {"/rva":481752,"/size":0,"/vaddr":6442932696,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":575632,"/size":0,"/vaddr":6443026576,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":575624,"/size":0,"/vaddr":6443026568,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLN"}

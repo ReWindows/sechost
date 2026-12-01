@@ -11,7 +11,7 @@
 {"/rva":106864,"/size":112,"/vaddr":6442557808,"@id":"OpenServiceA"}
 {"/rva":336944,"/size":64,"/vaddr":6442787888,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
 {"/rva":192704,"/size":232,"/vaddr":6442643648,"@id":"SddlpAnsiStringToUnicodeString"}
-{"/rva":548864,"/size":0,"/vaddr":6442999808,"@id":"_GUID_00000003_0000_0000_c000_000000000046"}
+{"/rva":548848,"/size":0,"/vaddr":6442999792,"@id":"_GUID_00000003_0000_0000_c000_000000000046"}
 {"/rva":481832,"/size":0,"/vaddr":6442932776,"@id":"__imp_EventUnregister"}
 {"/rva":635072,"/size":0,"/vaddr":6443086016,"@id":"__imp_WindowsDeleteString"}
 {"/rva":481008,"/size":0,"/vaddr":6442931952,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

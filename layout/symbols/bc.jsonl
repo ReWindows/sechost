@@ -12,7 +12,7 @@
 {"/rva":351184,"/size":80,"/vaddr":6442802128,"@id":"FreeContainer"}
 {"/rva":121240,"/size":84,"/vaddr":6442572184,"@id":"IsGetCapabilitySidsExPresent"}
 {"/procedure_size":171,"/rva":54300,"/size":171,"/vaddr":6442505244,"@id":"QueryRegValueHelper"}
-{"/rva":575080,"/size":0,"/vaddr":6443026024,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_string_l1_1_0_dll"}
+{"/rva":575072,"/size":0,"/vaddr":6443026016,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_string_l1_1_0_dll"}
 {"/rva":482456,"/size":0,"/vaddr":6442933400,"@id":"__imp_RtlFreeHeap"}
 {"/rva":634880,"/size":0,"/vaddr":6443085824,"@id":"__imp_SystemFunction028"}
 {"/rva":431504,"/size":0,"/vaddr":6442882448,"@id":"_load_config_used"}
