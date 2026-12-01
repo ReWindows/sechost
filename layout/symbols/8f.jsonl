@@ -1,8 +1,8 @@
-{"/rva":532980,"/size":0,"/vaddr":6442983924,"@id":"??_C@_15NHJLDDPA@?$AAT?$AAX@"}
-{"/rva":575224,"/size":0,"/vaddr":6443026168,"@id":"??_C@_1BG@OGPAPHDJ@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn@"}
-{"/rva":379248,"/size":224,"/vaddr":6442830192,"@id":"CredGetTargetInfoA"}
+{"/rva":537092,"/size":0,"/vaddr":6442988036,"@id":"??_C@_15NHJLDDPA@?$AAT?$AAX@"}
+{"/rva":579336,"/size":0,"/vaddr":6443030280,"@id":"??_C@_1BG@OGPAPHDJ@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":379344,"/size":224,"/vaddr":6442830288,"@id":"CredGetTargetInfoA"}
 {"/rva":135520,"/size":564,"/vaddr":6442586464,"@id":"LsaOpenPolicy"}
-{"/procedure_size":34,"/rva":455434,"/size":34,"/vaddr":6442906378,"@id":"QueryUserServiceName$filt$0"}
-{"/rva":514880,"/size":0,"/vaddr":6442965824,"@id":"__imp_wcscmp"}
-{"/rva":171560,"/size":0,"/vaddr":6442622504,"@id":"__tailMerge_api_ms_win_appmodel_identity_l1_2_0_dll"}
-{"/rva":171959,"/size":0,"/vaddr":6442622903,"@id":"__tailMerge_ext_ms_win_security_chambers_l1_1_0_dll"}
+{"/procedure_size":34,"/rva":456858,"/size":34,"/vaddr":6442907802,"@id":"QueryUserServiceName$filt$0"}
+{"/rva":518976,"/size":0,"/vaddr":6442969920,"@id":"__imp_wcscmp"}
+{"/rva":171592,"/size":0,"/vaddr":6442622536,"@id":"__tailMerge_api_ms_win_appmodel_identity_l1_2_0_dll"}
+{"/rva":171991,"/size":0,"/vaddr":6442622935,"@id":"__tailMerge_ext_ms_win_security_chambers_l1_1_0_dll"}

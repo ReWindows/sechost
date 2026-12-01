@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":449616,"/size":64,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431632,"/size":96,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348864,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354744,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453104,"/size":144,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451040,"/size":64,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431728,"/size":96,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348896,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354812,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454528,"/size":144,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102416,"/size":32,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358708,"/size":140,"@id":"wil_details_NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358800,"/size":140,"@id":"wil_details_NtUpdateWnfStateData"}

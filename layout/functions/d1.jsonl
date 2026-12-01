@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427456,"/size":36,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346072,"/size":132,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177832,"/size":344,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296292,"/size":236,"@id":"?OpenSCManagerLegacy@@YAKPEBG0KHPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355400,"/size":44,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427552,"/size":36,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346104,"/size":132,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177864,"/size":344,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296324,"/size":236,"@id":"?OpenSCManagerLegacy@@YAKPEBG0KHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355480,"/size":44,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104448,"/size":2144,"@id":"LocalConvertStringSDToSD_Rev1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456903,"/size":34,"@id":"LsaClose$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458327,"/size":34,"@id":"LsaClose$filt$0"}
