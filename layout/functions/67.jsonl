@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":346504,"/size":64,"@id":"?EtwpGetFreeBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427768,"/size":68,"@id":"?IsValidIdChar@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118944,"/size":180,"@id":"CredpConvertStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107440,"/size":576,"@id":"LookupAccountSidLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131496,"/size":744,"@id":"QuerySecurityDescriptorValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176873,"/size":18,"@id":"__imp_load_EtwLogSysConfigRundown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347492,"/size":64,"@id":"?EtwpGetFreeBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436168,"/size":68,"@id":"?IsValidIdChar@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353120,"/size":164,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115296,"/size":180,"@id":"CredpConvertStringSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103792,"/size":576,"@id":"LookupAccountSidLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127928,"/size":744,"@id":"QuerySecurityDescriptorValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175737,"/size":18,"@id":"__imp_load_EtwLogSysConfigRundown"}

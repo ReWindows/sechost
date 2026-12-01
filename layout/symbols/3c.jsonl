@@ -1,4 +1,6 @@
-{"/rva":319348,"/size":48,"/vaddr":6442770292,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
-{"/rva":416816,"/size":44,"/vaddr":6442867760,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":437672,"/size":152,"/vaddr":6442888616,"@id":"?construct@XmlTagPair@@SAPEAV1@PEAG@Z"}
-{"/rva":359960,"/size":60,"/vaddr":6442810904,"@id":"CredrWriteDomainCredentials"}
+{"/rva":318236,"/size":48,"/vaddr":6442769180,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
+{"/rva":350992,"/size":116,"/vaddr":6442801936,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":425216,"/size":44,"/vaddr":6442876160,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":446072,"/size":152,"/vaddr":6442897016,"@id":"?construct@XmlTagPair@@SAPEAV1@PEAG@Z"}
+{"/rva":568880,"/size":0,"/vaddr":6443019824,"@id":"?uLanguageArray@?1??GetAllPreferredStrings@?$CUxDisplayStringsT@VCEmptyType@@@@SAJPEAGIPEAPEAPEAGPEAHPEAU_LANG_FONT_NAMES@@@Z@4QBKB"}
+{"/rva":368360,"/size":60,"/vaddr":6442819304,"@id":"CredrWriteDomainCredentials"}

@@ -1,10 +1,10 @@
-{"/rva":319312,"/size":36,"/vaddr":6442770256,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":508184,"/size":0,"/vaddr":6442959128,"@id":"??_C@_1CE@KMLBPDC@?$AAN?$AAO?$AA_?$AAA?$AAC?$AAC?$AAE?$AAS?$AAS?$AA_?$AAC?$AAO?$AAN?$AAT?$AAR@"}
-{"/rva":521080,"/size":0,"/vaddr":6442972024,"@id":"??_C@_1CM@GKOMJKBO@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAA?$AAl?$AAp?$AAc?$AAP@"}
-{"/rva":378428,"/size":44,"/vaddr":6442829372,"@id":"?InternalRelease@?$ComPtr@VFTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":415312,"/size":0,"/vaddr":6442866256,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
-{"/rva":331020,"/size":268,"/vaddr":6442781964,"@id":"?_Rehash@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA_NE@Z"}
-{"/procedure_size":141,"/rva":104192,"/size":141,"/vaddr":6442555136,"@id":"DereferenceClientContext"}
-{"/rva":503992,"/size":0,"/vaddr":6442954936,"@id":"__imp_GetAclInformation"}
-{"/rva":636992,"/size":0,"/vaddr":6443087936,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}
-{"/procedure_size":16,"/rva":170160,"/size":16,"/vaddr":6442621104,"@id":"tlx::make_undo<<lambda_2e7fb4f197e87187578723c2e158430c> >"}
+{"/rva":318200,"/size":36,"/vaddr":6442769144,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/rva":521872,"/size":0,"/vaddr":6442972816,"@id":"??_C@_1CE@KMLBPDC@?$AAN?$AAO?$AA_?$AAA?$AAC?$AAC?$AAE?$AAS?$AAS?$AA_?$AAC?$AAO?$AAN?$AAT?$AAR@"}
+{"/rva":529464,"/size":0,"/vaddr":6442980408,"@id":"??_C@_1CM@GKOMJKBO@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAA?$AAl?$AAp?$AAc?$AAP@"}
+{"/rva":386828,"/size":44,"/vaddr":6442837772,"@id":"?InternalRelease@?$ComPtr@VFTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":423712,"/size":0,"/vaddr":6442874656,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
+{"/rva":331088,"/size":268,"/vaddr":6442782032,"@id":"?_Rehash@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA_NE@Z"}
+{"/procedure_size":141,"/rva":58736,"/size":141,"/vaddr":6442509680,"@id":"DereferenceClientContext"}
+{"/rva":512336,"/size":0,"/vaddr":6442963280,"@id":"__imp_GetAclInformation"}
+{"/rva":645224,"/size":0,"/vaddr":6443096168,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}
+{"/procedure_size":16,"/rva":168788,"/size":16,"/vaddr":6442619732,"@id":"tlx::make_undo<<lambda_2e7fb4f197e87187578723c2e158430c> >"}

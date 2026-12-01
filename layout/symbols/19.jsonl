@@ -1,10 +1,11 @@
-{"/rva":570632,"/size":0,"/vaddr":6443021576,"@id":"??_C@_0DH@IKCLNCEC@Microsoft?5LSAD?5MAC?5key?5AEAD?9AES@"}
-{"/rva":562632,"/size":0,"/vaddr":6443013576,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl@"}
-{"/rva":521168,"/size":0,"/vaddr":6442972112,"@id":"??_C@_1CM@HLINPMPE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAT?$AAe?$AAm?$AAp?$AAl@"}
-{"/rva":372664,"/size":724,"/vaddr":6442823608,"@id":"CredpEncodeSecretEx"}
-{"/rva":359708,"/size":60,"/vaddr":6442810652,"@id":"CredrDelete"}
-{"/rva":624328,"/size":0,"/vaddr":6443075272,"@id":"SddlSidLookupCritical"}
-{"/rva":200208,"/size":48,"/vaddr":6442651152,"@id":"SddlpUuidToString"}
-{"/rva":507920,"/size":0,"/vaddr":6442958864,"@id":"__guard_iat_table"}
-{"/rva":177240,"/size":18,"/vaddr":6442628184,"@id":"__imp_load_SystemFunction005"}
-{"/procedure_size":21,"/rva":319108,"/size":21,"/vaddr":6442770052,"@id":"tlx::_UndoSolo<<lambda_db02232a6d3420840c8be9f15f7be5c5> >::~_UndoSolo<<lambda_db02232a6d3420840c8be9f15f7be5c5> >"}
+{"/rva":579128,"/size":0,"/vaddr":6443030072,"@id":"??_C@_0DH@IKCLNCEC@Microsoft?5LSAD?5MAC?5key?5AEAD?9AES@"}
+{"/rva":571192,"/size":0,"/vaddr":6443022136,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl@"}
+{"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"??_C@_1CM@HLINPMPE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAT?$AAe?$AAm?$AAp?$AAl@"}
+{"/rva":381064,"/size":724,"/vaddr":6442832008,"@id":"CredpEncodeSecretEx"}
+{"/rva":368108,"/size":60,"/vaddr":6442819052,"@id":"CredrDelete"}
+{"/rva":645472,"/size":0,"/vaddr":6443096416,"@id":"Feature_Servicing_ProcessTraceZeroFillPartialReads__private_lastUsedTickCount"}
+{"/rva":632520,"/size":0,"/vaddr":6443083464,"@id":"SddlSidLookupCritical"}
+{"/rva":199072,"/size":48,"/vaddr":6442650016,"@id":"SddlpUuidToString"}
+{"/rva":516324,"/size":0,"/vaddr":6442967268,"@id":"__guard_iat_table"}
+{"/rva":176104,"/size":18,"/vaddr":6442627048,"@id":"__imp_load_SystemFunction005"}
+{"/procedure_size":21,"/rva":317996,"/size":21,"/vaddr":6442768940,"@id":"tlx::_UndoSolo<<lambda_db02232a6d3420840c8be9f15f7be5c5> >::~_UndoSolo<<lambda_db02232a6d3420840c8be9f15f7be5c5> >"}
