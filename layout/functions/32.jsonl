@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":139744,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139712,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105456,"/size":189,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100072,"/size":31,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140886,"/size":28,"@id":"CloseServiceHandle$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352352,"/size":337,"@id":"CredBackupCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142540,"/size":28,"@id":"QueryServiceConfigA$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140854,"/size":28,"@id":"CloseServiceHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352208,"/size":337,"@id":"CredBackupCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142508,"/size":28,"@id":"QueryServiceConfigA$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43216,"/size":368,"@id":"QueryUserServiceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129458,"/size":12,"@id":"RtlCaptureContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197528,"/size":544,"@id":"SddlAddAccessFilterAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129442,"/size":12,"@id":"RtlCaptureContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197496,"/size":544,"@id":"SddlAddAccessFilterAce"}

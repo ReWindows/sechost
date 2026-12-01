@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":415872,"/size":224,"@id":"?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437600,"/size":16,"@id":"?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415728,"/size":224,"@id":"?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437456,"/size":16,"@id":"?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111320,"/size":88,"@id":"CredpNtStatusToWinStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343360,"/size":103,"@id":"LsaDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119508,"/size":232,"@id":"LsapDuplicateSecretName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322944,"/size":104,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338736,"/size":24,"@id":"TraceSetInformation$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343328,"/size":103,"@id":"LsaDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119492,"/size":232,"@id":"LsapDuplicateSecretName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322912,"/size":104,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338704,"/size":24,"@id":"TraceSetInformation$fin$0"}

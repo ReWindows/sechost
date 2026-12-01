@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39244,"/size":164,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334048,"/size":80,"@id":"EventAccessControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141175,"/size":28,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417632,"/size":25,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::Invoke"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334016,"/size":80,"@id":"EventAccessControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141143,"/size":28,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417488,"/size":25,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::Invoke"}
