@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":182568,"/size":172,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408436,"/size":92,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00UIWeakReferenceSource@@U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181816,"/size":172,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407684,"/size":92,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00UIWeakReferenceSource@@U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104504,"/size":600,"@id":"?EtwpAddFileStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64096,"/size":1118,"@id":"?EtwpProcessTraceLog@@YAKPEAPEAU_TRACELOG_CONTEXT@@K_J1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42116,"/size":115,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387964,"/size":16,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421504,"/size":168,"@id":"DeleteIsolationContainer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323016,"/size":219,"@id":"HandleDeviceInstanceEvents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310616,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387212,"/size":16,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420752,"/size":168,"@id":"DeleteIsolationContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322264,"/size":219,"@id":"HandleDeviceInstanceEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309864,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}

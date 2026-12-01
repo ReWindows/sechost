@@ -1,10 +1,10 @@
-{"/rva":412496,"/size":64,"/vaddr":6442863440,"@id":"?CreateWeakReference@Details@WRL@Microsoft@@YAPEAVWeakReferenceImpl@123@PEAUIUnknown@@@Z"}
+{"/rva":411744,"/size":64,"/vaddr":6442862688,"@id":"?CreateWeakReference@Details@WRL@Microsoft@@YAPEAVWeakReferenceImpl@123@PEAUIUnknown@@@Z"}
 {"/rva":53712,"/size":0,"/vaddr":6442504656,"@id":"?EtwpAddTraceStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@GG_J2@Z"}
-{"/rva":380444,"/size":156,"/vaddr":6442831388,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
-{"/rva":541808,"/size":0,"/vaddr":6442992752,"@id":"CritSecGuid"}
-{"/rva":345520,"/size":337,"/vaddr":6442796464,"@id":"LsaCreateSecret"}
+{"/rva":379692,"/size":156,"/vaddr":6442830636,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
+{"/rva":541712,"/size":0,"/vaddr":6442992656,"@id":"CritSecGuid"}
+{"/rva":344768,"/size":337,"/vaddr":6442795712,"@id":"LsaCreateSecret"}
 {"/rva":31632,"/size":96,"/vaddr":6442482576,"@id":"LsaLookupClose"}
-{"/procedure_size":28,"/rva":347924,"/size":28,"/vaddr":6442798868,"@id":"LsaSetSecret_Old$filt$1"}
+{"/procedure_size":28,"/rva":347172,"/size":28,"/vaddr":6442798116,"@id":"LsaSetSecret_Old$filt$1"}
 {"/rva":81056,"/size":448,"/vaddr":6442532000,"@id":"OpenTraceW"}
 {"/rva":493568,"/size":0,"/vaddr":6442944512,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":493048,"/size":0,"/vaddr":6442943992,"@id":"__imp_GetProcessHeap"}

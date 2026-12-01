@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":184780,"/size":28,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184028,"/size":28,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120512,"/size":300,"@id":"CredMarshalCredentialW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319760,"/size":149,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330944,"/size":224,"@id":"RemoveTraceCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142882,"/size":37,"@id":"__DllMainCRTStartup$filt$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312304,"/size":80,"@id":"wil_details_SetPropertyFlagCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319008,"/size":149,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330192,"/size":224,"@id":"RemoveTraceCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142130,"/size":37,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311552,"/size":80,"@id":"wil_details_SetPropertyFlagCallback"}

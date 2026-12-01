@@ -1,6 +1,6 @@
-{"/rva":543068,"/size":0,"/vaddr":6442994012,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
+{"/rva":542972,"/size":0,"/vaddr":6442993916,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
 {"/rva":506072,"/size":0,"/vaddr":6442957016,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/procedure_size":211,"/rva":403016,"/size":211,"/vaddr":6442853960,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>"}
-{"/rva":335120,"/size":1248,"/vaddr":6442786064,"@id":"StartTraceA"}
+{"/procedure_size":211,"/rva":402264,"/size":211,"/vaddr":6442853208,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>"}
+{"/rva":334368,"/size":1248,"/vaddr":6442785312,"@id":"StartTraceA"}
 {"/rva":493912,"/size":0,"/vaddr":6442944856,"@id":"__imp_EventSetInformation"}
 {"/rva":130419,"/size":18,"/vaddr":6442581363,"@id":"__imp_load_WindowsCreateStringReference"}
