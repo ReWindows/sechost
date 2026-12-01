@@ -1,8 +1,8 @@
-{"/rva":582880,"/size":0,"/vaddr":6443033824,"@id":"??_C@_1JM@CNCBKBIP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz@"}
-{"/rva":164836,"/size":384,"/vaddr":6442615780,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/rva":582896,"/size":0,"/vaddr":6443033840,"@id":"??_C@_1JM@CNCBKBIP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz@"}
+{"/rva":165156,"/size":384,"/vaddr":6442616100,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":47492,"/size":164,"/vaddr":6442498436,"@id":"?ScOpenServiceChannelHandle@@YAKPEAPEAX@Z"}
-{"/rva":303056,"/size":177,"/vaddr":6442754000,"@id":"ChangeServiceConfig2W"}
-{"/rva":365440,"/size":189,"/vaddr":6442816384,"@id":"CredDeleteW"}
+{"/rva":303376,"/size":177,"/vaddr":6442754320,"@id":"ChangeServiceConfig2W"}
+{"/rva":365760,"/size":189,"/vaddr":6442816704,"@id":"CredDeleteW"}
 {"/rva":80492,"/size":536,"/vaddr":6442531436,"@id":"SecpReadIdpCacheEntry"}
 {"/rva":515120,"/size":0,"/vaddr":6442966064,"@id":"__imp_LeaveCriticalSection"}
 {"/rva":514640,"/size":0,"/vaddr":6442965584,"@id":"__imp_VirtualFree"}

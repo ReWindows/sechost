@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109808,"/size":32,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109968,"/size":32,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362976,"/size":160,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379888,"/size":48,"@id":"?GetDesktopWindow@WARBIRD_DELAY_LOAD@@YAPEAUHWND__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110128,"/size":32,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110288,"/size":32,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363296,"/size":160,"@id":"AuditQuerySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17344,"/size":848,"@id":"InitializeSidLookupTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97210,"/size":12,"@id":"RtlVirtualUnwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441896,"/size":64,"@id":"ScWStrArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319317,"/size":34,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442216,"/size":64,"@id":"ScWStrArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319637,"/size":34,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":422144,"/size":64,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318148,"/size":252,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361008,"/size":34,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306256,"/size":1099,"@id":"CreateServiceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123872,"/size":384,"@id":"LookupAccountNameLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312048,"/size":172,"@id":"QueryServiceObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312363,"/size":34,"@id":"ReparseServiceConfig$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422464,"/size":64,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318468,"/size":252,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361328,"/size":34,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306576,"/size":1099,"@id":"CreateServiceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124192,"/size":384,"@id":"LookupAccountNameLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312368,"/size":172,"@id":"QueryServiceObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312683,"/size":34,"@id":"ReparseServiceConfig$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95472,"/size":36,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101824,"/size":268,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101848,"/size":268,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

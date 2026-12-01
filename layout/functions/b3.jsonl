@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427620,"/size":76,"@id":"?CreateWeakReference@Details@WRL@Microsoft@@YAPEAVWeakReferenceImpl@123@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427940,"/size":76,"@id":"?CreateWeakReference@Details@WRL@Microsoft@@YAPEAVWeakReferenceImpl@123@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49680,"/size":431,"@id":"?EtwpAddTraceStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@GG_J2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408352,"/size":160,"@id":"?OptionState@MitigationOptions@@QEBAEW4OptionIds@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409168,"/size":128,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347376,"/size":340,"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354496,"/size":314,"@id":"LsaCreateSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408672,"/size":160,"@id":"?OptionState@MitigationOptions@@QEBAEW4OptionIds@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409488,"/size":128,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347696,"/size":340,"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354816,"/size":314,"@id":"LsaCreateSecret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25008,"/size":112,"@id":"LsaLookupClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357311,"/size":34,"@id":"LsaSetSecret_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357631,"/size":34,"@id":"LsaSetSecret_Old$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65312,"/size":656,"@id":"OpenTraceW"}

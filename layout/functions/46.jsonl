@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":64268,"/size":40,"@id":"?EtwpPacketToGuid@@YAPEBU_GUID@@PEAU_WMI_TRACE_PACKET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53220,"/size":254,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170932,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344848,"/size":28,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111135,"/size":34,"@id":"I_ScSendPnPMessage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442632,"/size":896,"@id":"ScCreateAndSetSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171252,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345168,"/size":28,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111455,"/size":34,"@id":"I_ScSendPnPMessage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442952,"/size":896,"@id":"ScCreateAndSetSD"}

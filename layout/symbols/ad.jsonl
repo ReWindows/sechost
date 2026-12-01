@@ -1,8 +1,8 @@
-{"/rva":556848,"/size":0,"/vaddr":6443007792,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
-{"/rva":556904,"/size":0,"/vaddr":6443007848,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
-{"/rva":445472,"/size":0,"/vaddr":6442896416,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
-{"/procedure_size":40,"/rva":307435,"/size":40,"/vaddr":6442758379,"@id":"CreateServiceEx$filt$2"}
-{"/procedure_size":34,"/rva":309283,"/size":34,"/vaddr":6442760227,"@id":"EnumDependentServicesW$filt$0"}
-{"/rva":444464,"/size":56,"/vaddr":6442895408,"@id":"LsapCrClearValueToUnicode"}
+{"/rva":556864,"/size":0,"/vaddr":6443007808,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
+{"/rva":556920,"/size":0,"/vaddr":6443007864,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
+{"/rva":445792,"/size":0,"/vaddr":6442896736,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
+{"/procedure_size":40,"/rva":307755,"/size":40,"/vaddr":6442758699,"@id":"CreateServiceEx$filt$2"}
+{"/procedure_size":34,"/rva":309603,"/size":34,"/vaddr":6442760547,"@id":"EnumDependentServicesW$filt$0"}
+{"/rva":444784,"/size":56,"/vaddr":6442895728,"@id":"LsapCrClearValueToUnicode"}
 {"/rva":29004,"/size":48,"/vaddr":6442479948,"@id":"RtlStringCbCopyW"}
 {"/procedure_size":63,"/rva":28344,"/size":63,"/vaddr":6442479288,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::_Hashval"}
