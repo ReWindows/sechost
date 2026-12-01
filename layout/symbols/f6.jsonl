@@ -10,10 +10,10 @@
 {"/rva":205600,"/size":60,"/vaddr":6442656544,"@id":"LocalGetStringForCondition"}
 {"/procedure_size":28,"/rva":140068,"/size":28,"/vaddr":6442591012,"@id":"OpenServiceW$filt$0"}
 {"/procedure_size":215,"/rva":103252,"/size":215,"/vaddr":6442554196,"@id":"ResolveCfgmgr32Imports"}
-{"/rva":596672,"/size":0,"/vaddr":6443047616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":596332,"/size":0,"/vaddr":6443047276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
-{"/rva":492440,"/size":0,"/vaddr":6442943384,"@id":"__imp_RpcBindingFromStringBindingW"}
-{"/rva":494264,"/size":0,"/vaddr":6442945208,"@id":"__imp_RtlAddAuditAccessObjectAce"}
+{"/rva":597536,"/size":0,"/vaddr":6443048480,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":597196,"/size":0,"/vaddr":6443048140,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":493000,"/size":0,"/vaddr":6442943944,"@id":"__imp_RpcBindingFromStringBindingW"}
+{"/rva":494824,"/size":0,"/vaddr":6442945768,"@id":"__imp_RtlAddAuditAccessObjectAce"}
 {"/rva":130401,"/size":18,"/vaddr":6442581345,"@id":"__imp_load_DeleteAppContainerProfile"}
 {"/rva":443024,"/size":0,"/vaddr":6442893968,"@id":"g_LsapBindingHandleSecurity"}
-{"/rva":588696,"/size":0,"/vaddr":6443039640,"@id":"USERENV_NULL_THUNK_DATA_DLB"}
+{"/rva":589560,"/size":0,"/vaddr":6443040504,"@id":"USERENV_NULL_THUNK_DATA_DLB"}

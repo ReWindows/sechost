@@ -1,6 +1,6 @@
-{"/rva":520228,"/size":0,"/vaddr":6442971172,"@id":"??_C@_13MGDFOILI@?$AA?$CB?$AA?$AA@"}
-{"/rva":557432,"/size":0,"/vaddr":6443008376,"@id":"??_C@_1DI@IMODMOEB@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAo?$AAn?$AAv?$AAe?$AAr?$AAt?$AAS?$AAi?$AAd?$AAT?$AAo?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAS?$AAi?$AAd?$AA?$AA@"}
-{"/rva":561280,"/size":0,"/vaddr":6443012224,"@id":"??_C@_1FC@DNIAKPDG@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAl?$AAe?$AAs?$AAs?$AA?9?$AAt?$AAh?$AAa?$AAn?$AA?5?$AAs?$AAy?$AAm?$AAb?$AAo?$AAl?$AA?5?$AAi?$AAn?$AA?5?$AAo?$AAp?$AAe@"}
+{"/rva":520980,"/size":0,"/vaddr":6442971924,"@id":"??_C@_13MGDFOILI@?$AA?$CB?$AA?$AA@"}
+{"/rva":558296,"/size":0,"/vaddr":6443009240,"@id":"??_C@_1DI@IMODMOEB@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAo?$AAn?$AAv?$AAe?$AAr?$AAt?$AAS?$AAi?$AAd?$AAT?$AAo?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAS?$AAi?$AAd?$AA?$AA@"}
+{"/rva":562144,"/size":0,"/vaddr":6443013088,"@id":"??_C@_1FC@DNIAKPDG@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAl?$AAe?$AAs?$AAs?$AA?9?$AAt?$AAh?$AAa?$AAn?$AA?5?$AAs?$AAy?$AAm?$AAb?$AAo?$AAl?$AA?5?$AAi?$AAn?$AA?5?$AAo?$AAp?$AAe@"}
 {"/rva":413072,"/size":0,"/vaddr":6442864016,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
 {"/rva":425440,"/size":52,"/vaddr":6442876384,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
 {"/rva":397660,"/size":1316,"/vaddr":6442848604,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
@@ -8,4 +8,4 @@
 {"/rva":363352,"/size":136,"/vaddr":6442814296,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
 {"/rva":195520,"/size":128,"/vaddr":6442646464,"@id":"ConvertSDToStringSDRootDomainW"}
 {"/procedure_size":229,"/rva":78220,"/size":229,"/vaddr":6442529164,"@id":"EtwpStartLogger"}
-{"/rva":543776,"/size":0,"/vaddr":6442994720,"@id":"_TraceLoggingMetadata"}
+{"/rva":544640,"/size":0,"/vaddr":6442995584,"@id":"_TraceLoggingMetadata"}

@@ -1,13 +1,13 @@
-{"/rva":542940,"/size":0,"/vaddr":6442993884,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
-{"/rva":510112,"/size":0,"/vaddr":6442961056,"@id":"??_C@_1CA@NDPDKCGP@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAC?$AAB?$AAC?$AA?$AA@"}
-{"/rva":557872,"/size":0,"/vaddr":6443008816,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAi?$AAe?$AAs?$AAB?$AAy?$AAN?$AAa?$AAm?$AAe?$AAA?$AAs@"}
+{"/rva":543804,"/size":0,"/vaddr":6442994748,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
+{"/rva":510672,"/size":0,"/vaddr":6442961616,"@id":"??_C@_1CA@NDPDKCGP@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAC?$AAB?$AAC?$AA?$AA@"}
+{"/rva":558736,"/size":0,"/vaddr":6443009680,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAi?$AAe?$AAs?$AAB?$AAy?$AAN?$AAa?$AAm?$AAe?$AAA?$AAs@"}
 {"/rva":182160,"/size":80,"/vaddr":6442633104,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":184544,"/size":80,"/vaddr":6442635488,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":624592,"/size":0,"/vaddr":6443075536,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/rva":343776,"/size":16,"/vaddr":6442794720,"@id":"LsaLookupSids2"}
-{"/rva":507696,"/size":0,"/vaddr":6442958640,"@id":"NullGuid"}
-{"/rva":492992,"/size":0,"/vaddr":6442943936,"@id":"__imp_GetFileAttributesExW"}
-{"/rva":492328,"/size":0,"/vaddr":6442943272,"@id":"__imp_RpcRevertToSelf"}
-{"/rva":494920,"/size":0,"/vaddr":6442945864,"@id":"__imp_RtlInterlockedClearBitRun"}
-{"/rva":492744,"/size":0,"/vaddr":6442943688,"@id":"__imp_memset"}
+{"/rva":508256,"/size":0,"/vaddr":6442959200,"@id":"NullGuid"}
+{"/rva":493552,"/size":0,"/vaddr":6442944496,"@id":"__imp_GetFileAttributesExW"}
+{"/rva":492888,"/size":0,"/vaddr":6442943832,"@id":"__imp_RpcRevertToSelf"}
+{"/rva":495480,"/size":0,"/vaddr":6442946424,"@id":"__imp_RtlInterlockedClearBitRun"}
+{"/rva":493304,"/size":0,"/vaddr":6442944248,"@id":"__imp_memset"}
 {"/procedure_size":25,"/rva":416736,"/size":25,"/vaddr":6442867680,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate::Invoke"}

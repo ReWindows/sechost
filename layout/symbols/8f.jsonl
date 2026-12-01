@@ -2,7 +2,7 @@
 {"/rva":97728,"/size":376,"/vaddr":6442548672,"@id":"LsaOpenPolicy"}
 {"/procedure_size":28,"/rva":139606,"/size":28,"/vaddr":6442590550,"@id":"QueryUserServiceName$filt$0"}
 {"/rva":130576,"/size":18,"/vaddr":6442581520,"@id":"__imp_load_WindowsDuplicateString"}
-{"/rva":492752,"/size":0,"/vaddr":6442943696,"@id":"__imp_wcscmp"}
+{"/rva":493312,"/size":0,"/vaddr":6442944256,"@id":"__imp_wcscmp"}
 {"/rva":130817,"/size":0,"/vaddr":6442581761,"@id":"__tailMerge_api_ms_win_appmodel_identity_l1_2_0_dll"}
 {"/rva":131209,"/size":0,"/vaddr":6442582153,"@id":"__tailMerge_ext_ms_win_security_chambers_l1_1_0_dll"}
 {"/procedure_size":169,"/rva":32676,"/size":169,"/vaddr":6442483620,"@id":"wil::Feature<__WilFeatureTraits_Feature_DeclarativeIsolation>::GetCachedFeatureEnabledState"}

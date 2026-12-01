@@ -1,13 +1,13 @@
 {"/procedure_size":108,"/rva":406340,"/size":108,"/vaddr":6442857284,"@id":"<lambda_dcb1eb469a804b9cbd521f1e7540217e>::operator()"}
 {"/rva":372376,"/size":224,"/vaddr":6442823320,"@id":"??0IsolationContainer@@QEAA@XZ"}
-{"/rva":507152,"/size":0,"/vaddr":6442958096,"@id":"??_C@_1EI@BJBMJNAD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?9?$AAc?$AAh?$AAa?$AAm?$AAb?$AAe?$AAr?$AAs?$AA?9?$AAl?$AA1?$AA?9@"}
-{"/rva":505888,"/size":0,"/vaddr":6442956832,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3?$AA0?$AA8?$AA8?$AA4?$AA?9?$AA1?$AA3?$AA3?$AA9?$AA8?$AA1?$AA6?$AA2?$AA9?$AA2?$AA?9?$AA8@"}
+{"/rva":507712,"/size":0,"/vaddr":6442958656,"@id":"??_C@_1EI@BJBMJNAD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?9?$AAc?$AAh?$AAa?$AAm?$AAb?$AAe?$AAr?$AAs?$AA?9?$AAl?$AA1?$AA?9@"}
+{"/rva":506448,"/size":0,"/vaddr":6442957392,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3?$AA0?$AA8?$AA8?$AA4?$AA?9?$AA1?$AA3?$AA3?$AA9?$AA8?$AA1?$AA6?$AA2?$AA9?$AA2?$AA?9?$AA8@"}
 {"/rva":41120,"/size":0,"/vaddr":6442492064,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/rva":416568,"/size":0,"/vaddr":6442867512,"@id":"?InternalRelease@?$ComPtr@U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":120812,"/size":208,"/vaddr":6442571756,"@id":"CredpMarshalBytes"}
 {"/rva":30432,"/size":48,"/vaddr":6442481376,"@id":"LookupAccountSidLocalW"}
 {"/rva":111408,"/size":60,"/vaddr":6442562352,"@id":"PLSAPR_SERVER_NAME_bind"}
-{"/rva":596292,"/size":0,"/vaddr":6443047236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":597156,"/size":0,"/vaddr":6443048100,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
 {"/rva":622624,"/size":0,"/vaddr":6443073568,"@id":"__hmod__api_ms_win_security_base_private_l1_1_1_dll"}
-{"/rva":494672,"/size":0,"/vaddr":6442945616,"@id":"__imp_RtlReleaseSRWLockExclusive"}
+{"/rva":495232,"/size":0,"/vaddr":6442946176,"@id":"__imp_RtlReleaseSRWLockExclusive"}
 {"/procedure_size":239,"/rva":112800,"/size":239,"/vaddr":6442563744,"@id":"wil::details::FeatureStateManager::~FeatureStateManager"}

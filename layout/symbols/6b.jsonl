@@ -1,4 +1,4 @@
-{"/rva":505024,"/size":0,"/vaddr":6442955968,"@id":"??_C@_1CC@LGONCKAH@?$AAc?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAf?$AAl?$AAo?$AAw?$AAg?$AAu?$AAa?$AAr?$AAd?$AA?$AA@"}
+{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"??_C@_1CC@LGONCKAH@?$AAc?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAf?$AAl?$AAo?$AAw?$AAg?$AAu?$AAa?$AAr?$AAd?$AA?$AA@"}
 {"/rva":82276,"/size":0,"/vaddr":6442533220,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAGPEAU_TRACE_LOGFILE_HEADER@@PEAK@Z"}
 {"/rva":341124,"/size":128,"/vaddr":6442792068,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":329288,"/size":60,"/vaddr":6442780232,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
@@ -9,5 +9,5 @@
 {"/procedure_size":67,"/rva":41916,"/size":67,"/vaddr":6442492860,"@id":"StringCchCopyW"}
 {"/rva":624336,"/size":0,"/vaddr":6443075280,"@id":"WellKnownSidPrefixes"}
 {"/rva":128880,"/size":68,"/vaddr":6442579824,"@id":"_DllMainCRTStartup"}
-{"/rva":596312,"/size":0,"/vaddr":6443047256,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":493896,"/size":0,"/vaddr":6442944840,"@id":"__imp_IsWow64Process2"}
+{"/rva":597176,"/size":0,"/vaddr":6443048120,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":494456,"/size":0,"/vaddr":6442945400,"@id":"__imp_IsWow64Process2"}

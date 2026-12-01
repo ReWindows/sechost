@@ -1,8 +1,7 @@
 {"/rva":404968,"/size":196,"/vaddr":6442855912,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":510144,"/size":0,"/vaddr":6442961088,"@id":"??_C@_1BK@BCJKEJJO@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
-{"/rva":505112,"/size":0,"/vaddr":6442956056,"@id":"??_C@_1CO@KFLIOHML@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAe?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAp?$AAo?$AAi?$AAn?$AAt?$AAs?$AA?$AA@"}
+{"/rva":510704,"/size":0,"/vaddr":6442961648,"@id":"??_C@_1BK@BCJKEJJO@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
+{"/rva":505672,"/size":0,"/vaddr":6442956616,"@id":"??_C@_1CO@KFLIOHML@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAe?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAp?$AAo?$AAi?$AAn?$AAt?$AAs?$AA?$AA@"}
 {"/rva":407264,"/size":0,"/vaddr":6442858208,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
-{"/rva":358768,"/size":0,"/vaddr":6442809712,"@id":"?GetDIBits@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@PEAUHBITMAP__@@IIPEAXPEAUtagBITMAPINFO@@I@Z"}
 {"/rva":112640,"/size":0,"/vaddr":6442563584,"@id":"?GetTrustLevel@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"}
 {"/rva":380020,"/size":156,"/vaddr":6442830964,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
 {"/rva":623760,"/size":0,"/vaddr":6443074704,"@id":"?g_hSCManager@@3PEAUSC_HANDLE__@@EA"}
@@ -13,4 +12,4 @@
 {"/procedure_size":28,"/rva":139476,"/size":28,"/vaddr":6442590420,"@id":"LsaInternalClientLookupSids$filt$0"}
 {"/rva":31860,"/size":0,"/vaddr":6442482804,"@id":"LsapLookupVerifyReturnedNames"}
 {"/rva":80368,"/size":644,"/vaddr":6442531312,"@id":"ProcessTrace"}
-{"/rva":495152,"/size":0,"/vaddr":6442946096,"@id":"__imp_RtlUnicodeToMultiByteSize"}
+{"/rva":495712,"/size":0,"/vaddr":6442946656,"@id":"__imp_RtlUnicodeToMultiByteSize"}
