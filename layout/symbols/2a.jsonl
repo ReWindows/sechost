@@ -1,8 +1,8 @@
 {"/rva":54512,"/size":0,"/vaddr":6442505456,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
-{"/rva":169964,"/size":616,"/vaddr":6442620908,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
+{"/rva":169980,"/size":616,"/vaddr":6442620924,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
 {"/rva":337952,"/size":0,"/vaddr":6442788896,"@id":"AccountDomainSid"}
-{"/procedure_size":28,"/rva":104860,"/size":28,"/vaddr":6442555804,"@id":"CredProfileLoadedEx$filt$0"}
+{"/procedure_size":28,"/rva":104876,"/size":28,"/vaddr":6442555820,"@id":"CredProfileLoadedEx$filt$0"}
 {"/rva":36280,"/size":404,"/vaddr":6442487224,"@id":"EtwpStopLogger"}
-{"/rva":85484,"/size":212,"/vaddr":6442536428,"@id":"LsapCreateBindingHandleForLocal"}
+{"/rva":85500,"/size":212,"/vaddr":6442536444,"@id":"LsapCreateBindingHandleForLocal"}
 {"/rva":285072,"/size":0,"/vaddr":6442736016,"@id":"PowerGuid"}
-{"/procedure_size":28,"/rva":105528,"/size":28,"/vaddr":6442556472,"@id":"QueryServiceConfigA$filt$0"}
+{"/procedure_size":28,"/rva":105544,"/size":28,"/vaddr":6442556488,"@id":"QueryServiceConfigA$filt$0"}

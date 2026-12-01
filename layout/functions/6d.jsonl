@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":192640,"/size":254,"@id":"CredFindBestCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195359,"/size":28,"@id":"CredReadDomainCredentialsW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197088,"/size":160,"@id":"CredUnmarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192656,"/size":254,"@id":"CredFindBestCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195375,"/size":28,"@id":"CredReadDomainCredentialsW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197104,"/size":160,"@id":"CredUnmarshalCredentialA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36684,"/size":436,"@id":"EtwpCopyLogfileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186503,"/size":28,"@id":"LsaQuerySecret_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83264,"/size":288,"@id":"_GetUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186519,"/size":28,"@id":"LsaQuerySecret_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83280,"/size":288,"@id":"_GetUserSid"}

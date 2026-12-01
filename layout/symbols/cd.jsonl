@@ -1,6 +1,6 @@
 {"/rva":287436,"/size":0,"/vaddr":6442738380,"@id":"??_C@_15MNFENLNH@?$AAT?$AAD?$AA?$AA@"}
-{"/procedure_size":28,"/rva":189182,"/size":28,"/vaddr":6442640126,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
+{"/procedure_size":28,"/rva":189198,"/size":28,"/vaddr":6442640142,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
 {"/rva":59444,"/size":360,"/vaddr":6442510388,"@id":"EtwpGetTimeZoneInformation"}
-{"/rva":94028,"/size":44,"/vaddr":6442544972,"@id":"IsValueSizeFixed"}
-{"/rva":141660,"/size":376,"/vaddr":6442592604,"@id":"LsaLookupClientInitializeSidCache"}
+{"/rva":94044,"/size":44,"/vaddr":6442544988,"@id":"IsValueSizeFixed"}
+{"/rva":141676,"/size":376,"/vaddr":6442592620,"@id":"LsaLookupClientInitializeSidCache"}
 {"/rva":247880,"/size":0,"/vaddr":6442698824,"@id":"__imp_GetCurrentThreadId"}

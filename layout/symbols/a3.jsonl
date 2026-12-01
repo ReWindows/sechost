@@ -2,9 +2,9 @@
 {"/rva":287008,"/size":0,"/vaddr":6442737952,"@id":"??_C@_1BG@PNKCIOIN@?$AAN?$AAo?$AAt?$AA_?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf?$AA?$AA@"}
 {"/rva":255808,"/size":0,"/vaddr":6442706752,"@id":"??_C@_1BO@LEMPHGPG@?$AAS?$AAQ?$AAM?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?$AA@"}
 {"/rva":288696,"/size":0,"/vaddr":6442739640,"@id":"??_C@_1CE@GMGHJOGN@?$AA?2?$AA?2?$AA?4?$AA?2?$AAW?$AAM?$AAI?$AAD?$AAa?$AAt?$AAa?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?$AA@"}
-{"/rva":166704,"/size":32,"/vaddr":6442617648,"@id":"?ScCompareServiceTags@@YAHPEAXPEBX1@Z"}
-{"/rva":101584,"/size":124,"/vaddr":6442552528,"@id":"EtwpDeliverDebugInfoEvents"}
-{"/procedure_size":28,"/rva":185521,"/size":28,"/vaddr":6442636465,"@id":"LsaCreateSecret$filt$0"}
+{"/rva":166720,"/size":32,"/vaddr":6442617664,"@id":"?ScCompareServiceTags@@YAHPEAXPEBX1@Z"}
+{"/rva":101600,"/size":124,"/vaddr":6442552544,"@id":"EtwpDeliverDebugInfoEvents"}
+{"/procedure_size":28,"/rva":185537,"/size":28,"/vaddr":6442636481,"@id":"LsaCreateSecret$filt$0"}
 {"/rva":308024,"/size":0,"/vaddr":6442758968,"@id":"__DELAY_IMPORT_DESCRIPTOR_CRYPTBASE_dll"}
 {"/rva":314728,"/size":0,"/vaddr":6442765672,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":248640,"/size":0,"/vaddr":6442699584,"@id":"__imp_RtlSetThreadSubProcessTag"}
