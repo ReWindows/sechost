@@ -6,11 +6,11 @@
 {"/rva":356112,"/size":128,"/vaddr":6442807056,"@id":"LsaDelete"}
 {"/rva":363696,"/size":296,"/vaddr":6442814640,"@id":"LsapDuplicateSecretName"}
 {"/rva":366324,"/size":104,"/vaddr":6442817268,"@id":"LsarLookupSids2"}
-{"/rva":520376,"/size":0,"/vaddr":6442971320,"@id":"PerfinfoGuid"}
-{"/rva":520360,"/size":0,"/vaddr":6442971304,"@id":"PoolGuid"}
+{"/rva":520952,"/size":0,"/vaddr":6442971896,"@id":"PerfinfoGuid"}
+{"/rva":520936,"/size":0,"/vaddr":6442971880,"@id":"PoolGuid"}
 {"/rva":310352,"/size":128,"/vaddr":6442761296,"@id":"RegisterServiceCtrlHandlerExA"}
 {"/procedure_size":26,"/rva":450919,"/size":26,"/vaddr":6442901863,"@id":"TraceSetInformation$fin$0"}
 {"/rva":330464,"/size":60,"/vaddr":6442781408,"@id":"WmiParseEventRecord"}
-{"/rva":509392,"/size":0,"/vaddr":6442960336,"@id":"__imp_DisableThreadLibraryCalls"}
-{"/rva":510432,"/size":0,"/vaddr":6442961376,"@id":"__imp_NtQueryInformationToken"}
-{"/rva":510192,"/size":0,"/vaddr":6442961136,"@id":"__imp_SetKernelObjectSecurity"}
+{"/rva":509968,"/size":0,"/vaddr":6442960912,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":511008,"/size":0,"/vaddr":6442961952,"@id":"__imp_NtQueryInformationToken"}
+{"/rva":510768,"/size":0,"/vaddr":6442961712,"@id":"__imp_SetKernelObjectSecurity"}

@@ -1,6 +1,6 @@
 {"/rva":414796,"/size":392,"/vaddr":6442865740,"@id":"??$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
 {"/rva":415540,"/size":76,"/vaddr":6442866484,"@id":"??1FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAA@XZ"}
-{"/rva":578212,"/size":0,"/vaddr":6443029156,"@id":"??_C@_15KLOFGELG@?$AA?$DP?$AA?$DO@"}
+{"/rva":579108,"/size":0,"/vaddr":6443030052,"@id":"??_C@_15KLOFGELG@?$AA?$DP?$AA?$DO@"}
 {"/rva":415728,"/size":0,"/vaddr":6442866672,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":344076,"/size":376,"/vaddr":6442795020,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/rva":382364,"/size":0,"/vaddr":6442833308,"@id":"?Reset@?$SP@EV?$SP_MEM@E@@@@QEAAXXZ"}
@@ -12,5 +12,5 @@
 {"/rva":376544,"/size":176,"/vaddr":6442827488,"@id":"CredUnmarshalCredentialA"}
 {"/procedure_size":34,"/rva":451037,"/size":34,"/vaddr":6442901981,"@id":"LsaQuerySecret_Old$filt$1"}
 {"/rva":154264,"/size":312,"/vaddr":6442605208,"@id":"_GetUserSid"}
-{"/rva":511288,"/size":0,"/vaddr":6442962232,"@id":"__imp_LdrResSearchResource"}
-{"/rva":508984,"/size":0,"/vaddr":6442959928,"@id":"__imp__wcsnicmp"}
+{"/rva":511864,"/size":0,"/vaddr":6442962808,"@id":"__imp_LdrResSearchResource"}
+{"/rva":509560,"/size":0,"/vaddr":6442960504,"@id":"__imp__wcsnicmp"}

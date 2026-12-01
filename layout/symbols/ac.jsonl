@@ -1,6 +1,6 @@
 {"/rva":415428,"/size":36,"/vaddr":6442866372,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_PROC_THREAD_ATTRIBUTE_LIST@@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":521616,"/size":0,"/vaddr":6442972560,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
-{"/rva":520744,"/size":0,"/vaddr":6442971688,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
+{"/rva":522192,"/size":0,"/vaddr":6442973136,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
+{"/rva":521320,"/size":0,"/vaddr":6442972264,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
 {"/rva":21520,"/size":992,"/vaddr":6442472464,"@id":"?EtwpHeapResortFromTop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
 {"/rva":354700,"/size":68,"/vaddr":6442805644,"@id":"?EtwpHeapRundown@@YAJKW4_HEAP_RUNDOWN_CLASS@@@Z"}
 {"/rva":36888,"/size":248,"/vaddr":6442487832,"@id":"?EtwpValidateLogFileMode@@YAKPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
@@ -11,6 +11,6 @@
 {"/rva":365908,"/size":60,"/vaddr":6442816852,"@id":"CredrReadDomainCredentials"}
 {"/rva":81344,"/size":420,"/vaddr":6442532288,"@id":"FContainCallBackAce"}
 {"/rva":659816,"/size":0,"/vaddr":6443110760,"@id":"__imp_AppContainerDeriveSidFromMoniker"}
-{"/rva":510848,"/size":0,"/vaddr":6442961792,"@id":"__imp_RtlCheckTokenCapability"}
+{"/rva":511424,"/size":0,"/vaddr":6442962368,"@id":"__imp_RtlCheckTokenCapability"}
 {"/rva":170977,"/size":18,"/vaddr":6442621921,"@id":"__imp_load_I_RpcMapWin32Status"}
 {"/rva":447552,"/size":48,"/vaddr":6442898496,"@id":"_guard_dispatch_icall"}
