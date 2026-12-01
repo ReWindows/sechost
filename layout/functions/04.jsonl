@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356136,"/size":104,"@id":"??$?0PEAG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383500,"/size":192,"@id":"?AddOptionStateOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409360,"/size":40,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385128,"/size":56,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137544,"/size":34,"@id":"LsaLookupGetDomainInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353496,"/size":104,"@id":"??$?0PEAG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380860,"/size":192,"@id":"?AddOptionStateOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406720,"/size":40,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382488,"/size":56,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134904,"/size":34,"@id":"LsaLookupGetDomainInfo$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118912,"/size":568,"@id":"ScCreateStartEventSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138356,"/size":18,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135716,"/size":18,"@id":"__DllMainCRTStartup$filt$1"}

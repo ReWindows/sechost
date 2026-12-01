@@ -1,9 +1,9 @@
-{"/rva":394420,"/size":68,"/vaddr":6442845364,"@id":"??$_Cleanup@I@Detail@Collections@Foundation@Windows@@YAXPEAPEAUHSTRING__@@I@Z"}
-{"/rva":398368,"/size":0,"/vaddr":6442849312,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
-{"/rva":432496,"/size":80,"/vaddr":6442883440,"@id":"?shallowCopy@XmlTagPair@@UEAAPEAVXmlNode@@XZ"}
-{"/rva":592573,"/size":0,"/vaddr":6443043517,"@id":"RegisterTraceGuidsA"}
+{"/rva":391780,"/size":68,"/vaddr":6442842724,"@id":"??$_Cleanup@I@Detail@Collections@Foundation@Windows@@YAXPEAPEAUHSTRING__@@I@Z"}
+{"/rva":395728,"/size":0,"/vaddr":6442846672,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
+{"/rva":429856,"/size":80,"/vaddr":6442880800,"@id":"?shallowCopy@XmlTagPair@@UEAAPEAVXmlNode@@XZ"}
+{"/rva":588205,"/size":0,"/vaddr":6443039149,"@id":"RegisterTraceGuidsA"}
 {"/procedure_size":1856,"/rva":15376,"/size":1856,"/vaddr":6442466320,"@id":"ScDispatcherLoop"}
-{"/rva":490984,"/size":0,"/vaddr":6442941928,"@id":"__imp_NtOpenProcessToken"}
-{"/rva":489400,"/size":0,"/vaddr":6442940344,"@id":"__imp_RegEnumKeyExW"}
-{"/rva":490704,"/size":0,"/vaddr":6442941648,"@id":"__imp_RtlValidRelativeSecurityDescriptor"}
-{"/rva":503648,"/size":0,"/vaddr":6442954592,"@id":"__sz_api_ms_win_core_winrt_string_l1_1_0_dll"}
+{"/rva":486888,"/size":0,"/vaddr":6442937832,"@id":"__imp_NtOpenProcessToken"}
+{"/rva":485304,"/size":0,"/vaddr":6442936248,"@id":"__imp_RegEnumKeyExW"}
+{"/rva":486608,"/size":0,"/vaddr":6442937552,"@id":"__imp_RtlValidRelativeSecurityDescriptor"}
+{"/rva":499552,"/size":0,"/vaddr":6442950496,"@id":"__sz_api_ms_win_core_winrt_string_l1_1_0_dll"}
