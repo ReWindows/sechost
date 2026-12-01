@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":389824,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398720,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51376,"/size":120,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125920,"/size":32,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352644,"/size":2676,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134512,"/size":32,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361540,"/size":2676,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91504,"/size":219,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306152,"/size":34,"@id":"QueryLocalUserServiceName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314696,"/size":34,"@id":"QueryLocalUserServiceName$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97052,"/size":408,"@id":"SecpReferenceIdpCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120612,"/size":44,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120676,"/size":44,"@id":"__raise_securityfailure"}

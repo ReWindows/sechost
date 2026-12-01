@@ -1,7 +1,7 @@
 {"/rva":41964,"/size":0,"/vaddr":6442492908,"@id":"?EtwpSetupRealTimeContext@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":117760,"/size":0,"/vaddr":6442568704,"@id":"?EtwpUpdateLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":577500,"/size":0,"/vaddr":6443028444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
-{"/rva":626856,"/size":0,"/vaddr":6443077800,"@id":"__imp_RpcAsyncCancelCall"}
-{"/rva":476752,"/size":0,"/vaddr":6442927696,"@id":"__imp_RtlCapabilityCheckForSingleSessionSku"}
-{"/rva":475872,"/size":0,"/vaddr":6442926816,"@id":"__imp_SetEvent"}
-{"/rva":122975,"/size":18,"/vaddr":6442573919,"@id":"__imp_load_UuidEqual"}
+{"/rva":117824,"/size":0,"/vaddr":6442568768,"@id":"?EtwpUpdateLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":593148,"/size":0,"/vaddr":6443044092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":643240,"/size":0,"/vaddr":6443094184,"@id":"__imp_RpcAsyncCancelCall"}
+{"/rva":490464,"/size":0,"/vaddr":6442941408,"@id":"__imp_RtlCapabilityCheckForSingleSessionSku"}
+{"/rva":489600,"/size":0,"/vaddr":6442940544,"@id":"__imp_SetEvent"}
+{"/rva":123039,"/size":18,"/vaddr":6442573983,"@id":"__imp_load_UuidEqual"}

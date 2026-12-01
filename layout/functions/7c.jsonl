@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":380116,"/size":164,"@id":"??ADeviceCapabilitySids@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389248,"/size":64,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312176,"/size":240,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128226,"/size":34,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301808,"/size":1099,"@id":"CreateServiceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188848,"/size":376,"@id":"LookupAccountNameLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307344,"/size":172,"@id":"QueryServiceObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120576,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389012,"/size":164,"@id":"??ADeviceCapabilitySids@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398144,"/size":64,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320720,"/size":240,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136818,"/size":34,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310352,"/size":1099,"@id":"CreateServiceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197392,"/size":376,"@id":"LookupAccountNameLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315888,"/size":172,"@id":"QueryServiceObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120640,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126932,"/size":268,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
