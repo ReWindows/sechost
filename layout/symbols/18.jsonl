@@ -4,8 +4,8 @@
 {"/rva":184512,"/size":464,"/vaddr":6442635456,"@id":"DecodeAttributeName"}
 {"/rva":298368,"/size":432,"/vaddr":6442749312,"@id":"LocalRpcBindingCreateWithSecurity"}
 {"/rva":76832,"/size":104,"/vaddr":6442527776,"@id":"LsapCreateNullTerminatedServerName"}
-{"/rva":641372,"/size":0,"/vaddr":6443092316,"@id":"RootDomInited"}
-{"/rva":639392,"/size":0,"/vaddr":6443090336,"@id":"__hmod__ext_ms_win_eventing_rundown_l1_1_0_dll"}
-{"/rva":512120,"/size":0,"/vaddr":6442963064,"@id":"__imp_NtQueryLicenseValue"}
-{"/rva":510112,"/size":0,"/vaddr":6442961056,"@id":"__imp__ultow_s"}
-{"/rva":639456,"/size":0,"/vaddr":6443090400,"@id":"gDnsDomainSidLookup"}
+{"/rva":645468,"/size":0,"/vaddr":6443096412,"@id":"RootDomInited"}
+{"/rva":643488,"/size":0,"/vaddr":6443094432,"@id":"__hmod__ext_ms_win_eventing_rundown_l1_1_0_dll"}
+{"/rva":512680,"/size":0,"/vaddr":6442963624,"@id":"__imp_NtQueryLicenseValue"}
+{"/rva":510672,"/size":0,"/vaddr":6442961616,"@id":"__imp__ultow_s"}
+{"/rva":643552,"/size":0,"/vaddr":6443094496,"@id":"gDnsDomainSidLookup"}

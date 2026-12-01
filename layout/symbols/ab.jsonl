@@ -1,4 +1,4 @@
-{"/rva":507792,"/size":0,"/vaddr":6442958736,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6BIWeakReferenceSource@@@"}
+{"/rva":508352,"/size":0,"/vaddr":6442959296,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6BIWeakReferenceSource@@@"}
 {"/rva":418336,"/size":0,"/vaddr":6442869280,"@id":"?AddRef@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
 {"/rva":428936,"/size":40,"/vaddr":6442879880,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":94608,"/size":16,"/vaddr":6442545552,"@id":"?addContents@XmlNode@@UEAAHPEAVXmlNodeSet@@@Z"}
@@ -6,7 +6,7 @@
 {"/procedure_size":65,"/rva":58896,"/size":65,"/vaddr":6442509840,"@id":"EtwpDecompressBufferInPlace"}
 {"/rva":175948,"/size":160,"/vaddr":6442626892,"@id":"LsaLookupClientInvalidateNamesByEntry"}
 {"/rva":90352,"/size":204,"/vaddr":6442541296,"@id":"LsaLookupUserAccountType"}
-{"/rva":511504,"/size":0,"/vaddr":6442962448,"@id":"__imp_BCryptCloseAlgorithmProvider"}
-{"/rva":511872,"/size":0,"/vaddr":6442962816,"@id":"__imp_RtlCreateAcl"}
-{"/rva":511352,"/size":0,"/vaddr":6442962296,"@id":"__imp_SetSecurityDescriptorDacl"}
-{"/rva":510656,"/size":0,"/vaddr":6442961600,"@id":"__imp_TlsSetValue"}
+{"/rva":512064,"/size":0,"/vaddr":6442963008,"@id":"__imp_BCryptCloseAlgorithmProvider"}
+{"/rva":512432,"/size":0,"/vaddr":6442963376,"@id":"__imp_RtlCreateAcl"}
+{"/rva":511912,"/size":0,"/vaddr":6442962856,"@id":"__imp_SetSecurityDescriptorDacl"}
+{"/rva":511216,"/size":0,"/vaddr":6442962160,"@id":"__imp_TlsSetValue"}

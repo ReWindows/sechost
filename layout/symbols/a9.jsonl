@@ -3,7 +3,7 @@
 {"/rva":455920,"/size":52,"/vaddr":6442906864,"@id":"?release@ObjBase@@UEAAXXZ"}
 {"/procedure_size":34,"/rva":359713,"/size":34,"/vaddr":6442810657,"@id":"AuditSetSecurity$filt$0"}
 {"/rva":186688,"/size":140,"/vaddr":6442637632,"@id":"GetFlags"}
-{"/rva":510648,"/size":0,"/vaddr":6442961592,"@id":"__imp_GetCurrentProcess"}
-{"/rva":510608,"/size":0,"/vaddr":6442961552,"@id":"__imp_GetThreadPriority"}
-{"/rva":511184,"/size":0,"/vaddr":6442962128,"@id":"__imp_SetThreadpoolTimer"}
-{"/rva":509960,"/size":0,"/vaddr":6442960904,"@id":"__imp_strncmp"}
+{"/rva":511208,"/size":0,"/vaddr":6442962152,"@id":"__imp_GetCurrentProcess"}
+{"/rva":511168,"/size":0,"/vaddr":6442962112,"@id":"__imp_GetThreadPriority"}
+{"/rva":511744,"/size":0,"/vaddr":6442962688,"@id":"__imp_SetThreadpoolTimer"}
+{"/rva":510520,"/size":0,"/vaddr":6442961464,"@id":"__imp_strncmp"}
