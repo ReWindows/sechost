@@ -2,9 +2,9 @@
 {"/rva":48992,"/size":400,"/vaddr":6442499936,"@id":"?ScCreateDispatchTableW@@YAKPEBU_SERVICE_TABLE_ENTRYW@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
 {"/rva":162672,"/size":0,"/vaddr":6442613616,"@id":"?ScSvcctrlThreadA@@YAKPEAU_THREAD_STARTUP_PARMSA@@@Z"}
 {"/rva":184512,"/size":428,"/vaddr":6442635456,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/rva":446400,"/size":16,"/vaddr":6442897344,"@id":"?getType@XmlTagPair@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/rva":444992,"/size":16,"/vaddr":6442895936,"@id":"?getType@XmlTagPair@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":117104,"/size":2736,"/vaddr":6442568048,"@id":"EnableTraceEx2"}
 {"/rva":62528,"/size":4624,"/vaddr":6442513472,"@id":"LocalConvertAclToString"}
-{"/rva":367572,"/size":76,"/vaddr":6442818516,"@id":"LsarSetAuditPolicy"}
+{"/rva":366164,"/size":76,"/vaddr":6442817108,"@id":"LsarSetAuditPolicy"}
 {"/rva":512152,"/size":0,"/vaddr":6442963096,"@id":"__imp_EventWriteTransfer"}
 {"/rva":667928,"/size":0,"/vaddr":6443118872,"@id":"__imp_RpcBindingServerFromClient"}

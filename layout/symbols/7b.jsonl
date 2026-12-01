@@ -1,15 +1,15 @@
 {"/rva":522048,"/size":0,"/vaddr":6442972992,"@id":"??_C@_15OLDNEALM@?$AAA?$AAR@"}
 {"/rva":561472,"/size":0,"/vaddr":6443012416,"@id":"??_C@_1BM@MLFHKLND@?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAe?$AAv?$AAe?$AAn?$AAt@"}
 {"/rva":644784,"/size":0,"/vaddr":6443095728,"@id":"?LpacServicesManagementCapabilitySidBuffer@@3PAEA"}
-{"/rva":402792,"/size":56,"/vaddr":6442853736,"@id":"?_Destroy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAXPEAVCapability@@0@Z"}
+{"/rva":401384,"/size":56,"/vaddr":6442852328,"@id":"?_Destroy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAXPEAVCapability@@0@Z"}
 {"/rva":329948,"/size":292,"/vaddr":6442780892,"@id":"?_FindInsertPos@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA?AU_InsertPosResult@12@AEBQEBUETW_BUFFER_HEADER@@@Z"}
-{"/rva":382880,"/size":0,"/vaddr":6442833824,"@id":"?getContents@XmlNode@@UEAAPEAVXmlNodeSet@@XZ"}
+{"/rva":381472,"/size":0,"/vaddr":6442832416,"@id":"?getContents@XmlNode@@UEAAPEAVXmlNodeSet@@XZ"}
 {"/rva":332272,"/size":200,"/vaddr":6442783216,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/procedure_size":34,"/rva":451552,"/size":34,"/vaddr":6442902496,"@id":"CredProfileUnloaded$filt$0"}
-{"/procedure_size":34,"/rva":453272,"/size":34,"/vaddr":6442904216,"@id":"CredWriteDomainCredentialsW$filt$0"}
+{"/procedure_size":34,"/rva":450144,"/size":34,"/vaddr":6442901088,"@id":"CredProfileUnloaded$filt$0"}
+{"/procedure_size":34,"/rva":451864,"/size":34,"/vaddr":6442902808,"@id":"CredWriteDomainCredentialsW$filt$0"}
 {"/rva":89408,"/size":80,"/vaddr":6442540352,"@id":"FreeOperandValue"}
 {"/rva":293776,"/size":148,"/vaddr":6442744720,"@id":"I_ScSetServiceBitsW"}
 {"/rva":200840,"/size":84,"/vaddr":6442651784,"@id":"IsEncodedAttributeChar"}
-{"/rva":366320,"/size":72,"/vaddr":6442817264,"@id":"LspSecureFreeSecretValue"}
+{"/rva":364912,"/size":72,"/vaddr":6442815856,"@id":"LspSecureFreeSecretValue"}
 {"/rva":142624,"/size":48,"/vaddr":6442593568,"@id":"PLSAPR_SERVER_NAME_unbind"}
 {"/procedure_size":21,"/rva":317972,"/size":21,"/vaddr":6442768916,"@id":"tlx::_UndoSolo<<lambda_c953649d6fa2cca9cb066051056732ab> >::~_UndoSolo<<lambda_c953649d6fa2cca9cb066051056732ab> >"}

@@ -3,7 +3,7 @@
 {"/rva":178636,"/size":372,"/vaddr":6442629580,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":55196,"/size":180,"/vaddr":6442506140,"@id":"?ScOpenServiceChannelHandle@@YAKPEAPEAX@Z"}
 {"/rva":294640,"/size":208,"/vaddr":6442745584,"@id":"ChangeServiceConfig2W"}
-{"/rva":371664,"/size":176,"/vaddr":6442822608,"@id":"CredDeleteW"}
+{"/rva":370256,"/size":176,"/vaddr":6442821200,"@id":"CredDeleteW"}
 {"/rva":188140,"/size":572,"/vaddr":6442639084,"@id":"SecpReadIdpCacheEntry"}
 {"/rva":511808,"/size":0,"/vaddr":6442962752,"@id":"__imp_LeaveCriticalSection"}
 {"/rva":511440,"/size":0,"/vaddr":6442962384,"@id":"__imp_VirtualFree"}

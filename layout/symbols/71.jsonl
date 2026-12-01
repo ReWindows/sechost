@@ -6,11 +6,11 @@
 {"/rva":321052,"/size":124,"/vaddr":6442771996,"@id":"?EtwpGetCallbackRoutine@@YAPEAU_EVENT_TRACE_CALLBACK@@PEAU_GUID@@@Z"}
 {"/rva":184004,"/size":140,"/vaddr":6442634948,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":330816,"/size":72,"/vaddr":6442781760,"@id":"?_InitBuckets@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAAXXZ"}
-{"/rva":403660,"/size":148,"/vaddr":6442854604,"@id":"?_Reserve@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAX_K@Z"}
-{"/rva":372976,"/size":240,"/vaddr":6442823920,"@id":"CredGetTargetInfoW"}
-{"/rva":379664,"/size":56,"/vaddr":6442830608,"@id":"CredpEncodeSecret"}
+{"/rva":402252,"/size":148,"/vaddr":6442853196,"@id":"?_Reserve@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":371568,"/size":240,"/vaddr":6442822512,"@id":"CredGetTargetInfoW"}
+{"/rva":378256,"/size":56,"/vaddr":6442829200,"@id":"CredpEncodeSecret"}
 {"/rva":516448,"/size":0,"/vaddr":6442967392,"@id":"HeapSummaryGuid"}
 {"/rva":171816,"/size":44,"/vaddr":6442622760,"@id":"RtlRestartKeyByIndexGenericTable2"}
-{"/rva":426824,"/size":436,"/vaddr":6442877768,"@id":"ScEncryptPassword"}
+{"/rva":425416,"/size":436,"/vaddr":6442876360,"@id":"ScEncryptPassword"}
 {"/rva":72688,"/size":640,"/vaddr":6442523632,"@id":"SddlFilterSacl"}
 {"/rva":667776,"/size":0,"/vaddr":6443118720,"@id":"__imp_RpcImpersonateClient"}

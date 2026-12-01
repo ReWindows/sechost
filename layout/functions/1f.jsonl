@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":178440,"/size":36,"@id":"??1last_error_context@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383536,"/size":180,"@id":"?ExtractIsolationManifestFromImage@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382128,"/size":180,"@id":"?ExtractIsolationManifestFromImage@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180016,"/size":128,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447376,"/size":32,"@id":"?output@XmlText@@UEAAHP6AHPEBG@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445968,"/size":32,"@id":"?output@XmlText@@UEAAHP6AHPEBG@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295568,"/size":336,"@id":"ControlServiceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372368,"/size":256,"@id":"CredFindBestCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370960,"/size":256,"@id":"CredFindBestCredentialW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28896,"/size":368,"@id":"EtwpGetNextEventOffsetType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358204,"/size":388,"@id":"LsaICOpenPolicyWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356796,"/size":388,"@id":"LsaICOpenPolicyWithCreds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53728,"/size":640,"@id":"OpenSCManagerW"}

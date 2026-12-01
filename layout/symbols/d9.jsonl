@@ -1,11 +1,10 @@
 {"/rva":525328,"/size":0,"/vaddr":6442976272,"@id":"??_C@_13CACJPPAP@?$AAh@"}
 {"/rva":571280,"/size":0,"/vaddr":6443022224,"@id":"??_C@_1BG@LEHGFJPB@?$AAe?$AAv?$AAe?$AAr?$AAy?$AAt?$AAh?$AAi?$AAn?$AAg@"}
 {"/rva":152072,"/size":56,"/vaddr":6442603016,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
-{"/rva":423152,"/size":16,"/vaddr":6442874096,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":403576,"/size":84,"/vaddr":6442854520,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/rva":421744,"/size":16,"/vaddr":6442872688,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":402168,"/size":84,"/vaddr":6442853112,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
 {"/rva":129936,"/size":436,"/vaddr":6442580880,"@id":"CapabilityCheck"}
-{"/rva":645544,"/size":0,"/vaddr":6443096488,"@id":"Feature_Standalone_26_06_NonSec__private_cppFeatureState"}
-{"/procedure_size":34,"/rva":453232,"/size":34,"/vaddr":6442904176,"@id":"StartServiceA$filt$0"}
-{"/procedure_size":18,"/rva":453134,"/size":18,"/vaddr":6442904078,"@id":"__DllMainCRTStartup$filt$3"}
+{"/procedure_size":34,"/rva":451824,"/size":34,"/vaddr":6442902768,"@id":"StartServiceA$filt$0"}
+{"/procedure_size":18,"/rva":451726,"/size":18,"/vaddr":6442902670,"@id":"__DllMainCRTStartup$filt$3"}
 {"/rva":512304,"/size":0,"/vaddr":6442963248,"@id":"__imp_AddAccessDeniedAce"}
 {"/rva":510752,"/size":0,"/vaddr":6442961696,"@id":"__imp_memcmp"}

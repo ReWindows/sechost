@@ -7,7 +7,7 @@
 {"/rva":185412,"/size":76,"/vaddr":6442636356,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":167716,"/size":52,"/vaddr":6442618660,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
 {"/rva":509408,"/size":0,"/vaddr":6442960352,"@id":"?s_xmlElementTypes@TelemetryHelper@IsolationPolicy@@0PAPEBGA"}
-{"/rva":424320,"/size":512,"/vaddr":6442875264,"@id":"DeleteIsolationContainer"}
+{"/rva":422912,"/size":512,"/vaddr":6442873856,"@id":"DeleteIsolationContainer"}
 {"/procedure_size":216,"/rva":306448,"/size":216,"/vaddr":6442757392,"@id":"HandleDeviceInstanceEvents"}
 {"/procedure_size":185,"/rva":291548,"/size":185,"/vaddr":6442742492,"@id":"RtlStringExHandleOtherFlagsW"}
 {"/rva":174055,"/size":18,"/vaddr":6442624999,"@id":"__imp_load_RpcBindingSetAuthInfoExW"}

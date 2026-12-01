@@ -6,6 +6,6 @@
 {"/rva":10768,"/size":496,"/vaddr":6442461712,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
 {"/rva":183880,"/size":40,"/vaddr":6442634824,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":327920,"/size":28,"/vaddr":6442778864,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/rva":645624,"/size":0,"/vaddr":6443096568,"@id":"AnyPackageSid"}
-{"/procedure_size":34,"/rva":450672,"/size":34,"/vaddr":6442901616,"@id":"I_ScSendPnPMessage$filt$0"}
-{"/rva":427364,"/size":940,"/vaddr":6442878308,"@id":"ScCreateAndSetSD"}
+{"/rva":645560,"/size":0,"/vaddr":6443096504,"@id":"AnyPackageSid"}
+{"/procedure_size":34,"/rva":449264,"/size":34,"/vaddr":6442900208,"@id":"I_ScSendPnPMessage$filt$0"}
+{"/rva":425956,"/size":940,"/vaddr":6442876900,"@id":"ScCreateAndSetSD"}

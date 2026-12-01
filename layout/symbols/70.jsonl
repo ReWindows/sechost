@@ -4,11 +4,11 @@
 {"/rva":34860,"/size":180,"/vaddr":6442485804,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
 {"/rva":180144,"/size":68,"/vaddr":6442631088,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":169132,"/size":120,"/vaddr":6442620076,"@id":"?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/rva":403080,"/size":92,"/vaddr":6442854024,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@0_K@Z"}
+{"/rva":401672,"/size":92,"/vaddr":6442852616,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@0_K@Z"}
 {"/rva":59168,"/size":304,"/vaddr":6442510112,"@id":"I_ScValidatePnPService"}
-{"/procedure_size":34,"/rva":453192,"/size":34,"/vaddr":6442904136,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/procedure_size":34,"/rva":451784,"/size":34,"/vaddr":6442902728,"@id":"LsaRemoveAccountRights$filt$0"}
 {"/rva":303744,"/size":160,"/vaddr":6442754688,"@id":"QueryUserServiceNameForContext"}
-{"/procedure_size":34,"/rva":452168,"/size":34,"/vaddr":6442903112,"@id":"SetServiceStatus$filt$0"}
+{"/procedure_size":34,"/rva":450760,"/size":34,"/vaddr":6442901704,"@id":"SetServiceStatus$filt$0"}
 {"/rva":512128,"/size":0,"/vaddr":6442963072,"@id":"__imp_EventRegister"}
 {"/rva":513088,"/size":0,"/vaddr":6442964032,"@id":"__imp_NtSetIntervalProfile"}
 {"/rva":513216,"/size":0,"/vaddr":6442964160,"@id":"__imp_RtlGetCurrentServiceSessionId"}

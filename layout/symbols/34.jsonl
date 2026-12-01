@@ -3,9 +3,9 @@
 {"/rva":571304,"/size":0,"/vaddr":6443022248,"@id":"??_C@_1BG@NIBOEEAH@?$AAs?$AAo?$AAm?$AAe?$AAt?$AAh?$AAi?$AAn?$AAg?$AAs@"}
 {"/rva":322504,"/size":52,"/vaddr":6442773448,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
 {"/rva":328160,"/size":256,"/vaddr":6442779104,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/rva":412428,"/size":52,"/vaddr":6442863372,"@id":"?_Xinvalid_argument@std@@YAXPEBD@Z"}
-{"/rva":374464,"/size":384,"/vaddr":6442825408,"@id":"CredRestoreCredentials"}
-{"/procedure_size":34,"/rva":451290,"/size":34,"/vaddr":6442902234,"@id":"EnumServicesStatusExW$filt$0"}
+{"/rva":411020,"/size":52,"/vaddr":6442861964,"@id":"?_Xinvalid_argument@std@@YAXPEBD@Z"}
+{"/rva":373056,"/size":384,"/vaddr":6442824000,"@id":"CredRestoreCredentials"}
+{"/procedure_size":34,"/rva":449882,"/size":34,"/vaddr":6442900826,"@id":"EnumServicesStatusExW$filt$0"}
 {"/rva":511912,"/size":0,"/vaddr":6442962856,"@id":"__imp_CreateEventExW"}
 {"/rva":516424,"/size":0,"/vaddr":6442967368,"@id":"__real@43e0000000000000"}
 {"/procedure_size":32,"/rva":9104,"/size":32,"/vaddr":6442460048,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

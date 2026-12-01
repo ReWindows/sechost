@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":138092,"/size":52,"@id":"??0?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@IEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45832,"/size":88,"@id":"?EtwpIsPathExpandableW@@YAEPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181184,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384980,"/size":92,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383572,"/size":92,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91164,"/size":708,"@id":"GetAttributeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173610,"/size":12,"@id":"GetProcessHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57824,"/size":944,"@id":"I_ScRegisterDeviceNotification"}
