@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":345184,"/size":48,"@id":"?DeleteObject@WARBIRD_DELAY_LOAD@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410560,"/size":64,"@id":"?IsValidIdChar@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76128,"/size":76,"@id":"CredpConvertStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137232,"/size":488,"@id":"LookupAccountSidLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191532,"/size":160,"@id":"LsaLookupClientGrowTranslatedSidsList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105092,"/size":572,"@id":"QuerySecurityDescriptorValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124256,"/size":139,"@id":"__imp_load_EtwLogSysConfigRundown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123863,"/size":18,"@id":"__imp_load_WindowsGetStringRawBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410880,"/size":64,"@id":"?IsValidIdChar@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63776,"/size":76,"@id":"CredpConvertStringSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137536,"/size":488,"@id":"LookupAccountSidLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191852,"/size":160,"@id":"LsaLookupClientGrowTranslatedSidsList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92864,"/size":576,"@id":"QuerySecurityDescriptorValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124416,"/size":139,"@id":"__imp_load_EtwLogSysConfigRundown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124023,"/size":18,"@id":"__imp_load_WindowsGetStringRawBuffer"}

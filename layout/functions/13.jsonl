@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":397824,"/size":48,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406080,"/size":120,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398144,"/size":48,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406400,"/size":120,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21392,"/size":320,"@id":"I_ScSendPnPMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96836,"/size":144,"@id":"LsaLookupInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72512,"/size":288,"@id":"LsaQueryInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84484,"/size":144,"@id":"LsaLookupInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60896,"/size":288,"@id":"LsaQueryInformationPolicy"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":400788,"/size":92,"@id":"?Read@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireRead@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348352,"/size":80,"@id":"?UnicodeStringToWstring@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBU_UNICODE_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421616,"/size":144,"@id":"?output@XmlComment@@UEAAHP6AHPEBG@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336352,"/size":34,"@id":"AuditpQueryGlobalSacl$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122146,"/size":12,"@id":"GetCurrentProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66304,"/size":348,"@id":"LsaLookupTranslateSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122795,"/size":18,"@id":"__imp_load_RpcBindingSetAuthInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401108,"/size":92,"@id":"?Read@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireRead@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348672,"/size":80,"@id":"?UnicodeStringToWstring@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBU_UNICODE_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421936,"/size":144,"@id":"?output@XmlComment@@UEAAHP6AHPEBG@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336672,"/size":34,"@id":"AuditpQueryGlobalSacl$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122306,"/size":12,"@id":"GetCurrentProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104880,"/size":348,"@id":"LsaLookupTranslateSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122955,"/size":18,"@id":"__imp_load_RpcBindingSetAuthInfoW"}

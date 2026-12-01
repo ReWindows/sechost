@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":179244,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391276,"/size":228,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324072,"/size":340,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179548,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391596,"/size":228,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324392,"/size":340,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34632,"/size":14,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346000,"/size":48,"@id":"?GetUserObjectInformationW@WARBIRD_DELAY_LOAD@@YAHPEAXH0KPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201784,"/size":56,"@id":"GetDigitFromChar2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70672,"/size":192,"@id":"LsaEnumerateAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202104,"/size":56,"@id":"GetDigitFromChar2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59056,"/size":192,"@id":"LsaEnumerateAccountRights"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7888,"/size":104,"@id":"OpenServiceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200440,"/size":240,"@id":"SddlpAnsiStringToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200760,"/size":240,"@id":"SddlpAnsiStringToUnicodeString"}
