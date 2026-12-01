@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":445880,"/size":76,"@id":"??1XmlInputBuffer@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61860,"/size":48,"@id":"?EtwpHeapPop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69920,"/size":33,"@id":"?_ClearList@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28868,"/size":161,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356348,"/size":520,"@id":"LsaQuerySecret_Old"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303702,"/size":34,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406636,"/size":40,"@id":"??1?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432836,"/size":76,"@id":"??1XmlInputBuffer@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15820,"/size":52,"@id":"?EtwpHeapPop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152952,"/size":72,"@id":"?_ClearList@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154224,"/size":136,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359756,"/size":532,"@id":"LsaQuerySecret_Old"}

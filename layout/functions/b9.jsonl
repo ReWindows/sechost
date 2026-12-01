@@ -1,10 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32024,"/size":25,"@id":"?EtwpCheckFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95396,"/size":60,"@id":"?EtwpHeapCreate@@YAPEAU_TRACE_STREAM_HEAP@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329848,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87224,"/size":138,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174752,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338468,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454520,"/size":152,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114677,"/size":34,"@id":"LsaICLookupSids$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29904,"/size":128,"@id":"RtlStringCbLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115600,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":228,"@id":"?EtwpCheckFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13168,"/size":44,"@id":"?EtwpHeapCreate@@YAPEAU_TRACE_STREAM_HEAP@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344552,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181952,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350484,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440840,"/size":152,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449793,"/size":34,"@id":"LsaICLookupSids$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150860,"/size":116,"@id":"RtlStringCbLengthW"}

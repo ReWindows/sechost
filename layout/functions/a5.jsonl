@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":349936,"/size":180,"@id":"?EtwpGuidToString@@YAPEAGPEAGKPEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348564,"/size":76,"@id":"?EtwpRealTimeDisconnect@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434088,"/size":168,"@id":"?Make@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@SAJPEAV?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@2345@PEAPEAV12345@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32344,"/size":633,"@id":"?ScCheckServiceSids@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":72,"@id":"?_Hash_seq@std@@YA_KPEBE_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95952,"/size":176,"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90224,"/size":96,"@id":"I_ScPnPGetServiceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339696,"/size":256,"@id":"OpenTraceFromBufferStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169020,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352728,"/size":180,"@id":"?EtwpGuidToString@@YAPEAGPEAGKPEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341064,"/size":80,"@id":"?EtwpRealTimeDisconnect@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60448,"/size":672,"@id":"?ScCheckServiceSids@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150620,"/size":68,"@id":"?_Hash_seq@std@@YA_KPEBE_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159568,"/size":80,"@id":"I_ScPnPGetServiceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326128,"/size":448,"@id":"OpenTraceFromBufferStream"}

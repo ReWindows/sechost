@@ -1,10 +1,7 @@
-{"/rva":163308,"/size":160,"/vaddr":6442614252,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
-{"/rva":419080,"/size":240,"/vaddr":6442870024,"@id":"??$_IteratorGetMany@U?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IIterator_impl@PEAUHSTRING__@@$00@123@IPEAPEAUHSTRING__@@PEAI@Z"}
-{"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"??_C@_1BA@IMLGMNLL@?$AAW?$AAi?$AAn?$AAS?$AAt?$AAa?$AA0@"}
-{"/rva":50772,"/size":0,"/vaddr":6442501716,"@id":"?EtwpCleanupTraceLog@@YAXPEAU_TRACELOG_CONTEXT@@E@Z"}
-{"/rva":27824,"/size":0,"/vaddr":6442478768,"@id":"?_Grow@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_N_K_N@Z"}
-{"/rva":365920,"/size":189,"/vaddr":6442816864,"@id":"CredDeleteA"}
-{"/procedure_size":254,"/rva":53396,"/size":254,"/vaddr":6442504340,"@id":"EtwpProcessRealTimeTraces"}
-{"/rva":73584,"/size":896,"/vaddr":6442524528,"@id":"LsaICLookupNames"}
-{"/rva":23008,"/size":88,"/vaddr":6442473952,"@id":"LsaLookupTranslateNames"}
-{"/procedure_size":322,"/rva":46988,"/size":322,"/vaddr":6442497932,"@id":"ScAdjustSidState"}
+{"/rva":173900,"/size":140,"/vaddr":6442624844,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
+{"/rva":558416,"/size":0,"/vaddr":6443009360,"@id":"??_C@_1BA@IMLGMNLL@?$AAW?$AAi?$AAn?$AAS?$AAt?$AAa?$AA0@"}
+{"/rva":13300,"/size":604,"/vaddr":6442464244,"@id":"?EtwpCleanupTraceLog@@YAXPEAU_TRACELOG_CONTEXT@@E@Z"}
+{"/rva":165564,"/size":136,"/vaddr":6442616508,"@id":"?_Grow@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_N_K_N@Z"}
+{"/rva":370528,"/size":160,"/vaddr":6442821472,"@id":"CredDeleteA"}
+{"/rva":133408,"/size":2112,"/vaddr":6442584352,"@id":"LsaICLookupNames"}
+{"/rva":97936,"/size":96,"/vaddr":6442548880,"@id":"LsaLookupTranslateNames"}

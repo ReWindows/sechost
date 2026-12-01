@@ -1,10 +1,6 @@
-{"/rva":564784,"/size":0,"/vaddr":6443015728,"@id":"??_C@_17LMOFKEDD@?$AAc?$AAf?$AAg@"}
-{"/rva":571032,"/size":0,"/vaddr":6443021976,"@id":"??_C@_1BE@KAFBMKIO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":430848,"/size":256,"/vaddr":6442881792,"@id":"?GetMany@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/rva":113104,"/size":32,"/vaddr":6442564048,"@id":"?Release@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
-{"/rva":413008,"/size":28,"/vaddr":6442863952,"@id":"?_Xbad_alloc@std@@YAXXZ"}
-{"/rva":175464,"/size":56,"/vaddr":6442626408,"@id":"?wil_details_GetKernelBaseModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/procedure_size":34,"/rva":367383,"/size":34,"/vaddr":6442818327,"@id":"CredFindBestCredentialA$filt$0"}
-{"/rva":341312,"/size":176,"/vaddr":6442792256,"@id":"ProcessTraceBufferIncrementReference"}
-{"/procedure_size":84,"/rva":31932,"/size":84,"/vaddr":6442482876,"@id":"ScRemoveDispatchEntry"}
-{"/rva":517256,"/size":0,"/vaddr":6442968200,"@id":"__imp_NtClose"}
+{"/rva":569824,"/size":0,"/vaddr":6443020768,"@id":"??_C@_17LMOFKEDD@?$AAc?$AAf?$AAg@"}
+{"/rva":526968,"/size":0,"/vaddr":6442977912,"@id":"??_C@_1BE@KAFBMKIO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":164460,"/size":28,"/vaddr":6442615404,"@id":"?_Xbad_alloc@std@@YAXXZ"}
+{"/procedure_size":34,"/rva":449907,"/size":34,"/vaddr":6442900851,"@id":"CredFindBestCredentialA$filt$0"}
+{"/rva":328448,"/size":176,"/vaddr":6442779392,"@id":"ProcessTraceBufferIncrementReference"}
+{"/rva":510440,"/size":0,"/vaddr":6442961384,"@id":"__imp_NtClose"}

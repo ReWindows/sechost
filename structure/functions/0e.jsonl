@@ -1,3 +1,5 @@
-{"@id":"?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z","symbol_ids":["?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z","EtwpCopyLogfileInfo"]}
+{"@id":"?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z","symbol_ids":["?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z"]}
 {"@id":"GetLastError","symbol_ids":["GetLastError"]}
+{"@id":"LsarQueryAuditPolicy","symbol_ids":["LsarQueryAuditPolicy"]}
+{"@id":"REnumServicesStatusW","symbol_ids":["REnumServicesStatusW"]}
 {"@id":"UnsubscribeServiceChangeNotifications","symbol_ids":["UnsubscribeServiceChangeNotifications"]}

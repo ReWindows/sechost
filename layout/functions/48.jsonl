@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":396268,"/size":76,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95936,"/size":16,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304641,"/size":34,"@id":"ChangeServiceConfig2W$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175888,"/size":88,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113815,"/size":34,"@id":"QueryServiceConfigW$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98414,"/size":12,"@id":"RtlLookupFunctionEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76096,"/size":320,"@id":"SDllBaseInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115632,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115664,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395816,"/size":76,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322544,"/size":12,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184720,"/size":88,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448802,"/size":34,"@id":"QueryServiceConfigW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170766,"/size":12,"@id":"RtlLookupFunctionEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107680,"/size":376,"@id":"SDllBaseInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149520,"/size":52,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450864,"/size":27,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

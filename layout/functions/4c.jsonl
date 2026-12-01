@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323904,"/size":176,"@id":"??$_PushBackOne2@AEBQEBU_WMI_BUFFER_HEADER@@@?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@AEAA_NAEBQEBU_WMI_BUFFER_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424032,"/size":428,"@id":"?CreateAcProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370717,"/size":34,"@id":"CredRestoreCredentials$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357582,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354588,"/size":300,"@id":"LsapCreateBindingHandleForLookup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99388,"/size":18,"@id":"__imp_load_SystemFunction041"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96768,"/size":336,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4624,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319352,"/size":176,"@id":"??$_PushBackOne2@AEBQEBU_WMI_BUFFER_HEADER@@@?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@AEAA_NAEBQEBU_WMI_BUFFER_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416008,"/size":424,"@id":"?CreateAcProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450783,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171867,"/size":18,"@id":"__imp_load_SystemFunction041"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169200,"/size":380,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8784,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

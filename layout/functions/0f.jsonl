@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":455396,"/size":76,"@id":"??1XmlDocument@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50304,"/size":50,"@id":"?EtwpUpdateBufferEntryQpcDelta@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430032,"/size":128,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335632,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457480,"/size":40,"@id":"?iteratorReset@XmlNodeSet@@QEAAPEAVXmlNode@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101216,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358932,"/size":128,"@id":"LsapCrClientGetSessionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87368,"/size":316,"@id":"ScCheckProtocol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441616,"/size":64,"@id":"??1XmlDocument@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27640,"/size":136,"@id":"?EtwpUpdateBufferEntryQpcDelta@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350032,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443668,"/size":28,"@id":"?iteratorReset@XmlNodeSet@@QEAAPEAVXmlNode@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173634,"/size":14,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363060,"/size":128,"@id":"LsapCrClientGetSessionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201500,"/size":116,"@id":"RtlStringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138664,"/size":440,"@id":"ScCheckProtocol"}

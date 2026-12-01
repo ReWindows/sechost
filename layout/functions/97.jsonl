@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":435696,"/size":48,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316556,"/size":252,"@id":"?ScClientBindToServerLegacy@@YAKPEAGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44052,"/size":95,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175696,"/size":192,"@id":"GetIdentityProviderInfoByGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113697,"/size":34,"@id":"I_ScQueryServiceConfig$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352310,"/size":34,"@id":"LsaAddAccountRights$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178368,"/size":32,"@id":"LsaLookupClientGenericTable2Free"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101138,"/size":18,"@id":"__imp_load_RpcServerInqCallAttributesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422064,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311200,"/size":252,"@id":"?ScClientBindToServerLegacy@@YAKPEAGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150504,"/size":116,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127136,"/size":192,"@id":"GetIdentityProviderInfoByGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448842,"/size":34,"@id":"I_ScQueryServiceConfig$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186560,"/size":32,"@id":"LsaLookupClientGenericTable2Free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173346,"/size":18,"@id":"__imp_load_RpcServerInqCallAttributesA"}

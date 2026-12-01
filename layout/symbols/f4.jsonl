@@ -1,7 +1,9 @@
-{"/rva":571008,"/size":0,"/vaddr":6443021952,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":580864,"/size":0,"/vaddr":6443031808,"@id":"??_C@_1BC@EMKNCMLN@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs@"}
-{"/rva":57056,"/size":224,"/vaddr":6442508000,"@id":"?EtwpRemovePlaybackEngineBufferReference@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":87684,"/size":0,"/vaddr":6442538628,"@id":"?ScNotifyServiceStatusChangeLight@@YAKPEAUSC_HANDLE__@@KPEAU_SERVICE_NOTIFY_2W@@@Z"}
-{"/rva":516160,"/size":0,"/vaddr":6442967104,"@id":"__imp_IsValidSecurityDescriptor"}
-{"/rva":517336,"/size":0,"/vaddr":6442968280,"@id":"__imp_RtlFreeUnicodeString"}
-{"/procedure_size":25,"/rva":4480,"/size":25,"/vaddr":6442455424,"@id":"`dynamic initializer for 'EtwpGlobalBufferReferenceTable''"}
+{"/rva":526944,"/size":0,"/vaddr":6442977888,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":568008,"/size":0,"/vaddr":6443018952,"@id":"??_C@_1BC@EMKNCMLN@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs@"}
+{"/rva":124736,"/size":240,"/vaddr":6442575680,"@id":"?EtwpRemovePlaybackEngineBufferReference@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":122868,"/size":620,"/vaddr":6442573812,"@id":"?ScNotifyServiceStatusChangeLight@@YAKPEAUSC_HANDLE__@@KPEAU_SERVICE_NOTIFY_2W@@@Z"}
+{"/rva":182276,"/size":112,"/vaddr":6442633220,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
+{"/rva":510232,"/size":0,"/vaddr":6442961176,"@id":"__imp_IsValidSecurityDescriptor"}
+{"/rva":510840,"/size":0,"/vaddr":6442961784,"@id":"__imp_RtlFreeUnicodeString"}
+{"/rva":173490,"/size":18,"/vaddr":6442624434,"@id":"__imp_load_BCryptOpenAlgorithmProvider"}
+{"/procedure_size":25,"/rva":135520,"/size":25,"/vaddr":6442586464,"@id":"`dynamic initializer for 'EtwpGlobalBufferReferenceTable''"}

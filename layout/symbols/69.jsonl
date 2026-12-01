@@ -1,8 +1,8 @@
-{"/rva":557832,"/size":0,"/vaddr":6443008776,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
-{"/rva":59632,"/size":0,"/vaddr":6442510576,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":412032,"/size":336,"/vaddr":6442862976,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
-{"/procedure_size":40,"/rva":310059,"/size":40,"/vaddr":6442761003,"@id":"CreateServiceW$filt$1"}
-{"/rva":376196,"/size":812,"/vaddr":6442827140,"@id":"CredpDecodeSecretEx"}
-{"/procedure_size":35,"/rva":114450,"/size":35,"/vaddr":6442565394,"@id":"TraceQueryInformation$fin$1"}
-{"/rva":516296,"/size":0,"/vaddr":6442967240,"@id":"__imp_BCryptSetProperty"}
-{"/procedure_size":161,"/rva":28868,"/size":161,"/vaddr":6442479812,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Reallocate"}
+{"/rva":526472,"/size":0,"/vaddr":6442977416,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
+{"/rva":23488,"/size":640,"/vaddr":6442474432,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/rva":381824,"/size":0,"/vaddr":6442832768,"@id":"?SetTextColor@WARBIRD_DELAY_LOAD@@YAKPEAUHDC__@@K@Z"}
+{"/rva":410956,"/size":348,"/vaddr":6442861900,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/procedure_size":40,"/rva":450225,"/size":40,"/vaddr":6442901169,"@id":"CreateServiceW$filt$1"}
+{"/rva":377768,"/size":792,"/vaddr":6442828712,"@id":"CredpDecodeSecretEx"}
+{"/procedure_size":35,"/rva":449016,"/size":35,"/vaddr":6442899960,"@id":"TraceQueryInformation$fin$1"}
+{"/rva":659928,"/size":0,"/vaddr":6443110872,"@id":"__imp_BCryptSetProperty"}

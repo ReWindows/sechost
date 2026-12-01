@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":163688,"/size":104,"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325444,"/size":100,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325544,"/size":76,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96256,"/size":16,"@id":"?getParent@XmlNode@@UEAAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363641,"/size":34,"@id":"AuditQueryPerUserPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74800,"/size":44,"@id":"LsaLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115099,"/size":34,"@id":"LsaLookupUserAccountType$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111792,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321288,"/size":123,"@id":"<lambda_2be062d7e9df5e6b0b0d8fd84f9ab933>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164532,"/size":84,"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341964,"/size":116,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342132,"/size":48,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443520,"/size":16,"@id":"?getParent@XmlNode@@UEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157312,"/size":44,"@id":"LsaLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449553,"/size":34,"@id":"LsaLookupUserAccountType$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446880,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173418,"/size":18,"@id":"__imp_load_BCryptEncrypt"}

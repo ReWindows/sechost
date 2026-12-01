@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":431936,"/size":48,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440192,"/size":120,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38448,"/size":320,"@id":"I_ScSendPnPMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76684,"/size":144,"@id":"LsaLookupInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74480,"/size":320,"@id":"LsaQueryInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423900,"/size":120,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53088,"/size":400,"@id":"I_ScSendPnPMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108056,"/size":180,"@id":"LsaLookupInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148992,"/size":364,"@id":"LsaQueryInformationPolicy"}

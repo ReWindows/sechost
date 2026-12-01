@@ -1,11 +1,10 @@
-{"/rva":570312,"/size":0,"/vaddr":6443021256,"@id":"??_C@_13FLOCNAAB@?$AA?$CG@"}
-{"/rva":558012,"/size":0,"/vaddr":6443008956,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD@"}
-{"/rva":31932,"/size":0,"/vaddr":6442482876,"@id":"?ScRemoveDispatchEntry@@YAKPEAUSC_HANDLE__@@PEAPEAX1@Z"}
-{"/rva":91728,"/size":112,"/vaddr":6442542672,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
-{"/rva":453764,"/size":140,"/vaddr":6442904708,"@id":"?popMode@XmlParserState@@QEAAXXZ"}
-{"/procedure_size":466,"/rva":60804,"/size":466,"/vaddr":6442511748,"@id":"EtwpLookupNextBufferIndex"}
-{"/rva":126352,"/size":240,"/vaddr":6442577296,"@id":"GetIdentityProviderInfoByName"}
-{"/procedure_size":34,"/rva":353108,"/size":34,"/vaddr":6442804052,"@id":"LsaDelete$filt$0"}
-{"/rva":671896,"/size":0,"/vaddr":6443122840,"@id":"__imp_RpcAsyncInitializeHandle"}
-{"/rva":515976,"/size":0,"/vaddr":6442966920,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
-{"/rva":105276,"/size":0,"/vaddr":6442556220,"@id":"_tlgDefineProvider_annotation__Tlgg_hEtwUmDiagnosticProviderProv"}
+{"/rva":520792,"/size":0,"/vaddr":6442971736,"@id":"??_C@_13FLOCNAAB@?$AA?$CG@"}
+{"/rva":526652,"/size":0,"/vaddr":6442977596,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD@"}
+{"/rva":161376,"/size":112,"/vaddr":6442612320,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
+{"/rva":440076,"/size":128,"/vaddr":6442891020,"@id":"?popMode@XmlParserState@@QEAAXXZ"}
+{"/rva":155168,"/size":236,"/vaddr":6442606112,"@id":"GetIdentityProviderInfoByName"}
+{"/procedure_size":34,"/rva":450099,"/size":34,"/vaddr":6442901043,"@id":"LsaDelete$filt$0"}
+{"/rva":659608,"/size":0,"/vaddr":6443110552,"@id":"__imp_RpcAsyncInitializeHandle"}
+{"/rva":510048,"/size":0,"/vaddr":6442960992,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
+{"/rva":338008,"/size":0,"/vaddr":6442788952,"@id":"_tlgDefineProvider_annotation__Tlgg_hEtwUmDiagnosticProviderProv"}
+{"/procedure_size":21,"/rva":320972,"/size":21,"/vaddr":6442771916,"@id":"tlx::_UndoSolo<<lambda_2be062d7e9df5e6b0b0d8fd84f9ab933> >::~_UndoSolo<<lambda_2be062d7e9df5e6b0b0d8fd84f9ab933> >"}

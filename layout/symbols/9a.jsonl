@@ -1,13 +1,13 @@
-{"/rva":163108,"/size":56,"/vaddr":6442614052,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":564552,"/size":0,"/vaddr":6443015496,"@id":"??_C@_1CG@MLKCJKLI@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAh?$AAa?$AAn?$AAd?$AAl?$AAe?$AAc?$AAh?$AAe@"}
-{"/rva":581128,"/size":0,"/vaddr":6443032072,"@id":"??_C@_1CI@DPMKIOBM@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr@"}
-{"/rva":583312,"/size":0,"/vaddr":6443034256,"@id":"??_C@_1FK@CFGDEIAD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAT?$AAo?$AAk?$AAe?$AAn?$AAI@"}
-{"/rva":431744,"/size":0,"/vaddr":6442882688,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAPEAUHSTRING__@@@Z"}
-{"/rva":413636,"/size":240,"/vaddr":6442864580,"@id":"?LogFormatError@TelemetryHelper@IsolationPolicy@@CAXW4ParseOperation@2@PEBG111W4_XML_TYPE@@@Z"}
-{"/rva":314836,"/size":300,"/vaddr":6442765780,"@id":"?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z"}
-{"/rva":186144,"/size":320,"/vaddr":6442637088,"@id":"ConvertStringSDToSDDomainA"}
-{"/rva":378916,"/size":332,"/vaddr":6442829860,"@id":"CredpUnmarshalChar"}
-{"/rva":190124,"/size":100,"/vaddr":6442641068,"@id":"GetBinaryOperandLen"}
-{"/rva":541600,"/size":0,"/vaddr":6442992544,"@id":"JobGuid"}
-{"/procedure_size":34,"/rva":113417,"/size":34,"/vaddr":6442564361,"@id":"LsaLookupClose$filt$1"}
-{"/rva":647520,"/size":0,"/vaddr":6443098464,"@id":"__hmod__USERENV_dll"}
+{"/rva":164820,"/size":56,"/vaddr":6442615764,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":569592,"/size":0,"/vaddr":6443020536,"@id":"??_C@_1CG@MLKCJKLI@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAh?$AAa?$AAn?$AAd?$AAl?$AAe?$AAc?$AAh?$AAe@"}
+{"/rva":568272,"/size":0,"/vaddr":6443019216,"@id":"??_C@_1CI@DPMKIOBM@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr@"}
+{"/rva":572704,"/size":0,"/vaddr":6443023648,"@id":"??_C@_1FK@CFGDEIAD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAT?$AAo?$AAk?$AAe?$AAn?$AAI@"}
+{"/rva":411584,"/size":232,"/vaddr":6442862528,"@id":"?LogFormatError@TelemetryHelper@IsolationPolicy@@CAXW4ParseOperation@2@PEBG111W4_XML_TYPE@@@Z"}
+{"/rva":309680,"/size":292,"/vaddr":6442760624,"@id":"?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z"}
+{"/rva":193936,"/size":336,"/vaddr":6442644880,"@id":"ConvertStringSDToSDDomainA"}
+{"/rva":380620,"/size":332,"/vaddr":6442831564,"@id":"CredpUnmarshalChar"}
+{"/rva":196876,"/size":100,"/vaddr":6442647820,"@id":"GetBinaryOperandLen"}
+{"/rva":520264,"/size":0,"/vaddr":6442971208,"@id":"JobGuid"}
+{"/procedure_size":34,"/rva":448346,"/size":34,"/vaddr":6442899290,"@id":"LsaLookupClose$filt$1"}
+{"/rva":639576,"/size":0,"/vaddr":6443090520,"@id":"__hmod__USERENV_dll"}
+{"/procedure_size":21,"/rva":169084,"/size":21,"/vaddr":6442620028,"@id":"tlx::_UndoSolo<<lambda_ccd32262e7889df1ace4b1110ea40956> >::~_UndoSolo<<lambda_ccd32262e7889df1ace4b1110ea40956> >"}

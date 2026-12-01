@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91632,"/size":96,"@id":"?EtwpIsPathExpandableW@@YAEPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169220,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383748,"/size":92,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189444,"/size":680,"@id":"GetAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98534,"/size":12,"@id":"GetProcessHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89088,"/size":656,"@id":"I_ScRegisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358740,"/size":34,"@id":"LsaStorePrivateData_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99581,"/size":139,"@id":"__imp_load_WindowsCreateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135580,"/size":52,"@id":"??0?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50644,"/size":88,"@id":"?EtwpIsPathExpandableW@@YAEPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177724,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383956,"/size":92,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90764,"/size":700,"@id":"GetAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170874,"/size":12,"@id":"GetProcessHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58080,"/size":944,"@id":"I_ScRegisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330704,"/size":21,"@id":"tlx::_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >::~_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >"}

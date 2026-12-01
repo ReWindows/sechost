@@ -1,8 +1,9 @@
 {"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z","symbol_ids":["?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"]}
 {"@id":"?EtwpChangePrivs@@YAKEPEAK@Z","symbol_ids":["?EtwpChangePrivs@@YAKEPEAK@Z"]}
-{"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z","symbol_ids":["?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z","EtwpIsQpcDeltaEvent"]}
+{"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z","symbol_ids":["?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"]}
 {"@id":"GetDigitFromChar2","symbol_ids":["GetDigitFromChar2"]}
 {"@id":"LsaEnumerateAccountRights","symbol_ids":["LsaEnumerateAccountRights"]}
 {"@id":"LsapClientDecryptRPCUnicodeStringAes","symbol_ids":["LsapClientDecryptRPCUnicodeStringAes"]}
 {"@id":"OpenServiceA","symbol_ids":["OpenServiceA"]}
+{"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind","symbol_ids":["PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"]}
 {"@id":"SddlpAnsiStringToUnicodeString","symbol_ids":["SddlpAnsiStringToUnicodeString"]}

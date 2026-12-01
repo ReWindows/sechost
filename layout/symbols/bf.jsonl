@@ -1,16 +1,15 @@
-{"/rva":581608,"/size":0,"/vaddr":6443032552,"@id":"??_C@_1BO@JJEBCPAG@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAR?$AAo?$AAo?$AAt@"}
-{"/rva":446304,"/size":64,"/vaddr":6442897248,"@id":"??_GXmlParserState@@MEAAPEAXI@Z"}
-{"/rva":446368,"/size":56,"/vaddr":6442897312,"@id":"??_GXmlStreamProcessor@@MEAAPEAXI@Z"}
-{"/rva":423312,"/size":0,"/vaddr":6442874256,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":426804,"/size":568,"/vaddr":6442877748,"@id":"?CreateRacProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/rva":167472,"/size":20,"/vaddr":6442618416,"@id":"?DebugBreak@details@wil@@YAXXZ"}
-{"/rva":326636,"/size":208,"/vaddr":6442777580,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/rva":434256,"/size":112,"/vaddr":6442885200,"@id":"?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
-{"/rva":637024,"/size":0,"/vaddr":6443087968,"@id":"?g_SccNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/rva":96304,"/size":16,"/vaddr":6442547248,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
-{"/rva":92432,"/size":172,"/vaddr":6442543376,"@id":"I_ScUnregisterDeviceNotification"}
-{"/rva":541488,"/size":0,"/vaddr":6442992432,"@id":"IptGuid"}
-{"/rva":649992,"/size":0,"/vaddr":6443100936,"@id":"LpacServicesManagementCapabilitySid"}
-{"/procedure_size":414,"/rva":46016,"/size":414,"/vaddr":6442496960,"@id":"ScSendResponseReceiveControls"}
-{"/procedure_size":34,"/rva":322204,"/size":34,"/vaddr":6442773148,"@id":"`ScGetNotifyThread'::`1'::filt$0"}
-{"/procedure_size":12,"/rva":115696,"/size":12,"/vaddr":6442566640,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}
+{"/rva":10912,"/size":32,"/vaddr":6442461856,"@id":"??0_TRACE_STREAM_CONTEXT@@QEAA@XZ"}
+{"/rva":568840,"/size":0,"/vaddr":6443019784,"@id":"??_C@_1BO@JJEBCPAG@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAR?$AAo?$AAo?$AAt@"}
+{"/rva":433200,"/size":64,"/vaddr":6442884144,"@id":"??_GXmlParserState@@MEAAPEAXI@Z"}
+{"/rva":433264,"/size":56,"/vaddr":6442884208,"@id":"??_GXmlStreamProcessor@@MEAAPEAXI@Z"}
+{"/rva":418496,"/size":548,"/vaddr":6442869440,"@id":"?CreateRacProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/rva":176128,"/size":20,"/vaddr":6442627072,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/rva":343224,"/size":200,"/vaddr":6442794168,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/rva":421392,"/size":96,"/vaddr":6442872336,"@id":"?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/rva":628624,"/size":0,"/vaddr":6443079568,"@id":"?g_SccNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
+{"/rva":443568,"/size":16,"/vaddr":6442894512,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/rva":150688,"/size":172,"/vaddr":6442601632,"@id":"I_ScUnregisterDeviceNotification"}
+{"/rva":520632,"/size":0,"/vaddr":6442971576,"@id":"IptGuid"}
+{"/rva":640832,"/size":0,"/vaddr":6443091776,"@id":"LpacServicesManagementCapabilitySid"}
+{"/procedure_size":34,"/rva":450099,"/size":34,"/vaddr":6442901043,"@id":"`ScGetNotifyThread'::`1'::filt$0"}
+{"/procedure_size":12,"/rva":450928,"/size":12,"/vaddr":6442901872,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

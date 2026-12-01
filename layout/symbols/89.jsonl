@@ -1,6 +1,10 @@
-{"/rva":558000,"/size":0,"/vaddr":6443008944,"@id":"??_C@_13PNBDBPLL@?$AAA@"}
-{"/rva":531440,"/size":0,"/vaddr":6442982384,"@id":"??_C@_17PJMHNJHG@?$AAA?$AAE?$AAS@"}
-{"/rva":430160,"/size":124,"/vaddr":6442881104,"@id":"?GetIids@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/rva":374112,"/size":312,"/vaddr":6442825056,"@id":"CredUnprotectEx"}
-{"/procedure_size":34,"/rva":113781,"/size":34,"/vaddr":6442564725,"@id":"QueryServiceConfigW$filt$0"}
-{"/rva":515056,"/size":0,"/vaddr":6442966000,"@id":"__imp_SetLastError"}
+{"/rva":341504,"/size":20,"/vaddr":6442792448,"@id":"??$?0PEAXUprocess_heap_deleter@wil@@@?$__compressed_pair@PEAXUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAPEAX$$QEAUprocess_heap_deleter@wil@@@Z"}
+{"/rva":321140,"/size":0,"/vaddr":6442772084,"@id":"??1?$_UninitializedAllocation@V?$allocator@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@@utl@@@utl@@QEAA@XZ"}
+{"/rva":526640,"/size":0,"/vaddr":6442977584,"@id":"??_C@_13PNBDBPLL@?$AAA@"}
+{"/rva":576008,"/size":0,"/vaddr":6443026952,"@id":"??_C@_17PJMHNJHG@?$AAA?$AAE?$AAS@"}
+{"/rva":533880,"/size":0,"/vaddr":6442984824,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_5@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":533920,"/size":0,"/vaddr":6442984864,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_3@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":376816,"/size":320,"/vaddr":6442827760,"@id":"CredUnprotectEx"}
+{"/rva":149812,"/size":60,"/vaddr":6442600756,"@id":"CredrEnumerate"}
+{"/procedure_size":34,"/rva":448768,"/size":34,"/vaddr":6442899712,"@id":"QueryServiceConfigW$filt$0"}
+{"/rva":509176,"/size":0,"/vaddr":6442960120,"@id":"__imp_SetLastError"}

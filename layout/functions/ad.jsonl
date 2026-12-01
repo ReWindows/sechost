@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":446192,"/size":48,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308843,"/size":40,"@id":"CreateServiceEx$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310691,"/size":34,"@id":"EnumDependentServicesW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445184,"/size":56,"@id":"LsapCrClearValueToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29036,"/size":48,"@id":"RtlStringCbCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433088,"/size":48,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450391,"/size":40,"@id":"CreateServiceEx$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450477,"/size":34,"@id":"EnumDependentServicesW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427888,"/size":60,"@id":"LsapCrClearValueToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168836,"/size":64,"@id":"RtlStringCbCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173544,"/size":18,"@id":"__imp_load_BCryptDestroyHash"}

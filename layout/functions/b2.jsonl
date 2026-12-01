@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69484,"/size":122,"@id":"?EtwpFreeTraceHandle@@YAK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430512,"/size":16,"@id":"?GetMany@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437428,"/size":44,"@id":"?SafeUnknownDecrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337900,"/size":292,"@id":"?_Rehash@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413140,"/size":52,"@id":"?_Xout_of_range@std@@YAXPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354888,"/size":164,"@id":"LsapCreateNullTerminatedString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113969,"/size":34,"@id":"OpenSCManagerW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322556,"/size":240,"@id":"?EtwpFreeTraceHandle@@YAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422644,"/size":44,"@id":"?SafeUnknownDecrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325272,"/size":248,"@id":"?_Rehash@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411524,"/size":60,"@id":"?_Xout_of_range@std@@YAXPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358228,"/size":172,"@id":"LsapCreateNullTerminatedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447890,"/size":34,"@id":"OpenSCManagerW$filt$1"}
