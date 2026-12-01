@@ -5,5 +5,5 @@
 {"/rva":186636,"/size":260,"/vaddr":6442637580,"@id":"EtwpGetHyperThreadingFlag"}
 {"/rva":45192,"/size":404,"/vaddr":6442496136,"@id":"EtwpStopLogger"}
 {"/rva":69348,"/size":196,"/vaddr":6442520292,"@id":"LsapCreateBindingHandleForLocal"}
-{"/rva":305136,"/size":0,"/vaddr":6442756080,"@id":"PowerGuid"}
+{"/rva":305056,"/size":0,"/vaddr":6442756000,"@id":"PowerGuid"}
 {"/procedure_size":28,"/rva":109419,"/size":28,"/vaddr":6442560363,"@id":"QueryServiceConfigA$filt$0"}

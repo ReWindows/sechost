@@ -1,6 +1,6 @@
 {"/rva":153388,"/size":296,"/vaddr":6442604332,"@id":"EncodeAttributeName"}
 {"/rva":97616,"/size":112,"/vaddr":6442548560,"@id":"GetDefaultIdentityProvider"}
-{"/rva":211928,"/size":472,"/vaddr":6442662872,"@id":"LsapCrGenerateHMACWithSHA512"}
+{"/rva":211744,"/size":472,"/vaddr":6442662688,"@id":"LsapCrGenerateHMACWithSHA512"}
 {"/rva":218608,"/size":0,"/vaddr":6442669552,"@id":"__imp_AdjustTokenPrivileges"}
 {"/rva":217864,"/size":0,"/vaddr":6442668808,"@id":"__imp_DeviceIoControl"}
 {"/rva":219608,"/size":0,"/vaddr":6442670552,"@id":"__imp_RtlFreeAnsiString"}

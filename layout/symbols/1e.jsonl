@@ -2,9 +2,9 @@
 {"/rva":185632,"/size":112,"/vaddr":6442636576,"@id":"EtwpHeapRangeRunDownCallback"}
 {"/procedure_size":28,"/rva":110583,"/size":28,"/vaddr":6442561527,"@id":"GetServiceKeyNameW$filt$0"}
 {"/rva":4112,"/size":208,"/vaddr":6442455056,"@id":"LsaSetInformationPolicy"}
-{"/rva":212612,"/size":1092,"/vaddr":6442663556,"@id":"LsapDecryptUnicodeStringAes"}
+{"/rva":212428,"/size":944,"/vaddr":6442663372,"@id":"LsapDecryptUnicodeStringAes"}
 {"/rva":5820,"/size":88,"/vaddr":6442456764,"@id":"LspUpdatePrivateData"}
-{"/rva":304992,"/size":0,"/vaddr":6442755936,"@id":"SplitIoGuid"}
+{"/rva":304912,"/size":0,"/vaddr":6442755856,"@id":"SplitIoGuid"}
 {"/rva":217664,"/size":0,"/vaddr":6442668608,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":217704,"/size":0,"/vaddr":6442668648,"@id":"__imp_GetFullPathNameW"}
 {"/rva":217968,"/size":0,"/vaddr":6442668912,"@id":"__imp_OpenProcess"}
