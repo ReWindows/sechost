@@ -1,8 +1,8 @@
-{"/rva":488388,"/size":0,"/vaddr":6442939332,"@id":"??_C@_15PCKCLKH@?$AAS?$AAP@"}
-{"/rva":346116,"/size":140,"/vaddr":6442797060,"@id":"?CopyAndAllocateString@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAPEAG@Z"}
-{"/rva":351040,"/size":376,"/vaddr":6442801984,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/rva":488228,"/size":0,"/vaddr":6442939172,"@id":"??_C@_15PCKCLKH@?$AAS?$AAP@"}
+{"/rva":346100,"/size":140,"/vaddr":6442797044,"@id":"?CopyAndAllocateString@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAPEAG@Z"}
+{"/rva":351024,"/size":376,"/vaddr":6442801968,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
 {"/rva":26140,"/size":0,"/vaddr":6442477084,"@id":"?ScSendResponseReceiveControls@@YAKPEAX0KK_KKPEAKPEAPEAGPEAU_SC_CONTROL_MESSAGE_OUT_PARAMS@@@Z"}
-{"/procedure_size":34,"/rva":332509,"/size":34,"/vaddr":6442783453,"@id":"LsaSetSecret_Old$filt$0"}
+{"/procedure_size":34,"/rva":332493,"/size":34,"/vaddr":6442783437,"@id":"LsaSetSecret_Old$filt$0"}
 {"/rva":52528,"/size":296,"/vaddr":6442503472,"@id":"SecpLazyInitIdpCache"}
-{"/rva":495440,"/size":0,"/vaddr":6442946384,"@id":"_GUID_5d2ee1bb_ac42_4a34_90ce_52b83440477e"}
+{"/rva":495280,"/size":0,"/vaddr":6442946224,"@id":"_GUID_5d2ee1bb_ac42_4a34_90ce_52b83440477e"}
 {"/rva":119378,"/size":12,"/vaddr":6442570322,"@id":"__C_specific_handler"}

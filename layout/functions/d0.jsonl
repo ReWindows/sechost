@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174388,"/size":204,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391572,"/size":92,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00UIWeakReferenceSource@@U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174372,"/size":204,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391556,"/size":92,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00UIWeakReferenceSource@@U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5744,"/size":620,"@id":"?EtwpAddFileStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20736,"/size":939,"@id":"?EtwpProcessTraceLog@@YAKPEAPEAU_TRACELOG_CONTEXT@@K_J1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292012,"/size":132,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382304,"/size":52,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405264,"/size":464,"@id":"DeleteIsolationContainer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302916,"/size":220,"@id":"HandleDeviceInstanceEvents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289472,"/size":185,"@id":"RtlStringExHandleOtherFlagsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291996,"/size":132,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382288,"/size":52,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405248,"/size":464,"@id":"DeleteIsolationContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302900,"/size":220,"@id":"HandleDeviceInstanceEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289456,"/size":185,"@id":"RtlStringExHandleOtherFlagsW"}
