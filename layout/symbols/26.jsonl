@@ -1,7 +1,7 @@
-{"/rva":553700,"/size":0,"/vaddr":6443004644,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL@"}
-{"/rva":567456,"/size":0,"/vaddr":6443018400,"@id":"??_C@_1BC@CCHMBIKG@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAp@"}
-{"/rva":576232,"/size":0,"/vaddr":6443027176,"@id":"??_C@_1BI@FBCMDIBN@?$AAm?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs@"}
-{"/rva":565864,"/size":0,"/vaddr":6443016808,"@id":"??_C@_1BM@FJMGANEC@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf@"}
+{"/rva":552868,"/size":0,"/vaddr":6443003812,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL@"}
+{"/rva":566688,"/size":0,"/vaddr":6443017632,"@id":"??_C@_1BC@CCHMBIKG@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAn?$AAp@"}
+{"/rva":575464,"/size":0,"/vaddr":6443026408,"@id":"??_C@_1BI@FBCMDIBN@?$AAm?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs@"}
+{"/rva":565096,"/size":0,"/vaddr":6443016040,"@id":"??_C@_1BM@FJMGANEC@?$AAN?$AAo?$AAt?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf@"}
 {"/rva":429844,"/size":92,"/vaddr":6442880788,"@id":"?Read@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireRead@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
 {"/rva":378112,"/size":80,"/vaddr":6442829056,"@id":"?UnicodeStringToWstring@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBU_UNICODE_STRING@@@Z"}
 {"/rva":452720,"/size":144,"/vaddr":6442903664,"@id":"?output@XmlComment@@UEAAHP6AHPEBG@Z@Z"}
@@ -9,9 +9,9 @@
 {"/rva":97006,"/size":12,"/vaddr":6442547950,"@id":"GetCurrentProcessId"}
 {"/rva":29856,"/size":344,"/vaddr":6442480800,"@id":"LsaLookupTranslateSids"}
 {"/rva":106612,"/size":67,"/vaddr":6442557556,"@id":"LsapFreeAesClearValue"}
-{"/rva":513200,"/size":0,"/vaddr":6442964144,"@id":"__guard_dispatch_icall_fptr"}
-{"/rva":643440,"/size":0,"/vaddr":6443094384,"@id":"__hmod__api_ms_win_core_com_l1_1_0_dll"}
-{"/rva":511720,"/size":0,"/vaddr":6442962664,"@id":"__imp_SubmitThreadpoolWork"}
+{"/rva":512640,"/size":0,"/vaddr":6442963584,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":639344,"/size":0,"/vaddr":6443090288,"@id":"__hmod__api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":511160,"/size":0,"/vaddr":6442962104,"@id":"__imp_SubmitThreadpoolWork"}
 {"/rva":97679,"/size":18,"/vaddr":6442548623,"@id":"__imp_load_RpcBindingSetAuthInfoW"}
 {"/rva":98180,"/size":0,"/vaddr":6442549124,"@id":"__tailMerge_api_ms_win_core_com_l1_1_0_dll"}
-{"/rva":644288,"/size":0,"/vaddr":6443095232,"@id":"g_wil_details_pfnNtUpdateWnfStateData"}
+{"/rva":640192,"/size":0,"/vaddr":6443091136,"@id":"g_wil_details_pfnNtUpdateWnfStateData"}

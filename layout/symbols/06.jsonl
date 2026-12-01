@@ -1,9 +1,9 @@
 {"/rva":391752,"/size":276,"/vaddr":6442842696,"@id":"??0IsolationContainer@@QEAA@XZ"}
 {"/rva":162948,"/size":604,"/vaddr":6442613892,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/rva":379320,"/size":0,"/vaddr":6442830264,"@id":"?InternalRelease@?$ComPtr@U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":645248,"/size":0,"/vaddr":6443096192,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NX_EEA"}
+{"/rva":641152,"/size":0,"/vaddr":6443092096,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NX_EEA"}
 {"/rva":373124,"/size":204,"/vaddr":6442824068,"@id":"CredpMarshalBytes"}
 {"/rva":23520,"/size":52,"/vaddr":6442474464,"@id":"LookupAccountSidLocalW"}
-{"/rva":615796,"/size":0,"/vaddr":6443066740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
-{"/rva":643464,"/size":0,"/vaddr":6443094408,"@id":"__hmod__api_ms_win_security_base_private_l1_1_1_dll"}
-{"/rva":512584,"/size":0,"/vaddr":6442963528,"@id":"__imp_RtlReleaseSRWLockExclusive"}
+{"/rva":615028,"/size":0,"/vaddr":6443065972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":639368,"/size":0,"/vaddr":6443090312,"@id":"__hmod__api_ms_win_security_base_private_l1_1_1_dll"}
+{"/rva":512024,"/size":0,"/vaddr":6442962968,"@id":"__imp_RtlReleaseSRWLockExclusive"}

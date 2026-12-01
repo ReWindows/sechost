@@ -1,5 +1,5 @@
-{"/rva":526440,"/size":0,"/vaddr":6442977384,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
-{"/rva":566376,"/size":0,"/vaddr":6443017320,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":525880,"/size":0,"/vaddr":6442976824,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
+{"/rva":565608,"/size":0,"/vaddr":6443016552,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
 {"/rva":50032,"/size":0,"/vaddr":6442500976,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":165108,"/size":100,"/vaddr":6442616052,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
 {"/rva":107392,"/size":32,"/vaddr":6442558336,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
@@ -7,8 +7,8 @@
 {"/procedure_size":1901,"/rva":61876,"/size":1901,"/vaddr":6442512820,"@id":"EtwpProcessLogHeader"}
 {"/rva":179212,"/size":192,"/vaddr":6442630156,"@id":"GtbpGetSubTreeOfElement"}
 {"/procedure_size":34,"/rva":347536,"/size":34,"/vaddr":6442798480,"@id":"LsaEnumerateAccountRights$filt$0"}
-{"/rva":511848,"/size":0,"/vaddr":6442962792,"@id":"__imp_GetSidSubAuthorityCount"}
-{"/rva":511536,"/size":0,"/vaddr":6442962480,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":512960,"/size":0,"/vaddr":6442963904,"@id":"__imp_RtlAllocateAndInitializeSid"}
+{"/rva":511288,"/size":0,"/vaddr":6442962232,"@id":"__imp_GetSidSubAuthorityCount"}
+{"/rva":510976,"/size":0,"/vaddr":6442961920,"@id":"__imp_ReleaseSemaphore"}
+{"/rva":512400,"/size":0,"/vaddr":6442963344,"@id":"__imp_RtlAllocateAndInitializeSid"}
 {"/rva":97481,"/size":18,"/vaddr":6442548425,"@id":"__imp_load_RpcBindingSetOption"}
-{"/rva":639866,"/size":0,"/vaddr":6443090810,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
+{"/rva":635770,"/size":0,"/vaddr":6443086714,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
