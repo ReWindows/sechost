@@ -1,9 +1,9 @@
-{"/rva":531812,"/size":0,"/vaddr":6442982756,"@id":"??_C@_15JDJLNJLN@?$AAO?$AAA?$AA?$AA@"}
-{"/rva":548848,"/size":0,"/vaddr":6442999792,"@id":"??_C@_1EA@OFJHOIGH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AA?4?$AAA?$AAs?$AA?$CI?$AA?$CG?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/rva":401072,"/size":0,"/vaddr":6442852016,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":353316,"/size":44,"/vaddr":6442804260,"@id":"?Reset@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXXZ"}
-{"/rva":126224,"/size":0,"/vaddr":6442577168,"@id":"I_ScBroadcastServiceControlMessage"}
-{"/procedure_size":168,"/rva":68848,"/size":168,"/vaddr":6442519792,"@id":"RegisterServiceCtrlHandlerHelp"}
-{"/rva":418112,"/size":52,"/vaddr":6442869056,"@id":"ScAStrArraySize"}
+{"/rva":531796,"/size":0,"/vaddr":6442982740,"@id":"??_C@_15JDJLNJLN@?$AAO?$AAA?$AA?$AA@"}
+{"/rva":548832,"/size":0,"/vaddr":6442999776,"@id":"??_C@_1EA@OFJHOIGH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AA?4?$AAA?$AAs?$AA?$CI?$AA?$CG?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?$CJ?$AA?$AA@"}
+{"/rva":400720,"/size":0,"/vaddr":6442851664,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":352868,"/size":44,"/vaddr":6442803812,"@id":"?Reset@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXXZ"}
+{"/rva":125216,"/size":0,"/vaddr":6442576160,"@id":"I_ScBroadcastServiceControlMessage"}
+{"/procedure_size":168,"/rva":68320,"/size":168,"/vaddr":6442519264,"@id":"RegisterServiceCtrlHandlerHelp"}
+{"/rva":417760,"/size":52,"/vaddr":6442868704,"@id":"ScAStrArraySize"}
 {"/rva":483456,"/size":0,"/vaddr":6442934400,"@id":"__imp_OpenProcessToken"}
 {"/rva":610840,"/size":0,"/vaddr":6443061784,"@id":"g_IdpCacheLock"}

@@ -1,6 +1,6 @@
-{"/rva":531836,"/size":0,"/vaddr":6442982780,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL?$AA?$AA@"}
-{"/procedure_size":28,"/rva":349339,"/size":28,"/vaddr":6442800283,"@id":"CredReadDomainCredentialsA$filt$0"}
-{"/rva":318752,"/size":12,"/vaddr":6442769696,"@id":"I_ScRpcBindA"}
-{"/rva":101312,"/size":192,"/vaddr":6442552256,"@id":"RpcClientCapabilityCheck"}
+{"/rva":531820,"/size":0,"/vaddr":6442982764,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL?$AA?$AA@"}
+{"/procedure_size":28,"/rva":348891,"/size":28,"/vaddr":6442799835,"@id":"CredReadDomainCredentialsA$filt$0"}
+{"/rva":318304,"/size":12,"/vaddr":6442769248,"@id":"I_ScRpcBindA"}
+{"/rva":100288,"/size":192,"/vaddr":6442551232,"@id":"RpcClientCapabilityCheck"}
 {"/rva":483688,"/size":0,"/vaddr":6442934632,"@id":"__imp_CompareStringW"}
-{"/procedure_size":28,"/rva":134592,"/size":28,"/vaddr":6442585536,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":134416,"/size":28,"/vaddr":6442585360,"@id":"`ScConvertOffsets64'::`1'::filt$0"}

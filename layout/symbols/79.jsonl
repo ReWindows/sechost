@@ -1,8 +1,8 @@
-{"/rva":394416,"/size":160,"/vaddr":6442845360,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
-{"/rva":105484,"/size":0,"/vaddr":6442556428,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/rva":36612,"/size":96,"/vaddr":6442487556,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":426108,"/size":424,"/vaddr":6442877052,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/rva":326480,"/size":1568,"/vaddr":6442777424,"@id":"ControlTraceA"}
-{"/rva":350560,"/size":227,"/vaddr":6442801504,"@id":"CredWriteDomainCredentialsA"}
+{"/rva":394064,"/size":160,"/vaddr":6442845008,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
+{"/rva":104460,"/size":0,"/vaddr":6442555404,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":36084,"/size":96,"/vaddr":6442487028,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":425756,"/size":424,"/vaddr":6442876700,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/rva":326032,"/size":1568,"/vaddr":6442776976,"@id":"ControlTraceA"}
+{"/rva":350112,"/size":227,"/vaddr":6442801056,"@id":"CredWriteDomainCredentialsA"}
 {"/rva":482608,"/size":0,"/vaddr":6442933552,"@id":"__imp_I_RpcMapWin32Status"}
 {"/rva":484688,"/size":0,"/vaddr":6442935632,"@id":"__imp_RtlCheckTokenMembershipEx"}

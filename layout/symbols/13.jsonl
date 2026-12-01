@@ -1,11 +1,11 @@
-{"/rva":545152,"/size":0,"/vaddr":6442996096,"@id":"??_C@_1BE@PJHKNDNO@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
-{"/rva":545456,"/size":0,"/vaddr":6442996400,"@id":"??_C@_1BK@MMBBMFOB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAa?$AAn?$AAd?$AA?5?$AAs?$AAi?$AAd?$AA?$AA@"}
-{"/rva":408992,"/size":0,"/vaddr":6442859936,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":415616,"/size":172,"/vaddr":6442866560,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":545136,"/size":0,"/vaddr":6442996080,"@id":"??_C@_1BE@PJHKNDNO@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
+{"/rva":545440,"/size":0,"/vaddr":6442996384,"@id":"??_C@_1BK@MMBBMFOB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAa?$AAn?$AAd?$AA?5?$AAs?$AAi?$AAd?$AA?$AA@"}
+{"/rva":408640,"/size":0,"/vaddr":6442859584,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":415264,"/size":172,"/vaddr":6442866208,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
 {"/rva":436688,"/size":0,"/vaddr":6442887632,"@id":"EtwpGuidMap"}
-{"/rva":45952,"/size":320,"/vaddr":6442496896,"@id":"I_ScSendPnPMessage"}
-{"/rva":94516,"/size":92,"/vaddr":6442545460,"@id":"LsaLookupInitialize"}
-{"/rva":110768,"/size":256,"/vaddr":6442561712,"@id":"LsaQueryInformationPolicy"}
-{"/rva":576264,"/size":0,"/vaddr":6443027208,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":45424,"/size":320,"/vaddr":6442496368,"@id":"I_ScSendPnPMessage"}
+{"/rva":93988,"/size":92,"/vaddr":6442544932,"@id":"LsaLookupInitialize"}
+{"/rva":109760,"/size":256,"/vaddr":6442560704,"@id":"LsaQueryInformationPolicy"}
+{"/rva":576136,"/size":0,"/vaddr":6443027080,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":483376,"/size":0,"/vaddr":6442934320,"@id":"__imp_VirtualFreeEx"}
-{"/procedure_size":32,"/rva":84248,"/size":32,"/vaddr":6442535192,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
+{"/procedure_size":32,"/rva":83720,"/size":32,"/vaddr":6442534664,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
