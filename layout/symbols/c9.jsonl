@@ -1,11 +1,11 @@
-{"/rva":312220,"/size":184,"/vaddr":6442763164,"@id":"??$_EqualRangeImpl@U_GUID@@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEBAXU?$integral_constant@_N$0A@@1@AEBU_GUID@@AEAV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@1@2AEA_K@Z"}
-{"/rva":475032,"/size":0,"/vaddr":6442925976,"@id":"??_7?$RuntimeClass@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@WRL@Microsoft@@6B?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@"}
+{"/rva":312492,"/size":184,"/vaddr":6442763436,"@id":"??$_EqualRangeImpl@U_GUID@@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEBAXU?$integral_constant@_N$0A@@1@AEBU_GUID@@AEAV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@1@2AEA_K@Z"}
+{"/rva":479128,"/size":0,"/vaddr":6442930072,"@id":"??_7?$RuntimeClass@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@WRL@Microsoft@@6B?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@"}
 {"/rva":106912,"/size":0,"/vaddr":6442557856,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":46520,"/size":0,"/vaddr":6442497464,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
 {"/rva":18688,"/size":0,"/vaddr":6442469632,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
-{"/rva":360916,"/size":2400,"/vaddr":6442811860,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
-{"/rva":373048,"/size":56,"/vaddr":6442823992,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":361188,"/size":2400,"/vaddr":6442812132,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/rva":373320,"/size":56,"/vaddr":6442824264,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
 {"/procedure_size":488,"/rva":6500,"/size":488,"/vaddr":6442457444,"@id":"EtwpSetupLogFileStreams"}
-{"/rva":334960,"/size":176,"/vaddr":6442785904,"@id":"LsaStorePrivateData"}
+{"/rva":335232,"/size":176,"/vaddr":6442786176,"@id":"LsaStorePrivateData"}
 {"/rva":108736,"/size":212,"/vaddr":6442559680,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
-{"/procedure_size":12,"/rva":134896,"/size":12,"/vaddr":6442585840,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":12,"/rva":135168,"/size":12,"/vaddr":6442586112,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
