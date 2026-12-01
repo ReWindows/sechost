@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125936,"/size":32,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126096,"/size":32,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335488,"/size":160,"@id":"AuditQuerySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76176,"/size":848,"@id":"InitializeSidLookupTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122234,"/size":12,"@id":"RtlVirtualUnwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120256,"/size":64,"@id":"ScWStrArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313265,"/size":34,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345904,"/size":48,"@id":"?GetDesktopWindow@WARBIRD_DELAY_LOAD@@YAPEAUHWND__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126016,"/size":32,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126176,"/size":32,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335504,"/size":160,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76256,"/size":848,"@id":"InitializeSidLookupTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122314,"/size":12,"@id":"RtlVirtualUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120336,"/size":64,"@id":"ScWStrArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313281,"/size":34,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

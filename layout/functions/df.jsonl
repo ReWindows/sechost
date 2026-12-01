@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":139180,"/size":74,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126792,"/size":34,"@id":"ControlServiceExW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113936,"/size":204,"@id":"LsaRetrievePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139260,"/size":74,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126872,"/size":34,"@id":"ControlServiceExW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114016,"/size":204,"@id":"LsaRetrievePrivateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21264,"/size":116,"@id":"NotifyEventSubscriber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94212,"/size":118,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122787,"/size":18,"@id":"__imp_load_RpcImpersonateClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122823,"/size":18,"@id":"__imp_load_RpcRevertToSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94292,"/size":118,"@id":"RtlStringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122867,"/size":18,"@id":"__imp_load_RpcImpersonateClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122903,"/size":18,"@id":"__imp_load_RpcRevertToSelf"}

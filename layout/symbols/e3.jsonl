@@ -1,10 +1,10 @@
 {"/rva":486312,"/size":0,"/vaddr":6442937256,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
 {"/rva":489488,"/size":0,"/vaddr":6442940432,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
-{"/rva":109312,"/size":0,"/vaddr":6442560256,"@id":"?GetTrustLevel@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":375112,"/size":0,"/vaddr":6442826056,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KE@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":421200,"/size":148,"/vaddr":6442872144,"@id":"?addNodeSet@XmlNodeSet@@QEAAHPEAV1@@Z"}
+{"/rva":109392,"/size":0,"/vaddr":6442560336,"@id":"?GetTrustLevel@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":375128,"/size":0,"/vaddr":6442826072,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KE@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":421216,"/size":148,"/vaddr":6442872160,"@id":"?addNodeSet@XmlNodeSet@@QEAAHPEAV1@@Z"}
 {"/procedure_size":207,"/rva":45724,"/size":207,"/vaddr":6442496668,"@id":"EtwpValidateLogFileMode"}
-{"/rva":329664,"/size":336,"/vaddr":6442780608,"@id":"LsapNeutralizeNt4Emulation"}
+{"/rva":329680,"/size":336,"/vaddr":6442780624,"@id":"LsapNeutralizeNt4Emulation"}
 {"/procedure_size":64,"/rva":47340,"/size":64,"/vaddr":6442498284,"@id":"_TRACELOG_CONTEXT::`scalar deleting destructor'"}
 {"/rva":476304,"/size":0,"/vaddr":6442927248,"@id":"__imp_RtlAddAce"}
 {"/rva":476592,"/size":0,"/vaddr":6442927536,"@id":"__imp_RtlInitializeSRWLock"}

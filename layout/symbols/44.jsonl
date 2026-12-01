@@ -1,10 +1,12 @@
 {"/rva":527656,"/size":0,"/vaddr":6442978600,"@id":"??_C@_1CG@KNKKKOAB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAE?$AAv?$AAe?$AAn?$AAt@"}
 {"/rva":538544,"/size":0,"/vaddr":6442989488,"@id":"??_C@_1GG@JOMFFCAI@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt@"}
-{"/rva":389152,"/size":80,"/vaddr":6442840096,"@id":"??_G?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
+{"/rva":389168,"/size":80,"/vaddr":6442840112,"@id":"??_G?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
 {"/rva":46644,"/size":0,"/vaddr":6442497588,"@id":"?EtwpCheckForEnoughFreeSpace@@YAKPEBGKKKK@Z"}
 {"/rva":36216,"/size":220,"/vaddr":6442487160,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":31428,"/size":0,"/vaddr":6442482372,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
-{"/rva":109424,"/size":16,"/vaddr":6442560368,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
+{"/rva":109376,"/size":16,"/vaddr":6442560320,"@id":"?SetBkMode@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
+{"/rva":589824,"/size":0,"/vaddr":6443040768,"@id":"?g_FuncAddress@WARBIRD@@3PAPEAXA"}
+{"/rva":109504,"/size":16,"/vaddr":6442560448,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
 {"/rva":476472,"/size":0,"/vaddr":6442927416,"@id":"__imp_NtOpenKey"}
 {"/rva":476560,"/size":0,"/vaddr":6442927504,"@id":"__imp_NtSetInformationThread"}
 {"/rva":489552,"/size":0,"/vaddr":6442940496,"@id":"__sz_USERENV_dll"}
