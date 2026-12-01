@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":366624,"/size":80,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381804,"/size":172,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117312,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172544,"/size":192,"@id":"ConvertStringSDToSDDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366656,"/size":80,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381836,"/size":172,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117328,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172560,"/size":192,"@id":"ConvertStringSDToSDDomainW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22496,"/size":112,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321808,"/size":128,"@id":"CredpEncodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321840,"/size":128,"@id":"CredpEncodeCredential"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69888,"/size":144,"@id":"OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113944,"/size":18,"@id":"__imp_load_CreateAppContainerProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113960,"/size":18,"@id":"__imp_load_CreateAppContainerProfile"}

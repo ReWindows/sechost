@@ -1,10 +1,10 @@
-{"/rva":364252,"/size":184,"/vaddr":6442815196,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":364284,"/size":184,"/vaddr":6442815228,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":455664,"/size":0,"/vaddr":6442906608,"@id":"??_C@_1HE@EPADLGDB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":94348,"/size":0,"/vaddr":6442545292,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":376784,"/size":96,"/vaddr":6442827728,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":349444,"/size":124,"/vaddr":6442800388,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
-{"/procedure_size":28,"/rva":306744,"/size":28,"/vaddr":6442757688,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/rva":163492,"/size":160,"/vaddr":6442614436,"@id":"LsaLookupClientFindCacheEntryBySid"}
-{"/rva":165120,"/size":112,"/vaddr":6442616064,"@id":"LsaLookupClientGenericTable2Compare"}
+{"/rva":94364,"/size":0,"/vaddr":6442545308,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":376816,"/size":96,"/vaddr":6442827760,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":349476,"/size":124,"/vaddr":6442800420,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
+{"/procedure_size":28,"/rva":306776,"/size":28,"/vaddr":6442757720,"@id":"LsaICLookupNamesWithCreds$filt$0"}
+{"/rva":163508,"/size":160,"/vaddr":6442614452,"@id":"LsaLookupClientFindCacheEntryBySid"}
+{"/rva":165136,"/size":112,"/vaddr":6442616080,"@id":"LsaLookupClientGenericTable2Compare"}
 {"/rva":448248,"/size":0,"/vaddr":6442899192,"@id":"__imp_LocalFree"}
 {"/rva":448904,"/size":0,"/vaddr":6442899848,"@id":"__imp_Sleep"}
