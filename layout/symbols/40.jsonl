@@ -1,9 +1,9 @@
 {"/rva":341412,"/size":76,"/vaddr":6442792356,"@id":"?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z"}
 {"/rva":414608,"/size":48,"/vaddr":6442865552,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
 {"/rva":139072,"/size":16,"/vaddr":6442590016,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
-{"/rva":503984,"/size":0,"/vaddr":6442954928,"@id":"HeapGuid"}
+{"/rva":503424,"/size":0,"/vaddr":6442954368,"@id":"HeapGuid"}
 {"/rva":29376,"/size":48,"/vaddr":6442480320,"@id":"LookupAccountNameLocalW"}
 {"/rva":347832,"/size":176,"/vaddr":6442798776,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
-{"/rva":495368,"/size":0,"/vaddr":6442946312,"@id":"__imp_EtwDeliverDataBlock"}
+{"/rva":494808,"/size":0,"/vaddr":6442945752,"@id":"__imp_EtwDeliverDataBlock"}
 {"/procedure_size":198,"/rva":93208,"/size":198,"/vaddr":6442544152,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > > > > >::_Reallocate"}
 {"/procedure_size":166,"/rva":36180,"/size":166,"/vaddr":6442487124,"@id":"wil::details::EnabledStateManager::SubscribeFeaturePropertyCacheToEnabledStateChanges"}

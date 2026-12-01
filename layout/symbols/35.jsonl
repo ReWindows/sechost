@@ -1,5 +1,5 @@
 {"/rva":36180,"/size":0,"/vaddr":6442487124,"@id":"?SubscribeFeaturePropertyCacheToEnabledStateChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeaturePropertyCache@@W4wil_FeatureChangeTime@@@Z"}
 {"/procedure_size":28,"/rva":348829,"/size":28,"/vaddr":6442799773,"@id":"AuditEnumerateCategories$filt$0"}
 {"/rva":312496,"/size":256,"/vaddr":6442763440,"@id":"LocalRpcBindingSetAuthInfoEx"}
-{"/rva":493480,"/size":0,"/vaddr":6442944424,"@id":"__imp_GetLastError"}
-{"/rva":494816,"/size":0,"/vaddr":6442945760,"@id":"__imp_RtlGetControlSecurityDescriptor"}
+{"/rva":492920,"/size":0,"/vaddr":6442943864,"@id":"__imp_GetLastError"}
+{"/rva":494256,"/size":0,"/vaddr":6442945200,"@id":"__imp_RtlGetControlSecurityDescriptor"}

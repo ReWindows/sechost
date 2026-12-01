@@ -1,10 +1,10 @@
-{"/rva":505904,"/size":0,"/vaddr":6442956848,"@id":"??_C@_1BK@MKCCKLCD@?$AAb?$AAo?$AAt?$AAt?$AAo?$AAm?$AAu?$AAp?$AAa?$AAs?$AAl?$AAr?$AA?$AA@"}
-{"/rva":562768,"/size":0,"/vaddr":6443013712,"@id":"??_C@_1FI@DFFEDHLA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAg?$AAr?$AAe?$AAa?$AAt?$AAe?$AAr?$AA?9?$AAt?$AAh?$AAa?$AAn?$AA?5?$AAs?$AAy?$AAm?$AAb?$AAo?$AAl?$AA?5?$AAi?$AAn?$AA?5@"}
+{"/rva":505344,"/size":0,"/vaddr":6442956288,"@id":"??_C@_1BK@MKCCKLCD@?$AAb?$AAo?$AAt?$AAt?$AAo?$AAm?$AAu?$AAp?$AAa?$AAs?$AAl?$AAr?$AA?$AA@"}
+{"/rva":561904,"/size":0,"/vaddr":6443012848,"@id":"??_C@_1FI@DFFEDHLA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAg?$AAr?$AAe?$AAa?$AAt?$AAe?$AAr?$AA?9?$AAt?$AAh?$AAa?$AAn?$AA?5?$AAs?$AAy?$AAm?$AAb?$AAo?$AAl?$AA?5?$AAi?$AAn?$AA?5@"}
 {"/rva":406800,"/size":80,"/vaddr":6442857744,"@id":"??_G?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
 {"/rva":12640,"/size":140,"/vaddr":6442463584,"@id":"GetConditionToken"}
 {"/rva":119452,"/size":40,"/vaddr":6442570396,"@id":"LsapCreateLspPrivateDataBindingHandle"}
 {"/rva":138848,"/size":0,"/vaddr":6442589792,"@id":"__chkstk"}
-{"/rva":494776,"/size":0,"/vaddr":6442945720,"@id":"__imp_BCryptEncrypt"}
-{"/rva":493856,"/size":0,"/vaddr":6442944800,"@id":"__imp_GetProcessTimes"}
-{"/rva":494176,"/size":0,"/vaddr":6442945120,"@id":"__imp_OpenSemaphoreW"}
-{"/rva":588624,"/size":0,"/vaddr":6443039568,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}
+{"/rva":494216,"/size":0,"/vaddr":6442945160,"@id":"__imp_BCryptEncrypt"}
+{"/rva":493296,"/size":0,"/vaddr":6442944240,"@id":"__imp_GetProcessTimes"}
+{"/rva":493616,"/size":0,"/vaddr":6442944560,"@id":"__imp_OpenSemaphoreW"}
+{"/rva":587760,"/size":0,"/vaddr":6443038704,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}

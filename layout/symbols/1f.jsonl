@@ -9,7 +9,7 @@
 {"/rva":352864,"/size":255,"/vaddr":6442803808,"@id":"CredFindBestCredentialW"}
 {"/rva":59444,"/size":256,"/vaddr":6442510388,"@id":"EtwpGetNextEventOffsetType"}
 {"/rva":46944,"/size":224,"/vaddr":6442497888,"@id":"OpenSCManagerW"}
-{"/rva":493960,"/size":0,"/vaddr":6442944904,"@id":"__imp_GetCurrentProcessId"}
-{"/rva":495200,"/size":0,"/vaddr":6442946144,"@id":"__imp_RtlCreateServiceSid"}
-{"/rva":493248,"/size":0,"/vaddr":6442944192,"@id":"__imp_memcpy_s"}
+{"/rva":493400,"/size":0,"/vaddr":6442944344,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":494640,"/size":0,"/vaddr":6442945584,"@id":"__imp_RtlCreateServiceSid"}
+{"/rva":492688,"/size":0,"/vaddr":6442943632,"@id":"__imp_memcpy_s"}
 {"/procedure_size":193,"/rva":33232,"/size":193,"/vaddr":6442484176,"@id":"wil_QueryFeatureState"}
