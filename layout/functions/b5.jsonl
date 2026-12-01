@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":385848,"/size":148,"@id":"?CreateIsolationContainerInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304296,"/size":196,"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304492,"/size":24,"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358972,"/size":816,"@id":"?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88980,"/size":174,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405368,"/size":520,"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286655,"/size":40,"@id":"ChangeServiceConfigA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290224,"/size":1075,"@id":"CreateServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320784,"/size":132,"@id":"LsaRemoveAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384176,"/size":96,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386232,"/size":148,"@id":"?CreateIsolationContainerInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304648,"/size":196,"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304844,"/size":24,"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359356,"/size":816,"@id":"?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89284,"/size":174,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405752,"/size":520,"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287007,"/size":40,"@id":"ChangeServiceConfigA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290576,"/size":1075,"@id":"CreateServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321168,"/size":132,"@id":"LsaRemoveAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384560,"/size":96,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::`scalar deleting destructor'"}

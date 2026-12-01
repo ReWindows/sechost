@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":89276,"/size":212,"@id":"??0PredefinedIsolationManifests@@AEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372236,"/size":128,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373604,"/size":124,"@id":"?stoul@std@@YAKAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@PEA_KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186388,"/size":68,"@id":"GetDigitFromChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127068,"/size":34,"@id":"LsaInternalClientLookupSids$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64304,"/size":100,"@id":"LsapLookupVerifyReturnedNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46816,"/size":668,"@id":"ProcessTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89580,"/size":212,"@id":"??0PredefinedIsolationManifests@@AEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372620,"/size":128,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373988,"/size":124,"@id":"?stoul@std@@YAKAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@PEA_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186740,"/size":68,"@id":"GetDigitFromChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127454,"/size":34,"@id":"LsaInternalClientLookupSids$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64880,"/size":100,"@id":"LsapLookupVerifyReturnedNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46944,"/size":668,"@id":"ProcessTrace"}

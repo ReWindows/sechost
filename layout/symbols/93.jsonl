@@ -1,14 +1,14 @@
-{"/rva":525560,"/size":0,"/vaddr":6442976504,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe@"}
-{"/rva":411520,"/size":0,"/vaddr":6442862464,"@id":"??_EXmlProcInst@@UEAAPEAXI@Z"}
-{"/rva":338504,"/size":52,"/vaddr":6442789448,"@id":"?free@XWinRT@@YAXPEAX@Z"}
-{"/procedure_size":34,"/rva":333068,"/size":34,"/vaddr":6442784012,"@id":"CredGetTargetInfoW$filt$0"}
-{"/rva":333248,"/size":279,"/vaddr":6442784192,"@id":"CredReadA"}
-{"/procedure_size":186,"/rva":379120,"/size":186,"/vaddr":6442830064,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>"}
-{"/rva":21744,"/size":20,"/vaddr":6442472688,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/rva":555368,"/size":0,"/vaddr":6443006312,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
-{"/rva":465360,"/size":0,"/vaddr":6442916304,"@id":"__imp_CreateThreadpoolWork"}
-{"/rva":465840,"/size":0,"/vaddr":6442916784,"@id":"__imp_RtlAddAccessAllowedAceEx"}
-{"/rva":466192,"/size":0,"/vaddr":6442917136,"@id":"__imp_RtlRunOnceExecuteOnce"}
-{"/rva":119701,"/size":139,"/vaddr":6442570645,"@id":"__imp_load_RoGetActivationFactory"}
-{"/procedure_size":107,"/rva":382484,"/size":107,"/vaddr":6442833428,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::FTMEventDelegate"}
-{"/rva":465104,"/size":0,"/vaddr":6442916048,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":529544,"/size":0,"/vaddr":6442980488,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe@"}
+{"/rva":411904,"/size":0,"/vaddr":6442862848,"@id":"??_EXmlProcInst@@UEAAPEAXI@Z"}
+{"/rva":338888,"/size":52,"/vaddr":6442789832,"@id":"?free@XWinRT@@YAXPEAX@Z"}
+{"/procedure_size":34,"/rva":333452,"/size":34,"/vaddr":6442784396,"@id":"CredGetTargetInfoW$filt$0"}
+{"/rva":333632,"/size":279,"/vaddr":6442784576,"@id":"CredReadA"}
+{"/procedure_size":186,"/rva":379504,"/size":186,"/vaddr":6442830448,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>"}
+{"/rva":21872,"/size":20,"/vaddr":6442472816,"@id":"RegisterServiceCtrlHandlerExW"}
+{"/rva":559328,"/size":0,"/vaddr":6443010272,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
+{"/rva":468064,"/size":0,"/vaddr":6442919008,"@id":"__imp_CreateThreadpoolWork"}
+{"/rva":468544,"/size":0,"/vaddr":6442919488,"@id":"__imp_RtlAddAccessAllowedAceEx"}
+{"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"__imp_RtlRunOnceExecuteOnce"}
+{"/rva":120005,"/size":139,"/vaddr":6442570949,"@id":"__imp_load_RoGetActivationFactory"}
+{"/procedure_size":107,"/rva":382868,"/size":107,"/vaddr":6442833812,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::FTMEventDelegate"}
+{"/rva":467808,"/size":0,"/vaddr":6442918752,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}
