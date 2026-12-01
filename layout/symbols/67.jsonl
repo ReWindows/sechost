@@ -1,6 +1,6 @@
 {"/rva":10944,"/size":76,"/vaddr":6442461888,"@id":"CredpConvertStringSize"}
-{"/rva":145056,"/size":416,"/vaddr":6442596000,"@id":"LookupAccountSidLocalA"}
-{"/rva":147992,"/size":156,"/vaddr":6442598936,"@id":"LsaLookupClientGrowTranslatedSidsList"}
+{"/rva":145072,"/size":416,"/vaddr":6442596016,"@id":"LookupAccountSidLocalA"}
+{"/rva":147856,"/size":156,"/vaddr":6442598800,"@id":"LsaLookupClientGrowTranslatedSidsList"}
 {"/rva":50116,"/size":556,"/vaddr":6442501060,"@id":"QuerySecurityDescriptorValue"}
-{"/rva":214312,"/size":0,"/vaddr":6442665256,"@id":"__imp_GetSystemFirmwareTable"}
-{"/rva":213464,"/size":0,"/vaddr":6442664408,"@id":"__imp__i64tow_s"}
+{"/rva":218408,"/size":0,"/vaddr":6442669352,"@id":"__imp_GetSystemFirmwareTable"}
+{"/rva":217560,"/size":0,"/vaddr":6442668504,"@id":"__imp__i64tow_s"}

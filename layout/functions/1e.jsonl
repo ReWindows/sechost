@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205347,"/size":28,"@id":"CredGetTargetInfoA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188816,"/size":112,"@id":"EtwpHeapRangeRunDownCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111655,"/size":28,"@id":"GetServiceKeyNameW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205363,"/size":28,"@id":"CredGetTargetInfoA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188832,"/size":112,"@id":"EtwpHeapRangeRunDownCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111671,"/size":28,"@id":"GetServiceKeyNameW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":208,"@id":"LsaSetInformationPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5640,"/size":88,"@id":"LspUpdatePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107536,"/size":32,"@id":"__imp_load_EtwLogSysConfigExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107552,"/size":32,"@id":"__imp_load_EtwLogSysConfigExtension"}

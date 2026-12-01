@@ -1,7 +1,7 @@
-{"/rva":297480,"/size":0,"/vaddr":6442748424,"@id":"??_C@_1CE@ILFEMOIK@?$AAT?$AAo?$AAt?$AAa?$AAl?$AAU?$AAs?$AAe?$AAd?$AAC?$AAl?$AAu?$AAs?$AAt?$AAe?$AAr?$AAs?$AA?$AA@"}
-{"/rva":166928,"/size":979,"/vaddr":6442617872,"@id":"CreateServiceA"}
+{"/rva":301576,"/size":0,"/vaddr":6442752520,"@id":"??_C@_1CE@ILFEMOIK@?$AAT?$AAo?$AAt?$AAa?$AAl?$AAU?$AAs?$AAe?$AAd?$AAC?$AAl?$AAu?$AAs?$AAt?$AAe?$AAr?$AAs?$AA?$AA@"}
+{"/rva":166944,"/size":979,"/vaddr":6442617888,"@id":"CreateServiceA"}
 {"/rva":4544,"/size":224,"/vaddr":6442455488,"@id":"LsaOpenSecret"}
-{"/rva":212416,"/size":252,"/vaddr":6442663360,"@id":"LsapCrDecryptValue"}
-{"/rva":214464,"/size":0,"/vaddr":6442665408,"@id":"__imp_EqualDomainSid"}
-{"/rva":215104,"/size":0,"/vaddr":6442666048,"@id":"__imp_RtlValidAcl"}
-{"/rva":213472,"/size":0,"/vaddr":6442664416,"@id":"__imp___C_specific_handler"}
+{"/rva":212432,"/size":252,"/vaddr":6442663376,"@id":"LsapCrDecryptValue"}
+{"/rva":218560,"/size":0,"/vaddr":6442669504,"@id":"__imp_EqualDomainSid"}
+{"/rva":219200,"/size":0,"/vaddr":6442670144,"@id":"__imp_RtlValidAcl"}
+{"/rva":217568,"/size":0,"/vaddr":6442668512,"@id":"__imp___C_specific_handler"}
