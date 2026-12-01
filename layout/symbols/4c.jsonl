@@ -1,14 +1,14 @@
-{"/rva":498220,"/size":0,"/vaddr":6442949164,"@id":"??_C@_13HADIAKP@?$AAS?$AA?$AA@"}
+{"/rva":498940,"/size":0,"/vaddr":6442949884,"@id":"??_C@_13HADIAKP@?$AAS?$AA?$AA@"}
 {"/rva":385296,"/size":116,"/vaddr":6442836240,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@@Z"}
 {"/rva":624072,"/size":0,"/vaddr":6443075016,"@id":"?id@?$num_put@DV?$back_insert_iterator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@@std@@2V0locale@2@A"}
 {"/procedure_size":28,"/rva":355844,"/size":28,"/vaddr":6442806788,"@id":"CredRestoreCredentials$filt$0"}
 {"/procedure_size":28,"/rva":346615,"/size":28,"/vaddr":6442797559,"@id":"LsaRetrievePrivateData_Old$filt$1"}
 {"/rva":344056,"/size":260,"/vaddr":6442795000,"@id":"LsapCreateBindingHandleForLookup"}
 {"/rva":367532,"/size":156,"/vaddr":6442818476,"@id":"_TlgWrite"}
-{"/rva":493584,"/size":0,"/vaddr":6442944528,"@id":"__imp_InitializeCriticalSectionEx"}
-{"/rva":492800,"/size":0,"/vaddr":6442943744,"@id":"__imp__initterm_e"}
+{"/rva":494304,"/size":0,"/vaddr":6442945248,"@id":"__imp_InitializeCriticalSectionEx"}
+{"/rva":493520,"/size":0,"/vaddr":6442944464,"@id":"__imp__initterm_e"}
 {"/rva":129737,"/size":18,"/vaddr":6442580681,"@id":"__imp_load_SystemFunction041"}
 {"/rva":127920,"/size":336,"/vaddr":6442578864,"@id":"__report_gsfailure"}
-{"/rva":495368,"/size":0,"/vaddr":6442946312,"@id":"__xc_z"}
+{"/rva":496088,"/size":0,"/vaddr":6442947032,"@id":"__xc_z"}
 {"/procedure_size":43,"/rva":4160,"/size":43,"/vaddr":6442455104,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
 {"/rva":647208,"/size":0,"/vaddr":6443098152,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLA"}

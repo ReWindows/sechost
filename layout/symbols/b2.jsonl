@@ -1,6 +1,7 @@
-{"/rva":504832,"/size":0,"/vaddr":6442955776,"@id":"??_C@_1CM@FDHOEIGK@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAr?$AAe?$AAm?$AAo?$AAt?$AAe?$AAi?$AAm?$AAa?$AAg?$AAe?$AAl?$AAo?$AAa?$AAd?$AAs?$AA?$AA@"}
-{"/rva":545024,"/size":0,"/vaddr":6442995968,"@id":"??_C@_1M@GEKELKOD@?$AA?$AI?$AA?$AH?$AA?$AM?$AA?6?$AA?$AN?$AA?$AA@"}
-{"/rva":520256,"/size":0,"/vaddr":6442971200,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf?$AA?$AA@"}
+{"/rva":505552,"/size":0,"/vaddr":6442956496,"@id":"??_C@_1CM@FDHOEIGK@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAr?$AAe?$AAm?$AAo?$AAt?$AAe?$AAi?$AAm?$AAa?$AAg?$AAe?$AAl?$AAo?$AAa?$AAd?$AAs?$AA?$AA@"}
+{"/rva":546144,"/size":0,"/vaddr":6442997088,"@id":"??_C@_1M@GEKELKOD@?$AA?$AI?$AA?$AH?$AA?$AM?$AA?6?$AA?$AN?$AA?$AA@"}
+{"/rva":521168,"/size":0,"/vaddr":6442972112,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf?$AA?$AA@"}
+{"/rva":358768,"/size":0,"/vaddr":6442809712,"@id":"?CreateCompatibleDC@WARBIRD_DELAY_LOAD@@YAPEAUHDC__@@PEAU2@@Z"}
 {"/rva":80220,"/size":148,"/vaddr":6442531164,"@id":"?EtwpFreeTraceHandle@@YAK_K@Z"}
 {"/rva":413456,"/size":16,"/vaddr":6442864400,"@id":"?GetMany@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
 {"/rva":134380,"/size":40,"/vaddr":6442585324,"@id":"?SafeUnknownDecrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
@@ -8,6 +9,6 @@
 {"/rva":624560,"/size":0,"/vaddr":6443075504,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
 {"/rva":344316,"/size":152,"/vaddr":6442795260,"@id":"LsapCreateNullTerminatedString"}
 {"/procedure_size":28,"/rva":140034,"/size":28,"/vaddr":6442590978,"@id":"OpenSCManagerW$filt$1"}
-{"/rva":560448,"/size":0,"/vaddr":6443011392,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":561568,"/size":0,"/vaddr":6443012512,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":647264,"/size":0,"/vaddr":6443098208,"@id":"__imp_CoTaskMemAlloc"}
-{"/rva":510376,"/size":0,"/vaddr":6442961320,"@id":"__real@43f0000000000000"}
+{"/rva":511096,"/size":0,"/vaddr":6442962040,"@id":"__real@43f0000000000000"}

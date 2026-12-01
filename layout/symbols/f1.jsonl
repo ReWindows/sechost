@@ -1,3 +1,4 @@
+{"/rva":358768,"/size":0,"/vaddr":6442809712,"@id":"?GetDesktopWindow@WARBIRD_DELAY_LOAD@@YAPEAUHWND__@@XZ"}
 {"/rva":139072,"/size":0,"/vaddr":6442590016,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
 {"/rva":139152,"/size":0,"/vaddr":6442590096,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":350064,"/size":141,"/vaddr":6442801008,"@id":"AuditQuerySecurity"}
@@ -6,7 +7,7 @@
 {"/rva":129466,"/size":12,"/vaddr":6442580410,"@id":"RtlVirtualUnwind"}
 {"/rva":127404,"/size":68,"/vaddr":6442578348,"@id":"ScWStrArraySize"}
 {"/procedure_size":70,"/rva":41000,"/size":70,"/vaddr":6442491944,"@id":"StringCbCopyW"}
-{"/rva":587400,"/size":0,"/vaddr":6443038344,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
-{"/rva":494488,"/size":0,"/vaddr":6442945432,"@id":"__imp_RtlAddMandatoryAce"}
-{"/rva":493224,"/size":0,"/vaddr":6442944168,"@id":"__imp_UnmapViewOfFile"}
+{"/rva":588520,"/size":0,"/vaddr":6443039464,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
+{"/rva":495208,"/size":0,"/vaddr":6442946152,"@id":"__imp_RtlAddMandatoryAce"}
+{"/rva":493944,"/size":0,"/vaddr":6442944888,"@id":"__imp_UnmapViewOfFile"}
 {"/procedure_size":28,"/rva":325309,"/size":28,"/vaddr":6442776253,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

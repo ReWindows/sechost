@@ -1,3 +1,4 @@
+{"/rva":112608,"/size":16,"/vaddr":6442563552,"@id":"?MulDiv@WARBIRD_DELAY_LOAD@@YAHHHH@Z"}
 {"/rva":50168,"/size":0,"/vaddr":6442501112,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
 {"/rva":325344,"/size":620,"/vaddr":6442776288,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
 {"/rva":381448,"/size":728,"/vaddr":6442832392,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@Z"}
@@ -5,5 +6,5 @@
 {"/procedure_size":28,"/rva":141310,"/size":28,"/vaddr":6442592254,"@id":"CredProfileLoadedEx$filt$0"}
 {"/procedure_size":456,"/rva":74220,"/size":456,"/vaddr":6442525164,"@id":"EtwpStopLogger"}
 {"/rva":111468,"/size":196,"/vaddr":6442562412,"@id":"LsapCreateBindingHandleForLocal"}
-{"/rva":541792,"/size":0,"/vaddr":6442992736,"@id":"PowerGuid"}
+{"/rva":542912,"/size":0,"/vaddr":6442993856,"@id":"PowerGuid"}
 {"/procedure_size":28,"/rva":141728,"/size":28,"/vaddr":6442592672,"@id":"QueryServiceConfigA$filt$0"}

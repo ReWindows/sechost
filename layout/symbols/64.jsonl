@@ -6,7 +6,7 @@
 {"/rva":198500,"/size":304,"/vaddr":6442649444,"@id":"EncodeAttributeName"}
 {"/rva":126128,"/size":112,"/vaddr":6442577072,"@id":"GetDefaultIdentityProvider"}
 {"/rva":135664,"/size":472,"/vaddr":6442586608,"@id":"LsapCrGenerateHMACWithSHA512"}
-{"/rva":494072,"/size":0,"/vaddr":6442945016,"@id":"__imp_AdjustTokenPrivileges"}
-{"/rva":493096,"/size":0,"/vaddr":6442944040,"@id":"__imp_DeviceIoControl"}
-{"/rva":494776,"/size":0,"/vaddr":6442945720,"@id":"__imp_RtlFreeAnsiString"}
-{"/rva":492728,"/size":0,"/vaddr":6442943672,"@id":"__imp_memcpy"}
+{"/rva":494792,"/size":0,"/vaddr":6442945736,"@id":"__imp_AdjustTokenPrivileges"}
+{"/rva":493816,"/size":0,"/vaddr":6442944760,"@id":"__imp_DeviceIoControl"}
+{"/rva":495496,"/size":0,"/vaddr":6442946440,"@id":"__imp_RtlFreeAnsiString"}
+{"/rva":493448,"/size":0,"/vaddr":6442944392,"@id":"__imp_memcpy"}

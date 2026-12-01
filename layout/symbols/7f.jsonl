@@ -1,12 +1,12 @@
-{"/rva":545072,"/size":0,"/vaddr":6442996016,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException?$AA@"}
-{"/rva":546720,"/size":0,"/vaddr":6442997664,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":558656,"/size":0,"/vaddr":6443009600,"@id":"??_C@_1FA@PKGMFBAM@?$AAa?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?5?$AAb?$AAu?$AAf?$AAf?$AAe?$AAr?$AA?5?$AAa?$AAl?$AAl?$AAo?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?5@"}
-{"/rva":559600,"/size":0,"/vaddr":6443010544,"@id":"??_C@_1GE@LKDJAGBC@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?9?$AA?$DO?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAW?$AAa?$AAt?$AAc@"}
+{"/rva":546192,"/size":0,"/vaddr":6442997136,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException?$AA@"}
+{"/rva":547840,"/size":0,"/vaddr":6442998784,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
+{"/rva":559776,"/size":0,"/vaddr":6443010720,"@id":"??_C@_1FA@PKGMFBAM@?$AAa?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?5?$AAb?$AAu?$AAf?$AAf?$AAe?$AAr?$AA?5?$AAa?$AAl?$AAl?$AAo?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?5@"}
+{"/rva":560720,"/size":0,"/vaddr":6443011664,"@id":"??_C@_1GE@LKDJAGBC@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?9?$AA?$DO?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAW?$AAa?$AAt?$AAc@"}
 {"/rva":61732,"/size":0,"/vaddr":6442512676,"@id":"?EtwpValidateBuffer@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":14016,"/size":144,"/vaddr":6442464960,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
 {"/procedure_size":34,"/rva":316315,"/size":34,"/vaddr":6442767259,"@id":"CreateServiceA$filt$0"}
 {"/rva":31860,"/size":108,"/vaddr":6442482804,"@id":"LsapVerifyReturnedNames"}
 {"/rva":45744,"/size":80,"/vaddr":6442496688,"@id":"QueryServiceStatus"}
-{"/rva":495216,"/size":0,"/vaddr":6442946160,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
+{"/rva":495936,"/size":0,"/vaddr":6442946880,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
 {"/rva":622912,"/size":0,"/vaddr":6443073856,"@id":"gDomainSidLookup"}
 {"/rva":623228,"/size":0,"/vaddr":6443074172,"@id":"gbDnsDomainSidCached"}

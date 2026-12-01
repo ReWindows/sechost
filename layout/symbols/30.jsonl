@@ -1,6 +1,6 @@
-{"/rva":556216,"/size":0,"/vaddr":6443007160,"@id":"??_C@_19MLBBEMBH@?$AAd?$AAa?$AAt?$AAa?$AA?$AA@"}
-{"/rva":507712,"/size":0,"/vaddr":6442958656,"@id":"??_C@_1BA@IMLGMNLL@?$AAW?$AAi?$AAn?$AAS?$AAt?$AAa?$AA0?$AA?$AA@"}
-{"/rva":559392,"/size":0,"/vaddr":6443010336,"@id":"??_C@_1FE@FJGAABBH@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAd?$AAe?$AAd?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi?$AAo?$AAn?$AAF?$AAo?$AAr?$AAe?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAS?$AAe?$AAs?$AAs?$AAi@"}
+{"/rva":557336,"/size":0,"/vaddr":6443008280,"@id":"??_C@_19MLBBEMBH@?$AAd?$AAa?$AAt?$AAa?$AA?$AA@"}
+{"/rva":508432,"/size":0,"/vaddr":6442959376,"@id":"??_C@_1BA@IMLGMNLL@?$AAW?$AAi?$AAn?$AAS?$AAt?$AAa?$AA0?$AA?$AA@"}
+{"/rva":560512,"/size":0,"/vaddr":6443011456,"@id":"??_C@_1FE@FJGAABBH@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAd?$AAe?$AAd?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi?$AAo?$AAn?$AAF?$AAo?$AAr?$AAe?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAS?$AAe?$AAs?$AAs?$AAi@"}
 {"/rva":407360,"/size":56,"/vaddr":6442858304,"@id":"??_GWeakReferenceImpl@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":416568,"/size":0,"/vaddr":6442867512,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":434368,"/size":16,"/vaddr":6442885312,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"}
@@ -10,7 +10,7 @@
 {"/rva":30092,"/size":340,"/vaddr":6442481036,"@id":"LsaInternalClientLookupNames"}
 {"/rva":131596,"/size":359,"/vaddr":6442582540,"@id":"LsaQuerySecretAes"}
 {"/rva":622816,"/size":0,"/vaddr":6443073760,"@id":"RootDomSidBuf"}
-{"/rva":493472,"/size":0,"/vaddr":6442944416,"@id":"__imp_RegNotifyChangeKeyValue"}
-{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"__imp_UuidEqual"}
-{"/rva":492536,"/size":0,"/vaddr":6442943480,"@id":"__imp__wcsicmp"}
+{"/rva":494192,"/size":0,"/vaddr":6442945136,"@id":"__imp_RegNotifyChangeKeyValue"}
+{"/rva":492976,"/size":0,"/vaddr":6442943920,"@id":"__imp_UuidEqual"}
+{"/rva":493256,"/size":0,"/vaddr":6442944200,"@id":"__imp__wcsicmp"}
 {"/procedure_size":31,"/rva":100072,"/size":31,"/vaddr":6442551016,"@id":"wil::details::WilApi_RecordFeatureUsage"}

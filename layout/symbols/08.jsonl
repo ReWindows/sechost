@@ -7,6 +7,6 @@
 {"/procedure_size":34,"/rva":140896,"/size":34,"/vaddr":6442591840,"@id":"ChangeServiceConfigW$filt$0"}
 {"/rva":201656,"/size":284,"/vaddr":6442652600,"@id":"GetValueType"}
 {"/procedure_size":35,"/rva":336397,"/size":35,"/vaddr":6442787341,"@id":"TraceQueryInformation$fin$0"}
-{"/rva":492936,"/size":0,"/vaddr":6442943880,"@id":"__imp_RaiseFailFastException"}
-{"/rva":494416,"/size":0,"/vaddr":6442945360,"@id":"__imp_RtlSetGroupSecurityDescriptor"}
+{"/rva":493656,"/size":0,"/vaddr":6442944600,"@id":"__imp_RaiseFailFastException"}
+{"/rva":495136,"/size":0,"/vaddr":6442946080,"@id":"__imp_RtlSetGroupSecurityDescriptor"}
 {"/procedure_size":71,"/rva":33432,"/size":71,"/vaddr":6442484376,"@id":"wil_details_StagingConfig_AreAnyFeaturesConfigured"}

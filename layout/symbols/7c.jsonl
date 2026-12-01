@@ -1,5 +1,5 @@
 {"/rva":376140,"/size":224,"/vaddr":6442827084,"@id":"??ADeviceCapabilitySids@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV12@@Z"}
-{"/rva":556168,"/size":0,"/vaddr":6443007112,"@id":"??_C@_19HHIIBINK@?$AAn?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":557288,"/size":0,"/vaddr":6443008232,"@id":"??_C@_19HHIIBINK@?$AAn?$AAa?$AAm?$AAe?$AA?$AA@"}
 {"/rva":406960,"/size":0,"/vaddr":6442857904,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
 {"/rva":33664,"/size":0,"/vaddr":6442484608,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
 {"/rva":133448,"/size":40,"/vaddr":6442584392,"@id":"?Reset@?$SP@PEAGV?$SP_MEM@PEAG@@@@QEAAXXZ"}
@@ -8,7 +8,7 @@
 {"/rva":316432,"/size":1056,"/vaddr":6442767376,"@id":"CreateServiceEx"}
 {"/rva":185424,"/size":336,"/vaddr":6442636368,"@id":"LookupAccountNameLocalA"}
 {"/rva":321248,"/size":153,"/vaddr":6442772192,"@id":"QueryServiceObjectSecurity"}
-{"/rva":493104,"/size":0,"/vaddr":6442944048,"@id":"__imp_GetOverlappedResult"}
-{"/rva":560456,"/size":0,"/vaddr":6443011400,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":493824,"/size":0,"/vaddr":6442944768,"@id":"__imp_GetOverlappedResult"}
+{"/rva":561576,"/size":0,"/vaddr":6443012520,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":127840,"/size":36,"/vaddr":6442578784,"@id":"__security_check_cookie"}
 {"/procedure_size":77,"/rva":42240,"/size":77,"/vaddr":6442493184,"@id":"wil::mutex_t<wil::details::unique_storage<wil::details::resource_policy<void * __ptr64,void (__cdecl*)(void * __ptr64),&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void * __ptr64,0,std::nullptr_t> >,wil::err_returncode_policy>::acquire"}

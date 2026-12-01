@@ -1,10 +1,10 @@
-{"/rva":556104,"/size":0,"/vaddr":6443007048,"@id":"??_C@_0BD@OLBABOEK@vector?$DMT?$DO?5too?5long?$AA@"}
-{"/rva":547384,"/size":0,"/vaddr":6442998328,"@id":"??_C@_0DG@MKBHFNPC@SYSTEM?2CurrentControlSet?2Service@"}
-{"/rva":556372,"/size":0,"/vaddr":6443007316,"@id":"??_C@_13DMCFHHKM@?$AA3?$AA?$AA@"}
-{"/rva":542856,"/size":0,"/vaddr":6442993800,"@id":"??_C@_15EKKGGDNK@?$AAK?$AAR?$AA?$AA@"}
-{"/rva":545412,"/size":0,"/vaddr":6442996356,"@id":"??_C@_15OIDPIEAL@?$AAT?$AAB?$AA?$AA@"}
-{"/rva":546048,"/size":0,"/vaddr":6442996992,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd?$AAP?$AAi?$AAp?$AAe?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
-{"/rva":558896,"/size":0,"/vaddr":6443009840,"@id":"??_C@_1IA@FCBCCFED@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo?$AAc?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt?$AAe?$AA?5@"}
+{"/rva":557224,"/size":0,"/vaddr":6443008168,"@id":"??_C@_0BD@OLBABOEK@vector?$DMT?$DO?5too?5long?$AA@"}
+{"/rva":548504,"/size":0,"/vaddr":6442999448,"@id":"??_C@_0DG@MKBHFNPC@SYSTEM?2CurrentControlSet?2Service@"}
+{"/rva":557492,"/size":0,"/vaddr":6443008436,"@id":"??_C@_13DMCFHHKM@?$AA3?$AA?$AA@"}
+{"/rva":543976,"/size":0,"/vaddr":6442994920,"@id":"??_C@_15EKKGGDNK@?$AAK?$AAR?$AA?$AA@"}
+{"/rva":546532,"/size":0,"/vaddr":6442997476,"@id":"??_C@_15OIDPIEAL@?$AAT?$AAB?$AA?$AA@"}
+{"/rva":547168,"/size":0,"/vaddr":6442998112,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd?$AAP?$AAi?$AAp?$AAe?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
+{"/rva":560016,"/size":0,"/vaddr":6443010960,"@id":"??_C@_1IA@FCBCCFED@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo?$AAc?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt?$AAe?$AA?5@"}
 {"/rva":58868,"/size":0,"/vaddr":6442509812,"@id":"?EtwpHeapResortFromTop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
 {"/rva":341252,"/size":60,"/vaddr":6442792196,"@id":"?EtwpHeapRundown@@YAJKW4_HEAP_RUNDOWN_CLASS@@@Z"}
 {"/rva":78684,"/size":0,"/vaddr":6442529628,"@id":"?EtwpValidateLogFileMode@@YAKPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
@@ -16,4 +16,4 @@
 {"/procedure_size":21,"/rva":78456,"/size":21,"/vaddr":6442529400,"@id":"EtwpCopyFlagExtensions"}
 {"/procedure_size":116,"/rva":54708,"/size":116,"/vaddr":6442505652,"@id":"EtwpInsertBuffer"}
 {"/rva":647248,"/size":0,"/vaddr":6443098192,"@id":"__imp_AppContainerDeriveSidFromMoniker"}
-{"/rva":494576,"/size":0,"/vaddr":6442945520,"@id":"__imp_RtlCheckTokenCapability"}
+{"/rva":495296,"/size":0,"/vaddr":6442946240,"@id":"__imp_RtlCheckTokenCapability"}

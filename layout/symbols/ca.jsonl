@@ -5,6 +5,6 @@
 {"/rva":319008,"/size":149,"/vaddr":6442769952,"@id":"I_ScRegisterPreshutdownRestart"}
 {"/rva":330192,"/size":224,"/vaddr":6442781136,"@id":"RemoveTraceCallback"}
 {"/procedure_size":37,"/rva":142130,"/size":37,"/vaddr":6442593074,"@id":"__DllMainCRTStartup$filt$4"}
-{"/rva":493144,"/size":0,"/vaddr":6442944088,"@id":"__imp_LoadLibraryExW"}
-{"/rva":492472,"/size":0,"/vaddr":6442943416,"@id":"__imp_RpcSsDestroyClientContext"}
+{"/rva":493864,"/size":0,"/vaddr":6442944808,"@id":"__imp_LoadLibraryExW"}
+{"/rva":493192,"/size":0,"/vaddr":6442944136,"@id":"__imp_RpcSsDestroyClientContext"}
 {"/rva":311552,"/size":80,"/vaddr":6442762496,"@id":"wil_details_SetPropertyFlagCallback"}
