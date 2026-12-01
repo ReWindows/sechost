@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":374592,"/size":464,"@id":"?GetMany@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378032,"/size":104,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72160,"/size":222,"@id":"?ScWaitForStart@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278035,"/size":28,"@id":"ControlServiceExA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298688,"/size":528,"@id":"EventAccessQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372608,"/size":464,"@id":"?GetMany@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376048,"/size":104,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71888,"/size":222,"@id":"?ScWaitForStart@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276051,"/size":28,"@id":"ControlServiceExA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296704,"/size":528,"@id":"EventAccessQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12944,"/size":16,"@id":"I_RegisterSvchostNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116947,"/size":13,"@id":"wcscmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165396,"/size":732,"@id":"wil_details_StagingConfig_Load"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114631,"/size":13,"@id":"wcscmp"}

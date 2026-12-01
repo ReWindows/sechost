@@ -1,14 +1,14 @@
-{"/rva":365972,"/size":196,"/vaddr":6442816916,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":508240,"/size":0,"/vaddr":6442959184,"@id":"??_C@_13CACJPPAP@?$AAh@"}
-{"/rva":508744,"/size":0,"/vaddr":6442959688,"@id":"??_C@_1BG@LEHGFJPB@?$AAe?$AAv?$AAe?$AAr?$AAy?$AAt?$AAh?$AAi?$AAn?$AAg@"}
-{"/rva":96784,"/size":44,"/vaddr":6442547728,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
-{"/rva":117744,"/size":16,"/vaddr":6442568688,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":350084,"/size":84,"/vaddr":6442801028,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/rva":363988,"/size":196,"/vaddr":6442814932,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":508192,"/size":0,"/vaddr":6442959136,"@id":"??_C@_13CACJPPAP@?$AAh@"}
+{"/rva":508696,"/size":0,"/vaddr":6442959640,"@id":"??_C@_1BG@LEHGFJPB@?$AAe?$AAv?$AAe?$AAr?$AAy?$AAt?$AAh?$AAi?$AAn?$AAg@"}
+{"/rva":95072,"/size":44,"/vaddr":6442546016,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
+{"/rva":115440,"/size":16,"/vaddr":6442566384,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":348100,"/size":84,"/vaddr":6442799044,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
 {"/rva":10368,"/size":240,"/vaddr":6442461312,"@id":"CapabilityCheck"}
-{"/procedure_size":126,"/rva":88892,"/size":126,"/vaddr":6442539836,"@id":"EtwpGetCurrentBuffer"}
-{"/procedure_size":28,"/rva":285075,"/size":28,"/vaddr":6442736019,"@id":"StartServiceA$filt$0"}
-{"/procedure_size":34,"/rva":120438,"/size":34,"/vaddr":6442571382,"@id":"__DllMainCRTStartup$filt$3"}
+{"/procedure_size":126,"/rva":87900,"/size":126,"/vaddr":6442538844,"@id":"EtwpGetCurrentBuffer"}
+{"/procedure_size":28,"/rva":283091,"/size":28,"/vaddr":6442734035,"@id":"StartServiceA$filt$0"}
+{"/procedure_size":34,"/rva":118134,"/size":34,"/vaddr":6442569078,"@id":"__DllMainCRTStartup$filt$3"}
 {"/rva":449144,"/size":0,"/vaddr":6442900088,"@id":"__imp_AddAccessDeniedAce"}
-{"/rva":114421,"/size":139,"/vaddr":6442565365,"@id":"__imp_load_CoTaskMemAlloc"}
+{"/rva":112197,"/size":139,"/vaddr":6442563141,"@id":"__imp_load_CoTaskMemAlloc"}
 {"/rva":447912,"/size":0,"/vaddr":6442898856,"@id":"__imp_memcmp"}
-{"/procedure_size":121,"/rva":359156,"/size":121,"/vaddr":6442810100,"@id":"std::_Transform<unsigned short *,std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,<lambda_b3b9020762cf5de7af0fe5a5188853dd> >"}
+{"/procedure_size":121,"/rva":357172,"/size":121,"/vaddr":6442808116,"@id":"std::_Transform<unsigned short *,std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,<lambda_b3b9020762cf5de7af0fe5a5188853dd> >"}

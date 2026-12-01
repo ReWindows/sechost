@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":373264,"/size":96,"@id":"?GetAt@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382184,"/size":156,"@id":"?LogAcProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330400,"/size":40,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371280,"/size":96,"@id":"?GetAt@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380200,"/size":156,"@id":"?LogAcProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328416,"/size":40,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13248,"/size":16,"@id":"AuditFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399912,"/size":136,"@id":"CopyString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176536,"/size":288,"@id":"LocalGetSidForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307760,"/size":105,"@id":"LsaAddAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114964,"/size":18,"@id":"__imp_load_WindowsDeleteString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397928,"/size":136,"@id":"CopyString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172968,"/size":288,"@id":"LocalGetSidForString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305776,"/size":105,"@id":"LsaAddAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112740,"/size":18,"@id":"__imp_load_WindowsDeleteString"}
