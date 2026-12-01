@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":411936,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69800,"/size":136,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100512,"/size":32,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375412,"/size":2752,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411952,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69880,"/size":136,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100592,"/size":32,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375428,"/size":2752,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26832,"/size":225,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101263,"/size":34,"@id":"QueryLocalUserServiceName$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78524,"/size":412,"@id":"SecpReferenceIdpCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94884,"/size":44,"@id":"__raise_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103648,"/size":12,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101343,"/size":34,"@id":"QueryLocalUserServiceName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78604,"/size":412,"@id":"SecpReferenceIdpCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94964,"/size":44,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103728,"/size":12,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":372996,"/size":44,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422448,"/size":48,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118324,"/size":118,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98780,"/size":84,"@id":"IsEtwLogHeapRundownPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290936,"/size":37,"@id":"RtlStringExHandleFillBehindNullW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96730,"/size":12,"@id":"WaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373012,"/size":44,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422464,"/size":48,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118340,"/size":118,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98860,"/size":84,"@id":"IsEtwLogHeapRundownPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290952,"/size":37,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96810,"/size":12,"@id":"WaitForSingleObject"}

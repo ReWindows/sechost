@@ -2,10 +2,10 @@
 {"/rva":553440,"/size":0,"/vaddr":6443004384,"@id":"??_C@_03KGBNGMMC@wil@"}
 {"/rva":553800,"/size":0,"/vaddr":6443004744,"@id":"??_C@_1BC@EPGPNFDA@?$AAS?$AA?9?$AA1?$AA?9?$AA4?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":567168,"/size":0,"/vaddr":6443018112,"@id":"??_C@_1EA@KJHAEIKO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAT@"}
-{"/rva":435680,"/size":64,"/vaddr":6442886624,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
-{"/rva":94384,"/size":16,"/vaddr":6442545328,"@id":"?getName@XmlTagPair@@UEAAPEBGXZ"}
-{"/rva":196628,"/size":65536,"/vaddr":6442647572,"@id":"CreateSystemCapabilitySecurityDescriptor"}
-{"/procedure_size":34,"/rva":300963,"/size":34,"/vaddr":6442751907,"@id":"GetSharedServiceDirectory$filt$0"}
-{"/rva":341392,"/size":178,"/vaddr":6442792336,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/rva":435696,"/size":64,"/vaddr":6442886640,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
+{"/rva":94464,"/size":16,"/vaddr":6442545408,"@id":"?getName@XmlTagPair@@UEAAPEBGXZ"}
+{"/rva":196644,"/size":65536,"/vaddr":6442647588,"@id":"CreateSystemCapabilitySecurityDescriptor"}
+{"/procedure_size":34,"/rva":300979,"/size":34,"/vaddr":6442751923,"@id":"GetSharedServiceDirectory$filt$0"}
+{"/rva":341408,"/size":178,"/vaddr":6442792352,"@id":"LsaEnumerateAccountsWithUserRight"}
 {"/rva":526160,"/size":0,"/vaddr":6442977104,"@id":"StackWalkGuid"}
 {"/rva":502896,"/size":0,"/vaddr":6442953840,"@id":"__imp_RtlAllocateHeap"}

@@ -4,9 +4,9 @@
 {"/rva":564456,"/size":0,"/vaddr":6443015400,"@id":"??_C@_19OEJGHIEG@?$AAn?$AAo?$AAn?$AAe@"}
 {"/rva":554208,"/size":0,"/vaddr":6443005152,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy@"}
 {"/rva":548848,"/size":0,"/vaddr":6442999792,"@id":"??_C@_1BO@ODECIBLE@?$AAp?$AAr?$AAe?$AAf?$AAe?$AAr?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
-{"/rva":420608,"/size":208,"/vaddr":6442871552,"@id":"?GetView@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IVectorView@PEAUHSTRING__@@@345@@Z"}
-{"/rva":306428,"/size":572,"/vaddr":6442757372,"@id":"?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z"}
-{"/rva":400968,"/size":112,"/vaddr":6442851912,"@id":"?tolower@IsolationPolicy@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V23@@Z"}
-{"/procedure_size":289,"/rva":91160,"/size":289,"/vaddr":6442542104,"@id":"EtwpFlushLogger"}
-{"/rva":182496,"/size":28,"/vaddr":6442633440,"@id":"GetOperatorUnaryAtIndex"}
-{"/rva":117950,"/size":98,"/vaddr":6442568894,"@id":"ULongAddStringSize"}
+{"/rva":420624,"/size":208,"/vaddr":6442871568,"@id":"?GetView@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IVectorView@PEAUHSTRING__@@@345@@Z"}
+{"/rva":306444,"/size":572,"/vaddr":6442757388,"@id":"?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z"}
+{"/rva":400984,"/size":112,"/vaddr":6442851928,"@id":"?tolower@IsolationPolicy@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V23@@Z"}
+{"/procedure_size":289,"/rva":91240,"/size":289,"/vaddr":6442542184,"@id":"EtwpFlushLogger"}
+{"/rva":182512,"/size":28,"/vaddr":6442633456,"@id":"GetOperatorUnaryAtIndex"}
+{"/rva":117966,"/size":98,"/vaddr":6442568910,"@id":"ULongAddStringSize"}

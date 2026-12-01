@@ -1,9 +1,9 @@
 {"/rva":548200,"/size":0,"/vaddr":6442999144,"@id":"??_C@_15NCEILIAF@?$AAn?$AAx@"}
 {"/rva":550232,"/size":0,"/vaddr":6443001176,"@id":"??_C@_1DG@LOGHPCLB@?$AAd?$AAe?$AAv?$AAi?$AAc?$AAe?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt@"}
-{"/rva":411904,"/size":0,"/vaddr":6442862848,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":399284,"/size":52,"/vaddr":6442850228,"@id":"?_Tidy@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAXXZ"}
+{"/rva":411920,"/size":0,"/vaddr":6442862864,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":399300,"/size":52,"/vaddr":6442850244,"@id":"?_Tidy@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAXXZ"}
 {"/rva":628940,"/size":0,"/vaddr":6443079884,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
-{"/rva":446688,"/size":512,"/vaddr":6442897632,"@id":"?output@XmlTagPair@@UEAAHP6AHPEBG@Z@Z"}
-{"/rva":341952,"/size":475,"/vaddr":6442792896,"@id":"LsaICLookupNamesWithCreds"}
-{"/rva":99244,"/size":18,"/vaddr":6442550188,"@id":"__imp_load_RpcBindingToStringBindingW"}
-{"/procedure_size":34,"/rva":102323,"/size":34,"/vaddr":6442553267,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}
+{"/rva":446704,"/size":512,"/vaddr":6442897648,"@id":"?output@XmlTagPair@@UEAAHP6AHPEBG@Z@Z"}
+{"/rva":341968,"/size":475,"/vaddr":6442792912,"@id":"LsaICLookupNamesWithCreds"}
+{"/rva":99324,"/size":18,"/vaddr":6442550268,"@id":"__imp_load_RpcBindingToStringBindingW"}
+{"/procedure_size":34,"/rva":102403,"/size":34,"/vaddr":6442553347,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}

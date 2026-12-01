@@ -1,9 +1,9 @@
 {"/rva":451176,"/size":0,"/vaddr":6442902120,"@id":"??_7?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
 {"/rva":499024,"/size":0,"/vaddr":6442949968,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
 {"/rva":506704,"/size":0,"/vaddr":6442957648,"@id":"??_C@_1IO@MAOKFONG@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
-{"/rva":314544,"/size":368,"/vaddr":6442765488,"@id":"?EtwpCopyLogfileInfoFromOptions@@YAKPEAU_TRACELOG_CONTEXT@@PEBUETW_OPEN_TRACE_OPTIONS@@PEBG2@Z"}
-{"/rva":397728,"/size":76,"/vaddr":6442848672,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":372416,"/size":408,"/vaddr":6442823360,"@id":"GetEmbeddedContainerIsolationPolicy"}
+{"/rva":314560,"/size":368,"/vaddr":6442765504,"@id":"?EtwpCopyLogfileInfoFromOptions@@YAKPEAU_TRACELOG_CONTEXT@@PEBUETW_OPEN_TRACE_OPTIONS@@PEBG2@Z"}
+{"/rva":397744,"/size":76,"/vaddr":6442848688,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":372432,"/size":408,"/vaddr":6442823376,"@id":"GetEmbeddedContainerIsolationPolicy"}
 {"/rva":18776,"/size":180,"/vaddr":6442469720,"@id":"LookupAceFlagsInTable"}
-{"/rva":603668,"/size":0,"/vaddr":6443054612,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
-{"/rva":97073,"/size":18,"/vaddr":6442548017,"@id":"__imp_load_RpcBindingBind"}
+{"/rva":603652,"/size":0,"/vaddr":6443054596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":97153,"/size":18,"/vaddr":6442548097,"@id":"__imp_load_RpcBindingBind"}
