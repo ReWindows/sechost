@@ -1,10 +1,10 @@
 {"/rva":528640,"/size":0,"/vaddr":6442979584,"@id":"??_C@_1GI@HDGGDFHP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
-{"/rva":393188,"/size":0,"/vaddr":6442844132,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":373188,"/size":76,"/vaddr":6442824132,"@id":"?clear@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAXXZ"}
-{"/procedure_size":34,"/rva":327537,"/size":34,"/vaddr":6442778481,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
-{"/procedure_size":360,"/rva":46392,"/size":360,"/vaddr":6442497336,"@id":"EtwpGetTimeZoneInformation"}
-{"/rva":68356,"/size":48,"/vaddr":6442519300,"@id":"IsValueSizeFixed"}
-{"/rva":176100,"/size":396,"/vaddr":6442627044,"@id":"LsaLookupClientInitializeSidCache"}
+{"/rva":393220,"/size":0,"/vaddr":6442844164,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":373220,"/size":76,"/vaddr":6442824164,"@id":"?clear@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":327569,"/size":34,"/vaddr":6442778513,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
+{"/procedure_size":360,"/rva":46408,"/size":360,"/vaddr":6442497352,"@id":"EtwpGetTimeZoneInformation"}
+{"/rva":68372,"/size":48,"/vaddr":6442519316,"@id":"IsValueSizeFixed"}
+{"/rva":176116,"/size":396,"/vaddr":6442627060,"@id":"LsaLookupClientInitializeSidCache"}
 {"/rva":464968,"/size":0,"/vaddr":6442915912,"@id":"__imp_GetCurrentThreadId"}
-{"/procedure_size":96,"/rva":384064,"/size":96,"/vaddr":6442835008,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
+{"/procedure_size":96,"/rva":384096,"/size":96,"/vaddr":6442835040,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
 {"/rva":614576,"/size":0,"/vaddr":6443065520,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLA"}

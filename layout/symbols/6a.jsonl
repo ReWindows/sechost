@@ -1,8 +1,8 @@
-{"/rva":346720,"/size":44,"/vaddr":6442797664,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/rva":346752,"/size":44,"/vaddr":6442797696,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
 {"/rva":515392,"/size":0,"/vaddr":6442966336,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":393260,"/size":40,"/vaddr":6442844204,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":302116,"/size":120,"/vaddr":6442753060,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/rva":120220,"/size":0,"/vaddr":6442571164,"@id":"IsEtwLogHeapRundownPresent"}
-{"/procedure_size":37,"/rva":282820,"/size":37,"/vaddr":6442733764,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/rva":393292,"/size":40,"/vaddr":6442844236,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":302132,"/size":120,"/vaddr":6442753076,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/rva":120236,"/size":0,"/vaddr":6442571180,"@id":"IsEtwLogHeapRundownPresent"}
+{"/procedure_size":37,"/rva":282836,"/size":37,"/vaddr":6442733780,"@id":"RtlStringExHandleFillBehindNullW"}
 {"/rva":564380,"/size":0,"/vaddr":6443015324,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":464944,"/size":0,"/vaddr":6442915888,"@id":"__imp_GetCurrentThread"}

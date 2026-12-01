@@ -1,12 +1,12 @@
-{"/rva":118444,"/size":0,"/vaddr":6442569388,"@id":"??2@YAPEAX_K@Z"}
+{"/rva":118460,"/size":0,"/vaddr":6442569404,"@id":"??2@YAPEAX_K@Z"}
 {"/rva":462400,"/size":0,"/vaddr":6442913344,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
 {"/rva":462456,"/size":0,"/vaddr":6442913400,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":477664,"/size":0,"/vaddr":6442928608,"@id":"??_C@_1BK@MKCCKLCD@?$AAb?$AAo?$AAt?$AAt?$AAo?$AAm?$AAu?$AAp?$AAa?$AAs?$AAl?$AAr@"}
 {"/rva":516504,"/size":0,"/vaddr":6442967448,"@id":"??_C@_1CC@LECIHOHD@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAR?$AAp?$AAc?$AAA?$AAc?$AAc?$AAe?$AAs@"}
-{"/rva":384576,"/size":16,"/vaddr":6442835520,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":384608,"/size":16,"/vaddr":6442835552,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/procedure_size":255,"/rva":6936,"/size":255,"/vaddr":6442457880,"@id":"EtwpGetLastBufferWithMarker"}
-{"/procedure_size":34,"/rva":127262,"/size":34,"/vaddr":6442578206,"@id":"LspReadPrivateData$filt$0"}
-{"/procedure_size":414,"/rva":34560,"/size":414,"/vaddr":6442485504,"@id":"ScClientBindToLocalMachineUsingAlpc"}
+{"/procedure_size":34,"/rva":127278,"/size":34,"/vaddr":6442578222,"@id":"LspReadPrivateData$filt$0"}
+{"/procedure_size":414,"/rva":34576,"/size":414,"/vaddr":6442485520,"@id":"ScClientBindToLocalMachineUsingAlpc"}
 {"/rva":512224,"/size":0,"/vaddr":6442963168,"@id":"WnfGuid"}
 {"/rva":465632,"/size":0,"/vaddr":6442916576,"@id":"__imp_EqualSid"}
 {"/rva":478352,"/size":0,"/vaddr":6442929296,"@id":"__sz_CRYPTBASE_dll"}
