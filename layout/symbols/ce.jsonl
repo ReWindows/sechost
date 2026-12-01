@@ -3,9 +3,9 @@
 {"/rva":175084,"/size":52,"/vaddr":6442626028,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":179008,"/size":80,"/vaddr":6442629952,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":652096,"/size":0,"/vaddr":6443103040,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
-{"/rva":367888,"/size":16,"/vaddr":6442818832,"@id":"LsaLookupSids2"}
-{"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"NullGuid"}
-{"/rva":519248,"/size":0,"/vaddr":6442970192,"@id":"__imp_GetFileAttributesExW"}
+{"/rva":366512,"/size":16,"/vaddr":6442817456,"@id":"LsaLookupSids2"}
+{"/rva":543904,"/size":0,"/vaddr":6442994848,"@id":"NullGuid"}
+{"/rva":519392,"/size":0,"/vaddr":6442970336,"@id":"__imp_GetFileAttributesExW"}
 {"/rva":675984,"/size":0,"/vaddr":6443126928,"@id":"__imp_RpcRevertToSelf"}
-{"/rva":521256,"/size":0,"/vaddr":6442972200,"@id":"__imp_RtlInterlockedClearBitRun"}
-{"/rva":518792,"/size":0,"/vaddr":6442969736,"@id":"__imp_memset"}
+{"/rva":521408,"/size":0,"/vaddr":6442972352,"@id":"__imp_RtlInterlockedClearBitRun"}
+{"/rva":518936,"/size":0,"/vaddr":6442969880,"@id":"__imp_memset"}

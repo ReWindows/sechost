@@ -1,6 +1,5 @@
 {"/rva":469840,"/size":0,"/vaddr":6442920784,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
-{"/rva":411412,"/size":96,"/vaddr":6442862356,"@id":"?SetMitigationOption@IsolationContainer@@CA_NEW4_PS_MITIGATION_OPTION@@_NPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
-{"/rva":653104,"/size":0,"/vaddr":6443104048,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_26_03_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_03_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":410036,"/size":96,"/vaddr":6442860980,"@id":"?SetMitigationOption@IsolationContainer@@CA_NEW4_PS_MITIGATION_OPTION@@_NPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
 {"/rva":52256,"/size":160,"/vaddr":6442503200,"@id":"CloseServiceHandle"}
 {"/rva":309552,"/size":320,"/vaddr":6442760496,"@id":"StartServiceCtrlDispatcherA"}
-{"/rva":521360,"/size":0,"/vaddr":6442972304,"@id":"__imp_RtlCopyUnicodeString"}
+{"/rva":521512,"/size":0,"/vaddr":6442972456,"@id":"__imp_RtlCopyUnicodeString"}
