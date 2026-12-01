@@ -1,7 +1,7 @@
 {"/rva":296976,"/size":0,"/vaddr":6442747920,"@id":"CritSecGuid"}
-{"/rva":185824,"/size":281,"/vaddr":6442636768,"@id":"LsaCreateSecret"}
+{"/rva":185824,"/size":303,"/vaddr":6442636768,"@id":"LsaCreateSecret"}
 {"/rva":47024,"/size":96,"/vaddr":6442497968,"@id":"LsaLookupClose"}
-{"/procedure_size":28,"/rva":188812,"/size":28,"/vaddr":6442639756,"@id":"LsaSetSecret_Old$filt$1"}
+{"/procedure_size":28,"/rva":188868,"/size":28,"/vaddr":6442639812,"@id":"LsaSetSecret_Old$filt$1"}
 {"/rva":57280,"/size":448,"/vaddr":6442508224,"@id":"OpenTraceW"}
 {"/rva":256672,"/size":0,"/vaddr":6442707616,"@id":"__imp_GetProcessHeap"}
 {"/rva":256208,"/size":0,"/vaddr":6442707152,"@id":"__imp_NdrClientCall2"}

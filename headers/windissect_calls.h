@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1705982638U || rva >= image_size) return nullptr;
+if (live_timestamp != 1709008375U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "f8db19e01d453162b3ff88231733243069effc7321d967837cfcf3af4f8c32b9"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "71fb802168fa0bd48032f018e04218c138d8ceb7a1d95a9ae6b8933358d6e118"; }
 
 // RVA 0xE290; ?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScCloseServiceChannelHandle(void* p0) {
@@ -358,10 +358,10 @@ inline void global_ScRundownNotifyList(void* p0, std::uint32_t p1) {
     target(p0, p1);
 }
 
-// RVA 0x315A4; ?ScMapRpcError@@YAKKK@Z; PDB internal.
+// RVA 0x315F4; ?ScMapRpcError@@YAKKK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScMapRpcError(std::uint32_t p0, std::uint32_t p1) {
     using Fn = std::uint32_t (*)(std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x315A4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x315F4U)));
     return target(p0, p1);
 }
 

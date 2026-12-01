@@ -1,6 +1,6 @@
 {"/rva":75076,"/size":0,"/vaddr":6442526020,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/procedure_size":28,"/rva":187003,"/size":28,"/vaddr":6442637947,"@id":"LsaQuerySecretAes$filt$0"}
+{"/procedure_size":28,"/rva":187059,"/size":28,"/vaddr":6442638003,"@id":"LsaQuerySecretAes$filt$0"}
 {"/rva":24836,"/size":284,"/vaddr":6442475780,"@id":"LsapIsLocalServerName"}
 {"/rva":102500,"/size":32,"/vaddr":6442553444,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":327240,"/size":0,"/vaddr":6442778184,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":327700,"/size":0,"/vaddr":6442778644,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":327256,"/size":0,"/vaddr":6442778200,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":327716,"/size":0,"/vaddr":6442778660,"@id":"__NULL_IMPORT_DESCRIPTOR"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196483,"/size":28,"@id":"CredGetTargetInfoA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196563,"/size":28,"@id":"CredGetTargetInfoA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107384,"/size":28,"@id":"GetServiceKeyNameW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184672,"/size":229,"@id":"LsaSetInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206012,"/size":960,"@id":"LsapDecryptUnicodeStringAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190840,"/size":80,"@id":"LspUpdatePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206092,"/size":1096,"@id":"LsapDecryptUnicodeStringAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190924,"/size":80,"@id":"LspUpdatePrivateData"}

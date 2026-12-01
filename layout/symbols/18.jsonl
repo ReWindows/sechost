@@ -4,7 +4,7 @@
 {"/rva":25552,"/size":352,"/vaddr":6442476496,"@id":"CredpConvertCredentials"}
 {"/rva":149540,"/size":496,"/vaddr":6442600484,"@id":"DecodeAttributeName"}
 {"/rva":24724,"/size":112,"/vaddr":6442475668,"@id":"LsapCreateNullTerminatedServerName"}
-{"/rva":350412,"/size":0,"/vaddr":6442801356,"@id":"RootDomInited"}
+{"/rva":350420,"/size":0,"/vaddr":6442801364,"@id":"RootDomInited"}
 {"/rva":349760,"/size":0,"/vaddr":6442800704,"@id":"__hmod__ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":256264,"/size":0,"/vaddr":6442707208,"@id":"__imp__ultow_s"}
 {"/rva":349824,"/size":0,"/vaddr":6442800768,"@id":"gDnsDomainSidLookup"}

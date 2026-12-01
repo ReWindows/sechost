@@ -1,6 +1,6 @@
 {"/rva":29144,"/size":76,"/vaddr":6442480088,"@id":"CredpConvertStringSize"}
 {"/rva":138784,"/size":416,"/vaddr":6442589728,"@id":"LookupAccountSidLocalA"}
-{"/rva":141752,"/size":156,"/vaddr":6442592696,"@id":"LsaLookupClientGrowTranslatedSidsList"}
+{"/rva":141600,"/size":156,"/vaddr":6442592544,"@id":"LsaLookupClientGrowTranslatedSidsList"}
 {"/rva":47288,"/size":552,"/vaddr":6442498232,"@id":"QuerySecurityDescriptorValue"}
 {"/rva":256368,"/size":0,"/vaddr":6442707312,"@id":"__imp__i64tow_s"}
 {"/rva":103376,"/size":32,"/vaddr":6442554320,"@id":"__imp_load_EtwLogSysConfigRundown"}

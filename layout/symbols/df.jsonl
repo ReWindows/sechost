@@ -1,5 +1,5 @@
 {"/procedure_size":28,"/rva":107106,"/size":28,"/vaddr":6442558050,"@id":"ControlServiceExW$filt$0"}
-{"/rva":90448,"/size":268,"/vaddr":6442541392,"@id":"LsaRetrievePrivateData"}
+{"/rva":90448,"/size":276,"/vaddr":6442541392,"@id":"LsaRetrievePrivateData"}
 {"/procedure_size":105,"/rva":70500,"/size":105,"/vaddr":6442521444,"@id":"NotifyEventSubscriber"}
 {"/procedure_size":111,"/rva":49120,"/size":111,"/vaddr":6442500064,"@id":"RtlStringCopyWorkerW"}
 {"/rva":257480,"/size":0,"/vaddr":6442708424,"@id":"__imp_BCryptOpenAlgorithmProvider"}
