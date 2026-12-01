@@ -1,5 +1,5 @@
-{"/rva":12740,"/size":0,"/vaddr":6442463684,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
-{"/rva":200892,"/size":203,"/vaddr":6442651836,"@id":"AuditpQueryGlobalSacl"}
-{"/procedure_size":43,"/rva":10932,"/size":43,"/vaddr":6442461876,"@id":"EtwpCalculateCurrentTime"}
-{"/procedure_size":27,"/rva":44256,"/size":27,"/vaddr":6442495200,"@id":"EtwpCheckFlagExtensions"}
-{"/procedure_size":262,"/rva":39008,"/size":262,"/vaddr":6442489952,"@id":"ScNotifyServiceStatusChangeCallback"}
+{"/rva":12856,"/size":184,"/vaddr":6442463800,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
+{"/rva":200508,"/size":203,"/vaddr":6442651452,"@id":"AuditpQueryGlobalSacl"}
+{"/procedure_size":43,"/rva":11048,"/size":43,"/vaddr":6442461992,"@id":"EtwpCalculateCurrentTime"}
+{"/procedure_size":27,"/rva":45536,"/size":27,"/vaddr":6442496480,"@id":"EtwpCheckFlagExtensions"}
+{"/procedure_size":262,"/rva":40288,"/size":262,"/vaddr":6442491232,"@id":"ScNotifyServiceStatusChangeCallback"}

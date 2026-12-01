@@ -1,6 +1,6 @@
-{"/rva":38872,"/size":0,"/vaddr":6442489816,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
-{"/rva":78840,"/size":424,"/vaddr":6442529784,"@id":"GetOperatorIndexByName"}
-{"/rva":43168,"/size":72,"/vaddr":6442494112,"@id":"I_QueryTagInformation"}
+{"/rva":40152,"/size":0,"/vaddr":6442491096,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
+{"/rva":80120,"/size":424,"/vaddr":6442531064,"@id":"GetOperatorIndexByName"}
+{"/rva":44448,"/size":72,"/vaddr":6442495392,"@id":"I_QueryTagInformation"}
 {"/rva":214416,"/size":0,"/vaddr":6442665360,"@id":"Operators"}
-{"/rva":172912,"/size":144,"/vaddr":6442623856,"@id":"QueryServiceDynamicInformation"}
-{"/procedure_size":309,"/rva":24756,"/size":309,"/vaddr":6442475700,"@id":"ScReadServiceAliasFromRegistry"}
+{"/rva":172528,"/size":144,"/vaddr":6442623472,"@id":"QueryServiceDynamicInformation"}
+{"/procedure_size":309,"/rva":26036,"/size":309,"/vaddr":6442476980,"@id":"ScReadServiceAliasFromRegistry"}

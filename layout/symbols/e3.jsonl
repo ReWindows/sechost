@@ -1,6 +1,6 @@
 {"/rva":264280,"/size":0,"/vaddr":6442715224,"@id":"??_C@_1CC@EOPECBIH@?$AAN?$AAT?$AA?5?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?5?$AAL?$AAo?$AAg?$AAg?$AAe?$AAr?$AA?$AA@"}
-{"/procedure_size":217,"/rva":44284,"/size":217,"/vaddr":6442495228,"@id":"EtwpValidateLogFileMode"}
-{"/rva":194852,"/size":300,"/vaddr":6442645796,"@id":"LsapNeutralizeNt4Emulation"}
+{"/procedure_size":217,"/rva":45564,"/size":217,"/vaddr":6442496508,"@id":"EtwpValidateLogFileMode"}
+{"/rva":194468,"/size":300,"/vaddr":6442645412,"@id":"LsapNeutralizeNt4Emulation"}
 {"/procedure_size":63,"/rva":5536,"/size":63,"/vaddr":6442456480,"@id":"_TRACELOG_CONTEXT::`scalar deleting destructor'"}
 {"/rva":257936,"/size":0,"/vaddr":6442708880,"@id":"__imp_RtlAddAce"}
 {"/rva":257096,"/size":0,"/vaddr":6442708040,"@id":"__imp_RtlInitializeSRWLock"}

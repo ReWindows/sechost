@@ -2,9 +2,9 @@
 {"/rva":295912,"/size":0,"/vaddr":6442746856,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO?$AA?$AA@"}
 {"/rva":297536,"/size":0,"/vaddr":6442748480,"@id":"??_C@_1BG@GLFHKKME@?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AA?$AA@"}
 {"/rva":6704,"/size":140,"/vaddr":6442457648,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
-{"/rva":168000,"/size":0,"/vaddr":6442618944,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
-{"/rva":33488,"/size":240,"/vaddr":6442484432,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
-{"/rva":103560,"/size":216,"/vaddr":6442554504,"@id":"RCreateWowService"}
+{"/rva":167616,"/size":0,"/vaddr":6442618560,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
+{"/rva":34768,"/size":240,"/vaddr":6442485712,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
+{"/rva":104840,"/size":216,"/vaddr":6442555784,"@id":"RCreateWowService"}
 {"/rva":258048,"/size":0,"/vaddr":6442708992,"@id":"__imp_EtwSendNotification"}
 {"/rva":256456,"/size":0,"/vaddr":6442707400,"@id":"__imp_ResumeThread"}
 {"/rva":257256,"/size":0,"/vaddr":6442708200,"@id":"__imp_WinSqmAddToStream"}

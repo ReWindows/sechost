@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":700,"@id":"?EtwpAdvanceToNewEvent@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168768,"/size":1607,"@id":"CreateServiceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195408,"/size":209,"@id":"LsaOpenSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210420,"/size":256,"@id":"LsapCrDecryptValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14848,"/size":880,"@id":"?EtwpAdvanceToNewEvent@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168384,"/size":1607,"@id":"CreateServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195024,"/size":209,"@id":"LsaOpenSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210036,"/size":256,"@id":"LsapCrDecryptValue"}

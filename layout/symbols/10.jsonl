@@ -1,9 +1,9 @@
-{"/procedure_size":28,"/rva":199244,"/size":28,"/vaddr":6442650188,"@id":"AuditEnumerateSubCategories$filt$0"}
-{"/rva":203616,"/size":75,"/vaddr":6442654560,"@id":"CredProfileLoaded"}
-{"/rva":204432,"/size":283,"/vaddr":6442655376,"@id":"CredReadDomainCredentialsA"}
-{"/procedure_size":39,"/rva":44960,"/size":39,"/vaddr":6442495904,"@id":"DeferredUnregisterCallback"}
-{"/rva":73544,"/size":84,"/vaddr":6442524488,"@id":"LsaLookupClientDeleteSidCache"}
-{"/rva":47680,"/size":704,"/vaddr":6442498624,"@id":"QueryLocalUserServiceName"}
+{"/procedure_size":28,"/rva":198860,"/size":28,"/vaddr":6442649804,"@id":"AuditEnumerateSubCategories$filt$0"}
+{"/rva":203232,"/size":75,"/vaddr":6442654176,"@id":"CredProfileLoaded"}
+{"/rva":204048,"/size":283,"/vaddr":6442654992,"@id":"CredReadDomainCredentialsA"}
+{"/procedure_size":39,"/rva":46240,"/size":39,"/vaddr":6442497184,"@id":"DeferredUnregisterCallback"}
+{"/rva":74824,"/size":84,"/vaddr":6442525768,"@id":"LsaLookupClientDeleteSidCache"}
+{"/rva":48960,"/size":704,"/vaddr":6442499904,"@id":"QueryLocalUserServiceName"}
 {"/rva":257224,"/size":0,"/vaddr":6442708168,"@id":"__imp_DbgPrintEx"}
 {"/rva":298928,"/size":0,"/vaddr":6442749872,"@id":"__pfnDliFailureHook2"}
 {"/rva":256120,"/size":0,"/vaddr":6442707064,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

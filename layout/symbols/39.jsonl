@@ -1,7 +1,7 @@
-{"/rva":97556,"/size":0,"/vaddr":6442548500,"@id":"?ScSQMServiceList@@YAXPEBGK@Z"}
-{"/procedure_size":137,"/rva":44116,"/size":137,"/vaddr":6442495060,"@id":"EtwpCopyPropertiesToInfo"}
-{"/rva":325228,"/size":0,"/vaddr":6442776172,"@id":"RegisterTraceGuidsA"}
-{"/procedure_size":1856,"/rva":25884,"/size":1856,"/vaddr":6442476828,"@id":"ScDispatcherLoop"}
+{"/rva":98836,"/size":0,"/vaddr":6442549780,"@id":"?ScSQMServiceList@@YAXPEBGK@Z"}
+{"/procedure_size":137,"/rva":45396,"/size":137,"/vaddr":6442496340,"@id":"EtwpCopyPropertiesToInfo"}
+{"/rva":324860,"/size":0,"/vaddr":6442775804,"@id":"RegisterTraceGuidsA"}
+{"/procedure_size":1856,"/rva":27164,"/size":1856,"/vaddr":6442478108,"@id":"ScDispatcherLoop"}
 {"/rva":257320,"/size":0,"/vaddr":6442708264,"@id":"__imp_NtOpenProcessToken"}
 {"/rva":256600,"/size":0,"/vaddr":6442707544,"@id":"__imp_RegEnumKeyExW"}
 {"/rva":257752,"/size":0,"/vaddr":6442708696,"@id":"__imp_RtlValidRelativeSecurityDescriptor"}

@@ -1,7 +1,7 @@
 {"/rva":214016,"/size":0,"/vaddr":6442664960,"@id":"EtwpGuidMap"}
-{"/rva":31936,"/size":300,"/vaddr":6442482880,"@id":"I_ScSendPnPMessage"}
-{"/rva":73664,"/size":88,"/vaddr":6442524608,"@id":"LsaLookupInitialize"}
-{"/rva":81872,"/size":256,"/vaddr":6442532816,"@id":"LsaQueryInformationPolicy"}
-{"/rva":318588,"/size":0,"/vaddr":6442769532,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":33216,"/size":300,"/vaddr":6442484160,"@id":"I_ScSendPnPMessage"}
+{"/rva":74944,"/size":88,"/vaddr":6442525888,"@id":"LsaLookupInitialize"}
+{"/rva":83152,"/size":256,"/vaddr":6442534096,"@id":"LsaQueryInformationPolicy"}
+{"/rva":318228,"/size":0,"/vaddr":6442769172,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":256408,"/size":0,"/vaddr":6442707352,"@id":"__imp_VirtualFreeEx"}
 {"/procedure_size":32,"/rva":6672,"/size":32,"/vaddr":6442457616,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}

@@ -1,8 +1,8 @@
-{"/rva":189900,"/size":336,"/vaddr":6442640844,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
+{"/rva":189516,"/size":336,"/vaddr":6442640460,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
 {"/rva":348056,"/size":0,"/vaddr":6442799000,"@id":"?LpacServicesManagementCapabilityGroupSidBuffer@@3PAEA"}
-{"/rva":154320,"/size":48,"/vaddr":6442605264,"@id":"GetDigitFromChar2"}
-{"/rva":90768,"/size":176,"/vaddr":6442541712,"@id":"LsaEnumerateAccountRights"}
-{"/rva":97392,"/size":164,"/vaddr":6442548336,"@id":"OpenServiceA"}
-{"/rva":198448,"/size":48,"/vaddr":6442649392,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
-{"/rva":152968,"/size":224,"/vaddr":6442603912,"@id":"SddlpAnsiStringToUnicodeString"}
+{"/rva":153936,"/size":48,"/vaddr":6442604880,"@id":"GetDigitFromChar2"}
+{"/rva":92048,"/size":176,"/vaddr":6442542992,"@id":"LsaEnumerateAccountRights"}
+{"/rva":98672,"/size":164,"/vaddr":6442549616,"@id":"OpenServiceA"}
+{"/rva":198064,"/size":48,"/vaddr":6442649008,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
+{"/rva":152584,"/size":224,"/vaddr":6442603528,"@id":"SddlpAnsiStringToUnicodeString"}
 {"/rva":256248,"/size":0,"/vaddr":6442707192,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
