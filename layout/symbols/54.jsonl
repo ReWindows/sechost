@@ -3,9 +3,9 @@
 {"/rva":581712,"/size":0,"/vaddr":6443032656,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp@"}
 {"/rva":586016,"/size":0,"/vaddr":6443036960,"@id":"??_C@_1EM@BHAEFFDO@?$AAu?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAh?$AAa?$AAr@"}
 {"/rva":110736,"/size":32,"/vaddr":6442561680,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
-{"/rva":320376,"/size":404,"/vaddr":6442771320,"@id":"?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z"}
-{"/rva":401820,"/size":152,"/vaddr":6442852764,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/rva":302928,"/size":392,"/vaddr":6442753872,"@id":"ChangeServiceConfig2A"}
+{"/rva":320456,"/size":404,"/vaddr":6442771400,"@id":"?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z"}
+{"/rva":402012,"/size":152,"/vaddr":6442852956,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":303008,"/size":392,"/vaddr":6442753952,"@id":"ChangeServiceConfig2A"}
 {"/procedure_size":195,"/rva":128214,"/size":195,"/vaddr":6442579158,"@id":"EtwpDoEventTraceCallbacks"}
 {"/rva":633088,"/size":0,"/vaddr":6443084032,"@id":"__security_cookie"}
 {"/procedure_size":88,"/rva":27792,"/size":88,"/vaddr":6442478736,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Grow"}

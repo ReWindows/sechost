@@ -1,5 +1,5 @@
 {"/rva":109936,"/size":0,"/vaddr":6442560880,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/procedure_size":40,"/rva":307715,"/size":40,"/vaddr":6442758659,"@id":"CreateServiceEx$filt$1"}
+{"/procedure_size":40,"/rva":307795,"/size":40,"/vaddr":6442758739,"@id":"CreateServiceEx$filt$1"}
 {"/procedure_size":125,"/rva":39588,"/size":125,"/vaddr":6442490532,"@id":"ScProcessServiceHandleClose"}
 {"/rva":109528,"/size":152,"/vaddr":6442560472,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":515512,"/size":0,"/vaddr":6442966456,"@id":"__imp_CreateRestrictedToken"}

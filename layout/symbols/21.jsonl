@@ -1,11 +1,11 @@
-{"/rva":411368,"/size":264,"/vaddr":6442862312,"@id":"?IsAllAppPackagesSid@Capability@@QEBA_NXZ"}
-{"/rva":382232,"/size":232,"/vaddr":6442833176,"@id":"?LoadPredefinedIsolationManifest@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
-{"/rva":434176,"/size":0,"/vaddr":6442885120,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":401700,"/size":0,"/vaddr":6442852644,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
+{"/rva":411560,"/size":264,"/vaddr":6442862504,"@id":"?IsAllAppPackagesSid@Capability@@QEBA_NXZ"}
+{"/rva":382424,"/size":232,"/vaddr":6442833368,"@id":"?LoadPredefinedIsolationManifest@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
+{"/rva":434368,"/size":0,"/vaddr":6442885312,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":401892,"/size":0,"/vaddr":6442852836,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
 {"/rva":95056,"/size":16,"/vaddr":6442546000,"@id":"?getType@XmlAttr@@UEAA?AW4_XML_TYPE@@XZ"}
-{"/rva":370896,"/size":247,"/vaddr":6442821840,"@id":"CredWriteDomainCredentialsW"}
+{"/rva":371088,"/size":247,"/vaddr":6442822032,"@id":"CredWriteDomainCredentialsW"}
 {"/rva":540792,"/size":0,"/vaddr":6442991736,"@id":"ImageLoadGuid"}
-{"/procedure_size":5,"/rva":322096,"/size":5,"/vaddr":6442773040,"@id":"SVCCTL_HANDLEA_bind_XFG"}
+{"/procedure_size":5,"/rva":322176,"/size":5,"/vaddr":6442773120,"@id":"SVCCTL_HANDLEA_bind_XFG"}
 {"/rva":514440,"/size":0,"/vaddr":6442965384,"@id":"__imp_CloseHandle"}
 {"/rva":515376,"/size":0,"/vaddr":6442966320,"@id":"__imp_GetSidSubAuthority"}
 {"/rva":514376,"/size":0,"/vaddr":6442965320,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
