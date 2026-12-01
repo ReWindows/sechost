@@ -1,10 +1,10 @@
 {"/rva":346036,"/size":64,"/vaddr":6442796980,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":540648,"/size":0,"/vaddr":6442991592,"@id":"??_C@_1BI@NKKDCBJB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAo?$AAr?$AA?5?$AAs?$AAi?$AAd@"}
-{"/rva":542736,"/size":0,"/vaddr":6442993680,"@id":"??_C@_1GO@DCPMOHIJ@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAB?$AAl?$AAo?$AAc?$AAk?$AAO?$AAn?$AAC?$AAo@"}
+{"/rva":541512,"/size":0,"/vaddr":6442992456,"@id":"??_C@_1BI@NKKDCBJB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAo?$AAr?$AA?5?$AAs?$AAi?$AAd@"}
+{"/rva":543600,"/size":0,"/vaddr":6442994544,"@id":"??_C@_1GO@DCPMOHIJ@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAB?$AAl?$AAo?$AAc?$AAk?$AAO?$AAn?$AAC?$AAo@"}
 {"/rva":102848,"/size":388,"/vaddr":6442553792,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
 {"/procedure_size":326,"/rva":8908,"/size":326,"/vaddr":6442459852,"@id":"EtwpMapEventToEventTrace"}
 {"/procedure_size":147,"/rva":58596,"/size":147,"/vaddr":6442509540,"@id":"ScLowerThreadPriorityAndResume"}
-{"/rva":477208,"/size":0,"/vaddr":6442928152,"@id":"__imp_OpenThread"}
-{"/rva":478784,"/size":0,"/vaddr":6442929728,"@id":"__imp_RtlGetNtProductType"}
-{"/rva":476536,"/size":0,"/vaddr":6442927480,"@id":"__imp__stricmp"}
-{"/rva":476440,"/size":0,"/vaddr":6442927384,"@id":"__imp_wcscpy_s"}
+{"/rva":477768,"/size":0,"/vaddr":6442928712,"@id":"__imp_OpenThread"}
+{"/rva":479344,"/size":0,"/vaddr":6442930288,"@id":"__imp_RtlGetNtProductType"}
+{"/rva":477096,"/size":0,"/vaddr":6442928040,"@id":"__imp__stricmp"}
+{"/rva":477000,"/size":0,"/vaddr":6442927944,"@id":"__imp_wcscpy_s"}

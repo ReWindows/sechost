@@ -1,12 +1,12 @@
 {"/procedure_size":112,"/rva":390016,"/size":112,"/vaddr":6442840960,"@id":"<lambda_c24a92934f4eb227d8d38f396df28faa>::operator()"}
-{"/rva":527976,"/size":0,"/vaddr":6442978920,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX@"}
-{"/rva":531944,"/size":0,"/vaddr":6442982888,"@id":"??_C@_1M@GJBDKFBP@?$AAH?$AAO?$AAS?$AAT?$AA?1@"}
+{"/rva":528840,"/size":0,"/vaddr":6442979784,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX@"}
+{"/rva":532808,"/size":0,"/vaddr":6442983752,"@id":"??_C@_1M@GJBDKFBP@?$AAH?$AAO?$AAS?$AAT?$AA?1@"}
 {"/rva":369732,"/size":140,"/vaddr":6442820676,"@id":"?SetMitigationOptionAdditionalOption@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
 {"/rva":370412,"/size":0,"/vaddr":6442821356,"@id":"?_End@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAA?AV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@_K@Z"}
 {"/rva":379412,"/size":52,"/vaddr":6442830356,"@id":"?_Incsize@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAX_K@Z"}
 {"/rva":419244,"/size":120,"/vaddr":6442870188,"@id":"?addNode@XmlNodeSet@@QEAAHPEAVXmlNode@@@Z"}
 {"/rva":607696,"/size":0,"/vaddr":6443058640,"@id":"?g_pfnRtlDisownModuleHeapAllocation@details@wil@@3P6AJPEAX0@ZEA"}
 {"/procedure_size":34,"/rva":298251,"/size":34,"/vaddr":6442749195,"@id":"GetServiceProcessToken$filt$0"}
-{"/rva":544592,"/size":0,"/vaddr":6442995536,"@id":"_GUID_e2fcc7c1_3bfc_5a0b_b2b0_72e769d1cb7e"}
-{"/rva":478896,"/size":0,"/vaddr":6442929840,"@id":"__imp_RtlUnhandledExceptionFilter"}
-{"/rva":571080,"/size":0,"/vaddr":6443022024,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":545456,"/size":0,"/vaddr":6442996400,"@id":"_GUID_e2fcc7c1_3bfc_5a0b_b2b0_72e769d1cb7e"}
+{"/rva":479456,"/size":0,"/vaddr":6442930400,"@id":"__imp_RtlUnhandledExceptionFilter"}
+{"/rva":571944,"/size":0,"/vaddr":6443022888,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}

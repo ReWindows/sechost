@@ -7,5 +7,5 @@
 {"/rva":39312,"/size":864,"/vaddr":6442490256,"@id":"EnableTraceEx2"}
 {"/procedure_size":374,"/rva":48924,"/size":374,"/vaddr":6442499868,"@id":"EtwpSendUmLogRequest"}
 {"/rva":74400,"/size":3184,"/vaddr":6442525344,"@id":"LocalConvertAclToString"}
-{"/rva":477744,"/size":0,"/vaddr":6442928688,"@id":"__imp_EventWriteTransfer"}
-{"/rva":476200,"/size":0,"/vaddr":6442927144,"@id":"__imp_RpcBindingServerFromClient"}
+{"/rva":478304,"/size":0,"/vaddr":6442929248,"@id":"__imp_EventWriteTransfer"}
+{"/rva":476760,"/size":0,"/vaddr":6442927704,"@id":"__imp_RpcBindingServerFromClient"}

@@ -4,10 +4,10 @@
 {"/rva":371544,"/size":240,"/vaddr":6442822488,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
 {"/rva":607848,"/size":0,"/vaddr":6443058792,"@id":"?g_pszAppName@@3REBGEB"}
 {"/rva":382876,"/size":0,"/vaddr":6442833820,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@$0A@@std@@@std@@QEBA?AV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
-{"/rva":490768,"/size":0,"/vaddr":6442941712,"@id":"EventTraceGuid"}
+{"/rva":491328,"/size":0,"/vaddr":6442942272,"@id":"EventTraceGuid"}
 {"/rva":106208,"/size":200,"/vaddr":6442557152,"@id":"GetServiceKeyNameW"}
 {"/rva":606760,"/size":0,"/vaddr":6443057704,"@id":"HotPatchSpareGlobal2"}
 {"/rva":33632,"/size":128,"/vaddr":6442484576,"@id":"OpenServiceW"}
 {"/rva":606224,"/size":0,"/vaddr":6443057168,"@id":"__hmod__api_ms_win_core_winrt_error_l1_1_0_dll"}
-{"/rva":476144,"/size":0,"/vaddr":6442927088,"@id":"__imp_RpcSmDestroyClientContext"}
+{"/rva":476704,"/size":0,"/vaddr":6442927648,"@id":"__imp_RpcSmDestroyClientContext"}
 {"/procedure_size":5,"/rva":134768,"/size":5,"/vaddr":6442585712,"@id":"`dynamic atexit destructor for 'PredefinedIsolationManifests::m_singleton''"}

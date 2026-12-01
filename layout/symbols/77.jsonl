@@ -1,5 +1,5 @@
-{"/rva":527832,"/size":0,"/vaddr":6442978776,"@id":"??_C@_15EOFANBEN@?$AAC?$AAC@"}
-{"/rva":494480,"/size":0,"/vaddr":6442945424,"@id":"??_C@_1IE@KJODPOGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo@"}
+{"/rva":528696,"/size":0,"/vaddr":6442979640,"@id":"??_C@_15EOFANBEN@?$AAC?$AAC@"}
+{"/rva":495040,"/size":0,"/vaddr":6442945984,"@id":"??_C@_1IE@KJODPOGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo@"}
 {"/rva":607712,"/size":0,"/vaddr":6443058656,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/procedure_size":164,"/rva":15264,"/size":164,"/vaddr":6442466208,"@id":"EtwpAdvanceToNextBuffer"}
 {"/procedure_size":606,"/rva":100732,"/size":606,"/vaddr":6442551676,"@id":"EtwpCheckForEnoughFreeSpace"}
@@ -7,4 +7,4 @@
 {"/procedure_size":34,"/rva":132944,"/size":34,"/vaddr":6442583888,"@id":"LsaLookupManageSidNameMapping$filt$0"}
 {"/rva":124932,"/size":116,"/vaddr":6442575876,"@id":"LsarOpenPolicy3"}
 {"/rva":382632,"/size":0,"/vaddr":6442833576,"@id":"_tlgDefineProvider_annotation__Tlgg_mitigationApiIsolationApiProviderProv"}
-{"/rva":571040,"/size":0,"/vaddr":6443021984,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":571904,"/size":0,"/vaddr":6443022848,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}

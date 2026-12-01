@@ -4,6 +4,6 @@
 {"/rva":110964,"/size":212,"/vaddr":6442561908,"@id":"CredpMarshalBytes"}
 {"/rva":86944,"/size":52,"/vaddr":6442537888,"@id":"LookupAccountSidLocalW"}
 {"/rva":104560,"/size":60,"/vaddr":6442555504,"@id":"PLSAPR_SERVER_NAME_bind"}
-{"/rva":579524,"/size":0,"/vaddr":6443030468,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":580388,"/size":0,"/vaddr":6443031332,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
 {"/rva":606240,"/size":0,"/vaddr":6443057184,"@id":"__hmod__api_ms_win_security_base_private_l1_1_1_dll"}
-{"/rva":478480,"/size":0,"/vaddr":6442929424,"@id":"__imp_RtlReleaseSRWLockExclusive"}
+{"/rva":479040,"/size":0,"/vaddr":6442929984,"@id":"__imp_RtlReleaseSRWLockExclusive"}

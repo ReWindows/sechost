@@ -1,5 +1,5 @@
-{"/rva":493568,"/size":0,"/vaddr":6442944512,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
-{"/rva":505480,"/size":0,"/vaddr":6442956424,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
+{"/rva":494128,"/size":0,"/vaddr":6442945072,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
+{"/rva":506232,"/size":0,"/vaddr":6442957176,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
 {"/rva":16080,"/size":548,"/vaddr":6442467024,"@id":"?EtwpHeapResortFromTop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
 {"/rva":326192,"/size":68,"/vaddr":6442777136,"@id":"?EtwpHeapRundown@@YAJKW4_HEAP_RUNDOWN_CLASS@@@Z"}
 {"/rva":44560,"/size":0,"/vaddr":6442495504,"@id":"?EtwpValidateLogFileMode@@YAKPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
@@ -11,4 +11,4 @@
 {"/procedure_size":22,"/rva":44344,"/size":22,"/vaddr":6442495288,"@id":"EtwpCopyFlagExtensions"}
 {"/procedure_size":117,"/rva":13468,"/size":117,"/vaddr":6442464412,"@id":"EtwpInsertBuffer"}
 {"/rva":630864,"/size":0,"/vaddr":6443081808,"@id":"__imp_AppContainerDeriveSidFromMoniker"}
-{"/rva":478408,"/size":0,"/vaddr":6442929352,"@id":"__imp_RtlCheckTokenCapability"}
+{"/rva":478968,"/size":0,"/vaddr":6442929912,"@id":"__imp_RtlCheckTokenCapability"}
