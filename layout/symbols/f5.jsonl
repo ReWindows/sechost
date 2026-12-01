@@ -1,18 +1,17 @@
-{"/rva":521760,"/size":0,"/vaddr":6442972704,"@id":"??_C@_13MKMNOPIJ@?$AAD@"}
-{"/rva":574688,"/size":0,"/vaddr":6443025632,"@id":"??_C@_1GK@LKMPFAMF@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA8?$AA4?$AA5?$AA2?$AA7@"}
-{"/rva":522048,"/size":0,"/vaddr":6442972992,"@id":"??_C@_1O@CPAMBBMC@?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs@"}
-{"/rva":419664,"/size":228,"/vaddr":6442870608,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/rva":355500,"/size":344,"/vaddr":6442806444,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
-{"/rva":113136,"/size":64,"/vaddr":6442564080,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
-{"/rva":384176,"/size":0,"/vaddr":6442835120,"@id":"?GetUserObjectInformationW@WARBIRD_DELAY_LOAD@@YAHPEAXH0KPEAK@Z"}
-{"/rva":644832,"/size":0,"/vaddr":6443095776,"@id":"?LpacServicesManagementCapabilityGroupSidBuffer@@3PAEA"}
-{"/rva":200148,"/size":56,"/vaddr":6442651092,"@id":"GetDigitFromChar2"}
-{"/rva":358272,"/size":208,"/vaddr":6442809216,"@id":"LsaEnumerateAccountRights"}
-{"/rva":365136,"/size":188,"/vaddr":6442816080,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
-{"/rva":149936,"/size":128,"/vaddr":6442600880,"@id":"OpenServiceA"}
-{"/rva":369040,"/size":64,"/vaddr":6442819984,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
-{"/rva":198704,"/size":224,"/vaddr":6442649648,"@id":"SddlpAnsiStringToUnicodeString"}
-{"/rva":578368,"/size":0,"/vaddr":6443029312,"@id":"_GUID_00000003_0000_0000_c000_000000000046"}
-{"/rva":512136,"/size":0,"/vaddr":6442963080,"@id":"__imp_EventUnregister"}
-{"/procedure_size":25,"/rva":316568,"/size":25,"/vaddr":6442767512,"@id":"tlx::make_undo<<lambda_db02232a6d3420840c8be9f15f7be5c5> >"}
-{"/rva":511240,"/size":0,"/vaddr":6442962184,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":525872,"/size":0,"/vaddr":6442976816,"@id":"??_C@_13MKMNOPIJ@?$AAD@"}
+{"/rva":578800,"/size":0,"/vaddr":6443029744,"@id":"??_C@_1GK@LKMPFAMF@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA8?$AA4?$AA5?$AA2?$AA7@"}
+{"/rva":526160,"/size":0,"/vaddr":6442977104,"@id":"??_C@_1O@CPAMBBMC@?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs@"}
+{"/rva":419728,"/size":228,"/vaddr":6442870672,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/rva":355568,"/size":344,"/vaddr":6442806512,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
+{"/rva":113168,"/size":64,"/vaddr":6442564112,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
+{"/rva":648928,"/size":0,"/vaddr":6443099872,"@id":"?LpacServicesManagementCapabilityGroupSidBuffer@@3PAEA"}
+{"/rva":200180,"/size":56,"/vaddr":6442651124,"@id":"GetDigitFromChar2"}
+{"/rva":358336,"/size":208,"/vaddr":6442809280,"@id":"LsaEnumerateAccountRights"}
+{"/rva":365200,"/size":188,"/vaddr":6442816144,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
+{"/rva":149968,"/size":128,"/vaddr":6442600912,"@id":"OpenServiceA"}
+{"/rva":369104,"/size":64,"/vaddr":6442820048,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
+{"/rva":198736,"/size":224,"/vaddr":6442649680,"@id":"SddlpAnsiStringToUnicodeString"}
+{"/rva":582480,"/size":0,"/vaddr":6443033424,"@id":"_GUID_00000003_0000_0000_c000_000000000046"}
+{"/rva":516232,"/size":0,"/vaddr":6442967176,"@id":"__imp_EventUnregister"}
+{"/procedure_size":25,"/rva":316600,"/size":25,"/vaddr":6442767544,"@id":"tlx::make_undo<<lambda_db02232a6d3420840c8be9f15f7be5c5> >"}
+{"/rva":515336,"/size":0,"/vaddr":6442966280,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

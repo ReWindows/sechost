@@ -1,9 +1,9 @@
-{"/rva":408960,"/size":68,"/vaddr":6442859904,"@id":"??1?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
-{"/rva":644320,"/size":0,"/vaddr":6443095264,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":101336,"/size":408,"/vaddr":6442552280,"@id":"CacheDomainAndDnsDomainSids"}
-{"/rva":523264,"/size":0,"/vaddr":6442974208,"@id":"KernelRundownGuid"}
-{"/rva":139376,"/size":20,"/vaddr":6442590320,"@id":"NotifyServiceStatusChangeW"}
-{"/rva":176320,"/size":18,"/vaddr":6442627264,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
-{"/rva":173831,"/size":18,"/vaddr":6442624775,"@id":"__imp_load_RpcBindingFromStringBindingW"}
-{"/rva":174203,"/size":18,"/vaddr":6442625147,"@id":"__imp_load_RpcSmDestroyClientContext"}
-{"/procedure_size":12,"/rva":9120,"/size":12,"/vaddr":6442460064,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/rva":409024,"/size":68,"/vaddr":6442859968,"@id":"??1?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
+{"/rva":648416,"/size":0,"/vaddr":6443099360,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":101368,"/size":408,"/vaddr":6442552312,"@id":"CacheDomainAndDnsDomainSids"}
+{"/rva":527376,"/size":0,"/vaddr":6442978320,"@id":"KernelRundownGuid"}
+{"/rva":139408,"/size":20,"/vaddr":6442590352,"@id":"NotifyServiceStatusChangeW"}
+{"/rva":176352,"/size":18,"/vaddr":6442627296,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
+{"/rva":173863,"/size":18,"/vaddr":6442624807,"@id":"__imp_load_RpcBindingFromStringBindingW"}
+{"/rva":174235,"/size":18,"/vaddr":6442625179,"@id":"__imp_load_RpcSmDestroyClientContext"}
+{"/procedure_size":12,"/rva":9152,"/size":12,"/vaddr":6442460096,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

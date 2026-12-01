@@ -1,16 +1,16 @@
-{"/rva":415336,"/size":332,"/vaddr":6442866280,"@id":"??$MakeAndInitialize@VFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@V1?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJ012@Z@$$V@Details@WRL@Microsoft@@YAJPEAPEAVFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@Z"}
-{"/rva":412936,"/size":64,"/vaddr":6442863880,"@id":"??1Capability@@QEAA@XZ"}
-{"/rva":571152,"/size":0,"/vaddr":6443022096,"@id":"??_C@_1BE@EJFILJEF@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr@"}
-{"/rva":184112,"/size":48,"/vaddr":6442635056,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/rva":309856,"/size":172,"/vaddr":6442760800,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
-{"/rva":328668,"/size":148,"/vaddr":6442779612,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/rva":445904,"/size":32,"/vaddr":6442896848,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
-{"/rva":606032,"/size":0,"/vaddr":6443056976,"@id":"Feature_Standalone_26_07_NonSec__descriptor"}
-{"/rva":62224,"/size":272,"/vaddr":6442513168,"@id":"LocalGetStringForSid"}
-{"/rva":302080,"/size":1136,"/vaddr":6442753024,"@id":"QueryServiceConfig2A"}
-{"/rva":618044,"/size":0,"/vaddr":6443068988,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
-{"/rva":511080,"/size":0,"/vaddr":6442962024,"@id":"__imp_DebugBreak"}
-{"/rva":511856,"/size":0,"/vaddr":6442962800,"@id":"__imp_WaitForMultipleObjectsEx"}
-{"/rva":642496,"/size":0,"/vaddr":6443093440,"@id":"g_header_init_InitializeResultHeader"}
-{"/procedure_size":16,"/rva":168788,"/size":16,"/vaddr":6442619732,"@id":"tlx::make_undo<<lambda_ae199c4cbd516efe9fef4918c1262e31> >"}
-{"/rva":338160,"/size":96,"/vaddr":6442789104,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}
+{"/rva":415400,"/size":332,"/vaddr":6442866344,"@id":"??$MakeAndInitialize@VFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@V1?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJ012@Z@$$V@Details@WRL@Microsoft@@YAJPEAPEAVFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@Z"}
+{"/rva":413000,"/size":64,"/vaddr":6442863944,"@id":"??1Capability@@QEAA@XZ"}
+{"/rva":575264,"/size":0,"/vaddr":6443026208,"@id":"??_C@_1BE@EJFILJEF@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr@"}
+{"/rva":184144,"/size":48,"/vaddr":6442635088,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/rva":309888,"/size":172,"/vaddr":6442760832,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
+{"/rva":328732,"/size":148,"/vaddr":6442779676,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/rva":447296,"/size":32,"/vaddr":6442898240,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
+{"/rva":610288,"/size":0,"/vaddr":6443061232,"@id":"Feature_Standalone_26_07_NonSec__descriptor"}
+{"/rva":62256,"/size":272,"/vaddr":6442513200,"@id":"LocalGetStringForSid"}
+{"/rva":302112,"/size":1136,"/vaddr":6442753056,"@id":"QueryServiceConfig2A"}
+{"/rva":622364,"/size":0,"/vaddr":6443073308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":515184,"/size":0,"/vaddr":6442966128,"@id":"__imp_DebugBreak"}
+{"/rva":515864,"/size":0,"/vaddr":6442966808,"@id":"__imp_WaitForMultipleObjectsEx"}
+{"/rva":646592,"/size":0,"/vaddr":6443097536,"@id":"g_header_init_InitializeResultHeader"}
+{"/procedure_size":16,"/rva":168820,"/size":16,"/vaddr":6442619764,"@id":"tlx::make_undo<<lambda_ae199c4cbd516efe9fef4918c1262e31> >"}
+{"/rva":338224,"/size":96,"/vaddr":6442789168,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}
