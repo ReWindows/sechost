@@ -4,6 +4,7 @@
 {"/rva":375664,"/size":0,"/vaddr":6442826608,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":356068,"/size":112,"/vaddr":6442807012,"@id":"?erase@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@2@0@Z"}
 {"/rva":385760,"/size":1436,"/vaddr":6442836704,"@id":"?parsePassive@XmlAttr@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/rva":463088,"/size":0,"/vaddr":6442914032,"@id":"?wszFontArray@?1??GetFontsForLCIDIndex@?$CUxDisplayStringsT@VCEmptyType@@@@CAJIPEAU_LANG_FONT_NAMES@@@Z@4QBGB"}
 {"/procedure_size":470,"/rva":83680,"/size":470,"/vaddr":6442534624,"@id":"EtwpAddBufferToStream"}
 {"/procedure_size":28,"/rva":116062,"/size":28,"/vaddr":6442567006,"@id":"LsaICLookupSids$filt$1"}
 {"/procedure_size":28,"/rva":116232,"/size":28,"/vaddr":6442567176,"@id":"LsaInternalClientLookupNames$filt$0"}
