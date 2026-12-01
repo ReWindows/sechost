@@ -2,8 +2,9 @@
 {"/rva":540848,"/size":0,"/vaddr":6442991792,"@id":"??_C@_1BG@JOMFBJGL@?$AAS?$AAt?$AAy?$AAl?$AAe?$AAs?$AAh?$AAe?$AAe?$AAt?$AA?$AA@"}
 {"/rva":541568,"/size":0,"/vaddr":6442992512,"@id":"??_C@_1BI@FBCMDIBN@?$AAm?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":541456,"/size":0,"/vaddr":6442992400,"@id":"??_C@_1CG@PHCPDPD@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs?$AA?2?$AAi?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AA?$AA@"}
+{"/rva":602944,"/size":0,"/vaddr":6443053888,"@id":"?DecryptionCipher@?1??WarbirdUmGetDecryptionCipher@@9@4PAEA"}
 {"/rva":607944,"/size":0,"/vaddr":6443058888,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
-{"/procedure_size":672,"/rva":79548,"/size":672,"/vaddr":6442530492,"@id":"EtwpCheckForEnoughFreeSpace"}
-{"/rva":110432,"/size":576,"/vaddr":6442561376,"@id":"LsaICLookupSids"}
-{"/procedure_size":28,"/rva":134846,"/size":28,"/vaddr":6442585790,"@id":"LsaLookupManageSidNameMapping$filt$0"}
+{"/procedure_size":672,"/rva":79580,"/size":672,"/vaddr":6442530524,"@id":"EtwpCheckForEnoughFreeSpace"}
+{"/rva":110464,"/size":576,"/vaddr":6442561408,"@id":"LsaICLookupSids"}
+{"/procedure_size":28,"/rva":134878,"/size":28,"/vaddr":6442585822,"@id":"LsaLookupManageSidNameMapping$filt$0"}
 {"/rva":572448,"/size":0,"/vaddr":6443023392,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}

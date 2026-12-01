@@ -2,9 +2,9 @@
 {"/rva":530276,"/size":0,"/vaddr":6442981220,"@id":"??_C@_15JKLEPB@?$AAT?$AAS?$AA?$AA@"}
 {"/rva":541880,"/size":0,"/vaddr":6442992824,"@id":"??_C@_1CI@DPMKIOBM@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr?$AAm?$AAa?$AAs?$AAk?$AA?$AA@"}
 {"/rva":495096,"/size":0,"/vaddr":6442946040,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6?$AA?$AA@"}
-{"/rva":176464,"/size":160,"/vaddr":6442627408,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/rva":344576,"/size":256,"/vaddr":6442795520,"@id":"AuditSetSecurity"}
-{"/procedure_size":28,"/rva":135022,"/size":28,"/vaddr":6442585966,"@id":"GetServiceDisplayNameW$filt$0"}
+{"/rva":176496,"/size":160,"/vaddr":6442627440,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/rva":344624,"/size":256,"/vaddr":6442795568,"@id":"AuditSetSecurity"}
+{"/procedure_size":28,"/rva":135054,"/size":28,"/vaddr":6442585998,"@id":"GetServiceDisplayNameW$filt$0"}
 {"/rva":530560,"/size":0,"/vaddr":6442981504,"@id":"NotEncodedAttributeChar"}
-{"/rva":307184,"/size":224,"/vaddr":6442758128,"@id":"SetLocalRpcServerInterfaceSecurity"}
+{"/rva":307216,"/size":224,"/vaddr":6442758160,"@id":"SetLocalRpcServerInterfaceSecurity"}
 {"/rva":479800,"/size":0,"/vaddr":6442930744,"@id":"__imp_UuidCreate"}

@@ -1,6 +1,6 @@
 {"/rva":527980,"/size":0,"/vaddr":6442978924,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
 {"/rva":493544,"/size":0,"/vaddr":6442944488,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/procedure_size":211,"/rva":396264,"/size":211,"/vaddr":6442847208,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>"}
-{"/rva":328800,"/size":1248,"/vaddr":6442779744,"@id":"StartTraceA"}
+{"/procedure_size":211,"/rva":396312,"/size":211,"/vaddr":6442847256,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>"}
+{"/rva":328832,"/size":1248,"/vaddr":6442779776,"@id":"StartTraceA"}
 {"/rva":481488,"/size":0,"/vaddr":6442932432,"@id":"__imp_EventSetInformation"}
-{"/rva":131075,"/size":18,"/vaddr":6442582019,"@id":"__imp_load_WindowsCreateStringReference"}
+{"/rva":131107,"/size":18,"/vaddr":6442582051,"@id":"__imp_load_WindowsCreateStringReference"}
