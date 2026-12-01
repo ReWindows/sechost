@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79056,"/size":1552,"@id":"?ScDispatcherLoop@@YAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89360,"/size":88,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79088,"/size":1552,"@id":"?ScDispatcherLoop@@YAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89392,"/size":88,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180072,"/size":196,"@id":"EtwpDeliverEventsLostEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66236,"/size":44,"@id":"EtwpHeapDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64900,"/size":140,"@id":"EtwpHeapPush"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194764,"/size":319,"@id":"LsaRetrievePrivateData_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142128,"/size":20,"@id":"LsapApiReturnResult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6472,"/size":144,"@id":"LsapStorePrivateData2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109309,"/size":28,"@id":"QueryServiceStatusEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107216,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109341,"/size":28,"@id":"QueryServiceStatusEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107248,"/size":32,"@id":"_guard_dispatch_icall_nop"}

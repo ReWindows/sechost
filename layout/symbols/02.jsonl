@@ -1,7 +1,7 @@
 {"/rva":296936,"/size":0,"/vaddr":6442747880,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/procedure_size":115,"/rva":85380,"/size":115,"/vaddr":6442536324,"@id":"ScProcessServiceHandleClose"}
-{"/rva":107048,"/size":168,"/vaddr":6442557992,"@id":"__GSHandlerCheck_SEH"}
+{"/procedure_size":115,"/rva":85412,"/size":115,"/vaddr":6442536356,"@id":"ScProcessServiceHandleClose"}
+{"/rva":107080,"/size":168,"/vaddr":6442558024,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":209144,"/size":0,"/vaddr":6442660088,"@id":"__imp_RpcBindingCreateW"}
 {"/rva":210528,"/size":0,"/vaddr":6442661472,"@id":"__imp_RtlEqualSid"}
-{"/rva":106832,"/size":22,"/vaddr":6442557776,"@id":"_guard_check_icall_nop"}
+{"/rva":106864,"/size":22,"/vaddr":6442557808,"@id":"_guard_check_icall_nop"}
 {"/rva":346036,"/size":0,"/vaddr":6442796980,"@id":"gbLsaLookupSucceeded"}

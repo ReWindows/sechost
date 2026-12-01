@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70800,"/size":288,"@id":"ControlServiceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107888,"/size":28,"@id":"CredWriteW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70832,"/size":288,"@id":"ControlServiceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107920,"/size":28,"@id":"CredWriteW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182048,"/size":536,"@id":"EtwpLogLogicalDiskInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66344,"/size":812,"@id":"EtwpSetupRealTimeContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144684,"/size":152,"@id":"LsaLookupClientGrowTranslatedNamesList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110364,"/size":28,"@id":"LsaOpenPolicy$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110396,"/size":28,"@id":"LsaOpenPolicy$filt$1"}

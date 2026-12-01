@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35204,"/size":36,"@id":"BaseSetLastNTError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201872,"/size":75,"@id":"CredProfileLoaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202576,"/size":283,"@id":"CredReadDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71088,"/size":53,"@id":"DeferredUnregisterCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71120,"/size":53,"@id":"DeferredUnregisterCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180648,"/size":1148,"@id":"EtwpGetLogicalDiskRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96992,"/size":88,"@id":"LsaLookupClientDeleteSidCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97024,"/size":88,"@id":"LsaLookupClientDeleteSidCache"}

@@ -6,8 +6,8 @@
 {"/rva":206032,"/size":36,"/vaddr":6442656976,"@id":"CredpEncodeSecret"}
 {"/rva":213208,"/size":0,"/vaddr":6442664152,"@id":"HeapSummaryGuid"}
 {"/rva":151636,"/size":40,"/vaddr":6442602580,"@id":"RtlRestartKeyByIndexGenericTable2"}
-{"/procedure_size":329,"/rva":85504,"/size":329,"/vaddr":6442536448,"@id":"ScCloseNotifyServiceStatusChangeLight"}
+{"/procedure_size":329,"/rva":85536,"/size":329,"/vaddr":6442536480,"@id":"ScCloseNotifyServiceStatusChangeLight"}
 {"/rva":7328,"/size":304,"/vaddr":6442458272,"@id":"ScEncryptPassword"}
 {"/rva":30672,"/size":272,"/vaddr":6442481616,"@id":"SddlFilterSacl"}
-{"/rva":325080,"/size":0,"/vaddr":6442776024,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
+{"/rva":325032,"/size":0,"/vaddr":6442775976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
 {"/rva":209032,"/size":0,"/vaddr":6442659976,"@id":"__imp_RpcImpersonateClient"}

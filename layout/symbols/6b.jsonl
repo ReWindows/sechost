@@ -1,8 +1,8 @@
 {"/procedure_size":28,"/rva":167307,"/size":28,"/vaddr":6442618251,"@id":"DeleteService$filt$0"}
 {"/rva":32368,"/size":144,"/vaddr":6442483312,"@id":"LsaLookupGetDomainInfo"}
-{"/procedure_size":28,"/rva":109641,"/size":28,"/vaddr":6442560585,"@id":"OpenSCManagerW$filt$0"}
-{"/rva":47888,"/size":128,"/vaddr":6442498832,"@id":"StringCchCopyW"}
+{"/procedure_size":28,"/rva":109673,"/size":28,"/vaddr":6442560617,"@id":"OpenSCManagerW$filt$0"}
+{"/procedure_size":67,"/rva":87052,"/size":67,"/vaddr":6442537996,"@id":"StringCchCopyW"}
 {"/rva":346208,"/size":0,"/vaddr":6442797152,"@id":"WellKnownSidPrefixes"}
-{"/rva":325180,"/size":0,"/vaddr":6442776124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":325132,"/size":0,"/vaddr":6442776076,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":345640,"/size":0,"/vaddr":6442796584,"@id":"__hmod__ext_ms_win_advapi32_eventingcontroller_l1_1_0_dll"}
-{"/rva":106544,"/size":128,"/vaddr":6442557488,"@id":"__tailMerge_CRYPTBASE_dll"}
+{"/rva":106576,"/size":128,"/vaddr":6442557520,"@id":"__tailMerge_CRYPTBASE_dll"}

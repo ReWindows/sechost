@@ -1,5 +1,5 @@
 {"/rva":204288,"/size":48,"/vaddr":6442655232,"@id":"CredEncryptAndMarshalBinaryBlob"}
 {"/rva":189104,"/size":296,"/vaddr":6442640048,"@id":"EtwpBuildServiceGroupInfo"}
-{"/rva":106000,"/size":96,"/vaddr":6442556944,"@id":"IsEtwLogSysConfigExtensionPresent"}
+{"/rva":106032,"/size":96,"/vaddr":6442556976,"@id":"IsEtwLogSysConfigExtensionPresent"}
 {"/rva":360496,"/size":0,"/vaddr":6442811440,"@id":"__imp_EtwLogSysConfigExtension"}
 {"/rva":210616,"/size":0,"/vaddr":6442661560,"@id":"__imp_NtQueryInformationThread"}
