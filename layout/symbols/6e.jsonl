@@ -1,8 +1,8 @@
-{"/rva":416152,"/size":172,"/vaddr":6442867096,"@id":"??0FtmBase@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":336092,"/size":124,"/vaddr":6442787036,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/rva":126818,"/size":82,"/vaddr":6442577762,"@id":"?EtwpQueryGroupMaskForRundown@@YAX_KPEAU_PERFINFO_GROUPMASK@@@Z"}
-{"/rva":428464,"/size":16,"/vaddr":6442879408,"@id":"?InsertAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
-{"/rva":107696,"/size":0,"/vaddr":6442558640,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":127408,"/size":32,"/vaddr":6442578352,"@id":"CredProtectW"}
-{"/rva":511760,"/size":0,"/vaddr":6442962704,"@id":"__imp_CreateEventW"}
-{"/rva":668128,"/size":0,"/vaddr":6443119072,"@id":"__imp_WindowsDuplicateString"}
+{"/rva":413864,"/size":172,"/vaddr":6442864808,"@id":"??0FtmBase@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":332756,"/size":124,"/vaddr":6442783700,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
+{"/rva":123010,"/size":82,"/vaddr":6442573954,"@id":"?EtwpQueryGroupMaskForRundown@@YAX_KPEAU_PERFINFO_GROUPMASK@@@Z"}
+{"/rva":426176,"/size":16,"/vaddr":6442877120,"@id":"?InsertAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
+{"/rva":103856,"/size":0,"/vaddr":6442554800,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":123600,"/size":32,"/vaddr":6442574544,"@id":"CredProtectW"}
+{"/rva":505504,"/size":0,"/vaddr":6442956448,"@id":"__imp_CreateEventW"}
+{"/rva":659936,"/size":0,"/vaddr":6443110880,"@id":"__imp_WindowsDuplicateString"}

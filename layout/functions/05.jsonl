@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":450928,"/size":64,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107536,"/size":32,"@id":"?GetRuntimeClassName@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435444,"/size":164,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338272,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454800,"/size":156,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358364,"/size":34,"@id":"AuditLookupSubCategoryNameW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99676,"/size":32,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100064,"/size":160,"@id":"wil_details_NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448640,"/size":64,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103696,"/size":32,"@id":"?GetRuntimeClassName@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433156,"/size":164,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335072,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452512,"/size":156,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356076,"/size":34,"@id":"AuditLookupSubCategoryNameW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100028,"/size":32,"@id":"DllMain"}

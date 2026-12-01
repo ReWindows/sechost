@@ -1,8 +1,8 @@
-{"/rva":416708,"/size":76,"/vaddr":6442867652,"@id":"??1FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAA@XZ"}
-{"/rva":26688,"/size":144,"/vaddr":6442477632,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KU?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAAEA_K$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
-{"/rva":31880,"/size":0,"/vaddr":6442482824,"@id":"?EtwpCopyFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAU_WMI_LOGGER_INFORMATION@@K@Z"}
-{"/procedure_size":34,"/rva":124896,"/size":34,"/vaddr":6442575840,"@id":"ControlService$filt$0"}
-{"/rva":632824,"/size":0,"/vaddr":6443083768,"@id":"SddlSidLookupCritical_DEBUG"}
-{"/rva":36112,"/size":256,"/vaddr":6442487056,"@id":"SubscribeServiceChangeNotifications"}
-{"/rva":616332,"/size":0,"/vaddr":6443067276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
-{"/rva":510528,"/size":0,"/vaddr":6442961472,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":414420,"/size":76,"/vaddr":6442865364,"@id":"??1FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAA@XZ"}
+{"/rva":26836,"/size":144,"/vaddr":6442477780,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KU?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAAEA_K$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
+{"/rva":31992,"/size":0,"/vaddr":6442482936,"@id":"?EtwpCopyFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAU_WMI_LOGGER_INFORMATION@@K@Z"}
+{"/procedure_size":34,"/rva":121088,"/size":34,"/vaddr":6442572032,"@id":"ControlService$filt$0"}
+{"/rva":624632,"/size":0,"/vaddr":6443075576,"@id":"SddlSidLookupCritical_DEBUG"}
+{"/rva":36256,"/size":256,"/vaddr":6442487200,"@id":"SubscribeServiceChangeNotifications"}
+{"/rva":608680,"/size":0,"/vaddr":6443059624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":504400,"/size":0,"/vaddr":6442955344,"@id":"__imp_ApiSetQueryApiSetPresence"}

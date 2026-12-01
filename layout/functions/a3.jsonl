@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91448,"/size":289,"@id":"?EtwpFlushLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67612,"/size":221,"@id":"?EtwpGetLastBufferWithMarker@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436632,"/size":108,"@id":"?LogUnknownParsingError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168836,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310496,"/size":44,"@id":"?ScCompareServiceTags@@YAHPEAXPEBX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455248,"/size":224,"@id":"?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350750,"/size":34,"@id":"LsaCreateSecret$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75532,"/size":204,"@id":"WilInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91800,"/size":289,"@id":"?EtwpFlushLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67756,"/size":221,"@id":"?EtwpGetLastBufferWithMarker@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434344,"/size":108,"@id":"?LogUnknownParsingError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165188,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306848,"/size":44,"@id":"?ScCompareServiceTags@@YAHPEAXPEBX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452960,"/size":224,"@id":"?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348638,"/size":34,"@id":"LsaCreateSecret$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75676,"/size":204,"@id":"WilInitialize"}

@@ -1,8 +1,7 @@
-{"/rva":159964,"/size":744,"/vaddr":6442610908,"@id":"??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":566088,"/size":0,"/vaddr":6443017032,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
-{"/rva":107344,"/size":0,"/vaddr":6442558288,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
-{"/rva":405168,"/size":64,"/vaddr":6442856112,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEBA_KAEBW4OptionIds@@@Z"}
-{"/rva":300848,"/size":687,"/vaddr":6442751792,"@id":"ChangeServiceConfigA"}
-{"/procedure_size":34,"/rva":109637,"/size":34,"/vaddr":6442560581,"@id":"LsaICLookupNames$filt$2"}
-{"/rva":616292,"/size":0,"/vaddr":6443067236,"@id":"__IMPORT_DESCRIPTOR_bcrypt"}
-{"/rva":513056,"/size":0,"/vaddr":6442964000,"@id":"__imp_EtwProcessPrivateLoggerRequest"}
+{"/rva":156396,"/size":744,"/vaddr":6442607340,"@id":"??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":558504,"/size":0,"/vaddr":6443009448,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
+{"/rva":103504,"/size":0,"/vaddr":6442554448,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/rva":402880,"/size":64,"/vaddr":6442853824,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEBA_KAEBW4OptionIds@@@Z"}
+{"/rva":297200,"/size":687,"/vaddr":6442748144,"@id":"ChangeServiceConfigA"}
+{"/procedure_size":34,"/rva":105797,"/size":34,"/vaddr":6442556741,"@id":"LsaICLookupNames$filt$2"}
+{"/rva":506904,"/size":0,"/vaddr":6442957848,"@id":"__imp_EtwProcessPrivateLoggerRequest"}

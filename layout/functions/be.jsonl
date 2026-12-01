@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":376020,"/size":144,"@id":"?MemoryAlloc@@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186384,"/size":28,"@id":"GetCharFromDigit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11416,"/size":160,"@id":"LookupAceTypeInTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352572,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353428,"/size":302,"@id":"LsaStorePrivateData_Old"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450036,"/size":196,"@id":"XmlDocumentFromString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109243,"/size":34,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373732,"/size":144,"@id":"?MemoryAlloc@@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182736,"/size":28,"@id":"GetCharFromDigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11480,"/size":160,"@id":"LookupAceTypeInTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350316,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351144,"/size":302,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447748,"/size":196,"@id":"XmlDocumentFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105403,"/size":34,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":417472,"/size":64,"@id":"??_E?$RuntimeClass@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26544,"/size":144,"@id":"?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347794,"/size":34,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326432,"/size":208,"@id":"ProcessTraceBufferDecrementReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415184,"/size":64,"@id":"??_E?$RuntimeClass@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338580,"/size":188,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26608,"/size":144,"@id":"?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345810,"/size":34,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322784,"/size":208,"@id":"ProcessTraceBufferDecrementReference"}
