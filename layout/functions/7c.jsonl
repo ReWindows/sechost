@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":417888,"/size":64,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315716,"/size":252,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356752,"/size":34,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303824,"/size":1099,"@id":"CreateServiceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121600,"/size":384,"@id":"LookupAccountNameLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309616,"/size":172,"@id":"QueryServiceObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309931,"/size":34,"@id":"ReparseServiceConfig$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95136,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422224,"/size":64,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319220,"/size":252,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361088,"/size":34,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307328,"/size":1099,"@id":"CreateServiceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124992,"/size":384,"@id":"LookupAccountNameLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313120,"/size":172,"@id":"QueryServiceObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313435,"/size":34,"@id":"ReparseServiceConfig$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95552,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100224,"/size":292,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

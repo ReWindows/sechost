@@ -296,6 +296,9 @@ pub struct lambda_d51448ba32f8ef42e59400edd4566183 { _opaque: [u8; 0] }
 pub struct lambda_fa64469882e503b6cffad8318f3c52cd { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct long___cdecl_WaitForCompletion_struct_Windows_Foundation_IAsyncActionCompletedHandler__struct_Windows_Foundation_IAsyncAction__struct_Windows_Foundation_IAsyncAction____enum_tagCOWAIT_FLAGS__void______2__FTMEventDelegate { _opaque: [u8; 0] }
 
 #[repr(C)]
