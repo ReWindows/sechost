@@ -1,7 +1,7 @@
 {"/rva":298944,"/size":0,"/vaddr":6442749888,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
-{"/procedure_size":28,"/rva":193421,"/size":28,"/vaddr":6442644365,"@id":"AuditQuerySecurity$filt$0"}
+{"/procedure_size":28,"/rva":192861,"/size":28,"/vaddr":6442643805,"@id":"AuditQuerySecurity$filt$0"}
 {"/rva":60080,"/size":336,"/vaddr":6442511024,"@id":"ConvertSidToStringSidW"}
-{"/procedure_size":28,"/rva":105615,"/size":28,"/vaddr":6442556559,"@id":"CredEnumerateW$filt$0"}
+{"/procedure_size":28,"/rva":105599,"/size":28,"/vaddr":6442556543,"@id":"CredEnumerateW$filt$0"}
 {"/rva":28816,"/size":304,"/vaddr":6442479760,"@id":"CredpConvertOneCredentialSize"}
 {"/rva":63040,"/size":32,"/vaddr":6442513984,"@id":"SVCCTL_HANDLEW_bind"}
 {"/procedure_size":513,"/rva":74432,"/size":513,"/vaddr":6442525376,"@id":"ScCopyTriggerInfo"}

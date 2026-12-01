@@ -1,6 +1,7 @@
 {"/rva":69312,"/size":160,"/vaddr":6442520256,"@id":"I_ScQueryServiceConfig"}
-{"/procedure_size":28,"/rva":106079,"/size":28,"/vaddr":6442557023,"@id":"I_ScQueryServiceTagInfo$filt$0"}
+{"/procedure_size":28,"/rva":106063,"/size":28,"/vaddr":6442557007,"@id":"I_ScQueryServiceTagInfo$filt$0"}
 {"/rva":348256,"/size":0,"/vaddr":6442799200,"@id":"LsaLookupClientSidCacheTable"}
-{"/rva":208164,"/size":80,"/vaddr":6442659108,"@id":"LsapFreeAesCipherValue"}
+{"/rva":207784,"/size":80,"/vaddr":6442658728,"@id":"LsapFreeAesCipherValue"}
 {"/rva":327476,"/size":0,"/vaddr":6442778420,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
-{"/rva":104282,"/size":12,"/vaddr":6442555226,"@id":"memset"}
+{"/rva":350396,"/size":0,"/vaddr":6442801340,"@id":"g_Feature_Servicing_ADSD_SecretsMemoryLeak_48896621_cachedstate"}
+{"/rva":104266,"/size":12,"/vaddr":6442555210,"@id":"memset"}

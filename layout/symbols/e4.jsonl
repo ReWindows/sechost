@@ -2,7 +2,7 @@
 {"/rva":298172,"/size":0,"/vaddr":6442749116,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD?$AA?$AA@"}
 {"/rva":73560,"/size":0,"/vaddr":6442524504,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
 {"/rva":25280,"/size":192,"/vaddr":6442476224,"@id":"CredpConvertCredential"}
-{"/rva":99152,"/size":80,"/vaddr":6442550096,"@id":"CredpDecodeCredential"}
+{"/rva":99136,"/size":80,"/vaddr":6442550080,"@id":"CredpDecodeCredential"}
 {"/rva":9832,"/size":536,"/vaddr":6442460776,"@id":"EtwpAddTraceStream"}
 {"/rva":29220,"/size":44,"/vaddr":6442480164,"@id":"LocalConvertStringSidToSid"}
 {"/rva":48980,"/size":140,"/vaddr":6442499924,"@id":"RtlStringCbCatW"}

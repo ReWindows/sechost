@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":173344,"/size":1668,"@id":"ControlTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198896,"/size":227,"@id":"CredWriteDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180864,"/size":692,"@id":"EtwpSetOrAddAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187656,"/size":258,"@id":"LsaRetrievePrivateDataAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173328,"/size":1668,"@id":"ControlTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198336,"/size":227,"@id":"CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180848,"/size":692,"@id":"EtwpSetOrAddAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187528,"/size":258,"@id":"LsaRetrievePrivateDataAes"}
