@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":359316,"/size":72,"@id":"?Attach@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416004,"/size":12,"@id":"?IncrementStrongReference@StrongReference@Details@WRL@Microsoft@@QEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379572,"/size":72,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366132,"/size":156,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141370,"/size":28,"@id":"ControlServiceExW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118304,"/size":268,"@id":"LsaRetrievePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359620,"/size":44,"@id":"?Attach@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416308,"/size":12,"@id":"?IncrementStrongReference@StrongReference@Details@WRL@Microsoft@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379876,"/size":72,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366436,"/size":156,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141578,"/size":28,"@id":"ControlServiceExW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118304,"/size":276,"@id":"LsaRetrievePrivateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45308,"/size":105,"@id":"NotifyEventSubscriber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10048,"/size":117,"@id":"RtlStringCopyWorkerW"}

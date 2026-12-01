@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108608,"/size":8,"@id":"<lambda_d920a0a3d4a387d1d77e21b11a8b43bc>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139552,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127472,"/size":84,"@id":"?Construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318098,"/size":34,"@id":"CreateServiceEx$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139240,"/size":152,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139760,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127488,"/size":84,"@id":"?Construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318306,"/size":34,"@id":"CreateServiceEx$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139440,"/size":160,"@id":"__GSHandlerCheck_SEH"}

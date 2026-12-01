@@ -3,10 +3,11 @@
 {"/rva":545444,"/size":0,"/vaddr":6442996388,"@id":"??_C@_15PJFMCJHO@?$AAD?$AAA?$AA?$AA@"}
 {"/rva":503688,"/size":0,"/vaddr":6442954632,"@id":"??_C@_1DC@FAEEFDGC@?$AAa?$AAl?$AAl?$AAo?$AAw?$AAs?$AAt?$AAo?$AAr?$AAe?$AAs?$AAi?$AAg?$AAn?$AAe?$AAd?$AAb?$AAi?$AAn?$AAa?$AAr?$AAi?$AAe?$AAs?$AA?$AA@"}
 {"/rva":507232,"/size":0,"/vaddr":6442958176,"@id":"??_C@_1EI@KBKAPKGG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?9?$AAc?$AAh?$AAa?$AAm?$AAb?$AAe?$AAr?$AAs?$AA?9?$AAl?$AA1?$AA?9@"}
-{"/rva":426632,"/size":64,"/vaddr":6442877576,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
+{"/rva":359664,"/size":0,"/vaddr":6442810608,"@id":"?SelectObject@WARBIRD_DELAY_LOAD@@YAPEAXPEAUHDC__@@PEAX@Z"}
+{"/rva":426936,"/size":64,"/vaddr":6442877880,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
 {"/rva":112656,"/size":16,"/vaddr":6442563600,"@id":"?getName@XmlTagPair@@UEAAPEBGXZ"}
-{"/rva":211016,"/size":65536,"/vaddr":6442661960,"@id":"CreateSystemCapabilitySecurityDescriptor"}
-{"/rva":342800,"/size":156,"/vaddr":6442793744,"@id":"LsaEnumerateAccountsWithUserRight"}
-{"/procedure_size":28,"/rva":132422,"/size":28,"/vaddr":6442583366,"@id":"LsaRetrievePrivateDataAes$filt$0"}
+{"/rva":211224,"/size":65536,"/vaddr":6442662168,"@id":"CreateSystemCapabilitySecurityDescriptor"}
+{"/rva":343008,"/size":156,"/vaddr":6442793952,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/procedure_size":28,"/rva":132434,"/size":28,"/vaddr":6442583378,"@id":"LsaRetrievePrivateDataAes$filt$0"}
 {"/rva":541776,"/size":0,"/vaddr":6442992720,"@id":"StackWalkGuid"}
 {"/rva":494504,"/size":0,"/vaddr":6442945448,"@id":"__imp_RtlAllocateHeap"}

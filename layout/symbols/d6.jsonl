@@ -1,14 +1,14 @@
-{"/rva":129244,"/size":0,"/vaddr":6442580188,"@id":"??2@YAPEAX_K@Z"}
+{"/rva":129260,"/size":0,"/vaddr":6442580204,"@id":"??2@YAPEAX_K@Z"}
 {"/rva":490800,"/size":0,"/vaddr":6442941744,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
 {"/rva":490856,"/size":0,"/vaddr":6442941800,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":498044,"/size":0,"/vaddr":6442948988,"@id":"??_C@_15EGPOFAKI@?$AAF?$AAL?$AA?$AA@"}
 {"/rva":504584,"/size":0,"/vaddr":6442955528,"@id":"??_C@_1DE@JIEACHPN@?$AAl?$AAo?$AAa?$AAd?$AAe?$AAr?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AAc?$AAo?$AAn?$AAt?$AAi?$AAn?$AAu?$AAi?$AAt?$AAy?$AA?$AA@"}
-{"/rva":408224,"/size":16,"/vaddr":6442859168,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":408528,"/size":16,"/vaddr":6442859472,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/procedure_size":254,"/rva":107168,"/size":254,"/vaddr":6442558112,"@id":"EtwpGetLastBufferWithMarker"}
-{"/rva":132856,"/size":220,"/vaddr":6442583800,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
-{"/procedure_size":28,"/rva":142366,"/size":28,"/vaddr":6442593310,"@id":"LspReadPrivateData$filt$0"}
+{"/rva":132868,"/size":220,"/vaddr":6442583812,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
+{"/procedure_size":28,"/rva":142574,"/size":28,"/vaddr":6442593518,"@id":"LspReadPrivateData$filt$0"}
 {"/rva":541936,"/size":0,"/vaddr":6442992880,"@id":"WnfGuid"}
 {"/rva":493976,"/size":0,"/vaddr":6442944920,"@id":"__imp_EqualSid"}
 {"/rva":506672,"/size":0,"/vaddr":6442957616,"@id":"__sz_CRYPTBASE_dll"}
 {"/procedure_size":140,"/rva":92668,"/size":140,"/vaddr":6442543612,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> >,0> >::_Init"}
-{"/rva":311244,"/size":372,"/vaddr":6442762188,"@id":"wil_details_RecordUsageInPropertyCache"}
+{"/rva":311452,"/size":372,"/vaddr":6442762396,"@id":"wil_details_RecordUsageInPropertyCache"}

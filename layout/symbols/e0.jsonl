@@ -1,11 +1,12 @@
 {"/rva":443784,"/size":0,"/vaddr":6442894728,"@id":"??_7XmlText@@6B@"}
 {"/rva":543012,"/size":0,"/vaddr":6442993956,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL?$AA?$AA@"}
 {"/rva":505520,"/size":0,"/vaddr":6442956464,"@id":"??_C@_1CI@ONNLFMCD@?$AAs?$AAt?$AAa?$AAn?$AAd?$AAa?$AAr?$AAd?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":139520,"/size":16,"/vaddr":6442590464,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
-{"/rva":417160,"/size":0,"/vaddr":6442868104,"@id":"?InternalRelease@?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":139728,"/size":16,"/vaddr":6442590672,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
+{"/rva":417464,"/size":0,"/vaddr":6442868408,"@id":"?InternalRelease@?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":359664,"/size":0,"/vaddr":6442810608,"@id":"?InvalidateRect@WARBIRD_DELAY_LOAD@@YAHPEAUHWND__@@PEBUtagRECT@@H@Z"}
 {"/rva":42324,"/size":48,"/vaddr":6442493268,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":349168,"/size":253,"/vaddr":6442800112,"@id":"AuditEnumerateCategories"}
+{"/rva":349472,"/size":253,"/vaddr":6442800416,"@id":"AuditEnumerateCategories"}
 {"/rva":30480,"/size":808,"/vaddr":6442481424,"@id":"LookupAccountSidInternal"}
 {"/rva":493848,"/size":0,"/vaddr":6442944792,"@id":"__imp_CloseThreadpoolTimer"}
-{"/rva":129388,"/size":29,"/vaddr":6442580332,"@id":"atexit"}
+{"/rva":129404,"/size":29,"/vaddr":6442580348,"@id":"atexit"}
 {"/procedure_size":77,"/rva":93412,"/size":77,"/vaddr":6442544356,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>"}

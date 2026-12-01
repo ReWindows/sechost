@@ -1,9 +1,9 @@
 {"/rva":543312,"/size":0,"/vaddr":6442994256,"@id":"??_C@_0DO@MEAMCLPB@Microsoft?5LSAD?5encryption?5key?5AE@"}
 {"/rva":506304,"/size":0,"/vaddr":6442957248,"@id":"??_C@_1GA@HDKOBHDM@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":419920,"/size":96,"/vaddr":6442870864,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
-{"/rva":121264,"/size":476,"/vaddr":6442572208,"@id":"CredpEncodeSecretEx"}
+{"/rva":420224,"/size":96,"/vaddr":6442871168,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
+{"/rva":121280,"/size":476,"/vaddr":6442572224,"@id":"CredpEncodeSecretEx"}
 {"/procedure_size":105,"/rva":59756,"/size":105,"/vaddr":6442510700,"@id":"EtwpFreeBuffer"}
 {"/rva":612040,"/size":0,"/vaddr":6443062984,"@id":"SddlSidLookupCritical"}
-{"/procedure_size":181,"/rva":402228,"/size":181,"/vaddr":6442853172,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_b3918e991161c8caa0299c7fe5f8102e>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}
+{"/procedure_size":181,"/rva":402532,"/size":181,"/vaddr":6442853476,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_b3918e991161c8caa0299c7fe5f8102e>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}
 {"/rva":497588,"/size":0,"/vaddr":6442948532,"@id":"__guard_iat_table"}
-{"/rva":131438,"/size":18,"/vaddr":6442582382,"@id":"__imp_load_SystemFunction005"}
+{"/rva":131454,"/size":18,"/vaddr":6442582398,"@id":"__imp_load_SystemFunction005"}
