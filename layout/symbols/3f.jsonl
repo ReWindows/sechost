@@ -1,11 +1,12 @@
-{"/rva":525688,"/size":0,"/vaddr":6442976632,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
-{"/rva":529728,"/size":0,"/vaddr":6442980672,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
-{"/rva":517048,"/size":0,"/vaddr":6442967992,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
+{"/rva":526504,"/size":0,"/vaddr":6442977448,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
+{"/rva":530544,"/size":0,"/vaddr":6442981488,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
+{"/rva":517864,"/size":0,"/vaddr":6442968808,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
 {"/rva":402208,"/size":96,"/vaddr":6442853152,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
 {"/rva":43328,"/size":0,"/vaddr":6442494272,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":338384,"/size":0,"/vaddr":6442789328,"@id":"?GetDC@WARBIRD_DELAY_LOAD@@YAPEAUHDC__@@PEAUHWND__@@@Z"}
 {"/rva":105560,"/size":0,"/vaddr":6442556504,"@id":"?ScNotifyNdr@@YAKXZ"}
 {"/rva":590504,"/size":0,"/vaddr":6443041448,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
 {"/rva":177292,"/size":176,"/vaddr":6442628236,"@id":"LsaLookupClientRtlSplitNames"}
-{"/rva":563344,"/size":0,"/vaddr":6443014288,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":564176,"/size":0,"/vaddr":6443015120,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":120412,"/size":18,"/vaddr":6442571356,"@id":"__imp_load_SystemFunction004"}
 {"/procedure_size":575,"/rva":94400,"/size":575,"/vaddr":6442545344,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > >::operator[]"}

@@ -1,3 +1,4 @@
+{"/rva":338384,"/size":0,"/vaddr":6442789328,"@id":"?CreateFontIndirectW@WARBIRD_DELAY_LOAD@@YAPEAUHFONT__@@PEBUtagLOGFONTW@@@Z"}
 {"/rva":123904,"/size":16,"/vaddr":6442574848,"@id":"?QueryInterface@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":395756,"/size":148,"/vaddr":6442846700,"@id":"?ResizeStorage@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJI@Z"}
 {"/rva":34148,"/size":0,"/vaddr":6442485092,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
@@ -5,7 +6,7 @@
 {"/rva":59680,"/size":196,"/vaddr":6442510624,"@id":"CredpConvertCredential"}
 {"/rva":338112,"/size":80,"/vaddr":6442789056,"@id":"CredpDecodeCredential"}
 {"/procedure_size":380,"/rva":28776,"/size":380,"/vaddr":6442479720,"@id":"EtwpAddTraceStream"}
-{"/rva":478680,"/size":0,"/vaddr":6442929624,"@id":"Feature_PPLEnforcement_logged_traits"}
+{"/rva":479480,"/size":0,"/vaddr":6442930424,"@id":"Feature_PPLEnforcement_logged_traits"}
 {"/rva":113388,"/size":52,"/vaddr":6442564332,"@id":"LocalConvertStringSidToSid"}
 {"/rva":98876,"/size":128,"/vaddr":6442549820,"@id":"RtlStringCbCatW"}
 {"/rva":463888,"/size":0,"/vaddr":6442914832,"@id":"__imp_RpcServerInqCallAttributesA"}
