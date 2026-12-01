@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1468635772U || rva >= image_size) return nullptr;
+if (live_timestamp != 1502169253U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "ab0f7dcef2cddd76ad71d93a2ca27d3173650562522fee6b8c0a18bbbed73b78"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1b8f2ce965541e90700aa14261a05634b6aa9421f7cae035a325913ed3232bb1"; }
 
 // RVA 0xDB50; ?ScLowerThreadPriorityAndResume@@YAKPEAXPEAU_INTERNAL_DISPATCH_ENTRY@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScLowerThreadPriorityAndResume(void* p0, void* p1) {
@@ -239,129 +239,129 @@ inline void global_ScNotifyServiceStatusChangeApc(void* p0, void* p1, void* p2) 
     return target(p0, p1);
 }
 
-// RVA 0x27AF0; ?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z; PE export.
+// RVA 0x27B10; ?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z; PE export.
 [[nodiscard]] inline std::int32_t global_I_ScSetServiceBitsA(void* p0, std::uint32_t p1, std::int32_t p2, std::int32_t p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::int32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27AF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27B10U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x28D90; ?ScCompareServiceTags@@YAHPEAXPEBX1@Z; PDB internal.
+// RVA 0x28DB0; ?ScCompareServiceTags@@YAHPEAXPEBX1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ScCompareServiceTags(void* p0, const void* p1, const void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28D90U)));
-    return target(p0, p1, p2);
-}
-
-// RVA 0x28DB0; ?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z; PDB internal.
-[[nodiscard]] inline std::uint32_t global_ScGetServiceTagsReferencingModule(void* p0, void* p1, void* p2) {
-    using Fn = std::uint32_t (*)(void*, void*, void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28DB0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x28F2C; ?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z; PDB internal.
+// RVA 0x28DD0; ?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z; PDB internal.
+[[nodiscard]] inline std::uint32_t global_ScGetServiceTagsReferencingModule(void* p0, void* p1, void* p2) {
+    using Fn = std::uint32_t (*)(void*, void*, void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28DD0U)));
+    return target(p0, p1, p2);
+}
+
+// RVA 0x28F4C; ?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScClientBindToServerUsingTCP(void* p0, void* p1) {
     using Fn = std::uint32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28F2CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28F4CU)));
     return target(p0, p1);
 }
 
-// RVA 0x291F0; ?ScInsertServerName@@YAXPEAXH@Z; PDB internal.
+// RVA 0x29210; ?ScInsertServerName@@YAXPEAXH@Z; PDB internal.
 inline void global_ScInsertServerName(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x291F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29210U)));
     target(p0, p1);
 }
 
-// RVA 0x29364; ?ScLookupServerName@@YAHPEBG@Z; PDB internal.
+// RVA 0x29384; ?ScLookupServerName@@YAHPEBG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ScLookupServerName(const void* p0) {
     using Fn = std::int32_t (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29364U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29384U)));
     return target(p0);
 }
 
-// RVA 0x294EC; ?ScAddCreatedDeletedServiceNames@@YAXPEAU_SCC_NOTIFY_BLOCK@@PEAPEAGK@Z; PDB internal.
+// RVA 0x2950C; ?ScAddCreatedDeletedServiceNames@@YAXPEAU_SCC_NOTIFY_BLOCK@@PEAPEAGK@Z; PDB internal.
 inline void global_ScAddCreatedDeletedServiceNames(void* p0, void* p1, std::uint32_t p2) {
     using Fn = void (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x294ECU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2950CU)));
     target(p0, p1, p2);
 }
 
-// RVA 0x29644; ?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z; PDB internal.
+// RVA 0x29664; ?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ScAddRemoveCallbackPendingBlock(void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29644U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29664U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x29730; ?ScApcNotifyCallback@@YAXPEAX00@Z; PDB internal.
+// RVA 0x29750; ?ScApcNotifyCallback@@YAXPEAX00@Z; PDB internal.
 inline void global_ScApcNotifyCallback(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29730U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29750U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x297C8; ?ScCleanupNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@@Z; PDB internal.
+// RVA 0x297E8; ?ScCleanupNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@@Z; PDB internal.
 inline void global_ScCleanupNotifyList(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x297C8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x297E8U)));
     target(p0);
 }
 
-// RVA 0x29864; ?ScCommonNotifyCallback@@YAXPEAU_SCC_NOTIFY_BLOCK@@@Z; PDB internal.
+// RVA 0x29884; ?ScCommonNotifyCallback@@YAXPEAU_SCC_NOTIFY_BLOCK@@@Z; PDB internal.
 inline void global_ScCommonNotifyCallback(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29864U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29884U)));
     target(p0);
 }
 
-// RVA 0x29A4C; ?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z; PDB internal.
+// RVA 0x29A6C; ?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScGetNotifyList(void* p0, void* p1, std::int32_t p2, void* p3, void* p4) {
     using Fn = std::uint32_t (*)(void*, void*, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29A4CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29A6CU)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x29CB4; ?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z; PDB internal.
+// RVA 0x29CD4; ?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScGetNotifyResults(void* p0, void* p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29CB4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29CD4U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x29E30; ?ScGetNotifyThread@@YAKPEAX@Z; PDB internal.
+// RVA 0x29E50; ?ScGetNotifyThread@@YAKPEAX@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScGetNotifyThread(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29E30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29E50U)));
     return target(p0);
 }
 
-// RVA 0x29F64; ?ScInitializeNotify@@YAKXZ; PDB internal.
+// RVA 0x29F84; ?ScInitializeNotify@@YAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScInitializeNotify() {
     using Fn = std::uint32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29F64U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29F84U)));
     return target();
 }
 
-// RVA 0x29FC8; ?ScNotifyThreadCallback@@YAXPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@PEAU_SCC_SERVER_NOTIFY_LIST@@@Z; PDB internal.
+// RVA 0x29FE8; ?ScNotifyThreadCallback@@YAXPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@PEAU_SCC_SERVER_NOTIFY_LIST@@@Z; PDB internal.
 inline void global_ScNotifyThreadCallback(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29FC8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x29FE8U)));
     target(p0, p1);
 }
 
-// RVA 0x2A18C; ?ScRundownNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@K@Z; PDB internal.
+// RVA 0x2A1AC; ?ScRundownNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@K@Z; PDB internal.
 inline void global_ScRundownNotifyList(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2A18CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2A1ACU)));
     target(p0, p1);
 }
 
-// RVA 0x30CC4; ?ScMapRpcError@@YAKKK@Z; PDB internal.
+// RVA 0x30CE4; ?ScMapRpcError@@YAKKK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScMapRpcError(std::uint32_t p0, std::uint32_t p1) {
     using Fn = std::uint32_t (*)(std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30CC4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30CE4U)));
     return target(p0, p1);
 }
 

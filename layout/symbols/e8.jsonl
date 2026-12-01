@@ -1,5 +1,5 @@
 {"/rva":95276,"/size":532,"/vaddr":6442546220,"@id":"GetAppUserSID"}
 {"/rva":22368,"/size":280,"/vaddr":6442473312,"@id":"LocalConvertSidToStringSidW"}
-{"/procedure_size":28,"/rva":166857,"/size":28,"/vaddr":6442617801,"@id":"QueryServiceObjectSecurity$filt$0"}
-{"/rva":182564,"/size":136,"/vaddr":6442633508,"@id":"StringCchCatW"}
+{"/procedure_size":28,"/rva":166889,"/size":28,"/vaddr":6442617833,"@id":"QueryServiceObjectSecurity$filt$0"}
+{"/rva":182596,"/size":136,"/vaddr":6442633540,"@id":"StringCchCatW"}
 {"/rva":248928,"/size":0,"/vaddr":6442699872,"@id":"__imp_RtlSubAuthorityCountSid"}

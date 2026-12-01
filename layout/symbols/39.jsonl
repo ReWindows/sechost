@@ -1,7 +1,7 @@
 {"/rva":72664,"/size":0,"/vaddr":6442523608,"@id":"?ScSQMServiceList@@YAXPEBGK@Z"}
 {"/rva":37428,"/size":128,"/vaddr":6442488372,"@id":"EtwpCopyPropertiesToInfo"}
 {"/rva":42368,"/size":128,"/vaddr":6442493312,"@id":"EtwpDoEventCallbacks"}
-{"/rva":314868,"/size":0,"/vaddr":6442765812,"@id":"RegisterTraceGuidsA"}
+{"/rva":314900,"/size":0,"/vaddr":6442765844,"@id":"RegisterTraceGuidsA"}
 {"/procedure_size":1554,"/rva":64936,"/size":1554,"/vaddr":6442515880,"@id":"ScDispatcherLoop"}
 {"/rva":249368,"/size":0,"/vaddr":6442700312,"@id":"__imp_NtOpenProcessToken"}
 {"/rva":248008,"/size":0,"/vaddr":6442698952,"@id":"__imp_RegEnumKeyExW"}

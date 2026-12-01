@@ -1,7 +1,7 @@
-{"/procedure_size":28,"/rva":194211,"/size":28,"/vaddr":6442645155,"@id":"CredGetTargetInfoA$filt$0"}
-{"/procedure_size":28,"/rva":105512,"/size":28,"/vaddr":6442556456,"@id":"GetServiceKeyNameW$filt$0"}
-{"/rva":184944,"/size":229,"/vaddr":6442635888,"@id":"LsaSetInformationPolicy"}
-{"/rva":189172,"/size":80,"/vaddr":6442640116,"@id":"LspUpdatePrivateData"}
-{"/rva":284896,"/size":0,"/vaddr":6442735840,"@id":"SplitIoGuid"}
+{"/procedure_size":28,"/rva":194243,"/size":28,"/vaddr":6442645187,"@id":"CredGetTargetInfoA$filt$0"}
+{"/procedure_size":28,"/rva":105544,"/size":28,"/vaddr":6442556488,"@id":"GetServiceKeyNameW$filt$0"}
+{"/rva":184976,"/size":229,"/vaddr":6442635920,"@id":"LsaSetInformationPolicy"}
+{"/rva":189204,"/size":80,"/vaddr":6442640148,"@id":"LspUpdatePrivateData"}
+{"/rva":284912,"/size":0,"/vaddr":6442735856,"@id":"SplitIoGuid"}
 {"/rva":247552,"/size":0,"/vaddr":6442698496,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":247632,"/size":0,"/vaddr":6442698576,"@id":"__imp_GetFullPathNameW"}
