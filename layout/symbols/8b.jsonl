@@ -7,3 +7,4 @@
 {"/rva":310112,"/size":16,"/vaddr":6442761056,"@id":"I_ScIsSecurityProcess"}
 {"/rva":511256,"/size":0,"/vaddr":6442962200,"@id":"__imp_FreeLibrary"}
 {"/rva":512704,"/size":0,"/vaddr":6442963648,"@id":"__imp_RtlMakeSelfRelativeSD"}
+{"/rva":644860,"/size":0,"/vaddr":6443095804,"@id":"g_WarbirdSecureFunctionsLock"}
