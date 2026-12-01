@@ -1,8 +1,8 @@
-{"/rva":540408,"/size":0,"/vaddr":6442991352,"@id":"??_C@_0BG@ICCLOMHM@NeutralizeNt4Emulator@"}
+{"/rva":540904,"/size":0,"/vaddr":6442991848,"@id":"??_C@_0BG@ICCLOMHM@NeutralizeNt4Emulator@"}
 {"/rva":310428,"/size":148,"/vaddr":6442761372,"@id":"?ScClientBindToServerUsingNamedPipes@@YAKPEAGPEAPEAX@Z"}
-{"/rva":587120,"/size":0,"/vaddr":6443038064,"@id":"?_tlgEvent@?3???$_tlgWriteActivityAutoStop@$0BA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z@4U<unnamed-type-_tlgEvent>@?3???$_tlgWriteActivityAutoStop@$0BA@$04@@YAX01@Z@B"}
-{"/procedure_size":40,"/rva":457825,"/size":40,"/vaddr":6442908769,"@id":"CreateServiceW$filt$2"}
+{"/rva":587712,"/size":0,"/vaddr":6443038656,"@id":"?_tlgEvent@?3???$_tlgWriteActivityAutoStop@$0BA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z@4U<unnamed-type-_tlgEvent>@?3???$_tlgWriteActivityAutoStop@$0BA@$04@@YAX01@Z@B"}
+{"/procedure_size":40,"/rva":456465,"/size":40,"/vaddr":6442907409,"@id":"CreateServiceW$filt$2"}
 {"/rva":187780,"/size":692,"/vaddr":6442638724,"@id":"LsaLookupClientUpdateCacheUsingNames"}
-{"/rva":434748,"/size":56,"/vaddr":6442885692,"@id":"LsapCrFreeMemoryValue"}
-{"/rva":517448,"/size":0,"/vaddr":6442968392,"@id":"__imp_RtlCaptureContext"}
-{"/rva":516080,"/size":0,"/vaddr":6442967024,"@id":"__imp_SleepConditionVariableSRW"}
+{"/rva":433388,"/size":56,"/vaddr":6442884332,"@id":"LsapCrFreeMemoryValue"}
+{"/rva":517952,"/size":0,"/vaddr":6442968896,"@id":"__imp_RtlCaptureContext"}
+{"/rva":516592,"/size":0,"/vaddr":6442967536,"@id":"__imp_SleepConditionVariableSRW"}

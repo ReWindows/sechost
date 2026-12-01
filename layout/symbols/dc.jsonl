@@ -1,9 +1,9 @@
-{"/rva":532892,"/size":0,"/vaddr":6442983836,"@id":"??_C@_15GBPBABGA@?$AAO?$AAL@"}
-{"/procedure_size":34,"/rva":457619,"/size":34,"/vaddr":6442908563,"@id":"ControlServiceExA$filt$0"}
+{"/rva":533388,"/size":0,"/vaddr":6442984332,"@id":"??_C@_15GBPBABGA@?$AAO?$AAL@"}
+{"/procedure_size":34,"/rva":456259,"/size":34,"/vaddr":6442907203,"@id":"ControlServiceExA$filt$0"}
 {"/rva":157440,"/size":0,"/vaddr":6442608384,"@id":"CredFree"}
 {"/rva":331120,"/size":816,"/vaddr":6442782064,"@id":"EventAccessQuery"}
 {"/rva":157504,"/size":32,"/vaddr":6442608448,"@id":"I_RegisterSvchostNotificationCallback"}
-{"/rva":583024,"/size":0,"/vaddr":6443033968,"@id":"_GUID_07e1dc01_18ba_596a_b745_79f9cde44ccc"}
-{"/rva":514928,"/size":0,"/vaddr":6442965872,"@id":"__imp_strstr"}
-{"/rva":649128,"/size":0,"/vaddr":6443100072,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
-{"/rva":454419,"/size":13,"/vaddr":6442905363,"@id":"wcscmp"}
+{"/rva":583728,"/size":0,"/vaddr":6443034672,"@id":"_GUID_07e1dc01_18ba_596a_b745_79f9cde44ccc"}
+{"/rva":515440,"/size":0,"/vaddr":6442966384,"@id":"__imp_strstr"}
+{"/rva":649064,"/size":0,"/vaddr":6443100008,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
+{"/rva":453059,"/size":13,"/vaddr":6442904003,"@id":"wcscmp"}

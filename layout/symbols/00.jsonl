@@ -1,6 +1,6 @@
-{"/rva":585128,"/size":0,"/vaddr":6443036072,"@id":"??_C@_1DA@FFJPCCBA@?$AAc?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?5?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn@"}
-{"/rva":351700,"/size":316,"/vaddr":6442802644,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
-{"/rva":374656,"/size":112,"/vaddr":6442825600,"@id":"AuditQueryGlobalSaclW"}
+{"/rva":585832,"/size":0,"/vaddr":6443036776,"@id":"??_C@_1DA@FFJPCCBA@?$AAc?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?5?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn@"}
+{"/rva":350420,"/size":316,"/vaddr":6442801364,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/rva":373296,"/size":112,"/vaddr":6442824240,"@id":"AuditQueryGlobalSaclW"}
 {"/rva":154480,"/size":32,"/vaddr":6442605424,"@id":"BuildSecurityDescriptorForSharingAccess"}
 {"/rva":51520,"/size":736,"/vaddr":6442502464,"@id":"I_ScQueryServiceTagInfo"}
 {"/rva":186352,"/size":444,"/vaddr":6442637296,"@id":"LsaLookupClientInsertCacheEntry"}
@@ -8,9 +8,9 @@
 {"/rva":331936,"/size":160,"/vaddr":6442782880,"@id":"QueryAllTracesA"}
 {"/rva":182484,"/size":552,"/vaddr":6442633428,"@id":"SecpLoadIdpCache"}
 {"/rva":647760,"/size":0,"/vaddr":6443098704,"@id":"__hmod__api_ms_win_core_winrt_l1_1_0_dll"}
-{"/rva":672280,"/size":0,"/vaddr":6443123224,"@id":"__imp_BCryptDecrypt"}
-{"/rva":517192,"/size":0,"/vaddr":6442968136,"@id":"__imp_EtwEnumerateProcessRegGuids"}
-{"/rva":515632,"/size":0,"/vaddr":6442966576,"@id":"__imp_OpenThreadToken"}
+{"/rva":668184,"/size":0,"/vaddr":6443119128,"@id":"__imp_BCryptDecrypt"}
+{"/rva":517696,"/size":0,"/vaddr":6442968640,"@id":"__imp_EtwEnumerateProcessRegGuids"}
+{"/rva":516144,"/size":0,"/vaddr":6442967088,"@id":"__imp_OpenThreadToken"}
 {"/rva":170445,"/size":18,"/vaddr":6442621389,"@id":"__imp_load_UuidCreate"}
-{"/procedure_size":34,"/rva":455576,"/size":34,"/vaddr":6442906520,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
-{"/rva":672096,"/size":0,"/vaddr":6443123040,"@id":"USERENV_NULL_THUNK_DATA_DLA"}
+{"/procedure_size":34,"/rva":454216,"/size":34,"/vaddr":6442905160,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
+{"/rva":668000,"/size":0,"/vaddr":6443118944,"@id":"USERENV_NULL_THUNK_DATA_DLA"}

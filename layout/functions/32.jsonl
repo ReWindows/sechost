@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":146128,"/size":232,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354228,"/size":48,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455280,"/size":34,"@id":"CloseServiceHandle$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376368,"/size":384,"@id":"CredBackupCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352948,"/size":48,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453920,"/size":34,"@id":"CloseServiceHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375008,"/size":384,"@id":"CredBackupCredentials"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303920,"/size":128,"@id":"GetSharedServiceDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458111,"/size":34,"@id":"QueryServiceConfigA$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456751,"/size":34,"@id":"QueryServiceConfigA$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55328,"/size":416,"@id":"QueryUserServiceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169682,"/size":12,"@id":"RtlCaptureContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193568,"/size":624,"@id":"SddlAddAccessFilterAce"}

@@ -1,13 +1,13 @@
 {"/rva":341672,"/size":36,"/vaddr":6442792616,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":528120,"/size":0,"/vaddr":6442979064,"@id":"??_C@_0DG@MKBHFNPC@SYSTEM?2CurrentControlSet?2Servic@"}
-{"/rva":532688,"/size":0,"/vaddr":6442983632,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW@"}
-{"/rva":575280,"/size":0,"/vaddr":6443026224,"@id":"??_C@_1CI@IBJFBAMH@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs?$AA?2?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi@"}
+{"/rva":528616,"/size":0,"/vaddr":6442979560,"@id":"??_C@_0DG@MKBHFNPC@SYSTEM?2CurrentControlSet?2Servic@"}
+{"/rva":533184,"/size":0,"/vaddr":6442984128,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW@"}
+{"/rva":575984,"/size":0,"/vaddr":6443026928,"@id":"??_C@_1CI@IBJFBAMH@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs?$AA?2?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi@"}
 {"/rva":32672,"/size":476,"/vaddr":6442483616,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
-{"/rva":406940,"/size":424,"/vaddr":6442857884,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
-{"/rva":540128,"/size":0,"/vaddr":6442991072,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_FOR_SRUM@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":450080,"/size":256,"/vaddr":6442901024,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
-{"/rva":441224,"/size":140,"/vaddr":6442892168,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
-{"/rva":375792,"/size":244,"/vaddr":6442826736,"@id":"AuditpQueryGlobalSacl"}
+{"/rva":405580,"/size":424,"/vaddr":6442856524,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
+{"/rva":540624,"/size":0,"/vaddr":6442991568,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_FOR_SRUM@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":448720,"/size":256,"/vaddr":6442899664,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
+{"/rva":439864,"/size":140,"/vaddr":6442890808,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
+{"/rva":374432,"/size":244,"/vaddr":6442825376,"@id":"AuditpQueryGlobalSacl"}
 {"/procedure_size":350,"/rva":120096,"/size":350,"/vaddr":6442571040,"@id":"ScNotifyServiceStatusChangeCallback"}
-{"/rva":672120,"/size":0,"/vaddr":6443123064,"@id":"__imp_CoWaitForMultipleHandles"}
+{"/rva":668024,"/size":0,"/vaddr":6443118968,"@id":"__imp_CoWaitForMultipleHandles"}
 {"/procedure_size":21,"/rva":320060,"/size":21,"/vaddr":6442771004,"@id":"tlx::_UndoSolo<<lambda_acd745dc19a08738c4406d32341d981f> >::~_UndoSolo<<lambda_acd745dc19a08738c4406d32341d981f> >"}
