@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":407144,"/size":83,"@id":"<lambda_d4a14a0d795716239906b7981b9014f6>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406060,"/size":184,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407000,"/size":83,"@id":"<lambda_d4a14a0d795716239906b7981b9014f6>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405916,"/size":184,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78064,"/size":43,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419136,"/size":96,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385084,"/size":192,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387456,"/size":160,"@id":"?push_back@?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@QEAAXAEBVInterface@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343960,"/size":28,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187592,"/size":164,"@id":"LsaLookupClientFindCacheEntryBySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189232,"/size":112,"@id":"LsaLookupClientGenericTable2Compare"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418992,"/size":96,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384940,"/size":192,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387312,"/size":160,"@id":"?push_back@?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@QEAAXAEBVInterface@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343928,"/size":28,"@id":"LsaICLookupNamesWithCreds$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187560,"/size":164,"@id":"LsaLookupClientFindCacheEntryBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189200,"/size":112,"@id":"LsaLookupClientGenericTable2Compare"}

@@ -1,10 +1,10 @@
-{"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"??_C@_02DPKJAMEF@?$CFd?$AA@"}
+{"/rva":547040,"/size":0,"/vaddr":6442997984,"@id":"??_C@_02DPKJAMEF@?$CFd?$AA@"}
 {"/rva":505160,"/size":0,"/vaddr":6442956104,"@id":"??_C@_1DC@NABEAKCO@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAw?$AAi?$AAn?$AA3?$AA2?$AAk?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAc?$AAa?$AAl?$AAl?$AAs?$AA?$AA@"}
-{"/rva":407584,"/size":0,"/vaddr":6442858528,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":417464,"/size":0,"/vaddr":6442868408,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":407440,"/size":0,"/vaddr":6442858384,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":417320,"/size":0,"/vaddr":6442868264,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":35100,"/size":0,"/vaddr":6442486044,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/rva":425492,"/size":212,"/vaddr":6442876436,"@id":"LsapCrEncryptValue"}
-{"/rva":587784,"/size":0,"/vaddr":6443038728,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_eventing_rundown_l1_1_0_dll"}
+{"/rva":425348,"/size":212,"/vaddr":6442876292,"@id":"LsapCrEncryptValue"}
+{"/rva":587792,"/size":0,"/vaddr":6443038736,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":492448,"/size":0,"/vaddr":6442943392,"@id":"__imp_NdrClientCall3"}
 {"/rva":492696,"/size":0,"/vaddr":6442943640,"@id":"__imp_memmove_s"}
-{"/procedure_size":28,"/rva":141147,"/size":28,"/vaddr":6442592091,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":141115,"/size":28,"/vaddr":6442592059,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$0"}

@@ -1,10 +1,10 @@
-{"/rva":378712,"/size":192,"/vaddr":6442829656,"@id":"?IsAllAppPackagesSid@Capability@@QEBA_NXZ"}
-{"/rva":418032,"/size":0,"/vaddr":6442868976,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":381568,"/size":0,"/vaddr":6442832512,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
+{"/rva":378568,"/size":192,"/vaddr":6442829512,"@id":"?IsAllAppPackagesSid@Capability@@QEBA_NXZ"}
+{"/rva":417888,"/size":0,"/vaddr":6442868832,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":381424,"/size":0,"/vaddr":6442832368,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
 {"/rva":112704,"/size":16,"/vaddr":6442563648,"@id":"?getType@XmlAttr@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":623352,"/size":0,"/vaddr":6443074296,"@id":"?s_singleton@DeviceCapabilitySids@@0PEAV1@EA"}
-{"/rva":357248,"/size":222,"/vaddr":6442808192,"@id":"CredWriteDomainCredentialsW"}
-{"/rva":541840,"/size":0,"/vaddr":6442992784,"@id":"ImageLoadGuid"}
+{"/rva":357104,"/size":222,"/vaddr":6442808048,"@id":"CredWriteDomainCredentialsW"}
+{"/rva":541856,"/size":0,"/vaddr":6442992800,"@id":"ImageLoadGuid"}
 {"/rva":493008,"/size":0,"/vaddr":6442943952,"@id":"__imp_CloseHandle"}
 {"/rva":494024,"/size":0,"/vaddr":6442944968,"@id":"__imp_GetSidSubAuthority"}
 {"/rva":492928,"/size":0,"/vaddr":6442943872,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

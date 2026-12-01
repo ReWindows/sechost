@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":359984,"/size":30,"@id":"<lambda_74900582371bb26b135d7f7a3ba0da76>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359840,"/size":30,"@id":"<lambda_74900582371bb26b135d7f7a3ba0da76>::<lambda_invoker_cdecl>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42084,"/size":23,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37968,"/size":174,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34256,"/size":133,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433964,"/size":156,"@id":"?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350156,"/size":28,"@id":"AuditEnumerateSubCategories$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354768,"/size":75,"@id":"CredProfileLoaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355472,"/size":283,"@id":"CredReadDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433820,"/size":156,"@id":"?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350012,"/size":28,"@id":"AuditEnumerateSubCategories$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354624,"/size":75,"@id":"CredProfileLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355328,"/size":283,"@id":"CredReadDomainCredentialsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102448,"/size":39,"@id":"DeferredUnregisterCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93856,"/size":88,"@id":"LsaLookupClientDeleteSidCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320160,"/size":745,"@id":"QueryLocalUserServiceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402932,"/size":159,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_fd597066dd6cb9637b3c933fd0cb151d>,<lambda_1e83f2921c3f0da112e7c53d86c8c8fe> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128664,"/size":232,"@id":"_CRT_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142951,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320128,"/size":745,"@id":"QueryLocalUserServiceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402788,"/size":159,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_fd597066dd6cb9637b3c933fd0cb151d>,<lambda_1e83f2921c3f0da112e7c53d86c8c8fe> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128648,"/size":232,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142919,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}

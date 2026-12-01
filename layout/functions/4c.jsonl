@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":386192,"/size":116,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356740,"/size":28,"@id":"CredRestoreCredentials$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347351,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344840,"/size":260,"@id":"LsapCreateBindingHandleForLookup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368428,"/size":156,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129753,"/size":18,"@id":"__imp_load_SystemFunction041"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127936,"/size":336,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386048,"/size":116,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356596,"/size":28,"@id":"CredRestoreCredentials$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347367,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344808,"/size":260,"@id":"LsapCreateBindingHandleForLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368284,"/size":156,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129737,"/size":18,"@id":"__imp_load_SystemFunction041"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127920,"/size":336,"@id":"__report_gsfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4160,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
