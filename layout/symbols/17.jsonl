@@ -1,9 +1,9 @@
-{"/rva":423436,"/size":40,"/vaddr":6442874380,"@id":"??1?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAA@XZ"}
-{"/rva":561164,"/size":0,"/vaddr":6443012108,"@id":"??_C@_15EMOABJHF@?$AAO?$AAU@"}
-{"/rva":575488,"/size":0,"/vaddr":6443026432,"@id":"??_C@_1CA@GCICNJFG@?$AAE?$AAT?$AAW?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAP?$AAa?$AAt?$AAh@"}
-{"/rva":584464,"/size":0,"/vaddr":6443035408,"@id":"??_C@_1CE@FMDJLBKC@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAE?$AAl?$AAe?$AAm?$AAe@"}
+{"/rva":423180,"/size":40,"/vaddr":6442874124,"@id":"??1?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAA@XZ"}
+{"/rva":557068,"/size":0,"/vaddr":6443008012,"@id":"??_C@_15EMOABJHF@?$AAO?$AAU@"}
+{"/rva":571376,"/size":0,"/vaddr":6443022320,"@id":"??_C@_1CA@GCICNJFG@?$AAE?$AAT?$AAW?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAP?$AAa?$AAt?$AAh@"}
+{"/rva":580352,"/size":0,"/vaddr":6443031296,"@id":"??_C@_1CE@FMDJLBKC@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAE?$AAl?$AAe?$AAm?$AAe@"}
 {"/rva":92400,"/size":272,"/vaddr":6442543344,"@id":"LsaLookupManageSidNameMapping"}
 {"/procedure_size":65,"/rva":29740,"/size":65,"/vaddr":6442480684,"@id":"RtlStringLengthWorkerW"}
-{"/procedure_size":34,"/rva":113809,"/size":34,"/vaddr":6442564753,"@id":"StartServiceW$filt$0"}
+{"/procedure_size":34,"/rva":113713,"/size":34,"/vaddr":6442564657,"@id":"StartServiceW$filt$0"}
 {"/rva":87520,"/size":532,"/vaddr":6442538464,"@id":"WaitServiceState"}
-{"/rva":675952,"/size":0,"/vaddr":6443126896,"@id":"__imp_RpcBindingSetAuthInfoExW"}
+{"/rva":671856,"/size":0,"/vaddr":6443122800,"@id":"__imp_RpcBindingSetAuthInfoExW"}

@@ -1,10 +1,10 @@
-{"/rva":417088,"/size":184,"/vaddr":6442868032,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":583776,"/size":0,"/vaddr":6443034720,"@id":"??_C@_1BC@MEJFNJJE@?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr@"}
-{"/rva":406532,"/size":188,"/vaddr":6442857476,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
-{"/rva":113264,"/size":32,"/vaddr":6442564208,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
-{"/rva":340500,"/size":36,"/vaddr":6442791444,"@id":"?hex_to_u4@tlx@@YAII@Z"}
-{"/rva":181912,"/size":400,"/vaddr":6442632856,"@id":"LsaLookupClientUpdateCacheNames"}
+{"/rva":416832,"/size":184,"/vaddr":6442867776,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":579664,"/size":0,"/vaddr":6443030608,"@id":"??_C@_1BC@MEJFNJJE@?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr@"}
+{"/rva":406276,"/size":188,"/vaddr":6442857220,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
+{"/rva":113168,"/size":32,"/vaddr":6442564112,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/rva":340404,"/size":36,"/vaddr":6442791348,"@id":"?hex_to_u4@tlx@@YAII@Z"}
+{"/rva":181816,"/size":400,"/vaddr":6442632760,"@id":"LsaLookupClientUpdateCacheNames"}
 {"/rva":85312,"/size":32,"/vaddr":6442536256,"@id":"LsaLookupFreeMemory"}
 {"/rva":97887,"/size":18,"/vaddr":6442548831,"@id":"__imp_load_RpcBindingCreateW"}
-{"/rva":653584,"/size":0,"/vaddr":6443104528,"@id":"g_wil_details_realtimeFeatureUsageHook"}
+{"/rva":649488,"/size":0,"/vaddr":6443100432,"@id":"g_wil_details_realtimeFeatureUsageHook"}
 {"/procedure_size":114,"/rva":4832,"/size":114,"/vaddr":6442455776,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
