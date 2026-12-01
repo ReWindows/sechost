@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327505,"/size":34,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68036,"/size":48,"@id":"IsValueSizeFixed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176068,"/size":396,"@id":"LsaLookupClientInitializeSidCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384032,"/size":96,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393572,"/size":16,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327921,"/size":34,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68548,"/size":48,"@id":"IsValueSizeFixed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176468,"/size":396,"@id":"LsaLookupClientInitializeSidCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384448,"/size":96,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}

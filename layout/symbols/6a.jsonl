@@ -1,8 +1,8 @@
-{"/rva":346688,"/size":44,"/vaddr":6442797632,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/rva":514576,"/size":0,"/vaddr":6442965520,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":393084,"/size":40,"/vaddr":6442844028,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":302084,"/size":120,"/vaddr":6442753028,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/rva":119948,"/size":0,"/vaddr":6442570892,"@id":"IsEtwLogHeapRundownPresent"}
-{"/procedure_size":37,"/rva":282788,"/size":37,"/vaddr":6442733732,"@id":"RtlStringExHandleFillBehindNullW"}
-{"/rva":563564,"/size":0,"/vaddr":6443014508,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
-{"/rva":464944,"/size":0,"/vaddr":6442915888,"@id":"__imp_GetCurrentThread"}
+{"/rva":347104,"/size":44,"/vaddr":6442798048,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/rva":519072,"/size":0,"/vaddr":6442970016,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":393644,"/size":40,"/vaddr":6442844588,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":302484,"/size":120,"/vaddr":6442753428,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/rva":120412,"/size":0,"/vaddr":6442571356,"@id":"IsEtwLogHeapRundownPresent"}
+{"/procedure_size":37,"/rva":283188,"/size":37,"/vaddr":6442734132,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/rva":568092,"/size":0,"/vaddr":6443019036,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":467392,"/size":0,"/vaddr":6442918336,"@id":"__imp_GetCurrentThread"}
