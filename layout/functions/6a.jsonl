@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":78288,"/size":178,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383860,"/size":44,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433312,"/size":48,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128468,"/size":118,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99484,"/size":84,"@id":"IsEtwLogHeapRundownPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301128,"/size":37,"@id":"RtlStringExHandleFillBehindNullW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97434,"/size":12,"@id":"WaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79436,"/size":148,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386004,"/size":44,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435456,"/size":48,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131364,"/size":118,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100652,"/size":84,"@id":"IsEtwLogHeapRundownPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302760,"/size":37,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98602,"/size":12,"@id":"WaitForSingleObject"}

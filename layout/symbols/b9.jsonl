@@ -1,12 +1,12 @@
-{"/rva":571544,"/size":0,"/vaddr":6443022488,"@id":"??_C@_1CK@IFMCBIOB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAP?$AAr?$AAi?$AAv?$AAa@"}
-{"/rva":565560,"/size":0,"/vaddr":6443016504,"@id":"??_C@_1DA@DELGILG@?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi@"}
-{"/rva":31992,"/size":0,"/vaddr":6442482936,"@id":"?EtwpCheckFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAK@Z"}
-{"/rva":94260,"/size":60,"/vaddr":6442545204,"@id":"?EtwpHeapCreate@@YAPEAU_TRACE_STREAM_HEAP@@K@Z"}
-{"/rva":341240,"/size":204,"/vaddr":6442792184,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":86088,"/size":0,"/vaddr":6442537032,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
-{"/rva":174416,"/size":120,"/vaddr":6442625360,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":347732,"/size":48,"/vaddr":6442798676,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/rva":453880,"/size":152,"/vaddr":6442904824,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
-{"/procedure_size":34,"/rva":113077,"/size":34,"/vaddr":6442564021,"@id":"LsaICLookupSids$filt$0"}
-{"/rva":29872,"/size":128,"/vaddr":6442480816,"@id":"RtlStringCbLengthW"}
-{"/procedure_size":12,"/rva":114000,"/size":12,"/vaddr":6442564944,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/rva":571576,"/size":0,"/vaddr":6443022520,"@id":"??_C@_1CK@IFMCBIOB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAP?$AAr?$AAi?$AAv?$AAa@"}
+{"/rva":565608,"/size":0,"/vaddr":6443016552,"@id":"??_C@_1DA@DELGILG@?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi@"}
+{"/rva":32056,"/size":0,"/vaddr":6442483000,"@id":"?EtwpCheckFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAK@Z"}
+{"/rva":95428,"/size":60,"/vaddr":6442546372,"@id":"?EtwpHeapCreate@@YAPEAU_TRACE_STREAM_HEAP@@K@Z"}
+{"/rva":331148,"/size":204,"/vaddr":6442782092,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":87256,"/size":0,"/vaddr":6442538200,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
+{"/rva":176048,"/size":120,"/vaddr":6442626992,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":339972,"/size":48,"/vaddr":6442790916,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":456024,"/size":152,"/vaddr":6442906968,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
+{"/procedure_size":34,"/rva":115973,"/size":34,"/vaddr":6442566917,"@id":"LsaICLookupSids$filt$0"}
+{"/rva":29936,"/size":128,"/vaddr":6442480880,"@id":"RtlStringCbLengthW"}
+{"/procedure_size":12,"/rva":116896,"/size":12,"/vaddr":6442567840,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

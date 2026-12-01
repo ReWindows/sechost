@@ -1,8 +1,8 @@
-{"/rva":420488,"/size":172,"/vaddr":6442871432,"@id":"??0FtmBase@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":339924,"/size":124,"/vaddr":6442790868,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/rva":130210,"/size":82,"/vaddr":6442581154,"@id":"?EtwpQueryGroupMaskForRundown@@YAX_KPEAU_PERFINFO_GROUPMASK@@@Z"}
-{"/rva":432800,"/size":16,"/vaddr":6442883744,"@id":"?InsertAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
-{"/rva":111056,"/size":0,"/vaddr":6442562000,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":130800,"/size":32,"/vaddr":6442581744,"@id":"CredProtectW"}
+{"/rva":422632,"/size":172,"/vaddr":6442873576,"@id":"??0FtmBase@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":328352,"/size":124,"/vaddr":6442779296,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
+{"/rva":133106,"/size":82,"/vaddr":6442584050,"@id":"?EtwpQueryGroupMaskForRundown@@YAX_KPEAU_PERFINFO_GROUPMASK@@@Z"}
+{"/rva":434944,"/size":16,"/vaddr":6442885888,"@id":"?InsertAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
+{"/rva":113952,"/size":0,"/vaddr":6442564896,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":133696,"/size":32,"/vaddr":6442584640,"@id":"CredProtectW"}
 {"/rva":515856,"/size":0,"/vaddr":6442966800,"@id":"__imp_CreateEventW"}
 {"/rva":672224,"/size":0,"/vaddr":6443123168,"@id":"__imp_WindowsDuplicateString"}

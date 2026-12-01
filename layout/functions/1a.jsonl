@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19072,"/size":432,"@id":"ConvertStringSidToSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309824,"/size":88,"@id":"DeleteService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310400,"/size":108,"@id":"GetServiceDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311200,"/size":102,"@id":"GetSharedServiceRegistryStateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358140,"/size":152,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107676,"/size":220,"@id":"LsapCrPrepareDataForHMACSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97099,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19136,"/size":432,"@id":"ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311456,"/size":88,"@id":"DeleteService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312032,"/size":108,"@id":"GetServiceDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312832,"/size":102,"@id":"GetSharedServiceRegistryStateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360284,"/size":152,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110560,"/size":220,"@id":"LsapCrPrepareDataForHMACSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98267,"/size":12,"@id":"_initterm_e"}
