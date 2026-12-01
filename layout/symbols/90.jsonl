@@ -6,5 +6,5 @@
 {"/rva":120720,"/size":2736,"/vaddr":6442571664,"@id":"EnableTraceEx2"}
 {"/rva":39120,"/size":4624,"/vaddr":6442490064,"@id":"LocalConvertAclToString"}
 {"/rva":360548,"/size":76,"/vaddr":6442811492,"@id":"LsarSetAuditPolicy"}
-{"/rva":502688,"/size":0,"/vaddr":6442953632,"@id":"__imp_EventWriteTransfer"}
-{"/rva":651544,"/size":0,"/vaddr":6443102488,"@id":"__imp_RpcBindingServerFromClient"}
+{"/rva":503792,"/size":0,"/vaddr":6442954736,"@id":"__imp_EventWriteTransfer"}
+{"/rva":655640,"/size":0,"/vaddr":6443106584,"@id":"__imp_RpcBindingServerFromClient"}

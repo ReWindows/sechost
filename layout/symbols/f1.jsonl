@@ -1,12 +1,12 @@
-{"/rva":507004,"/size":0,"/vaddr":6442957948,"@id":"??_C@_13HADIAKP@?$AAS@"}
-{"/rva":560880,"/size":0,"/vaddr":6443011824,"@id":"??_C@_1BA@NMADCPAH@?$AAv?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl@"}
-{"/rva":564032,"/size":0,"/vaddr":6443014976,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3@"}
+{"/rva":508108,"/size":0,"/vaddr":6442959052,"@id":"??_C@_13HADIAKP@?$AAS@"}
+{"/rva":562656,"/size":0,"/vaddr":6443013600,"@id":"??_C@_1BA@NMADCPAH@?$AAv?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl@"}
+{"/rva":565808,"/size":0,"/vaddr":6443016752,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3@"}
 {"/rva":362576,"/size":192,"/vaddr":6442813520,"@id":"AuditQuerySecurity"}
 {"/rva":48320,"/size":960,"/vaddr":6442499264,"@id":"InitializeSidLookupTable"}
-{"/rva":632992,"/size":0,"/vaddr":6443083936,"@id":"LocalSystemSid"}
+{"/rva":637088,"/size":0,"/vaddr":6443088032,"@id":"LocalSystemSid"}
 {"/rva":174618,"/size":12,"/vaddr":6442625562,"@id":"RtlVirtualUnwind"}
 {"/rva":419512,"/size":64,"/vaddr":6442870456,"@id":"ScWStrArraySize"}
-{"/rva":631728,"/size":0,"/vaddr":6443082672,"@id":"__hmod__bcrypt_dll"}
-{"/rva":503288,"/size":0,"/vaddr":6442954232,"@id":"__imp_RtlAddMandatoryAce"}
+{"/rva":635824,"/size":0,"/vaddr":6443086768,"@id":"__hmod__bcrypt_dll"}
+{"/rva":504392,"/size":0,"/vaddr":6442955336,"@id":"__imp_RtlAddMandatoryAce"}
 {"/procedure_size":34,"/rva":444920,"/size":34,"/vaddr":6442895864,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
 {"/procedure_size":21,"/rva":318960,"/size":21,"/vaddr":6442769904,"@id":"tlx::_UndoSolo<<lambda_0fcfb4aa159c527b624b1639b168d5c5> >::~_UndoSolo<<lambda_0fcfb4aa159c527b624b1639b168d5c5> >"}

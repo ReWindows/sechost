@@ -9,5 +9,5 @@
 {"/procedure_size":34,"/rva":444880,"/size":34,"/vaddr":6442895824,"@id":"GetSharedServiceRegistryStateKey$filt$0"}
 {"/procedure_size":34,"/rva":444364,"/size":34,"/vaddr":6442895308,"@id":"LsaQueryInformationPolicy$filt$0"}
 {"/rva":352064,"/size":312,"/vaddr":6442803008,"@id":"LsapCreateBindingHandleWithCreds"}
-{"/rva":503232,"/size":0,"/vaddr":6442954176,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
+{"/rva":504336,"/size":0,"/vaddr":6442955280,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
 {"/procedure_size":44,"/rva":8976,"/size":44,"/vaddr":6442459920,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

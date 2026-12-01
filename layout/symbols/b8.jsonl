@@ -1,8 +1,8 @@
 {"/rva":141580,"/size":52,"/vaddr":6442592524,"@id":"??0?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@IEAA@XZ"}
-{"/rva":561904,"/size":0,"/vaddr":6443012848,"@id":"??_C@_1BI@OCFDBNFE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA5?$AA?$CJ@"}
-{"/rva":564520,"/size":0,"/vaddr":6443015464,"@id":"??_C@_1BK@COLILJM@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAA?$AAp?$AAp?$AAe?$AAn?$AAd@"}
-{"/rva":570352,"/size":0,"/vaddr":6443021296,"@id":"??_C@_1FI@DFFEDHLA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAg?$AAr?$AAe?$AAa?$AAt?$AAe@"}
-{"/rva":565104,"/size":0,"/vaddr":6443016048,"@id":"??_C@_1FI@GEBALKII@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi@"}
+{"/rva":563680,"/size":0,"/vaddr":6443014624,"@id":"??_C@_1BI@OCFDBNFE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA5?$AA?$CJ@"}
+{"/rva":566296,"/size":0,"/vaddr":6443017240,"@id":"??_C@_1BK@COLILJM@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAA?$AAp?$AAp?$AAe?$AAn?$AAd@"}
+{"/rva":572128,"/size":0,"/vaddr":6443023072,"@id":"??_C@_1FI@DFFEDHLA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAg?$AAr?$AAe?$AAa?$AAt?$AAe@"}
+{"/rva":566880,"/size":0,"/vaddr":6443017824,"@id":"??_C@_1FI@GEBALKII@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi@"}
 {"/rva":91256,"/size":88,"/vaddr":6442542200,"@id":"?EtwpIsPathExpandableW@@YAEPEBG@Z"}
 {"/rva":182256,"/size":244,"/vaddr":6442633200,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/rva":378460,"/size":0,"/vaddr":6442829404,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainer@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
@@ -11,4 +11,4 @@
 {"/rva":174714,"/size":12,"/vaddr":6442625658,"@id":"GetProcessHeap"}
 {"/rva":103248,"/size":944,"/vaddr":6442554192,"@id":"I_ScRegisterDeviceNotification"}
 {"/procedure_size":34,"/rva":445520,"/size":34,"/vaddr":6442896464,"@id":"LsaStorePrivateData_Old$filt$1"}
-{"/rva":651712,"/size":0,"/vaddr":6443102656,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":655808,"/size":0,"/vaddr":6443106752,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLA"}

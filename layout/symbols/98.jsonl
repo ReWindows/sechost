@@ -1,16 +1,16 @@
 {"/rva":390004,"/size":212,"/vaddr":6442840948,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
-{"/rva":515432,"/size":0,"/vaddr":6442966376,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
-{"/rva":564552,"/size":0,"/vaddr":6443015496,"@id":"??_C@_1CC@GODOEOOO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAM?$AAa?$AAk?$AAe?$AAV?$AAe?$AAc?$AAt?$AAo@"}
-{"/rva":526488,"/size":0,"/vaddr":6442977432,"@id":"??_C@_1CE@GMGHJOGN@?$AA?2?$AA?2?$AA?4?$AA?2?$AAW?$AAM?$AAI?$AAD?$AAa?$AAt?$AAa?$AAD?$AAe?$AAv?$AAi@"}
+{"/rva":516536,"/size":0,"/vaddr":6442967480,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
+{"/rva":566328,"/size":0,"/vaddr":6443017272,"@id":"??_C@_1CC@GODOEOOO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAM?$AAa?$AAk?$AAe?$AAV?$AAe?$AAc?$AAt?$AAo@"}
+{"/rva":527592,"/size":0,"/vaddr":6442978536,"@id":"??_C@_1CE@GMGHJOGN@?$AA?2?$AA?2?$AA?4?$AA?2?$AAW?$AAM?$AAI?$AAD?$AAa?$AAt?$AAa?$AAD?$AAe?$AAv?$AAi@"}
 {"/rva":349212,"/size":548,"/vaddr":6442800156,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":346668,"/size":92,"/vaddr":6442797612,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":147940,"/size":284,"/vaddr":6442598884,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
-{"/rva":526232,"/size":0,"/vaddr":6442977176,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":527336,"/size":0,"/vaddr":6442978280,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":132240,"/size":44,"/vaddr":6442583184,"@id":"FreeTransientObjectSecurityDescriptor"}
-{"/rva":508216,"/size":0,"/vaddr":6442959160,"@id":"HypervisorTraceGuid"}
+{"/rva":509320,"/size":0,"/vaddr":6442960264,"@id":"HypervisorTraceGuid"}
 {"/rva":419396,"/size":116,"/vaddr":6442870340,"@id":"ScAddWStrToWStrArray"}
-{"/rva":606940,"/size":0,"/vaddr":6443057884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
-{"/rva":501472,"/size":0,"/vaddr":6442952416,"@id":"__imp__errno"}
+{"/rva":608732,"/size":0,"/vaddr":6443059676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"__imp__errno"}
 {"/procedure_size":21,"/rva":319184,"/size":21,"/vaddr":6442770128,"@id":"tlx::_UndoSolo<<lambda_ffcf65062e366d93c40b4fa18467543c> >::~_UndoSolo<<lambda_ffcf65062e366d93c40b4fa18467543c> >"}
-{"/rva":595640,"/size":0,"/vaddr":6443046584,"@id":"RPCRT4_NULL_THUNK_DATA_DLN"}
-{"/rva":597768,"/size":0,"/vaddr":6443048712,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":597432,"/size":0,"/vaddr":6443048376,"@id":"RPCRT4_NULL_THUNK_DATA_DLN"}
+{"/rva":599560,"/size":0,"/vaddr":6443050504,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}
