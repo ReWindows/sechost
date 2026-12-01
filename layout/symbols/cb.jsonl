@@ -1,8 +1,8 @@
-{"/rva":483232,"/size":0,"/vaddr":6442934176,"@id":"??_7?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00UIWeakReferenceSource@@@Details@WRL@Microsoft@@@"}
-{"/rva":411552,"/size":336,"/vaddr":6442862496,"@id":"?IndexOf@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@PEAIPEAE@Z"}
-{"/rva":414464,"/size":368,"/vaddr":6442865408,"@id":"?RemoveAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJI_N@Z"}
-{"/procedure_size":78,"/rva":42816,"/size":78,"/vaddr":6442493760,"@id":"StringCopyWorkerW"}
-{"/rva":130361,"/size":13,"/vaddr":6442581305,"@id":"__dllonexit3"}
-{"/rva":610288,"/size":0,"/vaddr":6443061232,"@id":"__hmod__CRYPTBASE_dll"}
-{"/rva":485264,"/size":0,"/vaddr":6442936208,"@id":"__imp_ReleaseMutex"}
-{"/rva":485552,"/size":0,"/vaddr":6442936496,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":479136,"/size":0,"/vaddr":6442930080,"@id":"??_7?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00UIWeakReferenceSource@@@Details@WRL@Microsoft@@@"}
+{"/rva":409552,"/size":336,"/vaddr":6442860496,"@id":"?IndexOf@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@PEAIPEAE@Z"}
+{"/rva":412464,"/size":368,"/vaddr":6442863408,"@id":"?RemoveAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJI_N@Z"}
+{"/procedure_size":78,"/rva":42528,"/size":78,"/vaddr":6442493472,"@id":"StringCopyWorkerW"}
+{"/rva":130073,"/size":13,"/vaddr":6442581017,"@id":"__dllonexit3"}
+{"/rva":606192,"/size":0,"/vaddr":6443057136,"@id":"__hmod__CRYPTBASE_dll"}
+{"/rva":481168,"/size":0,"/vaddr":6442932112,"@id":"__imp_ReleaseMutex"}
+{"/rva":481456,"/size":0,"/vaddr":6442932400,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
