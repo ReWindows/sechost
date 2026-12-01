@@ -10,6 +10,6 @@
 {"/rva":57600,"/size":464,"/vaddr":6442508544,"@id":"QueryUserServiceName"}
 {"/rva":170850,"/size":12,"/vaddr":6442621794,"@id":"RtlCaptureContext"}
 {"/rva":194688,"/size":624,"/vaddr":6442645632,"@id":"SddlAddAccessFilterAce"}
-{"/rva":645424,"/size":0,"/vaddr":6443096368,"@id":"WorldSid"}
+{"/rva":645392,"/size":0,"/vaddr":6443096336,"@id":"WorldSid"}
 {"/rva":514552,"/size":0,"/vaddr":6442965496,"@id":"__imp_RtlValidSid"}
 {"/rva":526240,"/size":0,"/vaddr":6442977184,"@id":"__sz_api_ms_win_core_com_l1_1_0_dll"}

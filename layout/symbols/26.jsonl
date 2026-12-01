@@ -9,8 +9,8 @@
 {"/rva":99792,"/size":432,"/vaddr":6442550736,"@id":"LsaLookupTranslateSids"}
 {"/rva":437552,"/size":68,"/vaddr":6442888496,"@id":"LsapFreeAesClearValue"}
 {"/rva":515536,"/size":0,"/vaddr":6442966480,"@id":"__guard_dispatch_icall_fptr"}
-{"/rva":644064,"/size":0,"/vaddr":6443095008,"@id":"__hmod__api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":644032,"/size":0,"/vaddr":6443094976,"@id":"__hmod__api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":514176,"/size":0,"/vaddr":6442965120,"@id":"__imp_SubmitThreadpoolWork"}
 {"/rva":171667,"/size":139,"/vaddr":6442622611,"@id":"__imp_load_RpcBindingSetAuthInfoW"}
 {"/rva":172150,"/size":0,"/vaddr":6442623094,"@id":"__tailMerge_api_ms_win_core_com_l1_1_0_dll"}
-{"/rva":645328,"/size":0,"/vaddr":6443096272,"@id":"g_wil_details_pfnNtUpdateWnfStateData"}
+{"/rva":645296,"/size":0,"/vaddr":6443096240,"@id":"g_wil_details_pfnNtUpdateWnfStateData"}

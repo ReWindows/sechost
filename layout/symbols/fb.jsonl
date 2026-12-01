@@ -7,7 +7,7 @@
 {"/rva":426736,"/size":0,"/vaddr":6442877680,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":346536,"/size":120,"/vaddr":6442797480,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
 {"/rva":164232,"/size":0,"/vaddr":6442615176,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@_K@Z"}
-{"/rva":644264,"/size":0,"/vaddr":6443095208,"@id":"?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":644232,"/size":0,"/vaddr":6443095176,"@id":"?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
 {"/rva":380192,"/size":384,"/vaddr":6442831136,"@id":"CredProtectA"}
 {"/rva":157100,"/size":452,"/vaddr":6442608044,"@id":"LsapLookupSids"}
 {"/rva":151540,"/size":400,"/vaddr":6442602484,"@id":"SddlAddProcessTrustLabelAce"}

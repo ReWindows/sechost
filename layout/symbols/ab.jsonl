@@ -7,4 +7,4 @@
 {"/rva":514864,"/size":0,"/vaddr":6442965808,"@id":"__imp_RtlCreateAcl"}
 {"/rva":514336,"/size":0,"/vaddr":6442965280,"@id":"__imp_SetSecurityDescriptorDacl"}
 {"/rva":513664,"/size":0,"/vaddr":6442964608,"@id":"__imp_TlsSetValue"}
-{"/rva":645320,"/size":0,"/vaddr":6443096264,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
+{"/rva":645288,"/size":0,"/vaddr":6443096232,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}

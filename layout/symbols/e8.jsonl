@@ -4,9 +4,9 @@
 {"/rva":531968,"/size":0,"/vaddr":6442982912,"@id":"??_C@_1BA@JGCIGBBE@?$AA?2?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr@"}
 {"/rva":573296,"/size":0,"/vaddr":6443024240,"@id":"??_C@_1BG@NLKMADGE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA9?$AA?$CJ@"}
 {"/rva":423896,"/size":840,"/vaddr":6442874840,"@id":"?CreateUiRacProcess@@YAJPEAUIRestrictedAppContainer@Core@ApplicationModel@Windows@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/rva":645184,"/size":0,"/vaddr":6443096128,"@id":"?EtwpConsumerLock@@3U_RTL_SRWLOCK@@A"}
+{"/rva":645152,"/size":0,"/vaddr":6443096096,"@id":"?EtwpConsumerLock@@3U_RTL_SRWLOCK@@A"}
 {"/rva":429416,"/size":120,"/vaddr":6442880360,"@id":"?LogIsolatedProcessTokenCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/rva":644192,"/size":0,"/vaddr":6443095136,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
+{"/rva":644160,"/size":0,"/vaddr":6443095104,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":141980,"/size":276,"/vaddr":6442592924,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
 {"/rva":162920,"/size":560,"/vaddr":6442613864,"@id":"GetAppUserSID"}
 {"/procedure_size":34,"/rva":454843,"/size":34,"/vaddr":6442905787,"@id":"QueryServiceObjectSecurity$filt$0"}

@@ -8,7 +8,7 @@
 {"/rva":356168,"/size":136,"/vaddr":6442807112,"@id":"?Pop@ETWP_BUFFER_QUEUE@@QEAAPEBU_WMI_BUFFER_HEADER@@XZ"}
 {"/rva":330280,"/size":272,"/vaddr":6442781224,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
 {"/rva":414416,"/size":84,"/vaddr":6442865360,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/rva":644336,"/size":0,"/vaddr":6443095280,"@id":"?wil_details_kernelbaseModuleHandle@?1??wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z@4PEAUHINSTANCE__@@EA"}
+{"/rva":644304,"/size":0,"/vaddr":6443095248,"@id":"?wil_details_kernelbaseModuleHandle@?1??wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z@4PEAUHINSTANCE__@@EA"}
 {"/procedure_size":34,"/rva":454691,"/size":34,"/vaddr":6442905635,"@id":"CredFindBestCredentialW$filt$0"}
 {"/rva":78176,"/size":5984,"/vaddr":6442529120,"@id":"LocalGetAclForString"}
 {"/rva":370492,"/size":96,"/vaddr":6442821436,"@id":"LsarLookupNames"}

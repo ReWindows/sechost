@@ -3,7 +3,7 @@
 {"/rva":179496,"/size":192,"/vaddr":6442630440,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
 {"/rva":373856,"/size":96,"/vaddr":6442824800,"@id":"AuditSetPerUserPolicy"}
 {"/procedure_size":34,"/rva":454883,"/size":34,"/vaddr":6442905827,"@id":"CredWriteA$filt$0"}
-{"/rva":644580,"/size":0,"/vaddr":6443095524,"@id":"LsaLookupClientSidCacheEnabled"}
+{"/rva":644548,"/size":0,"/vaddr":6443095492,"@id":"LsaLookupClientSidCacheEnabled"}
 {"/rva":65408,"/size":412,"/vaddr":6442516352,"@id":"SetServiceStatus"}
 {"/rva":618208,"/size":0,"/vaddr":6443069152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":515352,"/size":0,"/vaddr":6442966296,"@id":"__imp_NtSetEvent"}

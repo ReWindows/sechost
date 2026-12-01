@@ -10,5 +10,5 @@
 {"/rva":318068,"/size":204,"/vaddr":6442769012,"@id":"RCreateServiceWOW64W"}
 {"/rva":606424,"/size":0,"/vaddr":6443057368,"@id":"__DELAY_IMPORT_DESCRIPTOR_rpcrt4_dll"}
 {"/rva":515464,"/size":0,"/vaddr":6442966408,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
-{"/rva":645728,"/size":0,"/vaddr":6443096672,"@id":"gDomainSidLookup"}
-{"/rva":645088,"/size":0,"/vaddr":6443096032,"@id":"gbDnsDomainSidCached"}
+{"/rva":645696,"/size":0,"/vaddr":6443096640,"@id":"gDomainSidLookup"}
+{"/rva":645056,"/size":0,"/vaddr":6443096000,"@id":"gbDnsDomainSidCached"}

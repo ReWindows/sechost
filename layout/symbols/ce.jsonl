@@ -2,7 +2,7 @@
 {"/rva":11280,"/size":28,"/vaddr":6442462224,"@id":"??0?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@QEAA@XZ"}
 {"/rva":176284,"/size":52,"/vaddr":6442627228,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":180160,"/size":80,"/vaddr":6442631104,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/rva":644320,"/size":0,"/vaddr":6443095264,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
+{"/rva":644288,"/size":0,"/vaddr":6443095232,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/rva":362400,"/size":16,"/vaddr":6442813344,"@id":"LsaLookupSids2"}
 {"/rva":538160,"/size":0,"/vaddr":6442989104,"@id":"NullGuid"}
 {"/rva":513336,"/size":0,"/vaddr":6442964280,"@id":"__imp_GetFileAttributesExW"}

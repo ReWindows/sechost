@@ -6,6 +6,6 @@
 {"/rva":188500,"/size":400,"/vaddr":6442639444,"@id":"LsaLookupClientUpdateCacheNames"}
 {"/rva":137424,"/size":32,"/vaddr":6442588368,"@id":"LsaLookupFreeMemory"}
 {"/rva":171331,"/size":18,"/vaddr":6442622275,"@id":"__imp_load_RpcBindingCreateW"}
-{"/rva":645208,"/size":0,"/vaddr":6443096152,"@id":"g_wil_details_realtimeFeatureUsageHook"}
+{"/rva":645176,"/size":0,"/vaddr":6443096120,"@id":"g_wil_details_realtimeFeatureUsageHook"}
 {"/procedure_size":16,"/rva":167792,"/size":16,"/vaddr":6442618736,"@id":"tlx::make_undo<<lambda_aaab58aa06ed16a7994396219e75845e> >"}
 {"/procedure_size":100,"/rva":9120,"/size":100,"/vaddr":6442460064,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

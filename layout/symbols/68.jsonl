@@ -19,4 +19,4 @@
 {"/procedure_size":56,"/rva":154160,"/size":56,"/vaddr":6442605104,"@id":"RtlStringExValidateDestW"}
 {"/rva":515128,"/size":0,"/vaddr":6442966072,"@id":"__imp_EtwEventWriteTransfer"}
 {"/rva":663960,"/size":0,"/vaddr":6443114904,"@id":"__imp_RoActivateInstance"}
-{"/rva":645920,"/size":0,"/vaddr":6443096864,"@id":"g_hIdpCacheChangeEvent"}
+{"/rva":645888,"/size":0,"/vaddr":6443096832,"@id":"g_hIdpCacheChangeEvent"}

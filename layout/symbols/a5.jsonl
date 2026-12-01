@@ -4,10 +4,10 @@
 {"/rva":60768,"/size":672,"/vaddr":6442511712,"@id":"?ScCheckServiceSids@@YAKXZ"}
 {"/rva":150748,"/size":68,"/vaddr":6442601692,"@id":"?_Hash_seq@std@@YA_KPEBE_K@Z"}
 {"/rva":325488,"/size":0,"/vaddr":6442776432,"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"}
-{"/rva":644208,"/size":0,"/vaddr":6443095152,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@_EEA"}
+{"/rva":644176,"/size":0,"/vaddr":6443095120,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@_EEA"}
 {"/rva":159312,"/size":80,"/vaddr":6442610256,"@id":"I_ScPnPGetServiceName"}
 {"/rva":338800,"/size":448,"/vaddr":6442789744,"@id":"OpenTraceFromBufferStream"}
 {"/rva":618188,"/size":0,"/vaddr":6443069132,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":515080,"/size":0,"/vaddr":6442966024,"@id":"__imp_RtlQueryWnfStateData"}
-{"/rva":645312,"/size":0,"/vaddr":6443096256,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
-{"/rva":645092,"/size":0,"/vaddr":6443096036,"@id":"gbLookupTableInitialized"}
+{"/rva":645280,"/size":0,"/vaddr":6443096224,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
+{"/rva":645060,"/size":0,"/vaddr":6443096004,"@id":"gbLookupTableInitialized"}

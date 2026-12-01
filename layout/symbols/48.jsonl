@@ -8,6 +8,6 @@
 {"/procedure_size":34,"/rva":453586,"/size":34,"/vaddr":6442904530,"@id":"QueryServiceConfigW$filt$1"}
 {"/rva":170862,"/size":12,"/vaddr":6442621806,"@id":"RtlLookupFunctionEntry"}
 {"/rva":108000,"/size":376,"/vaddr":6442558944,"@id":"SDllBaseInitialize"}
-{"/rva":645216,"/size":0,"/vaddr":6443096160,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/rva":645184,"/size":0,"/vaddr":6443096128,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
 {"/procedure_size":52,"/rva":455728,"/size":52,"/vaddr":6442906672,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
 {"/procedure_size":12,"/rva":455792,"/size":12,"/vaddr":6442906736,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

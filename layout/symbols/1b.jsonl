@@ -8,8 +8,7 @@
 {"/rva":354392,"/size":420,"/vaddr":6442805336,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAU_EVENT_TRACE_PROPERTIES@@KPEAU_TRACE_LOGFILE_HEADER@@@Z"}
 {"/rva":579600,"/size":0,"/vaddr":6443030544,"@id":"?RuntimeClass_Windows_ApplicationModel_Core_RestrictedAppContainer@@3QBGB"}
 {"/rva":388564,"/size":136,"/vaddr":6442839508,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
-{"/rva":644432,"/size":0,"/vaddr":6443095376,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
-{"/rva":570280,"/size":0,"/vaddr":6443021224,"@id":"?wStringIds@?1??GetAllPreferredStrings@?$CUxDisplayStringsT@VCEmptyType@@@@SAJPEAGIPEAPEAPEAGPEAHPEAU_LANG_FONT_NAMES@@@Z@4QBGB"}
+{"/rva":644400,"/size":0,"/vaddr":6443095344,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
 {"/rva":338132,"/size":484,"/vaddr":6442789076,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":524328,"/size":0,"/vaddr":6442975272,"@id":"DiskIoGuid"}
 {"/rva":171631,"/size":18,"/vaddr":6442622575,"@id":"__imp_load_NdrClientCall2"}
