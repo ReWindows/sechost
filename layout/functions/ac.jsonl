@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":84616,"/size":440,"@id":"?EtwpHeapResortFromTop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305172,"/size":60,"@id":"?EtwpHeapRundown@@YAJKW4_HEAP_RUNDOWN_CLASS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93692,"/size":213,"@id":"?EtwpValidateLogFileMode@@YAKPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331588,"/size":708,"@id":"?ParseIsolationConfigConsumesElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285936,"/size":224,"@id":"?StringCbCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354316,"/size":128,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379504,"/size":112,"@id":"?get_HasCurrent@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55744,"/size":176,"@id":"CredIsProtectedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14736,"/size":548,"@id":"?EtwpHeapResortFromTop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319676,"/size":68,"@id":"?EtwpHeapRundown@@YAJKW4_HEAP_RUNDOWN_CLASS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42160,"/size":210,"@id":"?EtwpValidateLogFileMode@@YAKPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348268,"/size":724,"@id":"?ParseIsolationConfigConsumesElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298708,"/size":220,"@id":"?StringCbCatW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371700,"/size":168,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397472,"/size":128,"@id":"?get_HasCurrent@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102048,"/size":224,"@id":"CredIsProtectedW"}

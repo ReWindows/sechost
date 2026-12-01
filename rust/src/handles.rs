@@ -77,6 +77,12 @@ pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_1___1__struct_IWeakReferenceSource__struct_Windows__Foundation__Collections__IIterable_struct_HSTRING { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_2___0__struct_Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__ApplicationModel__Core__RestrictedAppContainer_____class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_2___0__struct_Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult___class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassBaseT_1 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -102,9 +108,6 @@ pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__Runtime
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult___class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_StrongReference { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_WeakReferenceImpl { _opaque: [u8; 0] }

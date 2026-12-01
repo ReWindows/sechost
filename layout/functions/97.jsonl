@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":365644,"/size":83,"@id":"<lambda_003cee29089a4cc48f3dc5efe772f063>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377280,"/size":48,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64364,"/size":127,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106576,"/size":208,"@id":"GetIdentityProviderInfoByGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119404,"/size":28,"@id":"I_ScQueryServiceConfig$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306105,"/size":28,"@id":"LsaAddAccountRights$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165552,"/size":32,"@id":"LsaLookupClientGenericTable2Free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383000,"/size":90,"@id":"<lambda_003cee29089a4cc48f3dc5efe772f063>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395008,"/size":48,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24744,"/size":128,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110752,"/size":208,"@id":"GetIdentityProviderInfoByGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122441,"/size":34,"@id":"I_ScQueryServiceConfig$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320614,"/size":34,"@id":"LsaAddAccountRights$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175776,"/size":32,"@id":"LsaLookupClientGenericTable2Free"}

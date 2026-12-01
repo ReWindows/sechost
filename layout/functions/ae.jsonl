@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":330264,"/size":228,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118498,"/size":28,"@id":"LsaLookupClose$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101832,"/size":340,"@id":"LsapRetrievePrivateData2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4304,"/size":20,"@id":"QueryAllTracesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119472,"/size":28,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4628,"/size":108,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346916,"/size":236,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124500,"/size":34,"@id":"LsaLookupClose$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105540,"/size":340,"@id":"LsapRetrievePrivateData2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5104,"/size":20,"@id":"QueryAllTracesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122601,"/size":34,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}

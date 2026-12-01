@@ -1,14 +1,15 @@
-{"/rva":458472,"/size":0,"/vaddr":6442909416,"@id":"??_C@_0CC@BIGIMOGP@System?2CurrentControlSet?2Servic@"}
-{"/rva":499456,"/size":0,"/vaddr":6442950400,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP@"}
-{"/rva":518320,"/size":0,"/vaddr":6442969264,"@id":"??_C@_19LCAMPGPM@?$AA?$DM?$AA?$CB?$AA?9?$AA?9@"}
-{"/rva":512528,"/size":0,"/vaddr":6442963472,"@id":"??_C@_1BO@FMGJDMCA@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAg?$AAr?$AAo?$AAu?$AAp@"}
-{"/rva":376504,"/size":28,"/vaddr":6442827448,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
-{"/rva":379880,"/size":104,"/vaddr":6442830824,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/rva":317888,"/size":259,"/vaddr":6442768832,"@id":"CredReadByTokenHandle"}
-{"/procedure_size":28,"/rva":117808,"/size":28,"/vaddr":6442568752,"@id":"LsaOpenPolicy$filt$0"}
-{"/rva":56752,"/size":32,"/vaddr":6442507696,"@id":"RegisterServiceCtrlHandlerW"}
-{"/rva":451656,"/size":0,"/vaddr":6442902600,"@id":"__imp_GetSecurityDescriptorSacl"}
-{"/rva":452592,"/size":0,"/vaddr":6442903536,"@id":"__imp_RtlAnsiStringToUnicodeString"}
-{"/procedure_size":28,"/rva":119940,"/size":28,"/vaddr":6442570884,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
-{"/procedure_size":118,"/rva":34048,"/size":118,"/vaddr":6442484992,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::lower_bound"}
-{"/rva":450680,"/size":0,"/vaddr":6442901624,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"??_C@_0CC@BIGIMOGP@System?2CurrentControlSet?2Servic@"}
+{"/rva":512240,"/size":0,"/vaddr":6442963184,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP@"}
+{"/rva":531072,"/size":0,"/vaddr":6442982016,"@id":"??_C@_19LCAMPGPM@?$AA?$DM?$AA?$CB?$AA?9?$AA?9@"}
+{"/rva":525288,"/size":0,"/vaddr":6442976232,"@id":"??_C@_1BO@FMGJDMCA@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAg?$AAr?$AAo?$AAu?$AAp@"}
+{"/rva":394300,"/size":32,"/vaddr":6442845244,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
+{"/rva":397792,"/size":128,"/vaddr":6442848736,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/rva":333664,"/size":294,"/vaddr":6442784608,"@id":"CredReadByTokenHandle"}
+{"/rva":590392,"/size":0,"/vaddr":6443041336,"@id":"HotPatchSpareGlobal14"}
+{"/procedure_size":34,"/rva":124300,"/size":34,"/vaddr":6442575244,"@id":"LsaOpenPolicy$filt$0"}
+{"/rva":6288,"/size":20,"/vaddr":6442457232,"@id":"RegisterServiceCtrlHandlerW"}
+{"/rva":465624,"/size":0,"/vaddr":6442916568,"@id":"__imp_GetSecurityDescriptorSacl"}
+{"/rva":466560,"/size":0,"/vaddr":6442917504,"@id":"__imp_RtlAnsiStringToUnicodeString"}
+{"/procedure_size":34,"/rva":123073,"/size":34,"/vaddr":6442574017,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/procedure_size":119,"/rva":88104,"/size":119,"/vaddr":6442539048,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::lower_bound"}
+{"/rva":464648,"/size":0,"/vaddr":6442915592,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":395552,"/size":96,"@id":"?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396800,"/size":112,"@id":"?shallowCopy@XmlText@@UEAAPEAVXmlNode@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315029,"/size":28,"@id":"AuditpSetGlobalSacl$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165100,"/size":148,"@id":"LsaLookupClientFreeReferencedDomains"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9472,"/size":104,"@id":"LsapFreePrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172204,"/size":220,"@id":"RtlLookupElementGenericTable2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120172,"/size":45,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413136,"/size":96,"@id":"?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414384,"/size":112,"@id":"?shallowCopy@XmlText@@UEAAPEAVXmlNode@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330495,"/size":34,"@id":"AuditpSetGlobalSacl$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175324,"/size":148,"@id":"LsaLookupClientFreeReferencedDomains"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61728,"/size":128,"@id":"LsapFreePrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182620,"/size":220,"@id":"RtlLookupElementGenericTable2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305252,"/size":45,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$0"}

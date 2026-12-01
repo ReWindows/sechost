@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":352648,"/size":144,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76404,"/size":136,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381700,"/size":156,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161912,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10600,"/size":424,"@id":"GetOperatorIndexByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66128,"/size":88,"@id":"I_QueryTagInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283616,"/size":144,"@id":"QueryServiceDynamicInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370012,"/size":148,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37844,"/size":137,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399348,"/size":92,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118516,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63184,"/size":464,"@id":"GetOperatorIndexByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27904,"/size":92,"@id":"I_QueryTagInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295824,"/size":160,"@id":"QueryServiceDynamicInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52224,"/size":176,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}

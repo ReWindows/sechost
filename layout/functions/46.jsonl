@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94576,"/size":38,"@id":"?EtwpPacketToGuid@@YAPEBU_GUID@@PEAU_WMI_TRACE_PACKET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82076,"/size":283,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160628,"/size":28,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119540,"/size":28,"@id":"I_ScSendPnPMessage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110192,"/size":688,"@id":"ScCreateAndSetSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8848,"/size":40,"@id":"?EtwpPacketToGuid@@YAPEBU_GUID@@PEAU_WMI_TRACE_PACKET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12448,"/size":294,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170388,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122521,"/size":34,"@id":"I_ScSendPnPMessage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112640,"/size":764,"@id":"ScCreateAndSetSD"}

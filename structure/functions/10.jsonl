@@ -6,5 +6,6 @@
 {"@id":"DeferredUnregisterCallback","symbol_ids":["DeferredUnregisterCallback"]}
 {"@id":"LsaLookupClientDeleteSidCache","symbol_ids":["LsaLookupClientDeleteSidCache"]}
 {"@id":"QueryLocalUserServiceName","symbol_ids":["QueryLocalUserServiceName"]}
+{"@id":"RtlStringCchLengthW","symbol_ids":["RtlStringCchLengthW"]}
 {"@id":"_CRT_INIT","symbol_ids":["_CRT_INIT"]}
 {"@id":"__DllMainCRTStartup$fin$5","symbol_ids":["__DllMainCRTStartup$fin$5"]}
