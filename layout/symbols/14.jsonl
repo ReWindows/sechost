@@ -1,5 +1,5 @@
-{"/rva":483704,"/size":0,"/vaddr":6442934648,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
-{"/rva":519296,"/size":0,"/vaddr":6442970240,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":483960,"/size":0,"/vaddr":6442934904,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
+{"/rva":519600,"/size":0,"/vaddr":6442970544,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
 {"/rva":13056,"/size":0,"/vaddr":6442464000,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":343848,"/size":100,"/vaddr":6442794792,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
 {"/rva":124656,"/size":16,"/vaddr":6442575600,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
@@ -7,7 +7,7 @@
 {"/rva":339036,"/size":0,"/vaddr":6442789980,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
 {"/rva":180484,"/size":172,"/vaddr":6442631428,"@id":"GtbpGetSubTreeOfElement"}
 {"/procedure_size":34,"/rva":126952,"/size":34,"/vaddr":6442577896,"@id":"LsaEnumerateAccountRights$filt$0"}
-{"/rva":467944,"/size":0,"/vaddr":6442918888,"@id":"__imp_GetSidSubAuthorityCount"}
-{"/rva":467616,"/size":0,"/vaddr":6442918560,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":468944,"/size":0,"/vaddr":6442919888,"@id":"__imp_RtlAllocateAndInitializeSid"}
-{"/rva":466528,"/size":0,"/vaddr":6442917472,"@id":"RPCRT4_NULL_THUNK_DATA"}
+{"/rva":468200,"/size":0,"/vaddr":6442919144,"@id":"__imp_GetSidSubAuthorityCount"}
+{"/rva":467872,"/size":0,"/vaddr":6442918816,"@id":"__imp_ReleaseSemaphore"}
+{"/rva":469200,"/size":0,"/vaddr":6442920144,"@id":"__imp_RtlAllocateAndInitializeSid"}
+{"/rva":466784,"/size":0,"/vaddr":6442917728,"@id":"RPCRT4_NULL_THUNK_DATA"}

@@ -1,5 +1,5 @@
 {"/rva":369788,"/size":164,"/vaddr":6442820732,"@id":"??0MitigationOptions@@QEAA@AEBV0@@Z"}
-{"/rva":476896,"/size":0,"/vaddr":6442927840,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
+{"/rva":477152,"/size":0,"/vaddr":6442928096,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
 {"/rva":403088,"/size":0,"/vaddr":6442854032,"@id":"??_EXmlStreamProcessor@@MEAAPEAXI@Z"}
 {"/rva":393120,"/size":452,"/vaddr":6442844064,"@id":"?InsertAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJIPEAUHSTRING__@@_N@Z"}
 {"/rva":89944,"/size":0,"/vaddr":6442540888,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
@@ -7,6 +7,6 @@
 {"/rva":328720,"/size":332,"/vaddr":6442779664,"@id":"AuditLookupSubCategoryNameW"}
 {"/rva":59424,"/size":256,"/vaddr":6442510368,"@id":"EnumerateTraceGuidsEx"}
 {"/procedure_size":133,"/rva":101952,"/size":133,"/vaddr":6442552896,"@id":"RtlStringVPrintfWorkerW"}
-{"/rva":468200,"/size":0,"/vaddr":6442919144,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
+{"/rva":468456,"/size":0,"/vaddr":6442919400,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
 {"/rva":618528,"/size":0,"/vaddr":6443069472,"@id":"__imp_SystemFunction005"}
-{"/rva":466848,"/size":0,"/vaddr":6442917792,"@id":"__imp__purecall"}
+{"/rva":467104,"/size":0,"/vaddr":6442918048,"@id":"__imp__purecall"}

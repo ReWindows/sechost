@@ -1,6 +1,6 @@
 {"/rva":358308,"/size":204,"/vaddr":6442809252,"@id":"??0IsolationContainer@@QEAA@AEBV0@@Z"}
-{"/rva":534560,"/size":0,"/vaddr":6442985504,"@id":"??_C@_1GA@GGFMDDAB@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5@"}
-{"/rva":483760,"/size":0,"/vaddr":6442934704,"@id":"??_C@_1NE@GOINDEJD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz@"}
+{"/rva":534864,"/size":0,"/vaddr":6442985808,"@id":"??_C@_1GA@GGFMDDAB@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5@"}
+{"/rva":484016,"/size":0,"/vaddr":6442934960,"@id":"??_C@_1NE@GOINDEJD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz@"}
 {"/rva":118748,"/size":0,"/vaddr":6442569692,"@id":"??_U@YAPEAX_K@Z"}
 {"/rva":124576,"/size":0,"/vaddr":6442575520,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":18992,"/size":1600,"/vaddr":6442469936,"@id":"?EtwpAdvanceToNewEvent@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
@@ -14,9 +14,9 @@
 {"/rva":287408,"/size":1752,"/vaddr":6442738352,"@id":"CreateServiceA"}
 {"/rva":324000,"/size":222,"/vaddr":6442774944,"@id":"LsaOpenSecret"}
 {"/rva":402180,"/size":280,"/vaddr":6442853124,"@id":"LsapCrDecryptValue"}
-{"/rva":484768,"/size":0,"/vaddr":6442935712,"@id":"_GUID_0aacf7a4_5e1d_49df_8034_fb6a68bc5ed1"}
-{"/rva":467936,"/size":0,"/vaddr":6442918880,"@id":"__imp_EqualDomainSid"}
-{"/rva":468184,"/size":0,"/vaddr":6442919128,"@id":"__imp_RtlValidAcl"}
-{"/rva":469040,"/size":0,"/vaddr":6442919984,"@id":"__imp___C_specific_handler"}
-{"/rva":467800,"/size":0,"/vaddr":6442918744,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":559448,"/size":0,"/vaddr":6443010392,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":485024,"/size":0,"/vaddr":6442935968,"@id":"_GUID_0aacf7a4_5e1d_49df_8034_fb6a68bc5ed1"}
+{"/rva":468192,"/size":0,"/vaddr":6442919136,"@id":"__imp_EqualDomainSid"}
+{"/rva":468440,"/size":0,"/vaddr":6442919384,"@id":"__imp_RtlValidAcl"}
+{"/rva":469296,"/size":0,"/vaddr":6442920240,"@id":"__imp___C_specific_handler"}
+{"/rva":468056,"/size":0,"/vaddr":6442919000,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":559752,"/size":0,"/vaddr":6443010696,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLN"}
