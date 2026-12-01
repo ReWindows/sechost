@@ -1,6 +1,6 @@
-{"/rva":6908,"/size":28,"/vaddr":6442457852,"@id":"?ETL_VER_LESS_THAN_1_3@@YAEPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
-{"/rva":403248,"/size":68,"/vaddr":6442854192,"@id":"?IsValidChar@@YAHG@Z"}
-{"/rva":90952,"/size":0,"/vaddr":6442541896,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEBA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
+{"/rva":6996,"/size":28,"/vaddr":6442457940,"@id":"?ETL_VER_LESS_THAN_1_3@@YAEPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
+{"/rva":403280,"/size":68,"/vaddr":6442854224,"@id":"?IsValidChar@@YAHG@Z"}
+{"/rva":91048,"/size":0,"/vaddr":6442541992,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEBA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
 {"/rva":594496,"/size":0,"/vaddr":6443045440,"@id":"HotPatchSpareGlobal12"}
-{"/procedure_size":34,"/rva":127084,"/size":34,"/vaddr":6442578028,"@id":"LsaQueryInformationPolicy$filt$0"}
+{"/procedure_size":34,"/rva":127180,"/size":34,"/vaddr":6442578124,"@id":"LsaQueryInformationPolicy$filt$0"}
 {"/rva":468392,"/size":0,"/vaddr":6442919336,"@id":"__imp_RtlGetDaclSecurityDescriptor"}

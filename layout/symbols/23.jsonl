@@ -1,9 +1,9 @@
-{"/rva":339460,"/size":64,"/vaddr":6442790404,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":339492,"/size":64,"/vaddr":6442790436,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":529432,"/size":0,"/vaddr":6442980376,"@id":"??_C@_1BI@NKKDCBJB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAo?$AAr?$AA?5?$AAs?$AAi?$AAd@"}
 {"/rva":531520,"/size":0,"/vaddr":6442982464,"@id":"??_C@_1GO@DCPMOHIJ@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAB?$AAl?$AAo?$AAc?$AAk?$AAO?$AAn?$AAC?$AAo@"}
-{"/rva":102480,"/size":388,"/vaddr":6442553424,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
-{"/procedure_size":326,"/rva":8820,"/size":326,"/vaddr":6442459764,"@id":"EtwpMapEventToEventTrace"}
-{"/procedure_size":147,"/rva":58500,"/size":147,"/vaddr":6442509444,"@id":"ScLowerThreadPriorityAndResume"}
+{"/rva":102576,"/size":388,"/vaddr":6442553520,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
+{"/procedure_size":326,"/rva":8908,"/size":326,"/vaddr":6442459852,"@id":"EtwpMapEventToEventTrace"}
+{"/procedure_size":147,"/rva":58596,"/size":147,"/vaddr":6442509540,"@id":"ScLowerThreadPriorityAndResume"}
 {"/rva":467352,"/size":0,"/vaddr":6442918296,"@id":"__imp_OpenThread"}
 {"/rva":468912,"/size":0,"/vaddr":6442919856,"@id":"__imp_RtlGetNtProductType"}
 {"/rva":466680,"/size":0,"/vaddr":6442917624,"@id":"__imp__stricmp"}
