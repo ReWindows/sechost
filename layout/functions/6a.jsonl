@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":374404,"/size":44,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417544,"/size":36,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327544,"/size":100,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384892,"/size":192,"@id":"?_Reserve@?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130956,"/size":84,"@id":"IsEtwLogHeapRundownPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310716,"/size":36,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375156,"/size":44,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418296,"/size":36,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328232,"/size":100,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385644,"/size":192,"@id":"?_Reserve@?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131164,"/size":84,"@id":"IsEtwLogHeapRundownPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311404,"/size":36,"@id":"RtlStringExHandleFillBehindNullW"}

@@ -1,7 +1,6 @@
-{"/rva":544204,"/size":0,"/vaddr":6442995148,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
-{"/rva":506792,"/size":0,"/vaddr":6442957736,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/procedure_size":211,"/rva":403160,"/size":211,"/vaddr":6442854104,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>"}
-{"/rva":335264,"/size":1248,"/vaddr":6442786208,"@id":"StartTraceA"}
-{"/rva":494632,"/size":0,"/vaddr":6442945576,"@id":"__imp_EventSetInformation"}
-{"/rva":130419,"/size":18,"/vaddr":6442581363,"@id":"__imp_load_WindowsCreateStringReference"}
-{"/rva":624436,"/size":0,"/vaddr":6443075380,"@id":"g_Feature_2947521848_62633333_cachedstate"}
+{"/rva":544428,"/size":0,"/vaddr":6442995372,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
+{"/rva":506872,"/size":0,"/vaddr":6442957816,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/procedure_size":211,"/rva":403912,"/size":211,"/vaddr":6442854856,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>"}
+{"/rva":335952,"/size":1248,"/vaddr":6442786896,"@id":"StartTraceA"}
+{"/rva":494712,"/size":0,"/vaddr":6442945656,"@id":"__imp_EventSetInformation"}
+{"/rva":130627,"/size":18,"/vaddr":6442581571,"@id":"__imp_load_WindowsCreateStringReference"}

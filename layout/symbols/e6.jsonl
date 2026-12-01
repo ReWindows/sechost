@@ -1,8 +1,9 @@
-{"/rva":544188,"/size":0,"/vaddr":6442995132,"@id":"??_C@_15FGCPPBFC@?$AAO?$AAI?$AA?$AA@"}
-{"/rva":139856,"/size":0,"/vaddr":6442590800,"@id":"?AddRef@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
+{"/rva":544412,"/size":0,"/vaddr":6442995356,"@id":"??_C@_15FGCPPBFC@?$AAO?$AAI?$AA?$AA@"}
+{"/rva":140752,"/size":0,"/vaddr":6442591696,"@id":"?AddRef@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
+{"/rva":360416,"/size":0,"/vaddr":6442811360,"@id":"?GetDeviceCaps@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
 {"/rva":31968,"/size":52,"/vaddr":6442482912,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/rva":71424,"/size":160,"/vaddr":6442522368,"@id":"ScCreateServiceSidFromString"}
-{"/rva":588848,"/size":0,"/vaddr":6443039792,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_0_dll"}
-{"/rva":494712,"/size":0,"/vaddr":6442945656,"@id":"__imp_IsValidSid"}
-{"/rva":493536,"/size":0,"/vaddr":6442944480,"@id":"__imp___dllonexit3"}
-{"/rva":589312,"/size":0,"/vaddr":6443040256,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":71616,"/size":160,"/vaddr":6442522560,"@id":"ScCreateServiceSidFromString"}
+{"/rva":588904,"/size":0,"/vaddr":6443039848,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_0_dll"}
+{"/rva":494792,"/size":0,"/vaddr":6442945736,"@id":"__imp_IsValidSid"}
+{"/rva":493616,"/size":0,"/vaddr":6442944560,"@id":"__imp___dllonexit3"}
+{"/rva":589368,"/size":0,"/vaddr":6443040312,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLN"}
