@@ -1,8 +1,7 @@
-{"/rva":145744,"/size":100,"/vaddr":6442596688,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":193740,"/size":44,"/vaddr":6442644684,"@id":"??_U@YAPEAX_KAEBUnothrow_t@std@@@Z"}
-{"/rva":421776,"/size":96,"/vaddr":6442872720,"@id":"?LogDeleteIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/rva":116768,"/size":112,"/vaddr":6442567712,"@id":"CredProfileLoadedEx"}
-{"/rva":157132,"/size":84,"/vaddr":6442608076,"@id":"CredrRead"}
-{"/rva":124432,"/size":108,"/vaddr":6442575376,"@id":"WinSvcInitialize"}
-{"/rva":425856,"/size":116,"/vaddr":6442876800,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/rva":353264,"/size":160,"/vaddr":6442804208,"@id":"wil_details_MapReportingKind"}
+{"/rva":145712,"/size":100,"/vaddr":6442596656,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/rva":193708,"/size":44,"/vaddr":6442644652,"@id":"??_U@YAPEAX_KAEBUnothrow_t@std@@@Z"}
+{"/rva":421568,"/size":96,"/vaddr":6442872512,"@id":"?LogDeleteIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/rva":116736,"/size":112,"/vaddr":6442567680,"@id":"CredProfileLoadedEx"}
+{"/rva":157100,"/size":84,"/vaddr":6442608044,"@id":"CredrRead"}
+{"/rva":124400,"/size":108,"/vaddr":6442575344,"@id":"WinSvcInitialize"}
+{"/rva":353036,"/size":160,"/vaddr":6442803980,"@id":"wil_details_MapReportingKind"}

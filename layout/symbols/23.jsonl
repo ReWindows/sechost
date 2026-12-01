@@ -1,9 +1,9 @@
-{"/rva":330560,"/size":32,"/vaddr":6442781504,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
-{"/rva":401588,"/size":108,"/vaddr":6442852532,"@id":"??0?$unordered_map@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@U?$hash@_K@2@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@AEBV01@@Z"}
-{"/rva":180936,"/size":64,"/vaddr":6442631880,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":568888,"/size":0,"/vaddr":6443019832,"@id":"??_C@_1BI@NKKDCBJB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAo?$AAr?$AA?5?$AAs?$AAi?$AAd@"}
-{"/rva":520608,"/size":0,"/vaddr":6442971552,"@id":"??_C@_1NE@GOINDEJD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz?$AAe@"}
-{"/rva":161344,"/size":880,"/vaddr":6442612288,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
+{"/rva":330384,"/size":32,"/vaddr":6442781328,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
+{"/rva":401380,"/size":108,"/vaddr":6442852324,"@id":"??0?$unordered_map@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@U?$hash@_K@2@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@AEBV01@@Z"}
+{"/rva":180904,"/size":64,"/vaddr":6442631848,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":568872,"/size":0,"/vaddr":6443019816,"@id":"??_C@_1BI@NKKDCBJB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAo?$AAr?$AA?5?$AAs?$AAi?$AAd@"}
+{"/rva":520592,"/size":0,"/vaddr":6442971536,"@id":"??_C@_1NE@GOINDEJD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz?$AAe@"}
+{"/rva":161312,"/size":880,"/vaddr":6442612256,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
 {"/rva":507896,"/size":0,"/vaddr":6442958840,"@id":"__imp_OpenThread"}
 {"/rva":507264,"/size":0,"/vaddr":6442958208,"@id":"__imp__stricmp"}
 {"/rva":507424,"/size":0,"/vaddr":6442958368,"@id":"__imp_wcscpy_s"}

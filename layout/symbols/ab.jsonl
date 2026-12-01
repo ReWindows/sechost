@@ -1,10 +1,10 @@
-{"/rva":139656,"/size":148,"/vaddr":6442590600,"@id":"??$_Insert@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAXV?$_List_unchecked_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@U_Iterator_base0@2@@1@$$QEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@1@@Z"}
-{"/rva":388384,"/size":0,"/vaddr":6442839328,"@id":"?addContents@XmlNode@@UEAAHPEAVXmlNodeSet@@@Z"}
-{"/rva":170444,"/size":172,"/vaddr":6442621388,"@id":"?erase@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0@Z"}
-{"/rva":173116,"/size":160,"/vaddr":6442624060,"@id":"LsaLookupClientInvalidateNamesByEntry"}
-{"/rva":149296,"/size":224,"/vaddr":6442600240,"@id":"LsaLookupUserAccountType"}
+{"/rva":139624,"/size":148,"/vaddr":6442590568,"@id":"??$_Insert@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAXV?$_List_unchecked_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@U_Iterator_base0@2@@1@$$QEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@1@@Z"}
+{"/rva":388176,"/size":0,"/vaddr":6442839120,"@id":"?addContents@XmlNode@@UEAAHPEAVXmlNodeSet@@@Z"}
+{"/rva":170412,"/size":172,"/vaddr":6442621356,"@id":"?erase@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0@Z"}
+{"/rva":173084,"/size":160,"/vaddr":6442624028,"@id":"LsaLookupClientInvalidateNamesByEntry"}
+{"/rva":149264,"/size":224,"/vaddr":6442600208,"@id":"LsaLookupUserAccountType"}
 {"/rva":664048,"/size":0,"/vaddr":6443114992,"@id":"__imp_BCryptCloseAlgorithmProvider"}
 {"/rva":509136,"/size":0,"/vaddr":6442960080,"@id":"__imp_RtlCreateAcl"}
 {"/rva":508600,"/size":0,"/vaddr":6442959544,"@id":"__imp_SetSecurityDescriptorDacl"}
 {"/rva":507944,"/size":0,"/vaddr":6442958888,"@id":"__imp_TlsSetValue"}
-{"/rva":641256,"/size":0,"/vaddr":6443092200,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
+{"/rva":641240,"/size":0,"/vaddr":6443092184,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}

@@ -1,8 +1,8 @@
-{"/rva":415728,"/size":0,"/vaddr":6442866672,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":344160,"/size":128,"/vaddr":6442795104,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/rva":345072,"/size":48,"/vaddr":6442796016,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":133128,"/size":72,"/vaddr":6442584072,"@id":"ROpenSCManager2"}
-{"/rva":601832,"/size":0,"/vaddr":6443052776,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcrypt_dll"}
+{"/rva":415520,"/size":0,"/vaddr":6442866464,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":343936,"/size":128,"/vaddr":6442794880,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/rva":344944,"/size":48,"/vaddr":6442795888,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":133096,"/size":72,"/vaddr":6442584040,"@id":"ROpenSCManager2"}
+{"/rva":601624,"/size":0,"/vaddr":6443052568,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcrypt_dll"}
 {"/rva":509832,"/size":0,"/vaddr":6442960776,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":663672,"/size":0,"/vaddr":6443114616,"@id":"__imp_RpcRevertToSelfEx"}
 {"/rva":508976,"/size":0,"/vaddr":6442959920,"@id":"__imp_RtlGetOwnerSecurityDescriptor"}

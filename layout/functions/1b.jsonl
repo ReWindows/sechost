@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":354352,"/size":102,"@id":"<lambda_862b95b178171895cfc783a16a16bd62>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354124,"/size":102,"@id":"<lambda_862b95b178171895cfc783a16a16bd62>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5948,"/size":160,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapperByVal@$07@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416064,"/size":72,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356812,"/size":416,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAU_EVENT_TRACE_PROPERTIES@@KPEAU_TRACE_LOGFILE_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390008,"/size":136,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347728,"/size":480,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194783,"/size":18,"@id":"__imp_load_NdrClientCall2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415856,"/size":72,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356588,"/size":416,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAU_EVENT_TRACE_PROPERTIES@@KPEAU_TRACE_LOGFILE_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389800,"/size":136,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347600,"/size":480,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194751,"/size":18,"@id":"__imp_load_NdrClientCall2"}

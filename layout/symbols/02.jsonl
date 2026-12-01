@@ -1,9 +1,9 @@
-{"/rva":416048,"/size":0,"/vaddr":6442866992,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/procedure_size":40,"/rva":448708,"/size":40,"/vaddr":6442899652,"@id":"CreateServiceEx$filt$1"}
-{"/rva":445124,"/size":124,"/vaddr":6442896068,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":415840,"/size":0,"/vaddr":6442866784,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/procedure_size":40,"/rva":447236,"/size":40,"/vaddr":6442898180,"@id":"CreateServiceEx$filt$1"}
+{"/rva":443652,"/size":124,"/vaddr":6442894596,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":508688,"/size":0,"/vaddr":6442959632,"@id":"__imp_CreateRestrictedToken"}
 {"/rva":663632,"/size":0,"/vaddr":6443114576,"@id":"__imp_RpcBindingCreateW"}
 {"/rva":508856,"/size":0,"/vaddr":6442959800,"@id":"__imp_RtlEqualSid"}
 {"/rva":507272,"/size":0,"/vaddr":6442958216,"@id":"__imp_wcsnlen"}
-{"/rva":165328,"/size":0,"/vaddr":6442616272,"@id":"_guard_check_icall_nop"}
+{"/rva":165296,"/size":0,"/vaddr":6442616240,"@id":"_guard_check_icall_nop"}
 {"/rva":640960,"/size":0,"/vaddr":6443091904,"@id":"gbLsaLookupSucceeded"}
