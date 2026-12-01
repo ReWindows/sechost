@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":398784,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354272,"/size":48,"@id":"?CreateCompatibleBitmap@WARBIRD_DELAY_LOAD@@YAPEAUHBITMAP__@@PEAUHDC__@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385604,"/size":52,"@id":"?_Tidy@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431440,"/size":544,"@id":"?output@XmlTagPair@@UEAAHP6AHPEBG@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336480,"/size":475,"@id":"LsaICLookupNamesWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396144,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382964,"/size":52,"@id":"?_Tidy@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428800,"/size":544,"@id":"?output@XmlTagPair@@UEAAHP6AHPEBG@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333840,"/size":475,"@id":"LsaICLookupNamesWithCreds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124972,"/size":18,"@id":"__imp_load_RpcBindingToStringBindingW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135762,"/size":34,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133122,"/size":34,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}

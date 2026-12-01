@@ -1,8 +1,8 @@
-{"/rva":359232,"/size":44,"/vaddr":6442810176,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/rva":542648,"/size":0,"/vaddr":6442993592,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":409264,"/size":48,"/vaddr":6442860208,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":147112,"/size":118,"/vaddr":6442598056,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/rva":356592,"/size":44,"/vaddr":6442807536,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/rva":538488,"/size":0,"/vaddr":6442989432,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":406624,"/size":48,"/vaddr":6442857568,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":144472,"/size":118,"/vaddr":6442595416,"@id":"?ScInitializeNotify@@YAKXZ"}
 {"/rva":124508,"/size":0,"/vaddr":6442575452,"@id":"IsEtwLogHeapRundownPresent"}
-{"/procedure_size":37,"/rva":304704,"/size":37,"/vaddr":6442755648,"@id":"RtlStringExHandleFillBehindNullW"}
-{"/rva":593584,"/size":0,"/vaddr":6443044528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
-{"/rva":489272,"/size":0,"/vaddr":6442940216,"@id":"__imp_GetCurrentThread"}
+{"/procedure_size":37,"/rva":302064,"/size":37,"/vaddr":6442753008,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/rva":589216,"/size":0,"/vaddr":6443040160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":485176,"/size":0,"/vaddr":6442936120,"@id":"__imp_GetCurrentThread"}

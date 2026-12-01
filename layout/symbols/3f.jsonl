@@ -1,13 +1,12 @@
-{"/rva":390284,"/size":168,"/vaddr":6442841228,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$00@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":553424,"/size":0,"/vaddr":6443004368,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
-{"/rva":558368,"/size":0,"/vaddr":6443009312,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
-{"/rva":504728,"/size":0,"/vaddr":6442955672,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
-{"/rva":419568,"/size":64,"/vaddr":6442870512,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
+{"/rva":387644,"/size":168,"/vaddr":6442838588,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$00@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":549264,"/size":0,"/vaddr":6443000208,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
+{"/rva":554208,"/size":0,"/vaddr":6443005152,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
+{"/rva":500632,"/size":0,"/vaddr":6442951576,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
+{"/rva":416928,"/size":64,"/vaddr":6442867872,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
 {"/rva":45280,"/size":0,"/vaddr":6442496224,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":354752,"/size":48,"/vaddr":6442805696,"@id":"?GetDC@WARBIRD_DELAY_LOAD@@YAPEAUHDC__@@PEAUHWND__@@@Z"}
 {"/rva":110072,"/size":0,"/vaddr":6442561016,"@id":"?ScNotifyNdr@@YAKXZ"}
-{"/rva":619296,"/size":0,"/vaddr":6443070240,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
-{"/rva":202064,"/size":176,"/vaddr":6442653008,"@id":"LsaLookupClientRtlSplitNames"}
-{"/rva":593344,"/size":0,"/vaddr":6443044288,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":615200,"/size":0,"/vaddr":6443066144,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
+{"/rva":199424,"/size":176,"/vaddr":6442650368,"@id":"LsaLookupClientRtlSplitNames"}
+{"/rva":588976,"/size":0,"/vaddr":6443039920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":125062,"/size":18,"/vaddr":6442576006,"@id":"__imp_load_SystemFunction004"}
 {"/procedure_size":589,"/rva":89952,"/size":589,"/vaddr":6442540896,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > >::operator[]"}
