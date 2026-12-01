@@ -1,10 +1,10 @@
 {"/rva":290908,"/size":0,"/vaddr":6442741852,"@id":"??_C@_15GBPBABGA@?$AAO?$AAL?$AA?$AA@"}
 {"/rva":290876,"/size":0,"/vaddr":6442741820,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD?$AA?$AA@"}
-{"/rva":73480,"/size":0,"/vaddr":6442524424,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
-{"/rva":25200,"/size":192,"/vaddr":6442476144,"@id":"CredpConvertCredential"}
-{"/rva":99008,"/size":80,"/vaddr":6442549952,"@id":"CredpDecodeCredential"}
+{"/rva":73496,"/size":0,"/vaddr":6442524440,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
+{"/rva":25216,"/size":192,"/vaddr":6442476160,"@id":"CredpConvertCredential"}
+{"/rva":99024,"/size":80,"/vaddr":6442549968,"@id":"CredpDecodeCredential"}
 {"/rva":9832,"/size":536,"/vaddr":6442460776,"@id":"EtwpAddTraceStream"}
-{"/rva":29140,"/size":44,"/vaddr":6442480084,"@id":"LocalConvertStringSidToSid"}
-{"/rva":48900,"/size":140,"/vaddr":6442499844,"@id":"RtlStringCbCatW"}
+{"/rva":29156,"/size":44,"/vaddr":6442480100,"@id":"LocalConvertStringSidToSid"}
+{"/rva":48916,"/size":140,"/vaddr":6442499860,"@id":"RtlStringCbCatW"}
 {"/rva":250088,"/size":0,"/vaddr":6442701032,"@id":"__imp_RpcServerInqCallAttributesA"}
 {"/rva":250616,"/size":0,"/vaddr":6442701560,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

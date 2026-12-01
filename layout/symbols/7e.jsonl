@@ -1,6 +1,6 @@
 {"/rva":206016,"/size":0,"/vaddr":6442656960,"@id":"ControlLookup"}
-{"/rva":69808,"/size":612,"/vaddr":6442520752,"@id":"EnumServicesStatusExW"}
-{"/rva":139932,"/size":592,"/vaddr":6442590876,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
+{"/rva":69824,"/size":612,"/vaddr":6442520768,"@id":"EnumServicesStatusExW"}
+{"/rva":139948,"/size":592,"/vaddr":6442590892,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
 {"/rva":250576,"/size":0,"/vaddr":6442701520,"@id":"__imp_IsDebuggerPresent"}
 {"/rva":252264,"/size":0,"/vaddr":6442703208,"@id":"__imp_NtQueueApcThread"}
 {"/rva":252272,"/size":0,"/vaddr":6442703216,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
