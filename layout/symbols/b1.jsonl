@@ -1,11 +1,11 @@
-{"/rva":396096,"/size":164,"/vaddr":6442847040,"@id":"??0MitigationOptions@@QEAA@AEBV0@@Z"}
+{"/rva":396112,"/size":164,"/vaddr":6442847056,"@id":"??0MitigationOptions@@QEAA@AEBV0@@Z"}
 {"/rva":512088,"/size":0,"/vaddr":6442963032,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
-{"/rva":434864,"/size":0,"/vaddr":6442885808,"@id":"??_EXmlStreamProcessor@@MEAAPEAXI@Z"}
-{"/rva":421952,"/size":456,"/vaddr":6442872896,"@id":"?InsertAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJIPEAUHSTRING__@@_N@Z"}
-{"/rva":316872,"/size":180,"/vaddr":6442767816,"@id":"?_InsertAt@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@utl@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@2@@2@AEBU_InsertPosResult@12@PEAU?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@2@@Z"}
+{"/rva":434880,"/size":0,"/vaddr":6442885824,"@id":"??_EXmlStreamProcessor@@MEAAPEAXI@Z"}
+{"/rva":421968,"/size":456,"/vaddr":6442872912,"@id":"?InsertAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJIPEAUHSTRING__@@_N@Z"}
+{"/rva":316888,"/size":180,"/vaddr":6442767832,"@id":"?_InsertAt@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@utl@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@2@@2@AEBU_InsertPosResult@12@PEAU?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@2@@Z"}
 {"/rva":628656,"/size":0,"/vaddr":6443079600,"@id":"?id@?$num_put@GV?$back_insert_iterator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@std@@2V0locale@2@A"}
-{"/rva":351504,"/size":332,"/vaddr":6442802448,"@id":"AuditLookupSubCategoryNameW"}
-{"/rva":119472,"/size":470,"/vaddr":6442570416,"@id":"EnumerateTraceGuidsEx"}
+{"/rva":351520,"/size":332,"/vaddr":6442802464,"@id":"AuditLookupSubCategoryNameW"}
+{"/rva":119488,"/size":470,"/vaddr":6442570432,"@id":"EnumerateTraceGuidsEx"}
 {"/procedure_size":133,"/rva":5696,"/size":133,"/vaddr":6442456640,"@id":"RtlStringVPrintfWorkerW"}
 {"/rva":502000,"/size":0,"/vaddr":6442952944,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
 {"/rva":651264,"/size":0,"/vaddr":6443102208,"@id":"__imp_SystemFunction005"}

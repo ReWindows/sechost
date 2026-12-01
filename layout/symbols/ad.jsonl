@@ -1,8 +1,8 @@
 {"/rva":541904,"/size":0,"/vaddr":6442992848,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
 {"/rva":541960,"/size":0,"/vaddr":6442992904,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
-{"/rva":434688,"/size":0,"/vaddr":6442885632,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
-{"/procedure_size":40,"/rva":298315,"/size":40,"/vaddr":6442749259,"@id":"CreateServiceEx$filt$2"}
-{"/procedure_size":34,"/rva":300163,"/size":34,"/vaddr":6442751107,"@id":"EnumDependentServicesW$filt$0"}
-{"/rva":433680,"/size":56,"/vaddr":6442884624,"@id":"LsapCrClearValueToUnicode"}
+{"/rva":434704,"/size":0,"/vaddr":6442885648,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
+{"/procedure_size":40,"/rva":298331,"/size":40,"/vaddr":6442749275,"@id":"CreateServiceEx$filt$2"}
+{"/procedure_size":34,"/rva":300179,"/size":34,"/vaddr":6442751123,"@id":"EnumDependentServicesW$filt$0"}
+{"/rva":433696,"/size":56,"/vaddr":6442884640,"@id":"LsapCrClearValueToUnicode"}
 {"/rva":28860,"/size":48,"/vaddr":6442479804,"@id":"RtlStringCbCopyW"}
 {"/procedure_size":63,"/rva":28200,"/size":63,"/vaddr":6442479144,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::_Hashval"}

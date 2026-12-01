@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":329816,"/size":64,"@id":"?EtwpGetFreeBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435096,"/size":68,"@id":"?IsValidIdChar@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363948,"/size":148,"@id":"CredpConvertStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115232,"/size":488,"@id":"LookupAccountSidLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168188,"/size":160,"@id":"LsaLookupClientGrowTranslatedSidsList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329832,"/size":64,"@id":"?EtwpGetFreeBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435112,"/size":68,"@id":"?IsValidIdChar@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363964,"/size":148,"@id":"CredpConvertStringSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115248,"/size":488,"@id":"LookupAccountSidLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168204,"/size":160,"@id":"LsaLookupClientGrowTranslatedSidsList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25336,"/size":568,"@id":"QuerySecurityDescriptorValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98864,"/size":139,"@id":"__imp_load_EtwLogSysConfigRundown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98459,"/size":18,"@id":"__imp_load_WindowsGetStringRawBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98944,"/size":139,"@id":"__imp_load_EtwLogSysConfigRundown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98539,"/size":18,"@id":"__imp_load_WindowsGetStringRawBuffer"}

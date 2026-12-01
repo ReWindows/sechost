@@ -6,6 +6,6 @@
 {"/rva":628856,"/size":0,"/vaddr":6443079800,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
 {"/rva":569600,"/size":0,"/vaddr":6443020544,"@id":"_GUID_00000038_0000_0000_c000_000000000046"}
 {"/rva":502240,"/size":0,"/vaddr":6442953184,"@id":"__imp_RtlAddAccessAllowedAce"}
-{"/rva":99003,"/size":18,"/vaddr":6442549947,"@id":"__imp_load_EtwLogHeapRundown"}
-{"/rva":100192,"/size":32,"/vaddr":6442551136,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":99083,"/size":18,"/vaddr":6442550027,"@id":"__imp_load_EtwLogHeapRundown"}
+{"/rva":100272,"/size":32,"/vaddr":6442551216,"@id":"_guard_xfg_dispatch_icall_nop"}
 {"/rva":627128,"/size":0,"/vaddr":6443078072,"@id":"partOfExe"}

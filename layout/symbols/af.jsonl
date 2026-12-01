@@ -1,11 +1,11 @@
-{"/rva":403968,"/size":184,"/vaddr":6442854912,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":403984,"/size":184,"/vaddr":6442854928,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":506620,"/size":0,"/vaddr":6442957564,"@id":"??_C@_15CMNDMIPI@?$AAR?$AAA@"}
 {"/rva":549520,"/size":0,"/vaddr":6443000464,"@id":"??_C@_1CI@NPLAPMKC@?$AAi?$AAm?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi@"}
-{"/rva":92732,"/size":0,"/vaddr":6442543676,"@id":"?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":157152,"/size":0,"/vaddr":6442608096,"@id":"?MemoryFree@@YAXPEAX@Z"}
-{"/rva":100864,"/size":32,"/vaddr":6442551808,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":83740,"/size":0,"/vaddr":6442534684,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":443476,"/size":32,"/vaddr":6442894420,"@id":"?setMode@XmlParserState@@QEAAXW4_XML_MODE@@@Z"}
+{"/rva":92812,"/size":0,"/vaddr":6442543756,"@id":"?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":157168,"/size":0,"/vaddr":6442608112,"@id":"?MemoryFree@@YAXPEAX@Z"}
+{"/rva":100944,"/size":32,"/vaddr":6442551888,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":83820,"/size":0,"/vaddr":6442534764,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":443492,"/size":32,"/vaddr":6442894436,"@id":"?setMode@XmlParserState@@QEAAXW4_XML_MODE@@@Z"}
 {"/rva":24424,"/size":360,"/vaddr":6442475368,"@id":"LsaInternalClientLookupSids"}
 {"/rva":526176,"/size":0,"/vaddr":6442977120,"@id":"UmsEventGuid"}
 {"/rva":501520,"/size":0,"/vaddr":6442952464,"@id":"__imp_GetSystemDirectoryW"}
