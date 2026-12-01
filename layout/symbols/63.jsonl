@@ -1,9 +1,9 @@
 {"/rva":524912,"/size":0,"/vaddr":6442975856,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":182012,"/size":84,"/vaddr":6442632956,"@id":"?WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z"}
-{"/rva":384284,"/size":40,"/vaddr":6442835228,"@id":"?end@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA?AV?$_String_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@XZ"}
-{"/rva":366752,"/size":48,"/vaddr":6442817696,"@id":"LsapCreateLspPrivateDataBindingHandle"}
+{"/rva":384300,"/size":40,"/vaddr":6442835244,"@id":"?end@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA?AV?$_String_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@XZ"}
+{"/rva":366768,"/size":48,"/vaddr":6442817712,"@id":"LsapCreateLspPrivateDataBindingHandle"}
 {"/rva":605032,"/size":0,"/vaddr":6443055976,"@id":"__DELAY_IMPORT_DESCRIPTOR_userenv_dll"}
-{"/rva":447728,"/size":0,"/vaddr":6442898672,"@id":"__chkstk"}
+{"/rva":447744,"/size":0,"/vaddr":6442898688,"@id":"__chkstk"}
 {"/rva":664064,"/size":0,"/vaddr":6443115008,"@id":"__imp_BCryptEncrypt"}
 {"/rva":511432,"/size":0,"/vaddr":6442962376,"@id":"__imp_GetProcessTimes"}
 {"/rva":511800,"/size":0,"/vaddr":6442962744,"@id":"__imp_OpenSemaphoreW"}

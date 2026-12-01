@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":384068,"/size":80,"@id":"?UnicodeStringToWstring@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBU_UNICODE_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444208,"/size":112,"@id":"?output@XmlComment@@UEAAHP6AHPEBG@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384084,"/size":80,"@id":"?UnicodeStringToWstring@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBU_UNICODE_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444224,"/size":112,"@id":"?output@XmlComment@@UEAAHP6AHPEBG@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170802,"/size":12,"@id":"GetCurrentProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96976,"/size":432,"@id":"LsaLookupTranslateSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433136,"/size":68,"@id":"LsapFreeAesClearValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433152,"/size":68,"@id":"LsapFreeAesClearValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171475,"/size":139,"@id":"__imp_load_RpcBindingSetAuthInfoW"}

@@ -3,10 +3,10 @@
 {"/rva":581064,"/size":0,"/vaddr":6443032008,"@id":"??_C@_15JFMNHBHN@?$AA?$DM?$AA?$DP@"}
 {"/rva":579104,"/size":0,"/vaddr":6443030048,"@id":"??_C@_1FE@KBEDFGID@?$AAd?$AAo?$AAu?$AAb?$AAl?$AAe?$AA?9?$AAd?$AAa?$AAs?$AAh?$AA?5?$AA?$CI?$AA?$CC?$AA?9@"}
 {"/rva":179976,"/size":40,"/vaddr":6442630920,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/rva":410460,"/size":0,"/vaddr":6442861404,"@id":"?erase@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@@Z"}
-{"/procedure_size":34,"/rva":448944,"/size":34,"/vaddr":6442899888,"@id":"CredReadW$filt$0"}
+{"/rva":410476,"/size":0,"/vaddr":6442861420,"@id":"?erase@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@@Z"}
+{"/procedure_size":34,"/rva":448960,"/size":34,"/vaddr":6442899904,"@id":"CredReadW$filt$0"}
 {"/rva":106288,"/size":224,"/vaddr":6442557232,"@id":"IsolationApiInitialize"}
 {"/rva":512968,"/size":0,"/vaddr":6442963912,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":171457,"/size":18,"/vaddr":6442622401,"@id":"__imp_load_NdrAsyncClientCall"}
 {"/rva":510840,"/size":0,"/vaddr":6442961784,"@id":"__imp_wcschr"}
-{"/rva":447187,"/size":12,"/vaddr":6442898131,"@id":"memcmp"}
+{"/rva":447203,"/size":12,"/vaddr":6442898147,"@id":"memcmp"}

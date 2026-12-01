@@ -3,11 +3,11 @@
 {"/rva":521804,"/size":0,"/vaddr":6442972748,"@id":"??_C@_15FCDDCLFG@?$AAX?$AAU@"}
 {"/rva":571832,"/size":0,"/vaddr":6443022776,"@id":"??_C@_19DHKNKHAD@?$AAT?$AAe?$AAx?$AAt@"}
 {"/rva":641652,"/size":0,"/vaddr":6443092596,"@id":"?EtwpTracelogHandleNumber@@3KA"}
-{"/rva":425120,"/size":120,"/vaddr":6442876064,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/rva":421984,"/size":16,"/vaddr":6442872928,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":425136,"/size":120,"/vaddr":6442876080,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":422000,"/size":16,"/vaddr":6442872944,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":194224,"/size":208,"/vaddr":6442645168,"@id":"ConvertStringSDToSDDomainW"}
 {"/rva":106912,"/size":96,"/vaddr":6442557856,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/rva":378928,"/size":144,"/vaddr":6442829872,"@id":"CredpEncodeCredential"}
+{"/rva":378944,"/size":144,"/vaddr":6442829888,"@id":"CredpEncodeCredential"}
 {"/rva":54384,"/size":432,"/vaddr":6442505328,"@id":"OpenSCManagerA"}
 {"/rva":512952,"/size":0,"/vaddr":6442963896,"@id":"__imp_NtSetSystemInformation"}
 {"/rva":171946,"/size":139,"/vaddr":6442622890,"@id":"__imp_load_CreateAppContainerProfile"}

@@ -5,11 +5,11 @@
 {"/rva":572288,"/size":0,"/vaddr":6443023232,"@id":"??_C@_1M@HBKDADLN@?$AAs?$AAe?$AAh?$AAo?$AAp@"}
 {"/rva":521840,"/size":0,"/vaddr":6442972784,"@id":"??_C@_1O@KEANMPML@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc@"}
 {"/rva":29624,"/size":2712,"/vaddr":6442480568,"@id":"?EtwpProcessLogHeader@@YAKPEAPEAU_TRACELOG_CONTEXT@@KE@Z"}
-{"/rva":353912,"/size":712,"/vaddr":6442804856,"@id":"?EtwpSetWmiGuidSecurity@@YAKPEAGPEAU_ACL@@K@Z"}
-{"/rva":421536,"/size":92,"/vaddr":6442872480,"@id":"?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"}
+{"/rva":353928,"/size":712,"/vaddr":6442804872,"@id":"?EtwpSetWmiGuidSecurity@@YAKPEAGPEAU_ACL@@K@Z"}
+{"/rva":421552,"/size":92,"/vaddr":6442872496,"@id":"?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"}
 {"/rva":316304,"/size":276,"/vaddr":6442767248,"@id":"?ScGetNotifyThread@@YAKPEAX@Z"}
-{"/procedure_size":40,"/rva":450687,"/size":40,"/vaddr":6442901631,"@id":"CreateServiceEx$filt$0"}
-{"/rva":373632,"/size":288,"/vaddr":6442824576,"@id":"CredReadDomainCredentialsW"}
+{"/procedure_size":40,"/rva":450703,"/size":40,"/vaddr":6442901647,"@id":"CreateServiceEx$filt$0"}
+{"/rva":373648,"/size":288,"/vaddr":6442824592,"@id":"CredReadDomainCredentialsW"}
 {"/rva":305536,"/size":160,"/vaddr":6442756480,"@id":"I_ScReparseServiceDatabase"}
 {"/rva":99328,"/size":160,"/vaddr":6442550272,"@id":"LsaLookupOpenLocalPolicy"}
 {"/rva":160672,"/size":0,"/vaddr":6442611616,"@id":"MIDL_user_free"}

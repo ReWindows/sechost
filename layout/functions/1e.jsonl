@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166208,"/size":72,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168436,"/size":40,"@id":"?_FreeBuckets@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294032,"/size":456,"@id":"FormatSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450049,"/size":34,"@id":"GetServiceKeyNameW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358000,"/size":296,"@id":"LsaSetInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431020,"/size":988,"@id":"LsapDecryptUnicodeStringAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365396,"/size":104,"@id":"LspUpdatePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450065,"/size":34,"@id":"GetServiceKeyNameW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358016,"/size":296,"@id":"LsaSetInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431036,"/size":988,"@id":"LsapDecryptUnicodeStringAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365412,"/size":104,"@id":"LspUpdatePrivateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171157,"/size":12,"@id":"RpcBindingBind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170552,"/size":40,"@id":"_onexit"}

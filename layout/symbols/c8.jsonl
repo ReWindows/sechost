@@ -7,13 +7,13 @@
 {"/rva":580272,"/size":0,"/vaddr":6443031216,"@id":"??_C@_1DI@LMKHKJNA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAe?$AA?9@"}
 {"/rva":575904,"/size":0,"/vaddr":6443026848,"@id":"??_C@_1EA@JJLKNDID@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAA?$AAp?$AAp@"}
 {"/rva":580928,"/size":0,"/vaddr":6443031872,"@id":"??_C@_1EK@IBGKDGLJ@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAX?$AAM?$AAL?$AA?5@"}
-{"/rva":443888,"/size":16,"/vaddr":6442894832,"@id":"?getParent@XmlNode@@UEAAPEAV1@XZ"}
-{"/procedure_size":34,"/rva":450283,"/size":34,"/vaddr":6442901227,"@id":"AuditQueryPerUserPolicy$filt$0"}
+{"/rva":443904,"/size":16,"/vaddr":6442894848,"@id":"?getParent@XmlNode@@UEAAPEAV1@XZ"}
+{"/procedure_size":34,"/rva":450299,"/size":34,"/vaddr":6442901243,"@id":"AuditQueryPerUserPolicy$filt$0"}
 {"/rva":172732,"/size":205,"/vaddr":6442623676,"@id":"IsEtwLogSysConfigRundownPresent"}
 {"/rva":157216,"/size":44,"/vaddr":6442608160,"@id":"LsaLookupSids"}
-{"/procedure_size":34,"/rva":449929,"/size":34,"/vaddr":6442900873,"@id":"LsaLookupUserAccountType$filt$0"}
+{"/procedure_size":34,"/rva":449945,"/size":34,"/vaddr":6442900889,"@id":"LsaLookupUserAccountType$filt$0"}
 {"/rva":522040,"/size":0,"/vaddr":6442972984,"@id":"ProcessGuid"}
-{"/rva":447248,"/size":36,"/vaddr":6442898192,"@id":"__GSHandlerCheck"}
+{"/rva":447264,"/size":36,"/vaddr":6442898208,"@id":"__GSHandlerCheck"}
 {"/rva":512296,"/size":0,"/vaddr":6442963240,"@id":"__imp_NtOpenThreadToken"}
 {"/rva":663608,"/size":0,"/vaddr":6443114552,"@id":"__imp_RpcBindingFree"}
 {"/rva":173322,"/size":18,"/vaddr":6442624266,"@id":"__imp_load_BCryptEncrypt"}

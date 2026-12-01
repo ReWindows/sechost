@@ -4,13 +4,13 @@
 {"/rva":571760,"/size":0,"/vaddr":6443022704,"@id":"??_C@_19KLMLHLJG@?$AAN?$AAo?$AAn?$AAe@"}
 {"/rva":571888,"/size":0,"/vaddr":6443022832,"@id":"??_C@_1BG@OBKGGCBE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA7?$AA?$CJ@"}
 {"/rva":51892,"/size":140,"/vaddr":6442502836,"@id":"?EtwpRegOpenKey@@YAJPEBGPEAPEAX@Z"}
-{"/rva":412356,"/size":188,"/vaddr":6442863300,"@id":"?Lookup@DeviceCapabilitySids@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV23@@Z"}
+{"/rva":412372,"/size":188,"/vaddr":6442863316,"@id":"?Lookup@DeviceCapabilitySids@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV23@@Z"}
 {"/rva":179636,"/size":32,"/vaddr":6442630580,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/rva":182664,"/size":44,"/vaddr":6442633608,"@id":"?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z"}
-{"/rva":375280,"/size":496,"/vaddr":6442826224,"@id":"CredMarshalCredentialW"}
+{"/rva":375296,"/size":496,"/vaddr":6442826240,"@id":"CredMarshalCredentialW"}
 {"/rva":305360,"/size":176,"/vaddr":6442756304,"@id":"I_ScRegisterPreshutdownRestart"}
 {"/rva":329488,"/size":448,"/vaddr":6442780432,"@id":"RemoveTraceCallback"}
-{"/procedure_size":18,"/rva":450395,"/size":18,"/vaddr":6442901339,"@id":"__DllMainCRTStartup$filt$4"}
+{"/procedure_size":18,"/rva":450411,"/size":18,"/vaddr":6442901355,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":511208,"/size":0,"/vaddr":6442962152,"@id":"__imp_LoadLibraryExW"}
 {"/rva":663840,"/size":0,"/vaddr":6443114784,"@id":"__imp_RpcSsDestroyClientContext"}
-{"/rva":644840,"/size":0,"/vaddr":6443095784,"@id":"g_wil_details_pfnNtQueryWnfStateData"}
+{"/rva":644848,"/size":0,"/vaddr":6443095792,"@id":"g_wil_details_pfnNtQueryWnfStateData"}
