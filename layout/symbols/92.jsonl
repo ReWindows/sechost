@@ -1,9 +1,9 @@
 {"/rva":426768,"/size":0,"/vaddr":6442877712,"@id":"??_7WeakReferenceImpl@Details@WRL@Microsoft@@6B@"}
-{"/rva":389184,"/size":96,"/vaddr":6442840128,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
+{"/rva":389216,"/size":96,"/vaddr":6442840160,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
 {"/rva":599792,"/size":0,"/vaddr":6443050736,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":92488,"/size":328,"/vaddr":6442543432,"@id":"CacheDomainAndDnsDomainSids"}
+{"/rva":92504,"/size":328,"/vaddr":6442543448,"@id":"CacheDomainAndDnsDomainSids"}
 {"/rva":483352,"/size":0,"/vaddr":6442934296,"@id":"KernelRundownGuid"}
 {"/rva":9616,"/size":32,"/vaddr":6442460560,"@id":"NotifyServiceStatusChangeW"}
-{"/rva":122335,"/size":18,"/vaddr":6442573279,"@id":"__imp_load_RpcBindingFromStringBindingW"}
-{"/rva":122707,"/size":18,"/vaddr":6442573651,"@id":"__imp_load_RpcSmDestroyClientContext"}
+{"/rva":122351,"/size":18,"/vaddr":6442573295,"@id":"__imp_load_RpcBindingFromStringBindingW"}
+{"/rva":122723,"/size":18,"/vaddr":6442573667,"@id":"__imp_load_RpcSmDestroyClientContext"}
 {"/procedure_size":12,"/rva":4272,"/size":12,"/vaddr":6442455216,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

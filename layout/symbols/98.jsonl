@@ -1,18 +1,18 @@
-{"/rva":361512,"/size":212,"/vaddr":6442812456,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
+{"/rva":361544,"/size":212,"/vaddr":6442812488,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
 {"/rva":487992,"/size":0,"/vaddr":6442938936,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
 {"/rva":534960,"/size":0,"/vaddr":6442985904,"@id":"??_C@_1CC@GODOEOOO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAM?$AAa?$AAk?$AAe?$AAV?$AAe?$AAc?$AAt?$AAo@"}
 {"/rva":525312,"/size":0,"/vaddr":6442976256,"@id":"??_C@_1CE@GMGHJOGN@?$AA?2?$AA?2?$AA?4?$AA?2?$AAW?$AAM?$AAI?$AAD?$AAa?$AAt?$AAa?$AAD?$AAe?$AAv?$AAi@"}
-{"/rva":326068,"/size":588,"/vaddr":6442777012,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":51152,"/size":72,"/vaddr":6442502096,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":326084,"/size":604,"/vaddr":6442777028,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":51168,"/size":72,"/vaddr":6442502112,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":25776,"/size":0,"/vaddr":6442476720,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
-{"/procedure_size":40,"/rva":41852,"/size":40,"/vaddr":6442492796,"@id":"EtwpPacketToGuid"}
-{"/rva":106000,"/size":12,"/vaddr":6442556944,"@id":"FreeTransientObjectSecurityDescriptor"}
+{"/procedure_size":40,"/rva":41868,"/size":40,"/vaddr":6442492812,"@id":"EtwpPacketToGuid"}
+{"/rva":106016,"/size":12,"/vaddr":6442556960,"@id":"FreeTransientObjectSecurityDescriptor"}
 {"/rva":519296,"/size":0,"/vaddr":6442970240,"@id":"HypervisorTraceGuid"}
-{"/procedure_size":45,"/rva":333296,"/size":45,"/vaddr":6442784240,"@id":"PSECURITY_SOURCE_NAME_bind_XFG"}
-{"/rva":408356,"/size":116,"/vaddr":6442859300,"@id":"ScAddWStrToWStrArray"}
+{"/procedure_size":45,"/rva":333328,"/size":45,"/vaddr":6442784272,"@id":"PSECURITY_SOURCE_NAME_bind_XFG"}
+{"/rva":408388,"/size":116,"/vaddr":6442859332,"@id":"ScAddWStrToWStrArray"}
 {"/procedure_size":538,"/rva":10896,"/size":538,"/vaddr":6442461840,"@id":"ScNotifyServiceStatusChangeLight"}
 {"/rva":573936,"/size":0,"/vaddr":6443024880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":472232,"/size":0,"/vaddr":6442923176,"@id":"__imp__errno"}
-{"/procedure_size":148,"/rva":98552,"/size":148,"/vaddr":6442549496,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::assign"}
+{"/procedure_size":148,"/rva":98568,"/size":148,"/vaddr":6442549512,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::assign"}
 {"/rva":563584,"/size":0,"/vaddr":6443014528,"@id":"RPCRT4_NULL_THUNK_DATA_DLN"}
 {"/rva":565568,"/size":0,"/vaddr":6443016512,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}

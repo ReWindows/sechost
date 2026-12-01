@@ -1,10 +1,10 @@
-{"/rva":125408,"/size":0,"/vaddr":6442576352,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/procedure_size":40,"/rva":302547,"/size":40,"/vaddr":6442753491,"@id":"CreateServiceEx$filt$1"}
+{"/rva":125424,"/size":0,"/vaddr":6442576368,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/procedure_size":40,"/rva":302563,"/size":40,"/vaddr":6442753507,"@id":"CreateServiceEx$filt$1"}
 {"/procedure_size":119,"/rva":23284,"/size":119,"/vaddr":6442474228,"@id":"ScProcessServiceHandleClose"}
-{"/rva":124992,"/size":160,"/vaddr":6442575936,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":125008,"/size":160,"/vaddr":6442575952,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":473512,"/size":0,"/vaddr":6442924456,"@id":"__imp_CreateRestrictedToken"}
 {"/rva":622672,"/size":0,"/vaddr":6443073616,"@id":"__imp_RpcBindingCreateW"}
 {"/rva":473720,"/size":0,"/vaddr":6442924664,"@id":"__imp_RtlEqualSid"}
 {"/rva":472184,"/size":0,"/vaddr":6442923128,"@id":"__imp_wcsnlen"}
-{"/rva":121952,"/size":22,"/vaddr":6442572896,"@id":"_guard_check_icall_nop"}
+{"/rva":121968,"/size":22,"/vaddr":6442572912,"@id":"_guard_check_icall_nop"}
 {"/rva":598872,"/size":0,"/vaddr":6443049816,"@id":"gbLsaLookupSucceeded"}
