@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45740,"/size":692,"@id":"?EtwpFlushLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9284,"/size":280,"@id":"?EtwpGetLastBufferWithMarker@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356888,"/size":68,"@id":"?EtwpGuidToGroup@@YAEPEBU_GUID@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430216,"/size":108,"@id":"?LogUnknownParsingError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179948,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309168,"/size":44,"@id":"?ScCompareServiceTags@@YAHPEAXPEBX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451088,"/size":224,"@id":"?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106344,"/size":248,"@id":"WilInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45436,"/size":692,"@id":"?EtwpFlushLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8980,"/size":280,"@id":"?EtwpGetLastBufferWithMarker@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344008,"/size":68,"@id":"?EtwpGuidToGroup@@YAEPEBU_GUID@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425432,"/size":108,"@id":"?LogUnknownParsingError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179852,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309072,"/size":44,"@id":"?ScCompareServiceTags@@YAHPEAXPEBX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446304,"/size":224,"@id":"?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106040,"/size":248,"@id":"WilInitialize"}

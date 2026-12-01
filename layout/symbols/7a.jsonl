@@ -1,16 +1,16 @@
-{"/rva":574240,"/size":0,"/vaddr":6443025184,"@id":"??_C@_1DA@LDIDOEIL@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAl?$AAo?$AAw?$AAl?$AAa?$AAb?$AAe?$AAl?$AAi?$AAm@"}
-{"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
-{"/rva":140172,"/size":716,"/vaddr":6442591116,"@id":"?EtwpLookupNextBufferIndex@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":387148,"/size":0,"/vaddr":6442838092,"@id":"?Reset@?$SP@GV?$SP_MEM@G@@@@QEAAXXZ"}
-{"/rva":386928,"/size":48,"/vaddr":6442837872,"@id":"?SystemParametersInfoW@WARBIRD_DELAY_LOAD@@YAHIIPEAXI@Z"}
-{"/rva":400116,"/size":36,"/vaddr":6442851060,"@id":"?ToUint64@@YA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"}
-{"/rva":407204,"/size":0,"/vaddr":6442858148,"@id":"?_Init@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/rva":407648,"/size":164,"/vaddr":6442858592,"@id":"?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
-{"/rva":645124,"/size":0,"/vaddr":6443096068,"@id":"?g_dwNotifyBlockSequence@@3KA"}
-{"/rva":441420,"/size":544,"/vaddr":6442892364,"@id":"?parsePassive@XmlDocument@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
-{"/procedure_size":34,"/rva":455211,"/size":34,"/vaddr":6442906155,"@id":"CredDeleteW$filt$0"}
-{"/procedure_size":34,"/rva":455589,"/size":34,"/vaddr":6442906533,"@id":"QueryServiceConfig2A$filt$0"}
-{"/rva":515560,"/size":0,"/vaddr":6442966504,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
-{"/rva":513048,"/size":0,"/vaddr":6442963992,"@id":"__imp__ultow"}
-{"/rva":515688,"/size":0,"/vaddr":6442966632,"@id":"__xi_z"}
-{"/procedure_size":4,"/rva":455984,"/size":4,"/vaddr":6442906928,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''#1"}
+{"/rva":570016,"/size":0,"/vaddr":6443020960,"@id":"??_C@_1DA@LDIDOEIL@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAl?$AAo?$AAw?$AAl?$AAa?$AAb?$AAe?$AAl?$AAi?$AAm@"}
+{"/rva":576224,"/size":0,"/vaddr":6443027168,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
+{"/rva":140016,"/size":716,"/vaddr":6442590960,"@id":"?EtwpLookupNextBufferIndex@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/rva":382364,"/size":0,"/vaddr":6442833308,"@id":"?Reset@?$SP@GV?$SP_MEM@G@@@@QEAAXXZ"}
+{"/rva":382144,"/size":48,"/vaddr":6442833088,"@id":"?SystemParametersInfoW@WARBIRD_DELAY_LOAD@@YAHIIPEAXI@Z"}
+{"/rva":395332,"/size":36,"/vaddr":6442846276,"@id":"?ToUint64@@YA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"}
+{"/rva":402420,"/size":0,"/vaddr":6442853364,"@id":"?_Init@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":402864,"/size":164,"/vaddr":6442853808,"@id":"?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
+{"/rva":640644,"/size":0,"/vaddr":6443091588,"@id":"?g_dwNotifyBlockSequence@@3KA"}
+{"/rva":436636,"/size":544,"/vaddr":6442887580,"@id":"?parsePassive@XmlDocument@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
+{"/procedure_size":34,"/rva":450427,"/size":34,"/vaddr":6442901371,"@id":"CredDeleteW$filt$0"}
+{"/procedure_size":34,"/rva":450805,"/size":34,"/vaddr":6442901749,"@id":"QueryServiceConfig2A$filt$0"}
+{"/rva":511464,"/size":0,"/vaddr":6442962408,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
+{"/rva":508952,"/size":0,"/vaddr":6442959896,"@id":"__imp__ultow"}
+{"/rva":511576,"/size":0,"/vaddr":6442962520,"@id":"__xi_z"}
+{"/procedure_size":4,"/rva":451248,"/size":4,"/vaddr":6442902192,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''#1"}

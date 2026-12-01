@@ -1,10 +1,9 @@
-{"/rva":526832,"/size":0,"/vaddr":6442977776,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":582160,"/size":0,"/vaddr":6443033104,"@id":"??_C@_1HE@MCCBBPIO@?$AAI?$AAN?$AAT?$AAE?$AAR?$AAN?$AAA?$AAL?$AA?3?$AA?5?$AAa?$AAt?$AAt?$AAe?$AAm@"}
-{"/rva":420512,"/size":0,"/vaddr":6442871456,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":163844,"/size":140,"/vaddr":6442614788,"@id":"?IsBufferFromBufferCacheSpace@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":387100,"/size":48,"/vaddr":6442838044,"@id":"?Reset@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXXZ"}
-{"/rva":305200,"/size":0,"/vaddr":6442756144,"@id":"I_ScBroadcastServiceControlMessage"}
-{"/rva":430324,"/size":52,"/vaddr":6442881268,"@id":"ScAStrArraySize"}
-{"/rva":513648,"/size":0,"/vaddr":6442964592,"@id":"__imp_OpenProcessToken"}
-{"/rva":645912,"/size":0,"/vaddr":6443096856,"@id":"g_IdpCacheLock"}
-{"/procedure_size":21,"/rva":322236,"/size":21,"/vaddr":6442773180,"@id":"tlx::_UndoSolo<<lambda_c59a96b993772167b34450c775417165> >::~_UndoSolo<<lambda_c59a96b993772167b34450c775417165> >"}
+{"/rva":522672,"/size":0,"/vaddr":6442973616,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
+{"/rva":577936,"/size":0,"/vaddr":6443028880,"@id":"??_C@_1HE@MCCBBPIO@?$AAI?$AAN?$AAT?$AAE?$AAR?$AAN?$AAA?$AAL?$AA?3?$AA?5?$AAa?$AAt?$AAt?$AAe?$AAm@"}
+{"/rva":415728,"/size":0,"/vaddr":6442866672,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":154872,"/size":72,"/vaddr":6442605816,"@id":"?IsBufferFromBufferCacheSpace@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":382316,"/size":48,"/vaddr":6442833260,"@id":"?Reset@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXXZ"}
+{"/rva":305104,"/size":0,"/vaddr":6442756048,"@id":"I_ScBroadcastServiceControlMessage"}
+{"/rva":425540,"/size":52,"/vaddr":6442876484,"@id":"ScAStrArraySize"}
+{"/rva":509592,"/size":0,"/vaddr":6442960536,"@id":"__imp_OpenProcessToken"}
+{"/rva":641592,"/size":0,"/vaddr":6443092536,"@id":"g_IdpCacheLock"}

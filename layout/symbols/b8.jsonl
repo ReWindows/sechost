@@ -1,15 +1,15 @@
-{"/rva":133388,"/size":52,"/vaddr":6442584332,"@id":"??0?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@IEAA@XZ"}
-{"/rva":573440,"/size":0,"/vaddr":6443024384,"@id":"??_C@_1BI@OCFDBNFE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA5?$AA?$CJ@"}
-{"/rva":576056,"/size":0,"/vaddr":6443027000,"@id":"??_C@_1BK@COLILJM@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAA?$AAp?$AAp?$AAe?$AAn?$AAd@"}
-{"/rva":581888,"/size":0,"/vaddr":6443032832,"@id":"??_C@_1FI@DFFEDHLA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAg?$AAr?$AAe?$AAa?$AAt?$AAe@"}
-{"/rva":576640,"/size":0,"/vaddr":6443027584,"@id":"??_C@_1FI@GEBALKII@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi@"}
-{"/rva":50948,"/size":88,"/vaddr":6442501892,"@id":"?EtwpIsPathExpandableW@@YAEPEBG@Z"}
-{"/rva":177724,"/size":244,"/vaddr":6442628668,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/rva":389564,"/size":0,"/vaddr":6442840508,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainer@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":389060,"/size":92,"/vaddr":6442840004,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
-{"/rva":88572,"/size":700,"/vaddr":6442539516,"@id":"GetAttributeName"}
-{"/rva":170874,"/size":12,"/vaddr":6442621818,"@id":"GetProcessHeap"}
-{"/rva":144272,"/size":944,"/vaddr":6442595216,"@id":"I_ScRegisterDeviceNotification"}
-{"/procedure_size":34,"/rva":455895,"/size":34,"/vaddr":6442906839,"@id":"LsaStorePrivateData_Old$filt$1"}
-{"/procedure_size":21,"/rva":345624,"/size":21,"/vaddr":6442796568,"@id":"tlx::_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >::~_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >"}
-{"/rva":664000,"/size":0,"/vaddr":6443114944,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":133084,"/size":52,"/vaddr":6442584028,"@id":"??0?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@IEAA@XZ"}
+{"/rva":569216,"/size":0,"/vaddr":6443020160,"@id":"??_C@_1BI@OCFDBNFE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA5?$AA?$CJ@"}
+{"/rva":571832,"/size":0,"/vaddr":6443022776,"@id":"??_C@_1BK@COLILJM@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAA?$AAp?$AAp?$AAe?$AAn?$AAd@"}
+{"/rva":577664,"/size":0,"/vaddr":6443028608,"@id":"??_C@_1FI@DFFEDHLA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAg?$AAr?$AAe?$AAa?$AAt?$AAe@"}
+{"/rva":572416,"/size":0,"/vaddr":6443023360,"@id":"??_C@_1FI@GEBALKII@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi@"}
+{"/rva":50644,"/size":88,"/vaddr":6442501588,"@id":"?EtwpIsPathExpandableW@@YAEPEBG@Z"}
+{"/rva":177628,"/size":244,"/vaddr":6442628572,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/rva":384780,"/size":0,"/vaddr":6442835724,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainer@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":384276,"/size":92,"/vaddr":6442835220,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
+{"/rva":88268,"/size":700,"/vaddr":6442539212,"@id":"GetAttributeName"}
+{"/rva":170778,"/size":12,"/vaddr":6442621722,"@id":"GetProcessHeap"}
+{"/rva":144112,"/size":944,"/vaddr":6442595056,"@id":"I_ScRegisterDeviceNotification"}
+{"/procedure_size":34,"/rva":451111,"/size":34,"/vaddr":6442902055,"@id":"LsaStorePrivateData_Old$filt$1"}
+{"/procedure_size":21,"/rva":330608,"/size":21,"/vaddr":6442781552,"@id":"tlx::_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >::~_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >"}
+{"/rva":659904,"/size":0,"/vaddr":6443110848,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLA"}

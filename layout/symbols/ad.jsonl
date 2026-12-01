@@ -1,8 +1,8 @@
-{"/rva":530712,"/size":0,"/vaddr":6442981656,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
-{"/rva":530768,"/size":0,"/vaddr":6442981712,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
-{"/rva":438192,"/size":0,"/vaddr":6442889136,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
-{"/procedure_size":40,"/rva":455503,"/size":40,"/vaddr":6442906447,"@id":"CreateServiceEx$filt$2"}
-{"/procedure_size":34,"/rva":455589,"/size":34,"/vaddr":6442906533,"@id":"EnumDependentServicesW$filt$0"}
-{"/rva":432992,"/size":60,"/vaddr":6442883936,"@id":"LsapCrClearValueToUnicode"}
-{"/rva":168836,"/size":64,"/vaddr":6442619780,"@id":"RtlStringCbCopyW"}
-{"/rva":173544,"/size":18,"/vaddr":6442624488,"@id":"__imp_load_BCryptDestroyHash"}
+{"/rva":526552,"/size":0,"/vaddr":6442977496,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
+{"/rva":526608,"/size":0,"/vaddr":6442977552,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
+{"/rva":433408,"/size":0,"/vaddr":6442884352,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
+{"/procedure_size":40,"/rva":450719,"/size":40,"/vaddr":6442901663,"@id":"CreateServiceEx$filt$2"}
+{"/procedure_size":34,"/rva":450805,"/size":34,"/vaddr":6442901749,"@id":"EnumDependentServicesW$filt$0"}
+{"/rva":428208,"/size":60,"/vaddr":6442879152,"@id":"LsapCrClearValueToUnicode"}
+{"/rva":168740,"/size":64,"/vaddr":6442619684,"@id":"RtlStringCbCopyW"}
+{"/rva":173448,"/size":18,"/vaddr":6442624392,"@id":"__imp_load_BCryptDestroyHash"}
