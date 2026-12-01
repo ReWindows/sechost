@@ -1,12 +1,12 @@
-{"/rva":324592,"/size":144,"/vaddr":6442775536,"@id":"??$?0PEBD@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBD0PEAPEAX@Z"}
-{"/rva":324736,"/size":56,"/vaddr":6442775680,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
+{"/rva":324624,"/size":144,"/vaddr":6442775568,"@id":"??$?0PEBD@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBD0PEAPEAX@Z"}
+{"/rva":324768,"/size":56,"/vaddr":6442775712,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
 {"/rva":446784,"/size":0,"/vaddr":6442897728,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":474800,"/size":0,"/vaddr":6442925744,"@id":"??_C@_1BG@IAIKOKIO@?$AAN?$AAo?$AAt?$AA_?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs@"}
 {"/rva":453072,"/size":0,"/vaddr":6442904016,"@id":"??_C@_1GI@GGBJOIEE@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA7?$AA8?$AA7?$AA4?$AA4?$AA8@"}
-{"/rva":117728,"/size":16,"/vaddr":6442568672,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/rva":117760,"/size":16,"/vaddr":6442568704,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
 {"/rva":56464,"/size":288,"/vaddr":6442507408,"@id":"ControlServiceExW"}
-{"/procedure_size":28,"/rva":117976,"/size":28,"/vaddr":6442568920,"@id":"CredWriteW$filt$0"}
+{"/procedure_size":28,"/rva":118008,"/size":28,"/vaddr":6442568952,"@id":"CredWriteW$filt$0"}
 {"/procedure_size":759,"/rva":77404,"/size":759,"/vaddr":6442528348,"@id":"EtwpSetupRealTimeContext"}
-{"/rva":169116,"/size":152,"/vaddr":6442620060,"@id":"LsaLookupClientGrowTranslatedNamesList"}
+{"/rva":169148,"/size":152,"/vaddr":6442620092,"@id":"LsaLookupClientGrowTranslatedNamesList"}
 {"/rva":448400,"/size":0,"/vaddr":6442899344,"@id":"__imp_VirtualAllocEx"}
 {"/rva":539656,"/size":0,"/vaddr":6442990600,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLB"}

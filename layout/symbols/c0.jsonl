@@ -1,5 +1,5 @@
 {"/rva":452448,"/size":0,"/vaddr":6442903392,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd@"}
 {"/rva":83984,"/size":0,"/vaddr":6442534928,"@id":"?EtwpAddBufferToStream@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/procedure_size":28,"/rva":319323,"/size":28,"/vaddr":6442770267,"@id":"CredProfileLoaded$filt$0"}
+{"/procedure_size":28,"/rva":319355,"/size":28,"/vaddr":6442770299,"@id":"CredProfileLoaded$filt$0"}
 {"/procedure_size":954,"/rva":89104,"/size":954,"/vaddr":6442540048,"@id":"EtwpProcessTraceLog"}
-{"/procedure_size":45,"/rva":120217,"/size":45,"/vaddr":6442571161,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}
+{"/procedure_size":45,"/rva":120249,"/size":45,"/vaddr":6442571193,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}

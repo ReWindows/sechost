@@ -1,10 +1,10 @@
-{"/rva":366364,"/size":184,"/vaddr":6442817308,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":366396,"/size":184,"/vaddr":6442817340,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":455680,"/size":0,"/vaddr":6442906624,"@id":"??_C@_1HE@EPADLGDB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":94604,"/size":0,"/vaddr":6442545548,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":378672,"/size":80,"/vaddr":6442829616,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":351556,"/size":124,"/vaddr":6442802500,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
-{"/procedure_size":28,"/rva":308856,"/size":28,"/vaddr":6442759800,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/rva":167192,"/size":160,"/vaddr":6442618136,"@id":"LsaLookupClientFindCacheEntryBySid"}
-{"/rva":168816,"/size":112,"/vaddr":6442619760,"@id":"LsaLookupClientGenericTable2Compare"}
+{"/rva":378928,"/size":96,"/vaddr":6442829872,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":351588,"/size":124,"/vaddr":6442802532,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
+{"/procedure_size":28,"/rva":308888,"/size":28,"/vaddr":6442759832,"@id":"LsaICLookupNamesWithCreds$filt$0"}
+{"/rva":167224,"/size":160,"/vaddr":6442618168,"@id":"LsaLookupClientFindCacheEntryBySid"}
+{"/rva":168848,"/size":112,"/vaddr":6442619792,"@id":"LsaLookupClientGenericTable2Compare"}
 {"/rva":448248,"/size":0,"/vaddr":6442899192,"@id":"__imp_LocalFree"}
 {"/rva":448904,"/size":0,"/vaddr":6442899848,"@id":"__imp_Sleep"}

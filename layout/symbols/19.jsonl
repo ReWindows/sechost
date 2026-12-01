@@ -1,9 +1,9 @@
 {"/rva":508672,"/size":0,"/vaddr":6442959616,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl@"}
 {"/rva":499040,"/size":0,"/vaddr":6442949984,"@id":"??_C@_1CM@HLINPMPE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAT?$AAe?$AAm?$AAp?$AAl@"}
-{"/rva":379744,"/size":96,"/vaddr":6442830688,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
-{"/rva":104400,"/size":476,"/vaddr":6442555344,"@id":"CredpEncodeSecretEx"}
+{"/rva":380016,"/size":96,"/vaddr":6442830960,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
+{"/rva":104336,"/size":476,"/vaddr":6442555280,"@id":"CredpEncodeSecretEx"}
 {"/procedure_size":105,"/rva":85316,"/size":105,"/vaddr":6442536260,"@id":"EtwpFreeBuffer"}
 {"/rva":562888,"/size":0,"/vaddr":6443013832,"@id":"SddlSidLookupCritical"}
 {"/rva":452420,"/size":0,"/vaddr":6442903364,"@id":"__guard_iat_table"}
-{"/rva":115790,"/size":18,"/vaddr":6442566734,"@id":"__imp_load_SystemFunction005"}
+{"/rva":115726,"/size":18,"/vaddr":6442566670,"@id":"__imp_load_SystemFunction005"}
 {"/procedure_size":219,"/rva":42620,"/size":219,"/vaddr":6442493564,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::_Insert<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > >"}

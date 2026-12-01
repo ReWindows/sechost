@@ -1,11 +1,11 @@
-{"/rva":365364,"/size":208,"/vaddr":6442816308,"@id":"??$_IteratorGetMany@U?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IIterator_impl@PEAUHSTRING__@@$00@123@IPEAPEAUHSTRING__@@PEAI@Z"}
+{"/rva":365396,"/size":208,"/vaddr":6442816340,"@id":"??$_IteratorGetMany@U?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IIterator_impl@PEAUHSTRING__@@$00@123@IPEAPEAUHSTRING__@@PEAI@Z"}
 {"/rva":462240,"/size":0,"/vaddr":6442913184,"@id":"??_C@_1BA@IMLGMNLL@?$AAW?$AAi?$AAn?$AAS?$AAt?$AAa?$AA0@"}
 {"/rva":95560,"/size":0,"/vaddr":6442546504,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@E@Z"}
 {"/rva":97068,"/size":0,"/vaddr":6442548012,"@id":"?EtwpCleanupTraceLog@@YAXPEAU_TRACELOG_CONTEXT@@E@Z"}
-{"/rva":326056,"/size":132,"/vaddr":6442777000,"@id":"?_Grow@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_N_K_N@Z"}
+{"/rva":326088,"/size":132,"/vaddr":6442777032,"@id":"?_Grow@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_N_K_N@Z"}
 {"/rva":574992,"/size":0,"/vaddr":6443025936,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@ZEA"}
-{"/rva":317216,"/size":170,"/vaddr":6442768160,"@id":"CredDeleteA"}
+{"/rva":317248,"/size":170,"/vaddr":6442768192,"@id":"CredDeleteA"}
 {"/procedure_size":283,"/rva":82168,"/size":283,"/vaddr":6442533112,"@id":"EtwpProcessRealTimeTraces"}
 {"/rva":14624,"/size":880,"/vaddr":6442465568,"@id":"LsaICLookupNames"}
-{"/rva":111024,"/size":88,"/vaddr":6442561968,"@id":"LsaLookupTranslateNames"}
+{"/rva":110960,"/size":88,"/vaddr":6442561904,"@id":"LsaLookupTranslateNames"}
 {"/procedure_size":338,"/rva":61324,"/size":338,"/vaddr":6442512268,"@id":"ScAdjustSidState"}

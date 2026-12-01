@@ -2,11 +2,11 @@
 {"/rva":464496,"/size":0,"/vaddr":6442915440,"@id":"??_C@_1IA@FCBCCFED@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo@"}
 {"/rva":12460,"/size":0,"/vaddr":6442463404,"@id":"?EtwpFlushLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
 {"/rva":98980,"/size":0,"/vaddr":6442549924,"@id":"?EtwpGetLastBufferWithMarker@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":384192,"/size":156,"/vaddr":6442835136,"@id":"?LogUnknownParsingError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/rva":330440,"/size":40,"/vaddr":6442781384,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
-{"/rva":285120,"/size":44,"/vaddr":6442736064,"@id":"?ScCompareServiceTags@@YAHPEAXPEBX1@Z"}
-{"/rva":399216,"/size":240,"/vaddr":6442850160,"@id":"?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"}
-{"/procedure_size":28,"/rva":310657,"/size":28,"/vaddr":6442761601,"@id":"LsaCreateSecret$filt$0"}
+{"/rva":384464,"/size":156,"/vaddr":6442835408,"@id":"?LogUnknownParsingError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/rva":330472,"/size":40,"/vaddr":6442781416,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/rva":285152,"/size":44,"/vaddr":6442736096,"@id":"?ScCompareServiceTags@@YAHPEAXPEBX1@Z"}
+{"/rva":399488,"/size":240,"/vaddr":6442850432,"@id":"?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/procedure_size":28,"/rva":310689,"/size":28,"/vaddr":6442761633,"@id":"LsaCreateSecret$filt$0"}
 {"/rva":40836,"/size":132,"/vaddr":6442491780,"@id":"WilInitialize"}
 {"/rva":538160,"/size":0,"/vaddr":6442989104,"@id":"__DELAY_IMPORT_DESCRIPTOR_CRYPTBASE_dll"}
 {"/rva":547232,"/size":0,"/vaddr":6442998176,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}

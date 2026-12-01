@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355160,"/size":220,"@id":"?AddOptionDataOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160396,"/size":28,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103648,"/size":300,"@id":"CredMarshalCredentialW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282416,"/size":149,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295536,"/size":224,"@id":"RemoveTraceCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120472,"/size":37,"@id":"__DllMainCRTStartup$filt$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165264,"/size":68,"@id":"wil_details_SetPropertyFlagCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355192,"/size":220,"@id":"?AddOptionDataOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160428,"/size":28,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103584,"/size":300,"@id":"CredMarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282448,"/size":149,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295568,"/size":224,"@id":"RemoveTraceCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120504,"/size":37,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165296,"/size":68,"@id":"wil_details_SetPropertyFlagCallback"}

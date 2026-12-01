@@ -12,7 +12,7 @@ class Capability; class DeviceCapabilitySids; class HINSTANCE__; class HKEY__; c
 namespace IsolationApi { class TelemetryHelper; } 
 namespace IsolationPolicy { class TelemetryHelper; } 
 namespace Microsoft { namespace WRL { class ComPtr; class FtmBase; class RuntimeClassFlags; } } 
-namespace Microsoft { namespace WRL { namespace Details { class ComPtrRef; class Dummy; class RuntimeClassImpl; class WeakReferenceImpl; } } } 
+namespace Microsoft { namespace WRL { namespace Details { class ComPtrRef; class Dummy; class RuntimeClassImpl; class StrongReference; class WeakReferenceImpl; } } } 
 namespace Microsoft { namespace WRL { namespace Wrappers { class HStringReference; } } } 
 namespace Windows { namespace ApplicationModel { namespace Core { class IRestrictedAppContainer; class IRestrictedAppContainerStatics; class RestrictedAppContainer; } } } 
 namespace Windows { namespace ApplicationModel { namespace ExtendedExecution { namespace Foreground { class IExtendedExecutionForegroundSession; } } } } 
