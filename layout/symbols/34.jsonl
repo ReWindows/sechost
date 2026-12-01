@@ -1,13 +1,13 @@
-{"/rva":527808,"/size":0,"/vaddr":6442978752,"@id":"??_C@_15KLKFDJD@?$AAG?$AAW?$AA?$AA@"}
-{"/rva":485564,"/size":0,"/vaddr":6442936508,"@id":"??_C@_15MMAMLPML@?$AAR?$AAO?$AA?$AA@"}
-{"/rva":491424,"/size":0,"/vaddr":6442942368,"@id":"??_C@_1EC@NEBBMJNF@?$AAr?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAn?$AAd?$AAi?$AAr?$AAe?$AAc?$AAt?$AAb?$AAr?$AAa?$AAn?$AAc?$AAh?$AAp?$AAr?$AAe?$AAd?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn@"}
-{"/rva":491280,"/size":0,"/vaddr":6442942224,"@id":"??_C@_1EO@NAILCNAM@?$AAa?$AAl?$AAl?$AAo?$AAw?$AAt?$AAh?$AAr?$AAe?$AAa?$AAd?$AAs?$AAo?$AAp?$AAt?$AAo?$AAu?$AAt?$AAo?$AAf?$AAa?$AAr?$AAb?$AAi?$AAt?$AAr?$AAa?$AAr?$AAy?$AAc?$AAo?$AAd@"}
-{"/rva":38940,"/size":0,"/vaddr":6442489884,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":32020,"/size":152,"/vaddr":6442482964,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/rva":42752,"/size":0,"/vaddr":6442493696,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/rva":607552,"/size":0,"/vaddr":6443058496,"@id":"?g_rroSQMServiceList@@3T_RTL_RUN_ONCE@@A"}
-{"/rva":349584,"/size":308,"/vaddr":6442800528,"@id":"CredRestoreCredentials"}
-{"/procedure_size":28,"/rva":133880,"/size":28,"/vaddr":6442584824,"@id":"EnumServicesStatusExW$filt$0"}
-{"/rva":481272,"/size":0,"/vaddr":6442932216,"@id":"__imp_CreateEventExW"}
-{"/rva":497656,"/size":0,"/vaddr":6442948600,"@id":"__real@43e0000000000000"}
+{"/rva":531920,"/size":0,"/vaddr":6442982864,"@id":"??_C@_15KLKFDJD@?$AAG?$AAW?$AA?$AA@"}
+{"/rva":489660,"/size":0,"/vaddr":6442940604,"@id":"??_C@_15MMAMLPML@?$AAR?$AAO?$AA?$AA@"}
+{"/rva":495520,"/size":0,"/vaddr":6442946464,"@id":"??_C@_1EC@NEBBMJNF@?$AAr?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAi?$AAn?$AAd?$AAi?$AAr?$AAe?$AAc?$AAt?$AAb?$AAr?$AAa?$AAn?$AAc?$AAh?$AAp?$AAr?$AAe?$AAd?$AAi?$AAc?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":495376,"/size":0,"/vaddr":6442946320,"@id":"??_C@_1EO@NAILCNAM@?$AAa?$AAl?$AAl?$AAo?$AAw?$AAt?$AAh?$AAr?$AAe?$AAa?$AAd?$AAs?$AAo?$AAp?$AAt?$AAo?$AAu?$AAt?$AAo?$AAf?$AAa?$AAr?$AAb?$AAi?$AAt?$AAr?$AAa?$AAr?$AAy?$AAc?$AAo?$AAd@"}
+{"/rva":39244,"/size":0,"/vaddr":6442490188,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":32324,"/size":152,"/vaddr":6442483268,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/rva":43056,"/size":0,"/vaddr":6442494000,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/rva":611656,"/size":0,"/vaddr":6443062600,"@id":"?g_rroSQMServiceList@@3T_RTL_RUN_ONCE@@A"}
+{"/rva":351728,"/size":308,"/vaddr":6442802672,"@id":"CredRestoreCredentials"}
+{"/procedure_size":28,"/rva":134264,"/size":28,"/vaddr":6442585208,"@id":"EnumServicesStatusExW$filt$0"}
+{"/rva":485368,"/size":0,"/vaddr":6442936312,"@id":"__imp_CreateEventExW"}
+{"/rva":501768,"/size":0,"/vaddr":6442952712,"@id":"__real@43e0000000000000"}
 {"/procedure_size":25,"/rva":4096,"/size":25,"/vaddr":6442455040,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

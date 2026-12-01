@@ -1,8 +1,8 @@
-{"/rva":411280,"/size":16,"/vaddr":6442862224,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":379504,"/size":88,"/vaddr":6442830448,"@id":"?erase@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@@Z"}
-{"/rva":603120,"/size":0,"/vaddr":6443054064,"@id":"SidLookupDomOrRootDomRelative"}
-{"/rva":481152,"/size":0,"/vaddr":6442932096,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":481600,"/size":0,"/vaddr":6442932544,"@id":"__imp_GetSecurityDescriptorDacl"}
-{"/rva":482528,"/size":0,"/vaddr":6442933472,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
-{"/rva":606752,"/size":0,"/vaddr":6443057696,"@id":"g_fNoSupportForIdp"}
-{"/procedure_size":213,"/rva":43500,"/size":213,"/vaddr":6442494444,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize"}
+{"/rva":413296,"/size":16,"/vaddr":6442864240,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":381520,"/size":88,"/vaddr":6442832464,"@id":"?erase@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@@Z"}
+{"/rva":607216,"/size":0,"/vaddr":6443058160,"@id":"SidLookupDomOrRootDomRelative"}
+{"/rva":485248,"/size":0,"/vaddr":6442936192,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":485696,"/size":0,"/vaddr":6442936640,"@id":"__imp_GetSecurityDescriptorDacl"}
+{"/rva":486624,"/size":0,"/vaddr":6442937568,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
+{"/rva":610848,"/size":0,"/vaddr":6443061792,"@id":"g_fNoSupportForIdp"}
+{"/procedure_size":213,"/rva":43804,"/size":213,"/vaddr":6442494748,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize"}
