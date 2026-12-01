@@ -1,7 +1,7 @@
-{"/rva":368864,"/size":112,"/vaddr":6442819808,"@id":"AuditQueryPerUserPolicy"}
+{"/rva":368912,"/size":112,"/vaddr":6442819856,"@id":"AuditQueryPerUserPolicy"}
 {"/rva":110352,"/size":320,"/vaddr":6442561296,"@id":"CredpConvertCredentials"}
-{"/rva":195936,"/size":528,"/vaddr":6442646880,"@id":"DecodeAttributeName"}
-{"/rva":295760,"/size":432,"/vaddr":6442746704,"@id":"LocalRpcBindingCreateWithSecurity"}
+{"/rva":195984,"/size":528,"/vaddr":6442646928,"@id":"DecodeAttributeName"}
+{"/rva":295808,"/size":432,"/vaddr":6442746752,"@id":"LocalRpcBindingCreateWithSecurity"}
 {"/rva":138660,"/size":140,"/vaddr":6442589604,"@id":"LsapCreateNullTerminatedServerName"}
 {"/rva":644684,"/size":0,"/vaddr":6443095628,"@id":"RootDomInited"}
 {"/rva":643696,"/size":0,"/vaddr":6443094640,"@id":"__hmod__ext_ms_win_eventing_rundown_l1_1_0_dll"}

@@ -1,8 +1,8 @@
-{"/rva":384824,"/size":112,"/vaddr":6442835768,"@id":"??R?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEBA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@0@Z"}
+{"/rva":384872,"/size":112,"/vaddr":6442835816,"@id":"??R?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEBA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@0@Z"}
 {"/rva":535680,"/size":0,"/vaddr":6442986624,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
 {"/rva":561296,"/size":0,"/vaddr":6443012240,"@id":"??_C@_1BA@GHOECOCL@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
 {"/rva":148832,"/size":132,"/vaddr":6442599776,"@id":"?EtwpRemoveBufferRefEntry@@YAX_KPEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":350768,"/size":36,"/vaddr":6442801712,"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/rva":350816,"/size":36,"/vaddr":6442801760,"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
 {"/rva":459072,"/size":0,"/vaddr":6442910016,"@id":"ControlLookup"}
 {"/rva":101216,"/size":656,"/vaddr":6442552160,"@id":"EnumServicesStatusExW"}
 {"/rva":100156,"/size":644,"/vaddr":6442551100,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
@@ -10,4 +10,4 @@
 {"/rva":510960,"/size":0,"/vaddr":6442961904,"@id":"__imp_IsDebuggerPresent"}
 {"/rva":512824,"/size":0,"/vaddr":6442963768,"@id":"__imp_NtQueueApcThread"}
 {"/rva":512816,"/size":0,"/vaddr":6442963760,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
-{"/rva":607768,"/size":0,"/vaddr":6443058712,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":607872,"/size":0,"/vaddr":6443058816,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,10 +1,10 @@
 {"/rva":525136,"/size":0,"/vaddr":6442976080,"@id":"??_C@_13CACJPPAP@?$AAh@"}
 {"/rva":571024,"/size":0,"/vaddr":6443021968,"@id":"??_C@_1BG@LEHGFJPB@?$AAe?$AAv?$AAe?$AAr?$AAy?$AAt?$AAh?$AAi?$AAn?$AAg@"}
 {"/rva":158624,"/size":48,"/vaddr":6442609568,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
-{"/rva":422368,"/size":16,"/vaddr":6442873312,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":403028,"/size":84,"/vaddr":6442853972,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/rva":422416,"/size":16,"/vaddr":6442873360,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":403076,"/size":84,"/vaddr":6442854020,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
 {"/rva":130464,"/size":448,"/vaddr":6442581408,"@id":"CapabilityCheck"}
-{"/procedure_size":34,"/rva":450235,"/size":34,"/vaddr":6442901179,"@id":"StartServiceA$filt$0"}
-{"/procedure_size":18,"/rva":450329,"/size":18,"/vaddr":6442901273,"@id":"__DllMainCRTStartup$filt$3"}
+{"/procedure_size":34,"/rva":450283,"/size":34,"/vaddr":6442901227,"@id":"StartServiceA$filt$0"}
+{"/procedure_size":18,"/rva":450377,"/size":18,"/vaddr":6442901321,"@id":"__DllMainCRTStartup$filt$3"}
 {"/rva":512176,"/size":0,"/vaddr":6442963120,"@id":"__imp_AddAccessDeniedAce"}
 {"/rva":510624,"/size":0,"/vaddr":6442961568,"@id":"__imp_memcmp"}

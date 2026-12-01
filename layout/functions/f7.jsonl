@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":417864,"/size":952,"@id":"?CreateRac@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417912,"/size":952,"@id":"?CreateRac@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148732,"/size":56,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401764,"/size":108,"@id":"?SetProperties@IsolationContainer@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4IsolationType@@W4ProtectionLevel@@W4FamilySharePolicy@@_K4@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401812,"/size":108,"@id":"?SetProperties@IsolationContainer@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4IsolationType@@W4ProtectionLevel@@W4FamilySharePolicy@@_K4@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134608,"/size":32,"@id":"LsaFreeMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449759,"/size":34,"@id":"LsapFreePrivateHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449807,"/size":34,"@id":"LsapFreePrivateHandle$filt$0"}

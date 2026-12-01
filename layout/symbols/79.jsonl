@@ -1,10 +1,10 @@
 {"/rva":525360,"/size":0,"/vaddr":6442976304,"@id":"??_C@_1CA@HAFKJHDB@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr@"}
 {"/rva":176240,"/size":0,"/vaddr":6442627184,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/rva":421632,"/size":0,"/vaddr":6442872576,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
-{"/rva":347072,"/size":108,"/vaddr":6442798016,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":439968,"/size":428,"/vaddr":6442890912,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/rva":421680,"/size":0,"/vaddr":6442872624,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
+{"/rva":347120,"/size":108,"/vaddr":6442798064,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":440016,"/size":428,"/vaddr":6442890960,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
 {"/rva":40608,"/size":1968,"/vaddr":6442491552,"@id":"ControlTraceA"}
-{"/rva":374384,"/size":224,"/vaddr":6442825328,"@id":"CredWriteDomainCredentialsA"}
-{"/rva":360876,"/size":284,"/vaddr":6442811820,"@id":"LsaRetrievePrivateDataAes"}
+{"/rva":374432,"/size":224,"/vaddr":6442825376,"@id":"CredWriteDomainCredentialsA"}
+{"/rva":360924,"/size":284,"/vaddr":6442811868,"@id":"LsaRetrievePrivateDataAes"}
 {"/rva":663808,"/size":0,"/vaddr":6443114752,"@id":"__imp_I_RpcMapWin32Status"}
 {"/rva":512680,"/size":0,"/vaddr":6442963624,"@id":"__imp_RtlCheckTokenMembershipEx"}

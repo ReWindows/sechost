@@ -1,11 +1,11 @@
 {"/rva":174368,"/size":284,"/vaddr":6442625312,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/rva":524488,"/size":0,"/vaddr":6442975432,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
 {"/rva":572600,"/size":0,"/vaddr":6443023544,"@id":"??_C@_1CG@GIHLEMAD@?$AAa?$AAr?$AAb?$AAi?$AAt?$AAr?$AAa?$AAr?$AAy?$AAc?$AAo?$AAd?$AAe?$AAg?$AAu@"}
-{"/rva":407836,"/size":176,"/vaddr":6442858780,"@id":"?AddOption@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N1_K0@Z"}
-{"/rva":416032,"/size":0,"/vaddr":6442866976,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":197040,"/size":144,"/vaddr":6442647984,"@id":"GetNextNoneWhiteSpace"}
+{"/rva":407884,"/size":176,"/vaddr":6442858828,"@id":"?AddOption@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N1_K0@Z"}
+{"/rva":416080,"/size":0,"/vaddr":6442867024,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":197088,"/size":144,"/vaddr":6442648032,"@id":"GetNextNoneWhiteSpace"}
 {"/rva":522456,"/size":0,"/vaddr":6442973400,"@id":"HypervisorXTraceGuid"}
 {"/rva":578048,"/size":0,"/vaddr":6443028992,"@id":"_GUID_b7bff96c_30d6_461c_8416_20f6c237ffd4"}
 {"/rva":664032,"/size":0,"/vaddr":6443114976,"@id":"__imp_BCryptCreateHash"}
 {"/rva":511736,"/size":0,"/vaddr":6442962680,"@id":"__imp_CreateEventA"}
-{"/rva":351640,"/size":96,"/vaddr":6442802584,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/rva":351688,"/size":96,"/vaddr":6442802632,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

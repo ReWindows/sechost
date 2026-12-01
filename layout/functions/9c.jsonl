@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":341696,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445184,"/size":16,"@id":"?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341744,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445232,"/size":16,"@id":"?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110264,"/size":88,"@id":"CredpNtStatusToWinStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197568,"/size":72,"@id":"IsArrayType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356112,"/size":128,"@id":"LsaDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363696,"/size":296,"@id":"LsapDuplicateSecretName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366324,"/size":104,"@id":"LsarLookupSids2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310352,"/size":128,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450919,"/size":26,"@id":"TraceSetInformation$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197616,"/size":72,"@id":"IsArrayType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356160,"/size":128,"@id":"LsaDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363744,"/size":296,"@id":"LsapDuplicateSecretName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366372,"/size":104,"@id":"LsarLookupSids2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310400,"/size":128,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450967,"/size":26,"@id":"TraceSetInformation$fin$0"}
