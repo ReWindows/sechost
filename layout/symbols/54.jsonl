@@ -1,9 +1,9 @@
 {"/rva":495720,"/size":0,"/vaddr":6442946664,"@id":"??_C@_1DC@DBOCMLEK@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
 {"/rva":531936,"/size":0,"/vaddr":6442982880,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp@"}
 {"/rva":535248,"/size":0,"/vaddr":6442986192,"@id":"??_C@_1EM@BHAEFFDO@?$AAu?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAh?$AAa?$AAr@"}
-{"/rva":125120,"/size":16,"/vaddr":6442576064,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
-{"/rva":303868,"/size":404,"/vaddr":6442754812,"@id":"?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z"}
-{"/rva":366176,"/size":152,"/vaddr":6442817120,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/rva":288064,"/size":392,"/vaddr":6442739008,"@id":"ChangeServiceConfig2A"}
-{"/procedure_size":175,"/rva":307464,"/size":175,"/vaddr":6442758408,"@id":"EtwpDoEventTraceCallbacks"}
+{"/rva":125152,"/size":16,"/vaddr":6442576096,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
+{"/rva":303900,"/size":404,"/vaddr":6442754844,"@id":"?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z"}
+{"/rva":366208,"/size":152,"/vaddr":6442817152,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":288096,"/size":392,"/vaddr":6442739040,"@id":"ChangeServiceConfig2A"}
+{"/procedure_size":175,"/rva":307496,"/size":175,"/vaddr":6442758440,"@id":"EtwpDoEventTraceCallbacks"}
 {"/rva":583872,"/size":0,"/vaddr":6443034816,"@id":"__security_cookie"}

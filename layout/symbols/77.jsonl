@@ -4,7 +4,7 @@
 {"/procedure_size":164,"/rva":15152,"/size":164,"/vaddr":6442466096,"@id":"EtwpAdvanceToNextBuffer"}
 {"/procedure_size":606,"/rva":100124,"/size":606,"/vaddr":6442551068,"@id":"EtwpCheckForEnoughFreeSpace"}
 {"/rva":62688,"/size":576,"/vaddr":6442513632,"@id":"LsaICLookupSids"}
-{"/procedure_size":34,"/rva":126384,"/size":34,"/vaddr":6442577328,"@id":"LsaLookupManageSidNameMapping$filt$0"}
-{"/rva":378232,"/size":0,"/vaddr":6442829176,"@id":"_tlgDefineProvider_annotation__Tlgg_mitigationApiIsolationApiProviderProv"}
-{"/rva":174664,"/size":72,"/vaddr":6442625608,"@id":"wil_details_StagingConfig_Free"}
+{"/procedure_size":34,"/rva":126416,"/size":34,"/vaddr":6442577360,"@id":"LsaLookupManageSidNameMapping$filt$0"}
+{"/rva":378264,"/size":0,"/vaddr":6442829208,"@id":"_tlgDefineProvider_annotation__Tlgg_mitigationApiIsolationApiProviderProv"}
+{"/rva":174696,"/size":72,"/vaddr":6442625640,"@id":"wil_details_StagingConfig_Free"}
 {"/rva":560024,"/size":0,"/vaddr":6443010968,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}

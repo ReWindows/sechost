@@ -1,11 +1,11 @@
-{"/rva":376488,"/size":64,"/vaddr":6442827432,"@id":"??1Capability@@QEAA@XZ"}
+{"/rva":376520,"/size":64,"/vaddr":6442827464,"@id":"??1Capability@@QEAA@XZ"}
 {"/rva":530016,"/size":0,"/vaddr":6442980960,"@id":"??_C@_1BE@EJFILJEF@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr@"}
-{"/rva":170960,"/size":48,"/vaddr":6442621904,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/rva":302272,"/size":172,"/vaddr":6442753216,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
-{"/rva":414864,"/size":32,"/vaddr":6442865808,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
-{"/rva":186596,"/size":260,"/vaddr":6442637540,"@id":"LocalGetStringForSid"}
-{"/rva":295536,"/size":1082,"/vaddr":6442746480,"@id":"QueryServiceConfig2A"}
-{"/procedure_size":211,"/rva":380384,"/size":211,"/vaddr":6442831328,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_4cfa93e23b0209351033db97acb88f76>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}
+{"/rva":170992,"/size":48,"/vaddr":6442621936,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/rva":302304,"/size":172,"/vaddr":6442753248,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
+{"/rva":415152,"/size":32,"/vaddr":6442866096,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
+{"/rva":186628,"/size":260,"/vaddr":6442637572,"@id":"LocalGetStringForSid"}
+{"/rva":295568,"/size":1082,"/vaddr":6442746512,"@id":"QueryServiceConfig2A"}
+{"/procedure_size":211,"/rva":380416,"/size":211,"/vaddr":6442831360,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_4cfa93e23b0209351033db97acb88f76>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}
 {"/rva":568716,"/size":0,"/vaddr":6443019660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":519456,"/size":0,"/vaddr":6442970400,"@id":"__WIL_WNF_WIL_MACHINE_FEATURE_STORE"}
 {"/rva":468544,"/size":0,"/vaddr":6442919488,"@id":"__imp_DebugBreak"}

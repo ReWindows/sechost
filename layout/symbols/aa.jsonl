@@ -4,5 +4,5 @@
 {"/rva":521440,"/size":0,"/vaddr":6442972384,"@id":"DefaultTraceSecurityGuid"}
 {"/rva":469096,"/size":0,"/vaddr":6442920040,"@id":"__imp_GetProcessMitigationPolicy"}
 {"/rva":618504,"/size":0,"/vaddr":6443069448,"@id":"__imp_SystemFunction004"}
-{"/rva":124218,"/size":12,"/vaddr":6442575162,"@id":"memcpy"}
-{"/rva":121668,"/size":236,"/vaddr":6442572612,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":124255,"/size":12,"/vaddr":6442575199,"@id":"memcpy"}
+{"/rva":121604,"/size":236,"/vaddr":6442572548,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

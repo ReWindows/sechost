@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20464,"/size":124,"@id":"?EtwpGetCurrentBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48476,"/size":374,"@id":"?EtwpSendUmLogRequest@@YAKW4ETWTRACECONTROLCODE@@PEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124218,"/size":12,"@id":"memcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121668,"/size":236,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124255,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121604,"/size":236,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

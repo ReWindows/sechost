@@ -1,10 +1,10 @@
 {"/rva":22152,"/size":0,"/vaddr":6442473096,"@id":"?ScReadServiceAliasFromRegistry@@YAKPEAUHKEY__@@PEAGPEAPEAG@Z"}
 {"/procedure_size":94,"/rva":39940,"/size":94,"/vaddr":6442490884,"@id":"EtwpQueryLogger"}
-{"/rva":287632,"/size":36,"/vaddr":6442738576,"@id":"I_ScSetServiceBitsA"}
-{"/rva":287388,"/size":96,"/vaddr":6442738332,"@id":"StringCchLengthW"}
+{"/rva":287664,"/size":36,"/vaddr":6442738608,"@id":"I_ScSetServiceBitsA"}
+{"/rva":287420,"/size":96,"/vaddr":6442738364,"@id":"StringCchLengthW"}
 {"/rva":469120,"/size":0,"/vaddr":6442920064,"@id":"__imp_RegQueryValueExW"}
 {"/rva":618640,"/size":0,"/vaddr":6443069584,"@id":"__imp_RoOriginateError"}
 {"/rva":468464,"/size":0,"/vaddr":6442919408,"@id":"__imp__wcstoui64"}
-{"/rva":119522,"/size":18,"/vaddr":6442570466,"@id":"__imp_load_CoGetApartmentType"}
+{"/rva":119458,"/size":18,"/vaddr":6442570402,"@id":"__imp_load_CoGetApartmentType"}
 {"/rva":618720,"/size":0,"/vaddr":6443069664,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLA"}
 {"/rva":560936,"/size":0,"/vaddr":6443011880,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}

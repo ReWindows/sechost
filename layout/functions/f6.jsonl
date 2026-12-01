@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":376412,"/size":76,"@id":"??0Capability@@QEAA@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374468,"/size":168,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375716,"/size":76,"@id":"?clear@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288456,"/size":34,"@id":"ChangeServiceConfig2A$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307952,"/size":5,"@id":"EtwpMapEventToEventTraceAdapter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196208,"/size":60,"@id":"LocalGetStringForCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125991,"/size":34,"@id":"OpenServiceW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376444,"/size":76,"@id":"??0Capability@@QEAA@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374500,"/size":168,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375748,"/size":76,"@id":"?clear@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288488,"/size":34,"@id":"ChangeServiceConfig2A$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307984,"/size":5,"@id":"EtwpMapEventToEventTraceAdapter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196240,"/size":60,"@id":"LocalGetStringForCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126023,"/size":34,"@id":"OpenServiceW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48216,"/size":251,"@id":"ResolveCfgmgr32Imports"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119697,"/size":18,"@id":"__imp_load_DeleteAppContainerProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119633,"/size":18,"@id":"__imp_load_DeleteAppContainerProfile"}

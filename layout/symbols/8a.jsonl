@@ -1,6 +1,6 @@
-{"/rva":365256,"/size":76,"/vaddr":6442816200,"@id":"?SetMitigationOption@IsolationContainer@@CA_NEW4_PS_MITIGATION_OPTION@@_NPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
-{"/rva":367144,"/size":0,"/vaddr":6442818088,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
+{"/rva":365288,"/size":76,"/vaddr":6442816232,"@id":"?SetMitigationOption@IsolationContainer@@CA_NEW4_PS_MITIGATION_OPTION@@_NPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
+{"/rva":367176,"/size":0,"/vaddr":6442818120,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
 {"/rva":595640,"/size":0,"/vaddr":6443046584,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":33888,"/size":132,"/vaddr":6442484832,"@id":"CloseServiceHandle"}
-{"/rva":298528,"/size":308,"/vaddr":6442749472,"@id":"StartServiceCtrlDispatcherA"}
+{"/rva":298560,"/size":308,"/vaddr":6442749504,"@id":"StartServiceCtrlDispatcherA"}
 {"/rva":470136,"/size":0,"/vaddr":6442921080,"@id":"__imp_RtlCopyUnicodeString"}

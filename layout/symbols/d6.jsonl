@@ -1,11 +1,11 @@
-{"/rva":118476,"/size":0,"/vaddr":6442569420,"@id":"??2@YAPEAX_K@Z"}
+{"/rva":118412,"/size":0,"/vaddr":6442569356,"@id":"??2@YAPEAX_K@Z"}
 {"/rva":466496,"/size":0,"/vaddr":6442917440,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
 {"/rva":466552,"/size":0,"/vaddr":6442917496,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":481760,"/size":0,"/vaddr":6442932704,"@id":"??_C@_1BK@MKCCKLCD@?$AAb?$AAo?$AAt?$AAt?$AAo?$AAm?$AAu?$AAp?$AAa?$AAs?$AAl?$AAr@"}
 {"/rva":520672,"/size":0,"/vaddr":6442971616,"@id":"??_C@_1CC@LECIHOHD@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAR?$AAp?$AAc?$AAA?$AAc?$AAc?$AAe?$AAs@"}
-{"/rva":105248,"/size":32,"/vaddr":6442556192,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":387136,"/size":16,"/vaddr":6442838080,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/procedure_size":255,"/rva":6936,"/size":255,"/vaddr":6442457880,"@id":"EtwpGetLastBufferWithMarker"}
-{"/procedure_size":34,"/rva":127726,"/size":34,"/vaddr":6442578670,"@id":"LspReadPrivateData$filt$0"}
+{"/procedure_size":34,"/rva":127758,"/size":34,"/vaddr":6442578702,"@id":"LspReadPrivateData$filt$0"}
 {"/procedure_size":414,"/rva":34560,"/size":414,"/vaddr":6442485504,"@id":"ScClientBindToLocalMachineUsingAlpc"}
 {"/rva":516352,"/size":0,"/vaddr":6442967296,"@id":"WnfGuid"}
 {"/rva":469728,"/size":0,"/vaddr":6442920672,"@id":"__imp_EqualSid"}
