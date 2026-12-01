@@ -1,15 +1,15 @@
-{"/rva":394644,"/size":168,"/vaddr":6442845588,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$00@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":394988,"/size":176,"/vaddr":6442845932,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":62308,"/size":96,"/vaddr":6442513252,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":113584,"/size":0,"/vaddr":6442564528,"@id":"?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"}
-{"/rva":306536,"/size":328,"/vaddr":6442757480,"@id":"IsTokenUserGrantedCapability"}
-{"/rva":530800,"/size":0,"/vaddr":6442981744,"@id":"LbrGuid"}
-{"/rva":94472,"/size":44,"/vaddr":6442545416,"@id":"LsaLookupClientFreeMemory"}
-{"/procedure_size":60,"/rva":108624,"/size":60,"/vaddr":6442559568,"@id":"ScServiceChangeNotificationCallback"}
+{"/rva":394292,"/size":168,"/vaddr":6442845236,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$00@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":394636,"/size":176,"/vaddr":6442845580,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":61780,"/size":96,"/vaddr":6442512724,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":112576,"/size":0,"/vaddr":6442563520,"@id":"?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"}
+{"/rva":306088,"/size":328,"/vaddr":6442757032,"@id":"IsTokenUserGrantedCapability"}
+{"/rva":530784,"/size":0,"/vaddr":6442981728,"@id":"LbrGuid"}
+{"/rva":93944,"/size":44,"/vaddr":6442544888,"@id":"LsaLookupClientFreeMemory"}
+{"/procedure_size":60,"/rva":107600,"/size":60,"/vaddr":6442558544,"@id":"ScServiceChangeNotificationCallback"}
 {"/rva":634984,"/size":0,"/vaddr":6443085928,"@id":"__imp_CoGetApartmentType"}
 {"/rva":634944,"/size":0,"/vaddr":6443085888,"@id":"__imp_DeriveAppContainerSidFromAppContainerName"}
 {"/rva":482600,"/size":0,"/vaddr":6442933544,"@id":"__imp_I_RpcExceptionFilter"}
-{"/rva":130474,"/size":0,"/vaddr":6442581418,"@id":"__tailMerge_cryptbase_dll"}
-{"/procedure_size":25,"/rva":411120,"/size":25,"/vaddr":6442862064,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::Invoke"}
-{"/rva":530992,"/size":0,"/vaddr":6442981936,"@id":"g_LsapLocalSystemSid"}
+{"/rva":129466,"/size":0,"/vaddr":6442580410,"@id":"__tailMerge_cryptbase_dll"}
+{"/procedure_size":25,"/rva":410768,"/size":25,"/vaddr":6442861712,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::Invoke"}
+{"/rva":530976,"/size":0,"/vaddr":6442981920,"@id":"g_LsapLocalSystemSid"}
 {"/rva":483144,"/size":0,"/vaddr":6442934088,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

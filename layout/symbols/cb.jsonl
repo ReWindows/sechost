@@ -1,8 +1,8 @@
 {"/rva":481712,"/size":0,"/vaddr":6442932656,"@id":"??_7?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00UIWeakReferenceSource@@@Details@WRL@Microsoft@@@"}
-{"/rva":409936,"/size":336,"/vaddr":6442860880,"@id":"?IndexOf@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@PEAIPEAE@Z"}
-{"/rva":412848,"/size":368,"/vaddr":6442863792,"@id":"?RemoveAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJI_N@Z"}
-{"/procedure_size":78,"/rva":42528,"/size":78,"/vaddr":6442493472,"@id":"StringCopyWorkerW"}
-{"/rva":130281,"/size":13,"/vaddr":6442581225,"@id":"__dllonexit3"}
+{"/rva":409584,"/size":336,"/vaddr":6442860528,"@id":"?IndexOf@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@PEAIPEAE@Z"}
+{"/rva":412496,"/size":368,"/vaddr":6442863440,"@id":"?RemoveAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJI_N@Z"}
+{"/procedure_size":78,"/rva":42000,"/size":78,"/vaddr":6442492944,"@id":"StringCopyWorkerW"}
+{"/rva":129273,"/size":13,"/vaddr":6442580217,"@id":"__dllonexit3"}
 {"/rva":610288,"/size":0,"/vaddr":6443061232,"@id":"__hmod__CRYPTBASE_dll"}
 {"/rva":483744,"/size":0,"/vaddr":6442934688,"@id":"__imp_ReleaseMutex"}
 {"/rva":484032,"/size":0,"/vaddr":6442934976,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

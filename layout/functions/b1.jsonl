@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":366984,"/size":228,"@id":"??0MitigationOptions@@QEAA@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419568,"/size":128,"@id":"??_EXmlStreamProcessor@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410496,"/size":424,"@id":"?InsertAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJIPEAUHSTRING__@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93736,"/size":198,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344112,"/size":289,"@id":"AuditLookupSubCategoryNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116640,"/size":240,"@id":"EnumerateTraceGuidsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134356,"/size":28,"@id":"OpenSCManagerA$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7176,"/size":126,"@id":"RtlStringVPrintfWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366632,"/size":228,"@id":"??0MitigationOptions@@QEAA@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419216,"/size":128,"@id":"??_EXmlStreamProcessor@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410144,"/size":424,"@id":"?InsertAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJIPEAUHSTRING__@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93208,"/size":198,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343664,"/size":289,"@id":"AuditLookupSubCategoryNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115632,"/size":240,"@id":"EnumerateTraceGuidsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134180,"/size":28,"@id":"OpenSCManagerA$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7160,"/size":126,"@id":"RtlStringVPrintfWorkerW"}

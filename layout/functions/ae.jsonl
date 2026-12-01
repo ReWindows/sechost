@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":381660,"/size":228,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133894,"/size":28,"@id":"LsaLookupClose$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119704,"/size":340,"@id":"LsapRetrievePrivateData2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4448,"/size":20,"@id":"QueryAllTracesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134058,"/size":28,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381308,"/size":228,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133718,"/size":28,"@id":"LsaLookupClose$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118696,"/size":340,"@id":"LsapRetrievePrivateData2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4432,"/size":20,"@id":"QueryAllTracesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133882,"/size":28,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
