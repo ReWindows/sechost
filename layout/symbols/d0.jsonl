@@ -1,6 +1,6 @@
 {"/rva":4572,"/size":0,"/vaddr":6442455516,"@id":"?EtwpAddFileStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":12928,"/size":0,"/vaddr":6442463872,"@id":"?EtwpProcessTraceLog@@YAKPEAPEAU_TRACELOG_CONTEXT@@K_J1@Z"}
-{"/rva":77328,"/size":0,"/vaddr":6442528272,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/procedure_size":219,"/rva":173136,"/size":219,"/vaddr":6442624080,"@id":"HandleDeviceInstanceEvents"}
-{"/procedure_size":184,"/rva":165800,"/size":184,"/vaddr":6442616744,"@id":"RtlStringExHandleOtherFlagsW"}
-{"/rva":256784,"/size":0,"/vaddr":6442707728,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":77360,"/size":0,"/vaddr":6442528304,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/procedure_size":219,"/rva":173152,"/size":219,"/vaddr":6442624096,"@id":"HandleDeviceInstanceEvents"}
+{"/procedure_size":184,"/rva":165816,"/size":184,"/vaddr":6442616760,"@id":"RtlStringExHandleOtherFlagsW"}
+{"/rva":256800,"/size":0,"/vaddr":6442707744,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

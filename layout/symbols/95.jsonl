@@ -1,6 +1,6 @@
-{"/rva":96496,"/size":0,"/vaddr":6442547440,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
-{"/procedure_size":28,"/rva":204371,"/size":28,"/vaddr":6442655315,"@id":"CredReadByTokenHandle$filt$0"}
-{"/rva":79312,"/size":160,"/vaddr":6442530256,"@id":"CredWriteW"}
-{"/rva":157512,"/size":3384,"/vaddr":6442608456,"@id":"LocalGetRelativeAttributeForString"}
-{"/rva":141776,"/size":40,"/vaddr":6442592720,"@id":"LsaLookupClientAllocateMemory"}
-{"/rva":257032,"/size":0,"/vaddr":6442707976,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":96528,"/size":0,"/vaddr":6442547472,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
+{"/procedure_size":28,"/rva":204387,"/size":28,"/vaddr":6442655331,"@id":"CredReadByTokenHandle$filt$0"}
+{"/rva":79344,"/size":160,"/vaddr":6442530288,"@id":"CredWriteW"}
+{"/rva":157528,"/size":3384,"/vaddr":6442608472,"@id":"LocalGetRelativeAttributeForString"}
+{"/rva":141792,"/size":40,"/vaddr":6442592736,"@id":"LsaLookupClientAllocateMemory"}
+{"/rva":257048,"/size":0,"/vaddr":6442707992,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

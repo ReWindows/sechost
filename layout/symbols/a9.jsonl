@@ -1,5 +1,5 @@
-{"/rva":298024,"/size":0,"/vaddr":6442748968,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger?$AA@"}
-{"/procedure_size":28,"/rva":200705,"/size":28,"/vaddr":6442651649,"@id":"AuditSetSecurity$filt$0"}
-{"/rva":154352,"/size":112,"/vaddr":6442605296,"@id":"GetFlags"}
-{"/rva":256472,"/size":0,"/vaddr":6442707416,"@id":"__imp_GetCurrentProcess"}
-{"/rva":256424,"/size":0,"/vaddr":6442707368,"@id":"__imp_GetThreadPriority"}
+{"/rva":298040,"/size":0,"/vaddr":6442748984,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger?$AA@"}
+{"/procedure_size":28,"/rva":200721,"/size":28,"/vaddr":6442651665,"@id":"AuditSetSecurity$filt$0"}
+{"/rva":154368,"/size":112,"/vaddr":6442605312,"@id":"GetFlags"}
+{"/rva":256488,"/size":0,"/vaddr":6442707432,"@id":"__imp_GetCurrentProcess"}
+{"/rva":256440,"/size":0,"/vaddr":6442707384,"@id":"__imp_GetThreadPriority"}
