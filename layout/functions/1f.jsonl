@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":324888,"/size":148,"@id":"?ExtractIsolationManifestFromImage@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328928,"/size":108,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381408,"/size":160,"@id":"?get_Size@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398000,"/size":32,"@id":"?output@XmlText@@UEAAHP6AHPEBG@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277776,"/size":291,"@id":"ControlServiceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318272,"/size":255,"@id":"CredFindBestCredentialW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84460,"/size":252,"@id":"EtwpGetNextEventOffsetType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70816,"/size":256,"@id":"OpenSCManagerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162932,"/size":184,"@id":"wil_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322744,"/size":148,"@id":"?ExtractIsolationManifestFromImage@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326784,"/size":108,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379264,"/size":160,"@id":"?get_Size@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395856,"/size":32,"@id":"?output@XmlText@@UEAAHP6AHPEBG@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275632,"/size":291,"@id":"ControlServiceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316128,"/size":255,"@id":"CredFindBestCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84204,"/size":252,"@id":"EtwpGetNextEventOffsetType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70560,"/size":256,"@id":"OpenSCManagerW"}
