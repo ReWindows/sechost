@@ -1,0 +1,11 @@
+{"/rva":296744,"/size":0,"/vaddr":6442747688,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
+{"/rva":63624,"/size":120,"/vaddr":6442514568,"@id":"?EtwpFreeTraceContextWithLock@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":69668,"/size":0,"/vaddr":6442520612,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
+{"/procedure_size":28,"/rva":193725,"/size":28,"/vaddr":6442644669,"@id":"AuditQuerySecurity$filt$0"}
+{"/rva":24000,"/size":280,"/vaddr":6442474944,"@id":"ConvertSidToStringSidW"}
+{"/procedure_size":28,"/rva":78144,"/size":28,"/vaddr":6442529088,"@id":"CredEnumerateW$filt$0"}
+{"/rva":58912,"/size":328,"/vaddr":6442509856,"@id":"CredpConvertOneCredentialSize"}
+{"/rva":39456,"/size":24,"/vaddr":6442490400,"@id":"SVCCTL_HANDLEW_bind"}
+{"/procedure_size":321,"/rva":5460,"/size":321,"/vaddr":6442456404,"@id":"ScCopyTriggerInfo"}
+{"/rva":253000,"/size":0,"/vaddr":6442703944,"@id":"g_LsapBindingHandleSecurityQos"}
+{"/rva":360528,"/size":0,"/vaddr":6442811472,"@id":"ext-ms-win-security-chambers-l1-1-0_NULL_THUNK_DATA_DLA"}

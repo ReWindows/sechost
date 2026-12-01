@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    "RPCRT4.dll",
+    "ntdll.dll"
+  ],
+  "file": "sechost.dll",
+  "machine": "0x8664",
+  "pdb_age": 1,
+  "pdb_guid": "FB62AF008F37EA34DE688BA2DAD33302",
+  "pdb_name": "sechost.pdb",
+  "sha256": "78698ce874191a298b1ca5fa4b96bf7e9d52bc408ce2080ea3531954159f04e7",
+  "timestamp": "2857070735"
+}

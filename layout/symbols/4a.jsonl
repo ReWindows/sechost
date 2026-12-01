@@ -1,0 +1,14 @@
+{"/rva":296480,"/size":0,"/vaddr":6442747424,"@id":"??_C@_13FLOCNAAB@?$AA?$CG?$AA?$AA@"}
+{"/rva":298984,"/size":0,"/vaddr":6442749928,"@id":"??_C@_1BE@KGBJBGOH@?$AA1?$AA2?$AA7?$AA?4?$AA0?$AA?4?$AA0?$AA?4?$AA1?$AA?$AA@"}
+{"/rva":260304,"/size":0,"/vaddr":6442711248,"@id":"??_C@_1CA@GIFHGMIH@?$AAl?$AAs?$AAa?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAl?$AAo?$AAo?$AAk?$AAu?$AAp?$AA?$AA@"}
+{"/rva":297104,"/size":0,"/vaddr":6442748048,"@id":"??_C@_1M@BENFCOCA@?$AA?$CF?$AAI?$AA6?$AA4?$AAx?$AA?$AA@"}
+{"/rva":337312,"/size":0,"/vaddr":6442788256,"@id":"?EtwpTraceHandleList@@3U_LIST_ENTRY@@A"}
+{"/procedure_size":28,"/rva":195450,"/size":28,"/vaddr":6442646394,"@id":"CredBackupCredentials$filt$0"}
+{"/rva":29552,"/size":112,"/vaddr":6442480496,"@id":"GetCurrentProcessAppUserSID"}
+{"/rva":18912,"/size":984,"/vaddr":6442469856,"@id":"LocalpConvertStringSidToSid"}
+{"/rva":117632,"/size":80,"/vaddr":6442568576,"@id":"LsaLookupClientFreeTranslatedSids"}
+{"/rva":118148,"/size":68,"/vaddr":6442569092,"@id":"LsaLookupClientInitializeReferencedDomains"}
+{"/rva":60976,"/size":0,"/vaddr":6442511920,"@id":"PLSA_LOOKPR_SERVER_NAME_unbind"}
+{"/rva":256464,"/size":0,"/vaddr":6442707408,"@id":"__imp_LocalAlloc"}
+{"/rva":255880,"/size":0,"/vaddr":6442706824,"@id":"__imp_RpcServerRegisterIf3"}
+{"/rva":256096,"/size":0,"/vaddr":6442707040,"@id":"__imp__wcstoi64"}

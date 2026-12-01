@@ -1,0 +1,10 @@
+{"/rva":193328,"/size":96,"/vaddr":6442644272,"@id":"AuditQueryGlobalSaclW"}
+{"/rva":29904,"/size":24,"/vaddr":6442480848,"@id":"BuildSecurityDescriptorForSharingAccess"}
+{"/rva":47944,"/size":536,"/vaddr":6442498888,"@id":"I_ScQueryServiceTagInfo"}
+{"/rva":118584,"/size":408,"/vaddr":6442569528,"@id":"LsaLookupClientInsertCacheEntry"}
+{"/rva":347953,"/size":0,"/vaddr":6442798897,"@id":"LsaLookupClientSidCacheInitialized"}
+{"/rva":171024,"/size":16,"/vaddr":6442621968,"@id":"QueryAllTracesA"}
+{"/rva":113656,"/size":508,"/vaddr":6442564600,"@id":"SecpLoadIdpCache"}
+{"/rva":257880,"/size":0,"/vaddr":6442708824,"@id":"__imp_EtwEnumerateProcessRegGuids"}
+{"/rva":256656,"/size":0,"/vaddr":6442707600,"@id":"__imp_OpenThreadToken"}
+{"/procedure_size":28,"/rva":77124,"/size":28,"/vaddr":6442528068,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}

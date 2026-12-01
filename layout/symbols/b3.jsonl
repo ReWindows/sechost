@@ -1,0 +1,12 @@
+{"/rva":70624,"/size":0,"/vaddr":6442521568,"@id":"?EtwpAddTraceStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@GG_J2@Z"}
+{"/rva":295648,"/size":0,"/vaddr":6442746592,"@id":"CritSecGuid"}
+{"/rva":186304,"/size":209,"/vaddr":6442637248,"@id":"LsaCreateSecret"}
+{"/rva":23808,"/size":92,"/vaddr":6442474752,"@id":"LsaLookupClose"}
+{"/procedure_size":28,"/rva":188656,"/size":28,"/vaddr":6442639600,"@id":"LsaSetSecret_Old$filt$1"}
+{"/rva":63248,"/size":376,"/vaddr":6442514192,"@id":"OpenTraceW"}
+{"/rva":256432,"/size":0,"/vaddr":6442707376,"@id":"__imp_GetProcessHeap"}
+{"/rva":255712,"/size":0,"/vaddr":6442706656,"@id":"__imp_NdrClientCall2"}
+{"/rva":257288,"/size":0,"/vaddr":6442708232,"@id":"__imp_NlsMbCodePageTag"}
+{"/rva":257232,"/size":0,"/vaddr":6442708176,"@id":"__imp_RtlSubAuthoritySid"}
+{"/rva":256136,"/size":0,"/vaddr":6442707080,"@id":"__imp_wcsstr"}
+{"/rva":256544,"/size":0,"/vaddr":6442707488,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

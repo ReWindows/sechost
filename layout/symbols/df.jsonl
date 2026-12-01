@@ -1,0 +1,5 @@
+{"/procedure_size":28,"/rva":77264,"/size":28,"/vaddr":6442528208,"@id":"ControlServiceExW$filt$0"}
+{"/rva":187536,"/size":236,"/vaddr":6442638480,"@id":"LsaRetrievePrivateData"}
+{"/procedure_size":78,"/rva":46104,"/size":78,"/vaddr":6442497048,"@id":"NotifyEventSubscriber"}
+{"/procedure_size":117,"/rva":26068,"/size":117,"/vaddr":6442477012,"@id":"RtlStringCopyWorkerW"}
+{"/rva":257008,"/size":0,"/vaddr":6442707952,"@id":"__imp_CloseThreadpoolWork"}

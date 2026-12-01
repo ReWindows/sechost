@@ -1,0 +1,8 @@
+{"/procedure_size":28,"/rva":199747,"/size":28,"/vaddr":6442650691,"@id":"CredWriteDomainCredentialsA$filt$0"}
+{"/procedure_size":339,"/rva":69136,"/size":339,"/vaddr":6442520080,"@id":"EtwpAdvanceToNewEvent"}
+{"/rva":61264,"/size":0,"/vaddr":6442512208,"@id":"LsaFreeMemory"}
+{"/procedure_size":28,"/rva":78284,"/size":28,"/vaddr":6442529228,"@id":"LsapFreePrivateHandle$filt$0"}
+{"/procedure_size":1288,"/rva":49584,"/size":1288,"/vaddr":6442500528,"@id":"ScConvertOffsets64"}
+{"/rva":257136,"/size":0,"/vaddr":6442708080,"@id":"__imp_GetLengthSid"}
+{"/rva":257840,"/size":0,"/vaddr":6442708784,"@id":"__imp_RtlQueryTimeZoneInformation"}
+{"/rva":257224,"/size":0,"/vaddr":6442708168,"@id":"__imp_RtlSetDaclSecurityDescriptor"}

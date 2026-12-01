@@ -1,0 +1,11 @@
+{"/rva":294864,"/size":0,"/vaddr":6442745808,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT?$AA?$AA@"}
+{"/procedure_size":34,"/rva":153394,"/size":34,"/vaddr":6442604338,"@id":"CreateServiceW$filt$0"}
+{"/rva":144640,"/size":244,"/vaddr":6442595584,"@id":"GetIntegrityLevel"}
+{"/rva":117552,"/size":80,"/vaddr":6442568496,"@id":"LsaLookupClientFreeTranslatedNames"}
+{"/rva":256792,"/size":0,"/vaddr":6442707736,"@id":"__imp_CompareStringOrdinal"}
+{"/rva":256816,"/size":0,"/vaddr":6442707760,"@id":"__imp_InitializeSRWLock"}
+{"/rva":258200,"/size":0,"/vaddr":6442709144,"@id":"__imp_NtTerminateProcess"}
+{"/rva":257672,"/size":0,"/vaddr":6442708616,"@id":"__imp_RtlGetAce"}
+{"/rva":257984,"/size":0,"/vaddr":6442708928,"@id":"__imp_RtlUnsubscribeWnfStateChangeNotification"}
+{"/rva":256224,"/size":0,"/vaddr":6442707168,"@id":"__imp_wcstok_s"}
+{"/rva":257016,"/size":0,"/vaddr":6442707960,"@id":"api-ms-win-core-threadpool-l1-2-0_NULL_THUNK_DATA"}

@@ -1,0 +1,14 @@
+{"/rva":163920,"/size":204,"/vaddr":6442614864,"@id":"??$_TryEmplace@AEBU_GUID@@AEBU1@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA?AU?$pair@V?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@utl@@_N@1@V?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@1@AEBU_GUID@@1@Z"}
+{"/rva":295600,"/size":0,"/vaddr":6442746544,"@id":"ALPCGuid"}
+{"/procedure_size":34,"/rva":151085,"/size":34,"/vaddr":6442602029,"@id":"CreateServiceA$filt$1"}
+{"/procedure_size":381,"/rva":71532,"/size":381,"/vaddr":6442522476,"@id":"EtwpGetNextBuffer"}
+{"/procedure_size":28,"/rva":186769,"/size":28,"/vaddr":6442637713,"@id":"LsaOpenSecret$filt$0"}
+{"/rva":46816,"/size":272,"/vaddr":6442497760,"@id":"QueryServiceConfigW"}
+{"/rva":295856,"/size":0,"/vaddr":6442746800,"@id":"RegistryGuid"}
+{"/rva":144056,"/size":120,"/vaddr":6442595000,"@id":"RtlStringCchPrintfW"}
+{"/rva":325104,"/size":0,"/vaddr":6442776048,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":257848,"/size":0,"/vaddr":6442708792,"@id":"__imp_NtQueryIntervalProfile"}
+{"/rva":257920,"/size":0,"/vaddr":6442708864,"@id":"__imp_NtTraceControl"}
+{"/rva":256768,"/size":0,"/vaddr":6442707712,"@id":"__imp_RegOpenKeyExA"}
+{"/rva":255720,"/size":0,"/vaddr":6442706664,"@id":"__imp_RpcBindingToStringBindingW"}
+{"/rva":257424,"/size":0,"/vaddr":6442708368,"@id":"__imp_RtlConvertSidToUnicodeString"}
