@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323588,"/size":123,"@id":"<lambda_c59a96b993772167b34450c775417165>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4708,"/size":128,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$07@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327388,"/size":164,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_173703484@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313648,"/size":16,"@id":"I_ScRpcBindA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318516,"/size":108,"@id":"REnumServicesStatusA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160512,"/size":292,"@id":"RpcClientCapabilityCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453600,"/size":34,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313552,"/size":16,"@id":"I_ScRpcBindA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318420,"/size":108,"@id":"REnumServicesStatusA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160768,"/size":292,"@id":"RpcClientCapabilityCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448816,"/size":34,"@id":"`ScConvertOffsets64'::`1'::filt$0"}

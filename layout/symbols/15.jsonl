@@ -1,11 +1,10 @@
 {"/rva":8156,"/size":108,"/vaddr":6442459100,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@@Z"}
-{"/rva":577632,"/size":0,"/vaddr":6443028576,"@id":"??_C@_1JM@CNCBKBIP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz@"}
-{"/rva":175236,"/size":364,"/vaddr":6442626180,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/rva":168160,"/size":168,"/vaddr":6442619104,"@id":"?ScOpenServiceChannelHandle@@YAKPEAPEAX@Z"}
-{"/rva":298560,"/size":208,"/vaddr":6442749504,"@id":"ChangeServiceConfig2W"}
-{"/rva":375792,"/size":160,"/vaddr":6442826736,"@id":"CredDeleteW"}
-{"/rva":184060,"/size":572,"/vaddr":6442635004,"@id":"SecpReadIdpCacheEntry"}
-{"/rva":513984,"/size":0,"/vaddr":6442964928,"@id":"__imp_LeaveCriticalSection"}
-{"/rva":513544,"/size":0,"/vaddr":6442964488,"@id":"__imp_VirtualFree"}
-{"/rva":582480,"/size":0,"/vaddr":6443033424,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
-{"/procedure_size":21,"/rva":322096,"/size":21,"/vaddr":6442773040,"@id":"tlx::_UndoSolo<<lambda_868256aee6348c752fd633207a306d48> >::~_UndoSolo<<lambda_868256aee6348c752fd633207a306d48> >"}
+{"/rva":573408,"/size":0,"/vaddr":6443024352,"@id":"??_C@_1JM@CNCBKBIP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi?$AAz@"}
+{"/rva":175140,"/size":364,"/vaddr":6442626084,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/rva":168064,"/size":168,"/vaddr":6442619008,"@id":"?ScOpenServiceChannelHandle@@YAKPEAPEAX@Z"}
+{"/rva":298464,"/size":208,"/vaddr":6442749408,"@id":"ChangeServiceConfig2W"}
+{"/rva":371008,"/size":160,"/vaddr":6442821952,"@id":"CredDeleteW"}
+{"/rva":183964,"/size":572,"/vaddr":6442634908,"@id":"SecpReadIdpCacheEntry"}
+{"/rva":509912,"/size":0,"/vaddr":6442960856,"@id":"__imp_LeaveCriticalSection"}
+{"/rva":509448,"/size":0,"/vaddr":6442960392,"@id":"__imp_VirtualFree"}
+{"/rva":578256,"/size":0,"/vaddr":6443029200,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}

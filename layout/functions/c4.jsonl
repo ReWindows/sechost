@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":402440,"/size":168,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11308,"/size":156,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297152,"/size":48,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105204,"/size":252,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406484,"/size":64,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318176,"/size":220,"@id":"RCreateWowService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171283,"/size":18,"@id":"__imp_load_RpcServerUseProtseqW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322012,"/size":21,"@id":"tlx::_UndoSolo<<lambda_7169fed44f278afe17d98302533fc051> >::~_UndoSolo<<lambda_7169fed44f278afe17d98302533fc051> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397656,"/size":168,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11004,"/size":156,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297056,"/size":48,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104900,"/size":252,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401700,"/size":64,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318080,"/size":220,"@id":"RCreateWowService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171187,"/size":18,"@id":"__imp_load_RpcServerUseProtseqW"}

@@ -1,13 +1,11 @@
 {"/rva":7372,"/size":204,"/vaddr":6442458316,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapSz@G@@@Z"}
-{"/rva":537568,"/size":0,"/vaddr":6442988512,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
-{"/rva":531264,"/size":0,"/vaddr":6442982208,"@id":"??_C@_1CG@KNKKKOAB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAE?$AAv?$AAe?$AAn?$AAt@"}
-{"/rva":51488,"/size":708,"/vaddr":6442502432,"@id":"?EtwpCheckForEnoughFreeSpace@@YAKPEBGKKKK@Z"}
-{"/rva":22816,"/size":444,"/vaddr":6442473760,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":29488,"/size":368,"/vaddr":6442480432,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
-{"/rva":386976,"/size":0,"/vaddr":6442837920,"@id":"?SetBkMode@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
-{"/rva":630784,"/size":0,"/vaddr":6443081728,"@id":"?g_FuncAddress@WARBIRD@@3PAPEAXA"}
-{"/rva":386976,"/size":0,"/vaddr":6442837920,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
-{"/rva":514888,"/size":0,"/vaddr":6442965832,"@id":"__imp_NtOpenKey"}
-{"/rva":514976,"/size":0,"/vaddr":6442965920,"@id":"__imp_NtSetInformationThread"}
-{"/rva":526224,"/size":0,"/vaddr":6442977168,"@id":"__sz_USERENV_dll"}
-{"/procedure_size":16,"/rva":167696,"/size":16,"/vaddr":6442618640,"@id":"tlx::make_undo<<lambda_8ab486f344800a74994338705ae940c3> >"}
+{"/rva":527104,"/size":0,"/vaddr":6442978048,"@id":"??_C@_1CG@KNKKKOAB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAE?$AAv?$AAe?$AAn?$AAt@"}
+{"/rva":51184,"/size":708,"/vaddr":6442502128,"@id":"?EtwpCheckForEnoughFreeSpace@@YAKPEBGKKKK@Z"}
+{"/rva":22512,"/size":444,"/vaddr":6442473456,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/rva":29184,"/size":368,"/vaddr":6442480128,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
+{"/rva":382192,"/size":0,"/vaddr":6442833136,"@id":"?SetBkMode@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
+{"/rva":626688,"/size":0,"/vaddr":6443077632,"@id":"?g_FuncAddress@WARBIRD@@3PAPEAXA"}
+{"/rva":382192,"/size":0,"/vaddr":6442833136,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
+{"/rva":510792,"/size":0,"/vaddr":6442961736,"@id":"__imp_NtOpenKey"}
+{"/rva":510880,"/size":0,"/vaddr":6442961824,"@id":"__imp_NtSetInformationThread"}
+{"/rva":522064,"/size":0,"/vaddr":6442973008,"@id":"__sz_USERENV_dll"}

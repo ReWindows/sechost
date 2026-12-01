@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":406656,"/size":76,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414872,"/size":40,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454705,"/size":34,"@id":"ControlServiceExW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365392,"/size":268,"@id":"LsaRetrievePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53688,"/size":112,"@id":"NotifyEventSubscriber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144136,"/size":116,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171355,"/size":18,"@id":"__imp_load_RpcImpersonateClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171391,"/size":18,"@id":"__imp_load_RpcRevertToSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401872,"/size":76,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410088,"/size":40,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449921,"/size":34,"@id":"ControlServiceExW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360608,"/size":268,"@id":"LsaRetrievePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53384,"/size":112,"@id":"NotifyEventSubscriber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143976,"/size":116,"@id":"RtlStringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171259,"/size":18,"@id":"__imp_load_RpcImpersonateClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171295,"/size":18,"@id":"__imp_load_RpcRevertToSelf"}
