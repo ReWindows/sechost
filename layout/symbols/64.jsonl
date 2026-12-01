@@ -1,5 +1,5 @@
-{"/rva":146816,"/size":304,"/vaddr":6442597760,"@id":"EncodeAttributeName"}
-{"/rva":94672,"/size":112,"/vaddr":6442545616,"@id":"GetDefaultIdentityProvider"}
+{"/rva":146304,"/size":304,"/vaddr":6442597248,"@id":"EncodeAttributeName"}
+{"/rva":95936,"/size":112,"/vaddr":6442546880,"@id":"GetDefaultIdentityProvider"}
 {"/rva":248784,"/size":0,"/vaddr":6442699728,"@id":"__imp_AdjustTokenPrivileges"}
 {"/rva":248096,"/size":0,"/vaddr":6442699040,"@id":"__imp_DeviceIoControl"}
 {"/rva":249528,"/size":0,"/vaddr":6442700472,"@id":"__imp_RtlFreeAnsiString"}

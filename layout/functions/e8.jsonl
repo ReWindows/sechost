@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29896,"/size":520,"@id":"GetAppUserSID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50928,"/size":256,"@id":"LocalConvertSidToStringSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164521,"/size":28,"@id":"QueryServiceObjectSecurity$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180600,"/size":148,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27144,"/size":520,"@id":"GetAppUserSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48768,"/size":256,"@id":"LocalConvertSidToStringSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164009,"/size":28,"@id":"QueryServiceObjectSecurity$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180088,"/size":148,"@id":"StringCchCatW"}

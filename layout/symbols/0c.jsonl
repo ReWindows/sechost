@@ -1,6 +1,6 @@
 {"/rva":266020,"/size":0,"/vaddr":6442716964,"@id":"??_C@_13BFLGCPEB@?$AAP?$AA?$AA@"}
-{"/rva":194048,"/size":84,"/vaddr":6442644992,"@id":"CredGetSessionTypes"}
-{"/rva":187872,"/size":104,"/vaddr":6442638816,"@id":"LsaSetSecret"}
-{"/rva":176080,"/size":831,"/vaddr":6442627024,"@id":"TraceQueryInformation"}
+{"/rva":193536,"/size":84,"/vaddr":6442644480,"@id":"CredGetSessionTypes"}
+{"/rva":187360,"/size":104,"/vaddr":6442638304,"@id":"LsaSetSecret"}
+{"/rva":175568,"/size":831,"/vaddr":6442626512,"@id":"TraceQueryInformation"}
 {"/rva":352312,"/size":0,"/vaddr":6442803256,"@id":"__imp_EtwLogSysConfigRundown"}
 {"/rva":337464,"/size":0,"/vaddr":6442788408,"@id":"svcctl_handle"}
