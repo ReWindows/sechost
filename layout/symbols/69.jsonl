@@ -1,8 +1,8 @@
-{"/rva":527848,"/size":0,"/vaddr":6442978792,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
+{"/rva":528712,"/size":0,"/vaddr":6442979656,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
 {"/rva":17072,"/size":772,"/vaddr":6442468016,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":381232,"/size":344,"/vaddr":6442832176,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
 {"/procedure_size":40,"/rva":297947,"/size":40,"/vaddr":6442748891,"@id":"CreateServiceW$filt$1"}
 {"/rva":112968,"/size":808,"/vaddr":6442563912,"@id":"CredpDecodeSecretEx"}
 {"/rva":607104,"/size":0,"/vaddr":6443058048,"@id":"Feature_SystemCapability__private_featureState"}
-{"/rva":478008,"/size":0,"/vaddr":6442928952,"@id":"__imp_BCryptSetProperty"}
+{"/rva":478568,"/size":0,"/vaddr":6442929512,"@id":"__imp_BCryptSetProperty"}
 {"/procedure_size":199,"/rva":89944,"/size":199,"/vaddr":6442540888,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Reallocate"}

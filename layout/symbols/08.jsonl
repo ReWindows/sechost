@@ -1,5 +1,5 @@
 {"/rva":386888,"/size":392,"/vaddr":6442837832,"@id":"??$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
-{"/rva":544976,"/size":0,"/vaddr":6442995920,"@id":"??_C@_1GO@KBBICBDF@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
+{"/rva":545840,"/size":0,"/vaddr":6442996784,"@id":"??_C@_1GO@KBBICBDF@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
 {"/rva":418160,"/size":112,"/vaddr":6442869104,"@id":"??_GXmlComment@@UEAAPEAXI@Z"}
 {"/rva":607248,"/size":0,"/vaddr":6443058192,"@id":"?EtwpMaxLoggers@@3KA"}
 {"/rva":410024,"/size":44,"/vaddr":6442860968,"@id":"?IsWhitespace@@YAHG@Z"}
@@ -8,4 +8,4 @@
 {"/procedure_size":40,"/rva":133080,"/size":40,"/vaddr":6442584024,"@id":"ChangeServiceConfigW$filt$0"}
 {"/rva":195880,"/size":324,"/vaddr":6442646824,"@id":"GetValueType"}
 {"/procedure_size":35,"/rva":320488,"/size":35,"/vaddr":6442771432,"@id":"TraceQueryInformation$fin$0"}
-{"/rva":478248,"/size":0,"/vaddr":6442929192,"@id":"__imp_RtlSetGroupSecurityDescriptor"}
+{"/rva":478808,"/size":0,"/vaddr":6442929752,"@id":"__imp_RtlSetGroupSecurityDescriptor"}

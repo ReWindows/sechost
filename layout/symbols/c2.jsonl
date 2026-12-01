@@ -5,8 +5,8 @@
 {"/rva":96608,"/size":0,"/vaddr":6442547552,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
 {"/procedure_size":34,"/rva":299576,"/size":34,"/vaddr":6442750520,"@id":"QueryLocalUserServiceName$filt$0"}
 {"/rva":52120,"/size":408,"/vaddr":6442503064,"@id":"SecpReferenceIdpCache"}
-{"/rva":544608,"/size":0,"/vaddr":6442995552,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
-{"/rva":477960,"/size":0,"/vaddr":6442928904,"@id":"__imp_BCryptGenRandom"}
+{"/rva":545472,"/size":0,"/vaddr":6442996416,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
+{"/rva":478520,"/size":0,"/vaddr":6442929464,"@id":"__imp_BCryptGenRandom"}
 {"/rva":117700,"/size":44,"/vaddr":6442568644,"@id":"__raise_securityfailure"}
 {"/rva":606960,"/size":0,"/vaddr":6443057904,"@id":"gbDomainSidCached"}
 {"/procedure_size":248,"/rva":96352,"/size":248,"/vaddr":6442547296,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >"}
