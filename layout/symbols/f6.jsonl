@@ -3,7 +3,7 @@
 {"/rva":156912,"/size":60,"/vaddr":6442607856,"@id":"LocalGetStringForCondition"}
 {"/procedure_size":28,"/rva":106937,"/size":28,"/vaddr":6442557881,"@id":"OpenServiceW$filt$0"}
 {"/procedure_size":215,"/rva":59236,"/size":215,"/vaddr":6442510180,"@id":"ResolveCfgmgr32Imports"}
-{"/rva":327660,"/size":0,"/vaddr":6442778604,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":327676,"/size":0,"/vaddr":6442778620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":256064,"/size":0,"/vaddr":6442707008,"@id":"__imp_RpcBindingFromStringBindingW"}
 {"/rva":257856,"/size":0,"/vaddr":6442708800,"@id":"__imp_RtlAddAuditAccessObjectAce"}
 {"/rva":209456,"/size":0,"/vaddr":6442660400,"@id":"g_LsapBindingHandleSecurity"}

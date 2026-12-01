@@ -1,7 +1,7 @@
-{"/rva":193200,"/size":141,"/vaddr":6442644144,"@id":"AuditQuerySecurity"}
+{"/rva":193280,"/size":141,"/vaddr":6442644224,"@id":"AuditQuerySecurity"}
 {"/procedure_size":45,"/rva":105055,"/size":45,"/vaddr":6442555999,"@id":"EtwpDoEventCallbacks$filt$1"}
 {"/rva":39616,"/size":864,"/vaddr":6442490560,"@id":"InitializeSidLookupTable"}
-{"/rva":350464,"/size":0,"/vaddr":6442801408,"@id":"LocalSystemSid"}
+{"/rva":350472,"/size":0,"/vaddr":6442801416,"@id":"LocalSystemSid"}
 {"/rva":103338,"/size":12,"/vaddr":6442554282,"@id":"RtlVirtualUnwind"}
 {"/rva":101428,"/size":64,"/vaddr":6442552372,"@id":"ScWStrArraySize"}
 {"/rva":55236,"/size":132,"/vaddr":6442506180,"@id":"StringCbCopyW"}

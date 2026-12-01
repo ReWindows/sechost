@@ -1,6 +1,6 @@
 {"/rva":150676,"/size":56,"/vaddr":6442601620,"@id":"GetDigitFromChar2"}
 {"/rva":87264,"/size":176,"/vaddr":6442538208,"@id":"LsaEnumerateAccountRights"}
-{"/rva":189592,"/size":164,"/vaddr":6442640536,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
+{"/rva":189668,"/size":164,"/vaddr":6442640612,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
 {"/rva":61312,"/size":172,"/vaddr":6442512256,"@id":"OpenServiceA"}
-{"/rva":191568,"/size":64,"/vaddr":6442642512,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
+{"/rva":191648,"/size":64,"/vaddr":6442642592,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
 {"/rva":256648,"/size":0,"/vaddr":6442707592,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

@@ -1,6 +1,6 @@
-{"/rva":193488,"/size":106,"/vaddr":6442644432,"@id":"AuditSetPerUserPolicy"}
-{"/procedure_size":28,"/rva":198777,"/size":28,"/vaddr":6442649721,"@id":"CredWriteA$filt$0"}
-{"/rva":350408,"/size":0,"/vaddr":6442801352,"@id":"LsaLookupClientSidCacheEnabled"}
+{"/rva":193568,"/size":106,"/vaddr":6442644512,"@id":"AuditSetPerUserPolicy"}
+{"/procedure_size":28,"/rva":198857,"/size":28,"/vaddr":6442649801,"@id":"CredWriteA$filt$0"}
+{"/rva":350416,"/size":0,"/vaddr":6442801360,"@id":"LsaLookupClientSidCacheEnabled"}
 {"/rva":71232,"/size":256,"/vaddr":6442522176,"@id":"SetServiceStatus"}
 {"/rva":258096,"/size":0,"/vaddr":6442709040,"@id":"__imp_NtSetEvent"}
 {"/rva":258408,"/size":0,"/vaddr":6442709352,"@id":"__imp_RtlAcquireSRWLockShared"}
