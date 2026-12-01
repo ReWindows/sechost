@@ -1,0 +1,6 @@
+{"/rva":295320,"/size":0,"/vaddr":6442746264,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger?$AA@"}
+{"/procedure_size":28,"/rva":199743,"/size":28,"/vaddr":6442650687,"@id":"AuditSetSecurity$filt$0"}
+{"/rva":190556,"/size":156,"/vaddr":6442641500,"@id":"EtwpGetSvchostGroupByService"}
+{"/rva":154548,"/size":120,"/vaddr":6442605492,"@id":"GetFlags"}
+{"/rva":213872,"/size":0,"/vaddr":6442664816,"@id":"__imp_GetCurrentProcess"}
+{"/rva":213960,"/size":0,"/vaddr":6442664904,"@id":"__imp_GetThreadPriority"}

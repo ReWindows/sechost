@@ -1,0 +1,9 @@
+{"/rva":86752,"/size":0,"/vaddr":6442537696,"@id":"?ScWaitForStart@@YAKXZ"}
+{"/procedure_size":28,"/rva":167043,"/size":28,"/vaddr":6442617987,"@id":"ControlServiceExA$filt$0"}
+{"/rva":7312,"/size":0,"/vaddr":6442458256,"@id":"CredFree"}
+{"/rva":64284,"/size":364,"/vaddr":6442515228,"@id":"EtwpCleanupTraceLog"}
+{"/rva":177808,"/size":352,"/vaddr":6442628752,"@id":"EventAccessQuery"}
+{"/procedure_size":28,"/rva":108069,"/size":28,"/vaddr":6442559013,"@id":"OpenSCManagerA$filt$0"}
+{"/procedure_size":18,"/rva":91332,"/size":18,"/vaddr":6442542276,"@id":"ScMapRpcError"}
+{"/rva":213424,"/size":0,"/vaddr":6442664368,"@id":"__imp_strstr"}
+{"/rva":105338,"/size":14,"/vaddr":6442556282,"@id":"wcscmp"}
