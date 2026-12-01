@@ -1,16 +1,16 @@
-{"/rva":395308,"/size":176,"/vaddr":6442846252,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":395260,"/size":176,"/vaddr":6442846204,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
 {"/rva":541112,"/size":0,"/vaddr":6442992056,"@id":"??_C@_1BC@MEJFNJJE@?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr?$AA?$AA@"}
 {"/rva":530464,"/size":0,"/vaddr":6442981408,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
 {"/rva":490488,"/size":0,"/vaddr":6442941432,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs?$AA?$AA@"}
-{"/rva":325652,"/size":848,"/vaddr":6442776596,"@id":"?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":101884,"/size":0,"/vaddr":6442552828,"@id":"?MemoryFree@@YAXPEAX@Z"}
-{"/rva":130576,"/size":16,"/vaddr":6442581520,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":179720,"/size":120,"/vaddr":6442630664,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":427580,"/size":32,"/vaddr":6442878524,"@id":"?setMode@XmlParserState@@QEAAXW4_XML_MODE@@@Z"}
+{"/rva":325604,"/size":852,"/vaddr":6442776548,"@id":"?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":101980,"/size":0,"/vaddr":6442552924,"@id":"?MemoryFree@@YAXPEAX@Z"}
+{"/rva":130672,"/size":16,"/vaddr":6442581616,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":179672,"/size":120,"/vaddr":6442630616,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":427532,"/size":32,"/vaddr":6442878476,"@id":"?setMode@XmlParserState@@QEAAXW4_XML_MODE@@@Z"}
 {"/rva":31292,"/size":340,"/vaddr":6442482236,"@id":"LsaInternalClientLookupSids"}
-{"/procedure_size":401,"/rva":65120,"/size":401,"/vaddr":6442516064,"@id":"ScClientBindToServer"}
+{"/procedure_size":401,"/rva":65216,"/size":401,"/vaddr":6442516160,"@id":"ScClientBindToServer"}
 {"/rva":526688,"/size":0,"/vaddr":6442977632,"@id":"UmsEventGuid"}
 {"/rva":481360,"/size":0,"/vaddr":6442932304,"@id":"__imp_GetSystemDirectoryW"}
 {"/rva":482616,"/size":0,"/vaddr":6442933560,"@id":"__imp_RtlCopySid"}
 {"/rva":606712,"/size":0,"/vaddr":6443057656,"@id":"g_fUpdatingIdpCache"}
-{"/procedure_size":62,"/rva":98212,"/size":62,"/vaddr":6442549156,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER * __ptr64,void (__cdecl*)(_TP_TIMER * __ptr64),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER * __ptr64,0,std::nullptr_t> >::reset"}
+{"/procedure_size":62,"/rva":98308,"/size":62,"/vaddr":6442549252,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER * __ptr64,void (__cdecl*)(_TP_TIMER * __ptr64),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER * __ptr64,0,std::nullptr_t> >::reset"}

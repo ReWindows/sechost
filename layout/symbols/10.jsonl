@@ -1,20 +1,20 @@
-{"/procedure_size":30,"/rva":353712,"/size":30,"/vaddr":6442804656,"@id":"<lambda_74900582371bb26b135d7f7a3ba0da76>::<lambda_invoker_cdecl>"}
+{"/procedure_size":30,"/rva":353664,"/size":30,"/vaddr":6442804608,"@id":"<lambda_74900582371bb26b135d7f7a3ba0da76>::<lambda_invoker_cdecl>"}
 {"/rva":492892,"/size":0,"/vaddr":6442943836,"@id":"??_C@_15NCEILIAF@?$AAn?$AAx?$AA?$AA@"}
-{"/rva":42500,"/size":0,"/vaddr":6442493444,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/rva":38320,"/size":0,"/vaddr":6442489264,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/rva":42596,"/size":0,"/vaddr":6442493540,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/rva":38480,"/size":0,"/vaddr":6442489424,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
 {"/rva":34768,"/size":0,"/vaddr":6442485712,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/rva":375200,"/size":64,"/vaddr":6442826144,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
-{"/rva":427356,"/size":156,"/vaddr":6442878300,"@id":"?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ"}
-{"/procedure_size":28,"/rva":343884,"/size":28,"/vaddr":6442794828,"@id":"AuditEnumerateSubCategories$filt$0"}
-{"/rva":348496,"/size":75,"/vaddr":6442799440,"@id":"CredProfileLoaded"}
-{"/rva":349200,"/size":283,"/vaddr":6442800144,"@id":"CredReadDomainCredentialsA"}
-{"/procedure_size":39,"/rva":99872,"/size":39,"/vaddr":6442550816,"@id":"DeferredUnregisterCallback"}
-{"/rva":91744,"/size":88,"/vaddr":6442542688,"@id":"LsaLookupClientDeleteSidCache"}
-{"/rva":314336,"/size":745,"/vaddr":6442765280,"@id":"QueryLocalUserServiceName"}
-{"/procedure_size":159,"/rva":396564,"/size":159,"/vaddr":6442847508,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_fd597066dd6cb9637b3c933fd0cb151d>,<lambda_1e83f2921c3f0da112e7c53d86c8c8fe> >"}
-{"/rva":126696,"/size":232,"/vaddr":6442577640,"@id":"_CRT_INIT"}
+{"/rva":375152,"/size":64,"/vaddr":6442826096,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
+{"/rva":427308,"/size":156,"/vaddr":6442878252,"@id":"?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ"}
+{"/procedure_size":28,"/rva":343836,"/size":28,"/vaddr":6442794780,"@id":"AuditEnumerateSubCategories$filt$0"}
+{"/rva":348448,"/size":75,"/vaddr":6442799392,"@id":"CredProfileLoaded"}
+{"/rva":349152,"/size":283,"/vaddr":6442800096,"@id":"CredReadDomainCredentialsA"}
+{"/procedure_size":39,"/rva":99968,"/size":39,"/vaddr":6442550912,"@id":"DeferredUnregisterCallback"}
+{"/rva":91840,"/size":88,"/vaddr":6442542784,"@id":"LsaLookupClientDeleteSidCache"}
+{"/rva":314288,"/size":745,"/vaddr":6442765232,"@id":"QueryLocalUserServiceName"}
+{"/procedure_size":159,"/rva":396516,"/size":159,"/vaddr":6442847460,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_fd597066dd6cb9637b3c933fd0cb151d>,<lambda_1e83f2921c3f0da112e7c53d86c8c8fe> >"}
+{"/rva":126792,"/size":232,"/vaddr":6442577736,"@id":"_CRT_INIT"}
 {"/rva":545184,"/size":0,"/vaddr":6442996128,"@id":"_GUID_9a8f222b_12c6_42b8_9c51_a390e368e0d6"}
-{"/procedure_size":16,"/rva":133515,"/size":16,"/vaddr":6442584459,"@id":"__DllMainCRTStartup$fin$5"}
+{"/procedure_size":16,"/rva":133611,"/size":16,"/vaddr":6442584555,"@id":"__DllMainCRTStartup$fin$5"}
 {"/rva":482176,"/size":0,"/vaddr":6442933120,"@id":"__imp_DbgPrintEx"}
 {"/rva":545336,"/size":0,"/vaddr":6442996280,"@id":"__pfnDliFailureHook2"}
 {"/rva":480432,"/size":0,"/vaddr":6442931376,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

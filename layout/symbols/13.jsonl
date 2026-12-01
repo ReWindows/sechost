@@ -1,11 +1,11 @@
 {"/rva":541232,"/size":0,"/vaddr":6442992176,"@id":"??_C@_1BE@PJHKNDNO@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
 {"/rva":541536,"/size":0,"/vaddr":6442992480,"@id":"??_C@_1BK@MMBBMFOB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAa?$AAn?$AAd?$AA?5?$AAs?$AAi?$AAd?$AA?$AA@"}
-{"/rva":409072,"/size":0,"/vaddr":6442860016,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":415520,"/size":172,"/vaddr":6442866464,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":409024,"/size":0,"/vaddr":6442859968,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":415472,"/size":172,"/vaddr":6442866416,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
 {"/rva":436688,"/size":0,"/vaddr":6442887632,"@id":"EtwpGuidMap"}
-{"/rva":45840,"/size":320,"/vaddr":6442496784,"@id":"I_ScSendPnPMessage"}
-{"/rva":91876,"/size":92,"/vaddr":6442542820,"@id":"LsaLookupInitialize"}
-{"/rva":107088,"/size":256,"/vaddr":6442558032,"@id":"LsaQueryInformationPolicy"}
-{"/rva":572672,"/size":0,"/vaddr":6443023616,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":45936,"/size":320,"/vaddr":6442496880,"@id":"I_ScSendPnPMessage"}
+{"/rva":91972,"/size":92,"/vaddr":6442542916,"@id":"LsaLookupInitialize"}
+{"/rva":107184,"/size":256,"/vaddr":6442558128,"@id":"LsaQueryInformationPolicy"}
+{"/rva":572656,"/size":0,"/vaddr":6443023600,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":480800,"/size":0,"/vaddr":6442931744,"@id":"__imp_VirtualFreeEx"}
-{"/procedure_size":32,"/rva":78084,"/size":32,"/vaddr":6442529028,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
+{"/procedure_size":32,"/rva":78180,"/size":32,"/vaddr":6442529124,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
