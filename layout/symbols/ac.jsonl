@@ -1,5 +1,5 @@
-{"/rva":492336,"/size":0,"/vaddr":6442943280,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
-{"/rva":525128,"/size":0,"/vaddr":6442976072,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
+{"/rva":492592,"/size":0,"/vaddr":6442943536,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
+{"/rva":525432,"/size":0,"/vaddr":6442976376,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
 {"/rva":36436,"/size":440,"/vaddr":6442487380,"@id":"?EtwpHeapResortFromTop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
 {"/rva":326400,"/size":68,"/vaddr":6442777344,"@id":"?EtwpHeapRundown@@YAJKW4_HEAP_RUNDOWN_CLASS@@@Z"}
 {"/rva":45724,"/size":0,"/vaddr":6442496668,"@id":"?EtwpValidateLogFileMode@@YAKPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
@@ -12,5 +12,5 @@
 {"/procedure_size":117,"/rva":31428,"/size":117,"/vaddr":6442482372,"@id":"EtwpInsertBuffer"}
 {"/rva":79472,"/size":436,"/vaddr":6442530416,"@id":"FContainCallBackAce"}
 {"/rva":627048,"/size":0,"/vaddr":6443077992,"@id":"__imp_AppContainerDeriveSidFromMoniker"}
-{"/rva":476528,"/size":0,"/vaddr":6442927472,"@id":"__imp_RtlCheckTokenCapability"}
+{"/rva":476784,"/size":0,"/vaddr":6442927728,"@id":"__imp_RtlCheckTokenCapability"}
 {"/rva":122585,"/size":18,"/vaddr":6442573529,"@id":"__imp_load_I_RpcMapWin32Status"}

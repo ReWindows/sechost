@@ -4,11 +4,11 @@
 {"/rva":604064,"/size":0,"/vaddr":6443055008,"@id":"?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA"}
 {"/rva":189784,"/size":124,"/vaddr":6442640728,"@id":"LsaLookupClientFindCacheEntryByName"}
 {"/rva":201064,"/size":120,"/vaddr":6442652008,"@id":"SddlpReAlloc"}
-{"/rva":542208,"/size":0,"/vaddr":6442993152,"@id":"_GUID_00000037_0000_0000_c000_000000000046"}
-{"/rva":475376,"/size":0,"/vaddr":6442926320,"@id":"__imp_InitializeProcThreadAttributeList"}
-{"/rva":476576,"/size":0,"/vaddr":6442927520,"@id":"__imp_LdrQueryModuleServiceTags"}
+{"/rva":542512,"/size":0,"/vaddr":6442993456,"@id":"_GUID_00000037_0000_0000_c000_000000000046"}
+{"/rva":475632,"/size":0,"/vaddr":6442926576,"@id":"__imp_InitializeProcThreadAttributeList"}
+{"/rva":476832,"/size":0,"/vaddr":6442927776,"@id":"__imp_LdrQueryModuleServiceTags"}
 {"/rva":626928,"/size":0,"/vaddr":6443077872,"@id":"__imp_RpcStringBindingComposeW"}
-{"/rva":476680,"/size":0,"/vaddr":6442927624,"@id":"__imp_RtlSetLastWin32Error"}
+{"/rva":476936,"/size":0,"/vaddr":6442927880,"@id":"__imp_RtlSetLastWin32Error"}
 {"/rva":123101,"/size":139,"/vaddr":6442574045,"@id":"__imp_load_SystemFunction028"}
 {"/rva":603792,"/size":0,"/vaddr":6443054736,"@id":"g_pfnResultLoggingCallback"}
-{"/rva":475408,"/size":0,"/vaddr":6442926352,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":475664,"/size":0,"/vaddr":6442926608,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

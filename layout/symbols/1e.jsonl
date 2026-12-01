@@ -1,5 +1,5 @@
 {"/rva":91296,"/size":0,"/vaddr":6442542240,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBG@Z"}
-{"/rva":537992,"/size":0,"/vaddr":6442988936,"@id":"??_C@_1DC@PPAFKDJK@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi@"}
+{"/rva":538296,"/size":0,"/vaddr":6442989240,"@id":"??_C@_1DC@PPAFKDJK@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi@"}
 {"/rva":396304,"/size":128,"/vaddr":6442847248,"@id":"?GetIids@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
 {"/rva":126048,"/size":0,"/vaddr":6442576992,"@id":"?GetTrustLevel@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAW4TrustLevel@@@Z"}
 {"/procedure_size":34,"/rva":339452,"/size":34,"/vaddr":6442790396,"@id":"CredGetTargetInfoA$filt$0"}
@@ -8,8 +8,8 @@
 {"/rva":328928,"/size":248,"/vaddr":6442779872,"@id":"LsaSetInformationPolicy"}
 {"/rva":333504,"/size":93,"/vaddr":6442784448,"@id":"LspUpdatePrivateData"}
 {"/rva":122783,"/size":12,"/vaddr":6442573727,"@id":"RpcBindingBind"}
-{"/rva":522992,"/size":0,"/vaddr":6442973936,"@id":"SplitIoGuid"}
-{"/rva":474880,"/size":0,"/vaddr":6442925824,"@id":"__imp_DelayLoadFailureHook"}
-{"/rva":474984,"/size":0,"/vaddr":6442925928,"@id":"__imp_GetFullPathNameW"}
+{"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"SplitIoGuid"}
+{"/rva":475136,"/size":0,"/vaddr":6442926080,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":475240,"/size":0,"/vaddr":6442926184,"@id":"__imp_GetFullPathNameW"}
 {"/rva":122148,"/size":52,"/vaddr":6442573092,"@id":"_onexit"}
-{"/rva":475080,"/size":0,"/vaddr":6442926024,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":475336,"/size":0,"/vaddr":6442926280,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

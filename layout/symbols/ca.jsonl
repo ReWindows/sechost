@@ -1,7 +1,7 @@
-{"/rva":524244,"/size":0,"/vaddr":6442975188,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU@"}
-{"/rva":524176,"/size":0,"/vaddr":6442975120,"@id":"??_C@_15MBOGIADG@?$AAF?$AAW@"}
-{"/rva":538144,"/size":0,"/vaddr":6442989088,"@id":"??_C@_19KLMLHLJG@?$AAN?$AAo?$AAn?$AAe@"}
-{"/rva":538272,"/size":0,"/vaddr":6442989216,"@id":"??_C@_1BG@OBKGGCBE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA7?$AA?$CJ@"}
+{"/rva":524548,"/size":0,"/vaddr":6442975492,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU@"}
+{"/rva":524480,"/size":0,"/vaddr":6442975424,"@id":"??_C@_15MBOGIADG@?$AAF?$AAW@"}
+{"/rva":538448,"/size":0,"/vaddr":6442989392,"@id":"??_C@_19KLMLHLJG@?$AAN?$AAo?$AAn?$AAe@"}
+{"/rva":538576,"/size":0,"/vaddr":6442989520,"@id":"??_C@_1BG@OBKGGCBE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA7?$AA?$CJ@"}
 {"/rva":374288,"/size":220,"/vaddr":6442825232,"@id":"?AddOptionDataOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K0@Z"}
 {"/rva":126208,"/size":32,"/vaddr":6442577152,"@id":"?QueryInterface@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":185536,"/size":32,"/vaddr":6442636480,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
@@ -9,5 +9,5 @@
 {"/rva":304896,"/size":162,"/vaddr":6442755840,"@id":"I_ScRegisterPreshutdownRestart"}
 {"/rva":319328,"/size":256,"/vaddr":6442770272,"@id":"RemoveTraceCallback"}
 {"/procedure_size":18,"/rva":129674,"/size":18,"/vaddr":6442580618,"@id":"__DllMainCRTStartup$filt$4"}
-{"/rva":475128,"/size":0,"/vaddr":6442926072,"@id":"__imp_LoadLibraryExW"}
+{"/rva":475384,"/size":0,"/vaddr":6442926328,"@id":"__imp_LoadLibraryExW"}
 {"/rva":626960,"/size":0,"/vaddr":6443077904,"@id":"__imp_RpcSsDestroyClientContext"}

@@ -1,4 +1,4 @@
-{"/rva":486248,"/size":0,"/vaddr":6442937192,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger@"}
+{"/rva":486504,"/size":0,"/vaddr":6442937448,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger@"}
 {"/rva":389168,"/size":0,"/vaddr":6442840112,"@id":"??_E?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
 {"/rva":420144,"/size":64,"/vaddr":6442871088,"@id":"??_GXmlAttr@@UEAAPEAXI@Z"}
 {"/rva":323456,"/size":212,"/vaddr":6442774400,"@id":"?EtwpDeliverEventsLostEvent@@YAXPEAU_TRACELOG_CONTEXT@@_K@Z"}
@@ -12,8 +12,8 @@
 {"/rva":189224,"/size":20,"/vaddr":6442640168,"@id":"LsapApiReturnResult"}
 {"/rva":333356,"/size":148,"/vaddr":6442784300,"@id":"LsapStorePrivateData2"}
 {"/procedure_size":34,"/rva":127386,"/size":34,"/vaddr":6442578330,"@id":"QueryServiceStatusEx$filt$0"}
-{"/rva":577476,"/size":0,"/vaddr":6443028420,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
-{"/rva":475288,"/size":0,"/vaddr":6442926232,"@id":"__imp_CreateProcessW"}
+{"/rva":577780,"/size":0,"/vaddr":6443028724,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":475544,"/size":0,"/vaddr":6442926488,"@id":"__imp_CreateProcessW"}
 {"/rva":122993,"/size":18,"/vaddr":6442573937,"@id":"__imp_load_UuidIsNil"}
 {"/rva":124556,"/size":0,"/vaddr":6442575500,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":125568,"/size":32,"/vaddr":6442576512,"@id":"_guard_dispatch_icall_nop"}

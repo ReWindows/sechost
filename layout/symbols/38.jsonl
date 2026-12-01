@@ -3,9 +3,9 @@
 {"/procedure_size":96,"/rva":30408,"/size":96,"/vaddr":6442481352,"@id":"EtwpQueryLogger"}
 {"/rva":298080,"/size":36,"/vaddr":6442749024,"@id":"I_ScSetServiceBitsA"}
 {"/rva":297836,"/size":100,"/vaddr":6442748780,"@id":"StringCchLengthW"}
-{"/rva":475464,"/size":0,"/vaddr":6442926408,"@id":"__imp_RegQueryValueExW"}
+{"/rva":475720,"/size":0,"/vaddr":6442926664,"@id":"__imp_RegQueryValueExW"}
 {"/rva":627104,"/size":0,"/vaddr":6443078048,"@id":"__imp_RoOriginateError"}
-{"/rva":474720,"/size":0,"/vaddr":6442925664,"@id":"__imp__wcstoui64"}
+{"/rva":474976,"/size":0,"/vaddr":6442925920,"@id":"__imp__wcstoui64"}
 {"/rva":123729,"/size":18,"/vaddr":6442574673,"@id":"__imp_load_CoGetApartmentType"}
 {"/rva":627192,"/size":0,"/vaddr":6443078136,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":569240,"/size":0,"/vaddr":6443020184,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":569544,"/size":0,"/vaddr":6443020488,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLB"}

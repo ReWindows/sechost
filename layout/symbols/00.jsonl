@@ -1,4 +1,4 @@
-{"/rva":543944,"/size":0,"/vaddr":6442994888,"@id":"??_C@_1DA@FFJPCCBA@?$AAc?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?5?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn@"}
+{"/rva":544248,"/size":0,"/vaddr":6442995192,"@id":"??_C@_1DA@FFJPCCBA@?$AAc?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?5?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn@"}
 {"/rva":335392,"/size":112,"/vaddr":6442786336,"@id":"AuditQueryGlobalSaclW"}
 {"/rva":115552,"/size":32,"/vaddr":6442566496,"@id":"BuildSecurityDescriptorForSharingAccess"}
 {"/rva":19788,"/size":548,"/vaddr":6442470732,"@id":"I_ScQueryServiceTagInfo"}
@@ -7,8 +7,8 @@
 {"/rva":321184,"/size":16,"/vaddr":6442772128,"@id":"QueryAllTracesA"}
 {"/rva":97756,"/size":532,"/vaddr":6442548700,"@id":"SecpLoadIdpCache"}
 {"/rva":602208,"/size":0,"/vaddr":6443053152,"@id":"__hmod__api_ms_win_core_winrt_l1_1_0_dll"}
-{"/rva":476760,"/size":0,"/vaddr":6442927704,"@id":"__imp_EtwEnumerateProcessRegGuids"}
-{"/rva":475304,"/size":0,"/vaddr":6442926248,"@id":"__imp_OpenThreadToken"}
+{"/rva":477016,"/size":0,"/vaddr":6442927960,"@id":"__imp_EtwEnumerateProcessRegGuids"}
+{"/rva":475560,"/size":0,"/vaddr":6442926504,"@id":"__imp_OpenThreadToken"}
 {"/rva":123029,"/size":18,"/vaddr":6442573973,"@id":"__imp_load_UuidCreate"}
 {"/procedure_size":34,"/rva":126792,"/size":34,"/vaddr":6442577736,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
 {"/rva":627040,"/size":0,"/vaddr":6443077984,"@id":"USERENV_NULL_THUNK_DATA_DLA"}
