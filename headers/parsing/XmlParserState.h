@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from sechost.dll by Windissect. 9 member(s).
+// Reconstructed from sechost.dll by Windissect. 10 member(s).
 class XmlParserState {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?abandonCur@XmlParserState@@QEAAXXZ
     void abandonCur();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getMode@XmlParserState@@QEAA?AW4_XML_MODE@@XZ
+    int getMode();
     // Category: Method | Source: PDB Internal
     // Symbol: ?popMode@XmlParserState@@QEAAXXZ
     void popMode();

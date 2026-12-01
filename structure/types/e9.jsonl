@@ -1,1 +1,1 @@
-{"@id":"XmlProcInst","confidence":"certain","evidence_symbol":"?parsePassive@XmlProcInst@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"XmlProcInst","size":40,"source":"pe-allocation-vftable-dataflow"}
+{"@id":"XmlProcInst","confidence":"certain","evidence_symbol":"?shallowCopy@XmlProcInst@@UEAAPEAVXmlNode@@XZ","identity":"vftable","kind":"allocation-size-evidence","name":"XmlProcInst","size":40,"source":"pe-allocation-vftable-dataflow"}

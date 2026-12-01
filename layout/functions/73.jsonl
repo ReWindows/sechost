@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":353600,"/size":100,"@id":"??$?0PEBD@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBD0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353700,"/size":56,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132560,"/size":32,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9648,"/size":300,"@id":"ControlServiceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134362,"/size":34,"@id":"CredWriteW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197808,"/size":156,"@id":"LsaLookupClientGrowTranslatedNamesList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134242,"/size":34,"@id":"LsaOpenPolicy$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370128,"/size":100,"@id":"??$?0PEBD@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBD0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370228,"/size":56,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101056,"/size":32,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92432,"/size":300,"@id":"ControlServiceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360268,"/size":34,"@id":"CredWriteW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168032,"/size":156,"@id":"LsaLookupClientGrowTranslatedNamesList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102865,"/size":34,"@id":"LsaOpenPolicy$filt$1"}

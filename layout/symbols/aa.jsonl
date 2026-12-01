@@ -1,7 +1,10 @@
-{"/rva":548400,"/size":0,"/vaddr":6442999344,"@id":"??_C@_1BE@MNHOIDFP@?$AAn?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
-{"/rva":36008,"/size":0,"/vaddr":6442486952,"@id":"?EtwpGetCurrentBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
-{"/rva":50036,"/size":0,"/vaddr":6442500980,"@id":"?EtwpSendUmLogRequest@@YAKW4ETWTRACECONTROLCODE@@PEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":540128,"/size":0,"/vaddr":6442991072,"@id":"DefaultTraceSecurityGuid"}
-{"/rva":485256,"/size":0,"/vaddr":6442936200,"@id":"__imp_GetProcessMitigationPolicy"}
-{"/rva":638984,"/size":0,"/vaddr":6443089928,"@id":"__imp_SystemFunction004"}
-{"/rva":131319,"/size":12,"/vaddr":6442582263,"@id":"memcpy"}
+{"/rva":155584,"/size":32,"/vaddr":6442606528,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":564144,"/size":0,"/vaddr":6443015088,"@id":"??_C@_1BE@MNHOIDFP@?$AAn?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
+{"/rva":368256,"/size":48,"/vaddr":6442819200,"@id":"?CreateDIBSection@WARBIRD_DELAY_LOAD@@YAPEAUHBITMAP__@@PEAUHDC__@@PEBUtagBITMAPINFO@@IPEAPEAXPEAXK@Z"}
+{"/rva":58760,"/size":0,"/vaddr":6442509704,"@id":"?EtwpGetCurrentBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
+{"/rva":47512,"/size":0,"/vaddr":6442498456,"@id":"?EtwpSendUmLogRequest@@YAKW4ETWTRACECONTROLCODE@@PEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":555760,"/size":0,"/vaddr":6443006704,"@id":"DefaultTraceSecurityGuid"}
+{"/rva":500904,"/size":0,"/vaddr":6442951848,"@id":"__imp_GetProcessMitigationPolicy"}
+{"/rva":651272,"/size":0,"/vaddr":6443102216,"@id":"__imp_SystemFunction004"}
+{"/rva":627880,"/size":0,"/vaddr":6443078824,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
+{"/rva":99816,"/size":12,"/vaddr":6442550760,"@id":"memcpy"}

@@ -1,12 +1,13 @@
-{"/rva":387644,"/size":168,"/vaddr":6442838588,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$00@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":549264,"/size":0,"/vaddr":6443000208,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
-{"/rva":554208,"/size":0,"/vaddr":6443005152,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
-{"/rva":500632,"/size":0,"/vaddr":6442951576,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
-{"/rva":416928,"/size":64,"/vaddr":6442867872,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
-{"/rva":45280,"/size":0,"/vaddr":6442496224,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":110072,"/size":0,"/vaddr":6442561016,"@id":"?ScNotifyNdr@@YAKXZ"}
-{"/rva":615200,"/size":0,"/vaddr":6443066144,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
-{"/rva":199424,"/size":176,"/vaddr":6442650368,"@id":"LsaLookupClientRtlSplitNames"}
-{"/rva":588976,"/size":0,"/vaddr":6443039920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
-{"/rva":125062,"/size":18,"/vaddr":6442576006,"@id":"__imp_load_SystemFunction004"}
-{"/procedure_size":589,"/rva":89952,"/size":589,"/vaddr":6442540896,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > >::operator[]"}
+{"/rva":403264,"/size":168,"/vaddr":6442854208,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$00@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":565008,"/size":0,"/vaddr":6443015952,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
+{"/rva":570048,"/size":0,"/vaddr":6443020992,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
+{"/rva":514040,"/size":0,"/vaddr":6442964984,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
+{"/rva":434736,"/size":64,"/vaddr":6442885680,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
+{"/rva":31296,"/size":0,"/vaddr":6442482240,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":368640,"/size":48,"/vaddr":6442819584,"@id":"?GetDC@WARBIRD_DELAY_LOAD@@YAPEAUHDC__@@PEAUHWND__@@@Z"}
+{"/rva":431700,"/size":148,"/vaddr":6442882644,"@id":"?ScNotifyNdr@@YAKXZ"}
+{"/rva":336592,"/size":48,"/vaddr":6442787536,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/rva":627776,"/size":0,"/vaddr":6443078720,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
+{"/rva":169640,"/size":176,"/vaddr":6442620584,"@id":"LsaLookupClientRtlSplitNames"}
+{"/rva":603552,"/size":0,"/vaddr":6443054496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":99334,"/size":18,"/vaddr":6442550278,"@id":"__imp_load_SystemFunction004"}

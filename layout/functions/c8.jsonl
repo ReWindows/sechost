@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":183476,"/size":104,"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109520,"/size":16,"@id":"?getParent@XmlNode@@UEAAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134442,"/size":34,"@id":"AuditQueryPerUserPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61312,"/size":44,"@id":"LsaLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135138,"/size":34,"@id":"LsaLookupUserAccountType$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131368,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153240,"/size":104,"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328076,"/size":100,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328176,"/size":76,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94416,"/size":16,"@id":"?getParent@XmlNode@@UEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352137,"/size":34,"@id":"AuditQueryPerUserPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73424,"/size":44,"@id":"LsaLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103179,"/size":34,"@id":"LsaLookupUserAccountType$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99864,"/size":36,"@id":"__GSHandlerCheck"}

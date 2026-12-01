@@ -1,11 +1,10 @@
-{"/rva":538588,"/size":0,"/vaddr":6442989532,"@id":"??_C@_15DPDOADAK@?$AAT?$AAI@"}
-{"/rva":496608,"/size":0,"/vaddr":6442947552,"@id":"??_C@_1CO@IMLFIAEG@?$AAd?$AAe?$AAv?$AAi?$AAc?$AAe?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt@"}
-{"/rva":553632,"/size":0,"/vaddr":6443004576,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2@"}
-{"/rva":26576,"/size":0,"/vaddr":6442477520,"@id":"?EtwpQueryAllTraces@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAKK@Z"}
-{"/rva":385100,"/size":44,"/vaddr":6442836044,"@id":"?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/rva":356420,"/size":0,"/vaddr":6442807364,"@id":"?InternalRelease@?$ComPtr@UICoreApplication@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":350672,"/size":32,"/vaddr":6442801616,"@id":"CredUnprotectW"}
-{"/rva":553536,"/size":0,"/vaddr":6443004480,"@id":"_GUID_af86e2e0_b12d_4c6a_9c5a_d7aa65101e90"}
-{"/rva":131404,"/size":100,"/vaddr":6442582348,"@id":"__GSHandlerCheckCommon"}
-{"/rva":123759,"/size":18,"/vaddr":6442574703,"@id":"__imp_load_CoWaitForMultipleHandles"}
-{"/procedure_size":247,"/rva":96608,"/size":247,"/vaddr":6442547552,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > > > > >::_Insert_n"}
+{"/rva":554124,"/size":0,"/vaddr":6443005068,"@id":"??_C@_15DPDOADAK@?$AAT?$AAI@"}
+{"/rva":550136,"/size":0,"/vaddr":6443001080,"@id":"??_C@_1CO@IMLFIAEG@?$AAd?$AAe?$AAv?$AAi?$AAc?$AAe?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt@"}
+{"/rva":569376,"/size":0,"/vaddr":6443020320,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2@"}
+{"/rva":119180,"/size":292,"/vaddr":6442570124,"@id":"?EtwpQueryAllTraces@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAKK@Z"}
+{"/rva":401412,"/size":44,"/vaddr":6442852356,"@id":"?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/rva":372824,"/size":0,"/vaddr":6442823768,"@id":"?InternalRelease@?$ComPtr@UICoreApplication@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":120688,"/size":24,"/vaddr":6442571632,"@id":"CredUnprotectW"}
+{"/rva":569280,"/size":0,"/vaddr":6443020224,"@id":"_GUID_af86e2e0_b12d_4c6a_9c5a_d7aa65101e90"}
+{"/rva":99900,"/size":100,"/vaddr":6442550844,"@id":"__GSHandlerCheckCommon"}
+{"/rva":98019,"/size":18,"/vaddr":6442548963,"@id":"__imp_load_CoWaitForMultipleHandles"}

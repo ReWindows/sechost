@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from sechost.dll by Windissect. 10 member(s).
+// Reconstructed from sechost.dll by Windissect. 11 member(s).
 class IsolationContainer {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z
+    bool AddConsumerCapability(Capability const *, uint64_t);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z
     bool GetConsumesCapabilities(uint64_t, _SID_AND_ATTRIBUTES * *, unsigned long *, bool *) const;

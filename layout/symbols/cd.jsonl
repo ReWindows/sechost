@@ -1,8 +1,8 @@
-{"/rva":552304,"/size":0,"/vaddr":6443003248,"@id":"??_C@_1GI@HDGGDFHP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
-{"/rva":383144,"/size":76,"/vaddr":6442834088,"@id":"?clear@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAXXZ"}
-{"/procedure_size":34,"/rva":340561,"/size":34,"/vaddr":6442791505,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
-{"/procedure_size":360,"/rva":51956,"/size":360,"/vaddr":6442502900,"@id":"EtwpGetTimeZoneInformation"}
-{"/rva":112944,"/size":48,"/vaddr":6442563888,"@id":"IsValueSizeFixed"}
-{"/rva":198196,"/size":396,"/vaddr":6442649140,"@id":"LsaLookupClientInitializeSidCache"}
-{"/rva":485184,"/size":0,"/vaddr":6442936128,"@id":"__imp_GetCurrentThreadId"}
-{"/rva":639432,"/size":0,"/vaddr":6443090376,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":568048,"/size":0,"/vaddr":6443018992,"@id":"??_C@_1GI@HDGGDFHP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
+{"/rva":399464,"/size":76,"/vaddr":6442850408,"@id":"?clear@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":350705,"/size":34,"/vaddr":6442801649,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
+{"/procedure_size":360,"/rva":69432,"/size":360,"/vaddr":6442520376,"@id":"EtwpGetTimeZoneInformation"}
+{"/rva":185392,"/size":96,"/vaddr":6442636336,"@id":"IsValueSizeFixed"}
+{"/rva":168420,"/size":396,"/vaddr":6442619364,"@id":"LsaLookupClientInitializeSidCache"}
+{"/rva":500880,"/size":0,"/vaddr":6442951824,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":651720,"/size":0,"/vaddr":6443102664,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLA"}

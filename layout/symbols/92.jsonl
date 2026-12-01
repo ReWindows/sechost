@@ -1,9 +1,9 @@
-{"/rva":434960,"/size":0,"/vaddr":6442885904,"@id":"??_7WeakReferenceImpl@Details@WRL@Microsoft@@6B@"}
-{"/rva":395952,"/size":96,"/vaddr":6442846896,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
-{"/rva":616176,"/size":0,"/vaddr":6443067120,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":80280,"/size":328,"/vaddr":6442531224,"@id":"CacheDomainAndDnsDomainSids"}
-{"/rva":495784,"/size":0,"/vaddr":6442946728,"@id":"KernelRundownGuid"}
-{"/rva":9616,"/size":32,"/vaddr":6442460560,"@id":"NotifyServiceStatusChangeW"}
-{"/rva":122687,"/size":18,"/vaddr":6442573631,"@id":"__imp_load_RpcBindingFromStringBindingW"}
-{"/rva":123059,"/size":18,"/vaddr":6442574003,"@id":"__imp_load_RpcSmDestroyClientContext"}
-{"/procedure_size":12,"/rva":4272,"/size":12,"/vaddr":6442455216,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/rva":451256,"/size":0,"/vaddr":6442902200,"@id":"??_7WeakReferenceImpl@Details@WRL@Microsoft@@6B@"}
+{"/rva":411712,"/size":96,"/vaddr":6442862656,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
+{"/rva":628976,"/size":0,"/vaddr":6443079920,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":21900,"/size":324,"/vaddr":6442472844,"@id":"CacheDomainAndDnsDomainSids"}
+{"/rva":511920,"/size":0,"/vaddr":6442962864,"@id":"KernelRundownGuid"}
+{"/rva":84896,"/size":20,"/vaddr":6442535840,"@id":"NotifyServiceStatusChangeW"}
+{"/rva":96947,"/size":18,"/vaddr":6442547891,"@id":"__imp_load_RpcBindingFromStringBindingW"}
+{"/rva":97319,"/size":18,"/vaddr":6442548263,"@id":"__imp_load_RpcSmDestroyClientContext"}
+{"/procedure_size":12,"/rva":4864,"/size":12,"/vaddr":6442455808,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

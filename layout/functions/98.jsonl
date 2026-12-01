@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368280,"/size":212,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332516,"/size":604,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51304,"/size":72,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25776,"/size":255,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93920,"/size":12,"@id":"FreeTransientObjectSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340064,"/size":45,"@id":"PSECURITY_SOURCE_NAME_bind_XFG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415124,"/size":116,"@id":"ScAddWStrToWStrArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384840,"/size":212,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340408,"/size":584,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43612,"/size":255,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25168,"/size":12,"@id":"FreeTransientObjectSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349632,"/size":45,"@id":"PSECURITY_SOURCE_NAME_bind_XFG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430996,"/size":116,"@id":"ScAddWStrToWStrArray"}

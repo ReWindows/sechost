@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":426304,"/size":112,"@id":"??1XmlTagPair@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330404,"/size":100,"@id":"?EtwpRealtimeTransition@@YAKPEAU_WMI_LOGGER_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356692,"/size":312,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135024,"/size":34,"@id":"LsaLookupClose$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114556,"/size":340,"@id":"LsapRetrievePrivateData2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108864,"/size":32,"@id":"QueryAllTracesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133322,"/size":34,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444132,"/size":112,"@id":"??1XmlTagPair@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338180,"/size":100,"@id":"?EtwpRealtimeTransition@@YAKPEAU_WMI_LOGGER_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373096,"/size":308,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372880,"/size":116,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101463,"/size":34,"@id":"LsaLookupClose$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348228,"/size":412,"@id":"LsapRetrievePrivateData2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322736,"/size":32,"@id":"QueryAllTracesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103139,"/size":34,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}

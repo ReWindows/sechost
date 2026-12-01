@@ -1,5 +1,7 @@
-{"/rva":490536,"/size":0,"/vaddr":6442941480,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":548560,"/size":0,"/vaddr":6442999504,"@id":"??_C@_1BC@EMKNCMLN@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs@"}
-{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"?ScNotifyServiceStatusChangeLight@@YAKPEAUSC_HANDLE__@@KPEAU_SERVICE_NOTIFY_2W@@@Z"}
-{"/rva":485792,"/size":0,"/vaddr":6442936736,"@id":"__imp_IsValidSecurityDescriptor"}
-{"/rva":486952,"/size":0,"/vaddr":6442937896,"@id":"__imp_RtlFreeUnicodeString"}
+{"/rva":554384,"/size":0,"/vaddr":6443005328,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":564304,"/size":0,"/vaddr":6443015248,"@id":"??_C@_1BC@EMKNCMLN@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs@"}
+{"/rva":56736,"/size":224,"/vaddr":6442507680,"@id":"?EtwpRemovePlaybackEngineBufferReference@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":85844,"/size":0,"/vaddr":6442536788,"@id":"?ScNotifyServiceStatusChangeLight@@YAKPEAUSC_HANDLE__@@KPEAU_SERVICE_NOTIFY_2W@@@Z"}
+{"/rva":501448,"/size":0,"/vaddr":6442952392,"@id":"__imp_IsValidSecurityDescriptor"}
+{"/rva":502088,"/size":0,"/vaddr":6442953032,"@id":"__imp_RtlFreeUnicodeString"}
+{"/procedure_size":25,"/rva":4480,"/size":25,"/vaddr":6442455424,"@id":"`dynamic initializer for 'EtwpGlobalBufferReferenceTable''"}

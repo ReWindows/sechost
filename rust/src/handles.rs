@@ -5,7 +5,7 @@
 pub struct Capability { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct DeviceCapabilitySids { _opaque: [u8; 0] }
+pub struct ETWP_BUFFER_QUEUE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct IsolationApi_TelemetryHelper { _opaque: [u8; 0] }
@@ -86,6 +86,15 @@ pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_1___1__struct_IWeakReferenceSource__struct_Windows__Foundation__Collections__IIterable_struct_HSTRING { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class__long___cdecl_WaitForCompletion_struct_Windows__Foundation__IAsyncActionCompletedHandler__struct_Windows__Foundation__IAsyncAction__struct_Windows__Foundation__IAsyncAction____enum_tagCOWAIT_FLAGS__void_______2___FTMEventDelegate { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class__long___cdecl_WaitForCompletion_struct_Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__ApplicationModel__Core__RestrictedAppContainer_____struct_Windows__Foundation__IAsyncOperation_class_Windows__ApplicationModel__Core__RestrictedAppContainer______struct_Windows__Foundation__IAsyncOperation_class_Windows__ApplicationModel__Core__RestrictedAppContainer_______enum_tagCOWAIT_FLAGS__void_______2___FTMEventDelegate { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_Details_MakeAllocator_class__long___cdecl_WaitForCompletion_struct_Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult___struct_Windows__Foundation__IAsyncOperation_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult____struct_Windows__Foundation__IAsyncOperation_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult_____enum_tagCOWAIT_FLAGS__void_______2___FTMEventDelegate { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassBaseT_1 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -143,9 +152,6 @@ pub struct Microsoft_WRL_RuntimeClass_struct_Windows__Foundation__Collections__I
 pub struct Microsoft_WRL_Wrappers_HStringReference { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct MitigationOptionNames { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct MitigationOptions { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -174,6 +180,12 @@ pub struct SP_unsigned_short__class_SP_MEM_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TRACELOG_CONTEXT { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct TRACE_STREAM_CONTEXT { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct WARBIRD_DELAY_LOAD { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Windows_Foundation { _opaque: [u8; 0] }
@@ -260,6 +272,15 @@ pub struct XmlText { _opaque: [u8; 0] }
 pub struct lambda_003cee29089a4cc48f3dc5efe772f063 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_5035b992506f4af81a770c5842624510 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_6089f78501fa2a700e048392a9efae9d { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -270,6 +291,9 @@ pub struct lambda_9e1085e85d4cc44578c0a406426b19ad { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_c24a92934f4eb227d8d38f396df28faa { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_d51448ba32f8ef42e59400edd4566183 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fa64469882e503b6cffad8318f3c52cd { _opaque: [u8; 0] }
@@ -290,5 +314,17 @@ pub struct tlx { _opaque: [u8; 0] }
 pub struct utl { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct utl__HashTable_struct_ETW_BUFFER_HEADER_const____struct_utl__pair_struct_ETW_BUFFER_HEADER_const___const__struct_PROCESS_TRACE_BUFFER_REF_ENTRY___struct_utl__hash_struct_ETW_BUFFER_HEADER_const_____struct_utl__equal_to_struct_ETW_BUFFER_HEADER_const_____class_utl__allocator_struct_utl__pair_struct_ETW_BUFFER_HEADER_const___const__struct_PROCESS_TRACE_BUFFER_REF_ENTRY_____0 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct utl__HashTable_struct__GUID__struct_utl__pair_struct__GUID_const__struct__GUID___struct_EtwpGuidHash__struct_utl__equal_to_struct__GUID___class_utl__allocator_struct_utl__pair_struct__GUID_const__struct__GUID_____0 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_lock_guard_class_utl__mutex { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_unordered_map_struct_ETW_BUFFER_HEADER_const____struct_PROCESS_TRACE_BUFFER_REF_ENTRY__struct_utl__hash_struct_ETW_BUFFER_HEADER_const_____struct_utl__equal_to_struct_ETW_BUFFER_HEADER_const_____class_utl__allocator_struct_utl__pair_struct_ETW_BUFFER_HEADER_const___const__struct_PROCESS_TRACE_BUFFER_REF_ENTRY { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_vector_struct__WMI_BUFFER_HEADER_const____class_utl__allocator_struct__WMI_BUFFER_HEADER_const { _opaque: [u8; 0] }
 
