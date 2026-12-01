@@ -2,6 +2,6 @@
 {"/rva":639820,"/size":0,"/vaddr":6443090764,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/procedure_size":34,"/rva":450235,"/size":34,"/vaddr":6442901179,"@id":"AuditLookupCategoryNameW$filt$0"}
 {"/rva":382436,"/size":36,"/vaddr":6442833380,"@id":"RtlULongLongAdd"}
-{"/rva":510016,"/size":0,"/vaddr":6442960960,"@id":"__imp_GetComputerNameExW"}
-{"/rva":511400,"/size":0,"/vaddr":6442962344,"@id":"__imp_RtlInitUnicodeString"}
-{"/rva":510592,"/size":0,"/vaddr":6442961536,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}
+{"/rva":510600,"/size":0,"/vaddr":6442961544,"@id":"__imp_GetComputerNameExW"}
+{"/rva":511984,"/size":0,"/vaddr":6442962928,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":511176,"/size":0,"/vaddr":6442962120,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}

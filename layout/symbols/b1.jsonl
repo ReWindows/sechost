@@ -1,4 +1,4 @@
-{"/rva":519416,"/size":0,"/vaddr":6442970360,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
+{"/rva":520008,"/size":0,"/vaddr":6442970952,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
 {"/rva":433584,"/size":0,"/vaddr":6442884528,"@id":"??_EXmlStreamProcessor@@MEAAPEAXI@Z"}
 {"/rva":324732,"/size":180,"/vaddr":6442775676,"@id":"?_InsertAt@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@utl@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@2@@2@AEBU_InsertPosResult@12@PEAU?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@2@@Z"}
 {"/rva":164300,"/size":0,"/vaddr":6442615244,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@_K@Z"}
@@ -7,6 +7,6 @@
 {"/rva":109668,"/size":60,"/vaddr":6442560612,"@id":"CredrWrite"}
 {"/rva":93792,"/size":960,"/vaddr":6442544736,"@id":"EnumerateTraceGuidsEx"}
 {"/rva":130164,"/size":60,"/vaddr":6442581108,"@id":"RQueryServiceConfigW"}
-{"/rva":510512,"/size":0,"/vaddr":6442961456,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
+{"/rva":511096,"/size":0,"/vaddr":6442962040,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
 {"/rva":659472,"/size":0,"/vaddr":6443110416,"@id":"__imp_SystemFunction005"}
-{"/rva":509064,"/size":0,"/vaddr":6442960008,"@id":"__imp__purecall"}
+{"/rva":509648,"/size":0,"/vaddr":6442960592,"@id":"__imp__purecall"}

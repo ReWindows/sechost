@@ -1,5 +1,5 @@
-{"/rva":570016,"/size":0,"/vaddr":6443020960,"@id":"??_C@_1DA@LDIDOEIL@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAl?$AAo?$AAw?$AAl?$AAa?$AAb?$AAe?$AAl?$AAi?$AAm@"}
-{"/rva":576224,"/size":0,"/vaddr":6443027168,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
+{"/rva":570928,"/size":0,"/vaddr":6443021872,"@id":"??_C@_1DA@LDIDOEIL@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAl?$AAo?$AAw?$AAl?$AAa?$AAb?$AAe?$AAl?$AAi?$AAm@"}
+{"/rva":577136,"/size":0,"/vaddr":6443028080,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
 {"/rva":140016,"/size":716,"/vaddr":6442590960,"@id":"?EtwpLookupNextBufferIndex@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":382364,"/size":0,"/vaddr":6442833308,"@id":"?Reset@?$SP@GV?$SP_MEM@G@@@@QEAAXXZ"}
 {"/rva":395332,"/size":36,"/vaddr":6442846276,"@id":"?ToUint64@@YA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"}
@@ -9,7 +9,7 @@
 {"/rva":436636,"/size":544,"/vaddr":6442887580,"@id":"?parsePassive@XmlDocument@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
 {"/procedure_size":34,"/rva":450427,"/size":34,"/vaddr":6442901371,"@id":"CredDeleteW$filt$0"}
 {"/procedure_size":34,"/rva":450805,"/size":34,"/vaddr":6442901749,"@id":"QueryServiceConfig2A$filt$0"}
-{"/rva":511464,"/size":0,"/vaddr":6442962408,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
-{"/rva":508952,"/size":0,"/vaddr":6442959896,"@id":"__imp__ultow"}
-{"/rva":511576,"/size":0,"/vaddr":6442962520,"@id":"__xi_z"}
+{"/rva":512048,"/size":0,"/vaddr":6442962992,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
+{"/rva":509536,"/size":0,"/vaddr":6442960480,"@id":"__imp__ultow"}
+{"/rva":512160,"/size":0,"/vaddr":6442963104,"@id":"__xi_z"}
 {"/procedure_size":4,"/rva":451248,"/size":4,"/vaddr":6442902192,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''#1"}

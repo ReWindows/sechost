@@ -1,6 +1,6 @@
 {"/rva":5796,"/size":200,"/vaddr":6442456740,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@@Z"}
 {"/rva":415352,"/size":0,"/vaddr":6442866296,"@id":"??1?$MakeAllocator@VFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@Details@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":533480,"/size":0,"/vaddr":6442984424,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger@"}
+{"/rva":534072,"/size":0,"/vaddr":6442985016,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger@"}
 {"/rva":442368,"/size":64,"/vaddr":6442893312,"@id":"??_GXmlAttr@@UEAAPEAXI@Z"}
 {"/rva":339100,"/size":220,"/vaddr":6442790044,"@id":"?EtwpDeliverEventsLostEvent@@YAXPEAU_TRACELOG_CONTEXT@@_K@Z"}
 {"/rva":11408,"/size":632,"/vaddr":6442462352,"@id":"?EtwpSetupLogFileStreams@@YAKPEAU_TRACE_STREAM_HEAP@@KPEAPEAU_TRACELOG_CONTEXT@@_J2@Z"}
@@ -13,8 +13,8 @@
 {"/rva":361160,"/size":360,"/vaddr":6442812104,"@id":"LsaRetrievePrivateData_Old"}
 {"/rva":364840,"/size":148,"/vaddr":6442815784,"@id":"LsapStorePrivateData2"}
 {"/procedure_size":34,"/rva":449224,"/size":34,"/vaddr":6442900168,"@id":"QueryServiceStatusEx$filt$0"}
-{"/rva":613892,"/size":0,"/vaddr":6443064836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
-{"/rva":509560,"/size":0,"/vaddr":6442960504,"@id":"__imp_CreateProcessW"}
+{"/rva":614788,"/size":0,"/vaddr":6443065732,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":510144,"/size":0,"/vaddr":6442961088,"@id":"__imp_CreateProcessW"}
 {"/rva":171385,"/size":18,"/vaddr":6442622329,"@id":"__imp_load_UuidIsNil"}
 {"/rva":172810,"/size":0,"/vaddr":6442623754,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":447600,"/size":48,"/vaddr":6442898544,"@id":"_guard_dispatch_icall_nop"}

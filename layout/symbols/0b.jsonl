@@ -1,5 +1,5 @@
 {"/rva":319644,"/size":328,"/vaddr":6442770588,"@id":"??$_TryEmplace@AEBU_GUID@@AEBU1@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA?AU?$pair@V?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@utl@@_N@1@AEBU_GUID@@0@Z"}
-{"/rva":526440,"/size":0,"/vaddr":6442977384,"@id":"??_C@_15MEHGPIAC@?$AAR?$AAP@"}
+{"/rva":527032,"/size":0,"/vaddr":6442977976,"@id":"??_C@_15MEHGPIAC@?$AAR?$AAP@"}
 {"/rva":419364,"/size":68,"/vaddr":6442870308,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
 {"/rva":398596,"/size":2440,"/vaddr":6442849540,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
 {"/rva":137332,"/size":168,"/vaddr":6442588276,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
@@ -7,6 +7,6 @@
 {"/procedure_size":34,"/rva":448000,"/size":34,"/vaddr":6442898944,"@id":"I_ScQueryServiceTagInfo$filt$0"}
 {"/rva":641504,"/size":0,"/vaddr":6443092448,"@id":"LsaLookupClientSidCacheTable"}
 {"/rva":432992,"/size":96,"/vaddr":6442883936,"@id":"LsapFreeAesCipherValue"}
-{"/rva":613692,"/size":0,"/vaddr":6443064636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
-{"/rva":510176,"/size":0,"/vaddr":6442961120,"@id":"__imp_EventActivityIdControl"}
+{"/rva":614588,"/size":0,"/vaddr":6443065532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":510760,"/size":0,"/vaddr":6442961704,"@id":"__imp_EventActivityIdControl"}
 {"/rva":447175,"/size":12,"/vaddr":6442898119,"@id":"memset"}
