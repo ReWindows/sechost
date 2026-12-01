@@ -1,0 +1,10 @@
+{"/rva":286208,"/size":0,"/vaddr":6442737152,"@id":"ALPCGuid"}
+{"/rva":77180,"/size":384,"/vaddr":6442528124,"@id":"EtwpGetNextBuffer"}
+{"/rva":19424,"/size":272,"/vaddr":6442470368,"@id":"QueryServiceConfigW"}
+{"/rva":286464,"/size":0,"/vaddr":6442737408,"@id":"RegistryGuid"}
+{"/rva":157688,"/size":120,"/vaddr":6442608632,"@id":"RtlStringCchPrintfW"}
+{"/rva":249464,"/size":0,"/vaddr":6442700408,"@id":"__imp_NtQueryIntervalProfile"}
+{"/rva":249480,"/size":0,"/vaddr":6442700424,"@id":"__imp_NtTraceControl"}
+{"/rva":248352,"/size":0,"/vaddr":6442699296,"@id":"__imp_RegOpenKeyExA"}
+{"/rva":247376,"/size":0,"/vaddr":6442698320,"@id":"__imp_RpcBindingToStringBindingW"}
+{"/rva":248824,"/size":0,"/vaddr":6442699768,"@id":"__imp_RtlConvertSidToUnicodeString"}

@@ -1,0 +1,10 @@
+{"/rva":286256,"/size":0,"/vaddr":6442737200,"@id":"CritSecGuid"}
+{"/rva":186176,"/size":256,"/vaddr":6442637120,"@id":"LsaCreateSecret"}
+{"/rva":57184,"/size":96,"/vaddr":6442508128,"@id":"LsaLookupClose"}
+{"/rva":79920,"/size":428,"/vaddr":6442530864,"@id":"OpenTraceW"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"__imp_GetProcessHeap"}
+{"/rva":247592,"/size":0,"/vaddr":6442698536,"@id":"__imp_NdrClientCall2"}
+{"/rva":248896,"/size":0,"/vaddr":6442699840,"@id":"__imp_NlsMbCodePageTag"}
+{"/rva":248888,"/size":0,"/vaddr":6442699832,"@id":"__imp_RtlSubAuthoritySid"}
+{"/rva":247760,"/size":0,"/vaddr":6442698704,"@id":"__imp_wcsstr"}
+{"/rva":248160,"/size":0,"/vaddr":6442699104,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

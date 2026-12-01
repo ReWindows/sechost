@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20460,"/size":332,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34448,"/size":192,"@id":"CredpConvertCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94800,"/size":80,"@id":"CredpDecodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69636,"/size":456,"@id":"EtwpAddTraceStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":36,"@id":"LocalConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59100,"/size":296,"@id":"RtlStringCbCatW"}

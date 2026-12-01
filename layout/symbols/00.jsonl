@@ -1,0 +1,11 @@
+{"/rva":190976,"/size":96,"/vaddr":6442641920,"@id":"AuditQueryGlobalSaclW"}
+{"/rva":28656,"/size":32,"/vaddr":6442479600,"@id":"BuildSecurityDescriptorForSharingAccess"}
+{"/rva":78272,"/size":24,"/vaddr":6442529216,"@id":"ETL_VER_LESS_THAN_1_3"}
+{"/rva":7832,"/size":520,"/vaddr":6442458776,"@id":"I_ScQueryServiceTagInfo"}
+{"/rva":138520,"/size":408,"/vaddr":6442589464,"@id":"LsaLookupClientInsertCacheEntry"}
+{"/rva":338177,"/size":0,"/vaddr":6442789121,"@id":"LsaLookupClientSidCacheInitialized"}
+{"/rva":174416,"/size":16,"/vaddr":6442625360,"@id":"QueryAllTracesA"}
+{"/rva":26756,"/size":872,"/vaddr":6442477700,"@id":"SecpLoadIdpCache"}
+{"/rva":249840,"/size":0,"/vaddr":6442700784,"@id":"__guard_ss_verify_sp_fptr"}
+{"/rva":249488,"/size":0,"/vaddr":6442700432,"@id":"__imp_EtwEnumerateProcessRegGuids"}
+{"/rva":248280,"/size":0,"/vaddr":6442699224,"@id":"__imp_OpenThreadToken"}

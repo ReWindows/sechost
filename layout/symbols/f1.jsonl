@@ -1,0 +1,7 @@
+{"/rva":191072,"/size":176,"/vaddr":6442642016,"@id":"AuditQuerySecurity"}
+{"/rva":49840,"/size":816,"/vaddr":6442500784,"@id":"InitializeSidLookupTable"}
+{"/rva":338328,"/size":0,"/vaddr":6442789272,"@id":"LocalSystemSid"}
+{"/rva":96342,"/size":6,"/vaddr":6442547286,"@id":"RtlVirtualUnwind"}
+{"/rva":199760,"/size":56,"/vaddr":6442650704,"@id":"ScWStrArraySize"}
+{"/rva":68620,"/size":132,"/vaddr":6442519564,"@id":"StringCbCopyW"}
+{"/rva":249160,"/size":0,"/vaddr":6442700104,"@id":"__imp_RtlAddMandatoryAce"}
