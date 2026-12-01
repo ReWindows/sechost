@@ -1,7 +1,7 @@
-{"/rva":91332,"/size":0,"/vaddr":6442542276,"@id":"?ScMapRpcError@@YAKKK@Z"}
+{"/rva":92052,"/size":0,"/vaddr":6442542996,"@id":"?ScMapRpcError@@YAKKK@Z"}
 {"/rva":10304,"/size":416,"/vaddr":6442461248,"@id":"AuditComputeEffectivePolicyBySid"}
-{"/procedure_size":28,"/rva":202036,"/size":28,"/vaddr":6442652980,"@id":"CredGetSessionTypes$filt$0"}
-{"/rva":93232,"/size":48,"/vaddr":6442544176,"@id":"CredIsMarshaledCredentialW"}
-{"/rva":215504,"/size":0,"/vaddr":6442666448,"@id":"__imp_RtlCompareUnicodeString"}
-{"/rva":214664,"/size":0,"/vaddr":6442665608,"@id":"__imp_RtlDllShutdownInProgress"}
-{"/rva":215472,"/size":0,"/vaddr":6442666416,"@id":"__imp_RtlGetSaclSecurityDescriptor"}
+{"/procedure_size":28,"/rva":200916,"/size":28,"/vaddr":6442651860,"@id":"CredGetSessionTypes$filt$0"}
+{"/rva":93952,"/size":48,"/vaddr":6442544896,"@id":"CredIsMarshaledCredentialW"}
+{"/rva":211408,"/size":0,"/vaddr":6442662352,"@id":"__imp_RtlCompareUnicodeString"}
+{"/rva":210568,"/size":0,"/vaddr":6442661512,"@id":"__imp_RtlDllShutdownInProgress"}
+{"/rva":211376,"/size":0,"/vaddr":6442662320,"@id":"__imp_RtlGetSaclSecurityDescriptor"}

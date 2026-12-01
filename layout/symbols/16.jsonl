@@ -1,8 +1,8 @@
-{"/rva":346048,"/size":0,"/vaddr":6442796992,"@id":"?g_hSCManager@@3PEAUSC_HANDLE__@@EA"}
-{"/rva":45820,"/size":500,"/vaddr":6442496764,"@id":"EtwpGenerateLogHeaderForRealtime"}
-{"/rva":184860,"/size":604,"/vaddr":6442635804,"@id":"EtwpSetWmiGuidSecurity"}
-{"/rva":154424,"/size":68,"/vaddr":6442605368,"@id":"GetDigitFromChar"}
-{"/procedure_size":28,"/rva":106776,"/size":28,"/vaddr":6442557720,"@id":"LsaInternalClientLookupSids$filt$0"}
+{"/rva":341952,"/size":0,"/vaddr":6442792896,"@id":"?g_hSCManager@@3PEAUSC_HANDLE__@@EA"}
+{"/rva":44620,"/size":500,"/vaddr":6442495564,"@id":"EtwpGenerateLogHeaderForRealtime"}
+{"/rva":183740,"/size":604,"/vaddr":6442634684,"@id":"EtwpSetWmiGuidSecurity"}
+{"/rva":153304,"/size":68,"/vaddr":6442604248,"@id":"GetDigitFromChar"}
+{"/procedure_size":28,"/rva":108072,"/size":28,"/vaddr":6442559016,"@id":"LsaInternalClientLookupSids$filt$0"}
 {"/rva":13640,"/size":0,"/vaddr":6442464584,"@id":"LsapLookupVerifyReturnedNames"}
-{"/rva":65568,"/size":640,"/vaddr":6442516512,"@id":"ProcessTrace"}
-{"/rva":215408,"/size":0,"/vaddr":6442666352,"@id":"__imp_RtlUnicodeToMultiByteSize"}
+{"/rva":49536,"/size":640,"/vaddr":6442500480,"@id":"ProcessTrace"}
+{"/rva":211312,"/size":0,"/vaddr":6442662256,"@id":"__imp_RtlUnicodeToMultiByteSize"}

@@ -1,6 +1,6 @@
-{"/rva":224640,"/size":0,"/vaddr":6442675584,"@id":"EtwpGuidMap"}
-{"/rva":82368,"/size":320,"/vaddr":6442533312,"@id":"I_ScSendPnPMessage"}
-{"/rva":95764,"/size":144,"/vaddr":6442546708,"@id":"LsaLookupInitialize"}
+{"/rva":220544,"/size":0,"/vaddr":6442671488,"@id":"EtwpGuidMap"}
+{"/rva":83088,"/size":320,"/vaddr":6442534032,"@id":"I_ScSendPnPMessage"}
+{"/rva":96484,"/size":144,"/vaddr":6442547428,"@id":"LsaLookupInitialize"}
 {"/rva":12832,"/size":256,"/vaddr":6442463776,"@id":"LsaQueryInformationPolicy"}
-{"/rva":316128,"/size":0,"/vaddr":6442767072,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
-{"/rva":213840,"/size":0,"/vaddr":6442664784,"@id":"__imp_VirtualFreeEx"}
+{"/rva":311840,"/size":0,"/vaddr":6442762784,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":209744,"/size":0,"/vaddr":6442660688,"@id":"__imp_VirtualFreeEx"}
