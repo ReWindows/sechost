@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125792,"/size":32,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109152,"/size":16,"@id":"?getContents@XmlNode@@UEAAPEAVXmlNodeSet@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128136,"/size":34,"@id":"CredProfileUnloaded$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342439,"/size":34,"@id":"CredWriteDomainCredentialsW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112560,"/size":80,"@id":"FreeOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202548,"/size":84,"@id":"IsEncodedAttributeChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114536,"/size":84,"@id":"LspSecureFreeSecretValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125808,"/size":32,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109168,"/size":16,"@id":"?getContents@XmlNode@@UEAAPEAVXmlNodeSet@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128152,"/size":34,"@id":"CredProfileUnloaded$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342471,"/size":34,"@id":"CredWriteDomainCredentialsW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112576,"/size":80,"@id":"FreeOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202564,"/size":84,"@id":"IsEncodedAttributeChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114552,"/size":84,"@id":"LspSecureFreeSecretValue"}

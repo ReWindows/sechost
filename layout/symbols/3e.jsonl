@@ -4,9 +4,9 @@
 {"/rva":533576,"/size":0,"/vaddr":6442984520,"@id":"??_C@_19OEJGHIEG@?$AAn?$AAo?$AAn?$AAe@"}
 {"/rva":521160,"/size":0,"/vaddr":6442972104,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy@"}
 {"/rva":485952,"/size":0,"/vaddr":6442936896,"@id":"??_C@_1BO@ODECIBLE@?$AAp?$AAr?$AAe?$AAf?$AAe?$AAr?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
-{"/rva":397968,"/size":208,"/vaddr":6442848912,"@id":"?GetView@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IVectorView@PEAUHSTRING__@@@345@@Z"}
-{"/rva":309200,"/size":572,"/vaddr":6442760144,"@id":"?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z"}
-{"/rva":377888,"/size":112,"/vaddr":6442828832,"@id":"?tolower@IsolationPolicy@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V23@@Z"}
-{"/procedure_size":266,"/rva":55368,"/size":266,"/vaddr":6442506312,"@id":"EtwpFlushLogger"}
-{"/rva":202144,"/size":28,"/vaddr":6442653088,"@id":"GetOperatorUnaryAtIndex"}
+{"/rva":398000,"/size":208,"/vaddr":6442848944,"@id":"?GetView@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IVectorView@PEAUHSTRING__@@@345@@Z"}
+{"/rva":309216,"/size":572,"/vaddr":6442760160,"@id":"?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z"}
+{"/rva":377920,"/size":112,"/vaddr":6442828864,"@id":"?tolower@IsolationPolicy@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V23@@Z"}
+{"/procedure_size":266,"/rva":55384,"/size":266,"/vaddr":6442506328,"@id":"EtwpFlushLogger"}
+{"/rva":202160,"/size":28,"/vaddr":6442653104,"@id":"GetOperatorUnaryAtIndex"}
 {"/rva":5820,"/size":68,"/vaddr":6442456764,"@id":"ULongAddStringSize"}
