@@ -1,8 +1,8 @@
-{"/rva":299248,"/size":0,"/vaddr":6442750192,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
+{"/rva":300112,"/size":0,"/vaddr":6442751056,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
 {"/rva":77392,"/size":280,"/vaddr":6442528336,"@id":"ControlServiceExW"}
 {"/procedure_size":28,"/rva":105429,"/size":28,"/vaddr":6442556373,"@id":"CredWriteW$filt$0"}
 {"/rva":22652,"/size":812,"/vaddr":6442473596,"@id":"EtwpSetupRealTimeContext"}
 {"/rva":141740,"/size":152,"/vaddr":6442592684,"@id":"LsaLookupClientGrowTranslatedNamesList"}
 {"/procedure_size":28,"/rva":105203,"/size":28,"/vaddr":6442556147,"@id":"LsaOpenPolicy$filt$1"}
-{"/rva":257456,"/size":0,"/vaddr":6442708400,"@id":"__imp_BCryptDestroyKey"}
-{"/rva":256808,"/size":0,"/vaddr":6442707752,"@id":"__imp_VirtualAllocEx"}
+{"/rva":258016,"/size":0,"/vaddr":6442708960,"@id":"__imp_BCryptDestroyKey"}
+{"/rva":257368,"/size":0,"/vaddr":6442708312,"@id":"__imp_VirtualAllocEx"}
