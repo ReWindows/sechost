@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195088,"/size":259,"@id":"CredReadByTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103684,"/size":28,"@id":"LsaOpenPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56288,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105162,"/size":28,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195104,"/size":259,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103716,"/size":28,"@id":"LsaOpenPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55696,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105194,"/size":28,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}

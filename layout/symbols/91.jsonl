@@ -1,7 +1,7 @@
 {"/rva":286016,"/size":0,"/vaddr":6442736960,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT?$AA?$AA@"}
-{"/procedure_size":34,"/rva":165125,"/size":34,"/vaddr":6442616069,"@id":"CreateServiceW$filt$0"}
-{"/rva":161764,"/size":248,"/vaddr":6442612708,"@id":"GetIntegrityLevel"}
-{"/rva":141584,"/size":88,"/vaddr":6442592528,"@id":"LsaLookupClientFreeTranslatedNames"}
+{"/procedure_size":34,"/rva":165141,"/size":34,"/vaddr":6442616085,"@id":"CreateServiceW$filt$0"}
+{"/rva":161780,"/size":248,"/vaddr":6442612724,"@id":"GetIntegrityLevel"}
+{"/rva":141600,"/size":88,"/vaddr":6442592544,"@id":"LsaLookupClientFreeTranslatedNames"}
 {"/rva":248040,"/size":0,"/vaddr":6442698984,"@id":"__imp_CompareStringOrdinal"}
 {"/rva":248064,"/size":0,"/vaddr":6442699008,"@id":"__imp_InitializeSRWLock"}
 {"/rva":249408,"/size":0,"/vaddr":6442700352,"@id":"__imp_NtTerminateProcess"}

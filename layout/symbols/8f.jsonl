@@ -1,5 +1,5 @@
-{"/rva":194000,"/size":243,"/vaddr":6442644944,"@id":"CredGetTargetInfoA"}
+{"/rva":194016,"/size":243,"/vaddr":6442644960,"@id":"CredGetTargetInfoA"}
 {"/rva":6944,"/size":216,"/vaddr":6442457888,"@id":"LsaOpenPolicy"}
-{"/procedure_size":28,"/rva":167303,"/size":28,"/vaddr":6442618247,"@id":"QueryUserServiceName$filt$0"}
+{"/procedure_size":28,"/rva":167319,"/size":28,"/vaddr":6442618263,"@id":"QueryUserServiceName$filt$0"}
 {"/rva":247504,"/size":0,"/vaddr":6442698448,"@id":"__imp_wcscmp"}
-{"/rva":101936,"/size":128,"/vaddr":6442552880,"@id":"__tailMerge_ext_ms_win_security_chambers_l1_1_0_dll"}
+{"/rva":101968,"/size":128,"/vaddr":6442552912,"@id":"__tailMerge_ext_ms_win_security_chambers_l1_1_0_dll"}
