@@ -1,9 +1,10 @@
-{"/rva":498928,"/size":0,"/vaddr":6442949872,"@id":"??_C@_0BP@CNALPNAB@Circular?5Kernel?5Context?5Logger@"}
+{"/rva":499824,"/size":0,"/vaddr":6442950768,"@id":"??_C@_0BP@CNALPNAB@Circular?5Kernel?5Context?5Logger@"}
 {"/rva":452664,"/size":0,"/vaddr":6442903608,"@id":"??_C@_1BC@BELPDGGJ@?$AA?$EA?$AAD?$AAE?$AAV?$AAI?$AAC?$AAE?$AA?4@"}
 {"/rva":461696,"/size":0,"/vaddr":6442912640,"@id":"??_C@_1EI@KBKAPKGG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu@"}
 {"/rva":86696,"/size":0,"/vaddr":6442537640,"@id":"?EtwpValidateBuffer@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":114004,"/size":579,"/vaddr":6442564948,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_STARTUPINFOEXW@@@Z"}
 {"/rva":22352,"/size":144,"/vaddr":6442473296,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/procedure_size":34,"/rva":276779,"/size":34,"/vaddr":6442727723,"@id":"CreateServiceA$filt$0"}
+{"/procedure_size":34,"/rva":277739,"/size":34,"/vaddr":6442728683,"@id":"CreateServiceA$filt$0"}
 {"/rva":17760,"/size":96,"/vaddr":6442468704,"@id":"LsapVerifyReturnedNames"}
 {"/rva":69536,"/size":80,"/vaddr":6442520480,"@id":"QueryServiceStatus"}
 {"/rva":450192,"/size":0,"/vaddr":6442901136,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}

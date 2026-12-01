@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85728,"/size":377,"@id":"?EtwpGetNextBuffer@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42040,"/size":99,"@id":"?_Assign_rv@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX$$QEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315600,"/size":84,"@id":"CredGetSessionTypes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309120,"/size":112,"@id":"LsaSetSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298016,"/size":827,"@id":"TraceQueryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316560,"/size":84,"@id":"CredGetSessionTypes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310080,"/size":112,"@id":"LsaSetSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298976,"/size":827,"@id":"TraceQueryInformation"}
