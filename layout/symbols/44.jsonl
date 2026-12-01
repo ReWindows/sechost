@@ -6,6 +6,8 @@
 {"/rva":12836,"/size":220,"/vaddr":6442463780,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":13468,"/size":0,"/vaddr":6442464412,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
 {"/rva":169824,"/size":708,"/vaddr":6442620768,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/rva":105552,"/size":0,"/vaddr":6442556496,"@id":"?SetBkMode@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
+{"/rva":581632,"/size":0,"/vaddr":6443032576,"@id":"?g_FuncAddress@WARBIRD@@3PAPEAXA"}
 {"/rva":105552,"/size":0,"/vaddr":6442556496,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
 {"/rva":468736,"/size":0,"/vaddr":6442919680,"@id":"__imp_NtOpenKey"}
 {"/rva":468824,"/size":0,"/vaddr":6442919768,"@id":"__imp_NtSetInformationThread"}
