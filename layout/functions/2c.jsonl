@@ -1,10 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":403096,"/size":136,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403128,"/size":136,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31908,"/size":137,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375808,"/size":48,"@id":"?GetUserPreferredUILanguages@WARBIRD_DELAY_LOAD@@YAHKPEAKPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435848,"/size":108,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342252,"/size":180,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171204,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188620,"/size":436,"@id":"GetOperatorIndexByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435880,"/size":108,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342284,"/size":180,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171284,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188700,"/size":436,"@id":"GetOperatorIndexByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34880,"/size":92,"@id":"I_QueryTagInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311360,"/size":160,"@id":"QueryServiceDynamicInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311440,"/size":160,"@id":"QueryServiceDynamicInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77744,"/size":176,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}

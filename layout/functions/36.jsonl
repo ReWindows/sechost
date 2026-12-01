@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":424896,"/size":128,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441548,"/size":44,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388876,"/size":1664,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338264,"/size":268,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323660,"/size":164,"@id":"?_InsertAt@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_InsertPosResult@12@PEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182096,"/size":128,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424928,"/size":128,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441580,"/size":44,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388908,"/size":1664,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338344,"/size":268,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323740,"/size":164,"@id":"?_InsertAt@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_InsertPosResult@12@PEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182176,"/size":128,"@id":"ConvertSDToStringSDRootDomainW"}

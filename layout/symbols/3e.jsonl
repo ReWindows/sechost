@@ -4,10 +4,10 @@
 {"/rva":575384,"/size":0,"/vaddr":6443026328,"@id":"??_C@_19OEJGHIEG@?$AAn?$AAo?$AAn?$AAe@"}
 {"/rva":565216,"/size":0,"/vaddr":6443016160,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy@"}
 {"/rva":559712,"/size":0,"/vaddr":6443010656,"@id":"??_C@_1BO@ODECIBLE@?$AAp?$AAr?$AAe?$AAf?$AAe?$AAr?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
-{"/rva":427104,"/size":208,"/vaddr":6442878048,"@id":"?GetView@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IVectorView@PEAUHSTRING__@@@345@@Z"}
-{"/rva":313036,"/size":572,"/vaddr":6442763980,"@id":"?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z"}
-{"/rva":407464,"/size":112,"/vaddr":6442858408,"@id":"?tolower@IsolationPolicy@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V23@@Z"}
+{"/rva":427136,"/size":208,"/vaddr":6442878080,"@id":"?GetView@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAU?$IVectorView@PEAUHSTRING__@@@345@@Z"}
+{"/rva":313116,"/size":572,"/vaddr":6442764060,"@id":"?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z"}
+{"/rva":407496,"/size":112,"/vaddr":6442858440,"@id":"?tolower@IsolationPolicy@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V23@@Z"}
 {"/procedure_size":289,"/rva":91448,"/size":289,"/vaddr":6442542392,"@id":"EtwpFlushLogger"}
-{"/rva":189104,"/size":28,"/vaddr":6442640048,"@id":"GetOperatorUnaryAtIndex"}
-{"/rva":103088,"/size":652,"/vaddr":6442554032,"@id":"LsapCrEncryptDataWithAES"}
-{"/rva":124622,"/size":98,"/vaddr":6442575566,"@id":"ULongAddStringSize"}
+{"/rva":189184,"/size":28,"/vaddr":6442640128,"@id":"GetOperatorUnaryAtIndex"}
+{"/rva":103176,"/size":652,"/vaddr":6442554120,"@id":"LsapCrEncryptDataWithAES"}
+{"/rva":124702,"/size":98,"/vaddr":6442575646,"@id":"ULongAddStringSize"}

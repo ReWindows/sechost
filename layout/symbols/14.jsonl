@@ -1,12 +1,12 @@
 {"/rva":525880,"/size":0,"/vaddr":6442976824,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
 {"/rva":565608,"/size":0,"/vaddr":6443016552,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
 {"/rva":50032,"/size":0,"/vaddr":6442500976,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":165108,"/size":100,"/vaddr":6442616052,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/rva":107392,"/size":32,"/vaddr":6442558336,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/rva":376228,"/size":0,"/vaddr":6442827172,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
+{"/rva":165188,"/size":100,"/vaddr":6442616132,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
+{"/rva":107472,"/size":32,"/vaddr":6442558416,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/rva":376260,"/size":0,"/vaddr":6442827204,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
 {"/procedure_size":1901,"/rva":61876,"/size":1901,"/vaddr":6442512820,"@id":"EtwpProcessLogHeader"}
-{"/rva":179212,"/size":192,"/vaddr":6442630156,"@id":"GtbpGetSubTreeOfElement"}
-{"/procedure_size":34,"/rva":347536,"/size":34,"/vaddr":6442798480,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/rva":179292,"/size":192,"/vaddr":6442630236,"@id":"GtbpGetSubTreeOfElement"}
+{"/procedure_size":34,"/rva":347568,"/size":34,"/vaddr":6442798512,"@id":"LsaEnumerateAccountRights$filt$0"}
 {"/rva":511288,"/size":0,"/vaddr":6442962232,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":510976,"/size":0,"/vaddr":6442961920,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":512400,"/size":0,"/vaddr":6442963344,"@id":"__imp_RtlAllocateAndInitializeSid"}

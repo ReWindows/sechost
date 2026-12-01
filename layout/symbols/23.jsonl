@@ -1,7 +1,7 @@
-{"/rva":376780,"/size":64,"/vaddr":6442827724,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":376812,"/size":64,"/vaddr":6442827756,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":575440,"/size":0,"/vaddr":6443026384,"@id":"??_C@_1BI@NKKDCBJB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAo?$AAr?$AA?5?$AAs?$AAi?$AAd@"}
 {"/rva":577536,"/size":0,"/vaddr":6443028480,"@id":"??_C@_1GO@DCPMOHIJ@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAB?$AAl?$AAo?$AAc?$AAk?$AAO?$AAn?$AAC?$AAo@"}
-{"/rva":200320,"/size":860,"/vaddr":6442651264,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
+{"/rva":200400,"/size":860,"/vaddr":6442651344,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
 {"/procedure_size":331,"/rva":63784,"/size":331,"/vaddr":6442514728,"@id":"EtwpMapEventToEventTrace"}
 {"/procedure_size":147,"/rva":91052,"/size":147,"/vaddr":6442541996,"@id":"ScLowerThreadPriorityAndResume"}
 {"/rva":510696,"/size":0,"/vaddr":6442961640,"@id":"__imp_OpenThread"}

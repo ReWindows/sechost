@@ -1,7 +1,7 @@
 {"/rva":63784,"/size":0,"/vaddr":6442514728,"@id":"?EtwpMapEventToEventTrace@@YAKPEAU_TRACELOG_CONTEXT@@PEAXPEAU_EVENT_TRACE@@KPEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":32808,"/size":0,"/vaddr":6442483752,"@id":"?ScCreateDispatchTableW@@YAKPEBU_SERVICE_TABLE_ENTRYW@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
-{"/rva":311216,"/size":112,"/vaddr":6442762160,"@id":"?ScSvcctrlThreadA@@YAKPEAU_THREAD_STARTUP_PARMSA@@@Z"}
-{"/rva":169212,"/size":344,"/vaddr":6442620156,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/rva":311296,"/size":112,"/vaddr":6442762240,"@id":"?ScSvcctrlThreadA@@YAKPEAU_THREAD_STARTUP_PARMSA@@@Z"}
+{"/rva":169292,"/size":344,"/vaddr":6442620236,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/rva":94784,"/size":16,"/vaddr":6442545728,"@id":"?getType@XmlTagPair@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":42288,"/size":1192,"/vaddr":6442493232,"@id":"EnableTraceEx2"}
 {"/procedure_size":363,"/rva":47512,"/size":363,"/vaddr":6442498456,"@id":"EtwpSendUmLogRequest"}
