@@ -6,7 +6,7 @@
 {"/procedure_size":34,"/rva":366364,"/size":34,"/vaddr":6442817308,"@id":"CredWriteA$filt$0"}
 {"/rva":633224,"/size":0,"/vaddr":6443084168,"@id":"LsaLookupClientSidCacheEnabled"}
 {"/rva":32224,"/size":256,"/vaddr":6442483168,"@id":"SetServiceStatus"}
-{"/rva":602760,"/size":0,"/vaddr":6443053704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":602776,"/size":0,"/vaddr":6443053720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":500104,"/size":0,"/vaddr":6442951048,"@id":"__imp_NtSetEvent"}
 {"/rva":499824,"/size":0,"/vaddr":6442950768,"@id":"__imp_RtlAcquireSRWLockShared"}
 {"/rva":121378,"/size":0,"/vaddr":6442572322,"@id":"__tailMerge_api_ms_win_security_base_private_l1_1_1_dll"}

@@ -5,10 +5,10 @@
 {"/rva":148512,"/size":0,"/vaddr":6442599456,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":359696,"/size":160,"/vaddr":6442810640,"@id":"AuditQuerySecurity"}
 {"/rva":83152,"/size":848,"/vaddr":6442534096,"@id":"InitializeSidLookupTable"}
-{"/rva":632808,"/size":0,"/vaddr":6443083752,"@id":"LocalSystemSid"}
+{"/rva":632712,"/size":0,"/vaddr":6443083656,"@id":"LocalSystemSid"}
 {"/rva":120154,"/size":12,"/vaddr":6442571098,"@id":"RtlVirtualUnwind"}
 {"/rva":117840,"/size":64,"/vaddr":6442568784,"@id":"ScWStrArraySize"}
 {"/procedure_size":128,"/rva":27144,"/size":128,"/vaddr":6442478088,"@id":"StringCbCopyW"}
-{"/rva":593760,"/size":0,"/vaddr":6443044704,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
+{"/rva":593776,"/size":0,"/vaddr":6443044720,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
 {"/rva":499648,"/size":0,"/vaddr":6442950592,"@id":"__imp_RtlAddMandatoryAce"}
 {"/procedure_size":34,"/rva":326695,"/size":34,"/vaddr":6442777639,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

@@ -10,6 +10,6 @@
 {"/rva":196128,"/size":384,"/vaddr":6442647072,"@id":"LookupAccountNameLocalA"}
 {"/rva":320640,"/size":172,"/vaddr":6442771584,"@id":"QueryServiceObjectSecurity"}
 {"/rva":498280,"/size":0,"/vaddr":6442949224,"@id":"__imp_GetOverlappedResult"}
-{"/rva":567280,"/size":0,"/vaddr":6443018224,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":567288,"/size":0,"/vaddr":6443018232,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":118464,"/size":36,"/vaddr":6442569408,"@id":"__security_check_cookie"}
 {"/rva":122564,"/size":288,"/vaddr":6442573508,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

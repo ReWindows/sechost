@@ -11,7 +11,7 @@
 {"/procedure_size":125,"/rva":41048,"/size":125,"/vaddr":6442491992,"@id":"StringCchCopyW"}
 {"/rva":632880,"/size":0,"/vaddr":6443083824,"@id":"WellKnownSidPrefixes"}
 {"/rva":119504,"/size":68,"/vaddr":6442570448,"@id":"_DllMainCRTStartup"}
-{"/rva":602680,"/size":0,"/vaddr":6443053624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":602696,"/size":0,"/vaddr":6443053640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":499048,"/size":0,"/vaddr":6442949992,"@id":"__imp_IsWow64Process2"}
 {"/rva":55776,"/size":96,"/vaddr":6442506720,"@id":"_tlgEnableCallback"}
 {"/rva":307492,"/size":56,"/vaddr":6442758436,"@id":"wil_details_GetNtDllModuleHandle"}

@@ -12,7 +12,7 @@
 {"/procedure_size":218,"/rva":57504,"/size":218,"/vaddr":6442508448,"@id":"ScNotifyServiceStatusChangeApc"}
 {"/rva":116924,"/size":372,"/vaddr":6442567868,"@id":"SddlAddProcessTrustLabelAce"}
 {"/rva":567152,"/size":0,"/vaddr":6443018096,"@id":"_GUID_2f13c006_a03a_5f69_b090_75a43e33423e"}
-{"/rva":602500,"/size":0,"/vaddr":6443053444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":602516,"/size":0,"/vaddr":6443053460,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":499896,"/size":0,"/vaddr":6442950840,"@id":"__imp_NtQueryInformationFile"}
 {"/rva":655376,"/size":0,"/vaddr":6443106320,"@id":"__imp_SystemFunction041"}
 {"/rva":307188,"/size":304,"/vaddr":6442758132,"@id":"wil_details_GetCurrentFeatureEnabledState"}
