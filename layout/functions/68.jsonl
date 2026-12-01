@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":359704,"/size":296,"@id":"??$_Insert@AEBU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@U_Nil@2@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@_N@1@AEBU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@1@U_Nil@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125488,"/size":16,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333904,"/size":309,"@id":"CredEnumerateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338976,"/size":112,"@id":"CredMarshalCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99992,"/size":452,"@id":"GetNormalizedObjectPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324208,"/size":549,"@id":"LsaICLookupSidsWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89448,"/size":116,"@id":"LsaLookupClientInitializeSidCacheLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357144,"/size":296,"@id":"??$_Insert@AEBU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@U_Nil@2@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@_N@1@AEBU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@1@U_Nil@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124560,"/size":16,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331344,"/size":309,"@id":"CredEnumerateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336416,"/size":112,"@id":"CredMarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99704,"/size":452,"@id":"GetNormalizedObjectPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321648,"/size":549,"@id":"LsaICLookupSidsWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89160,"/size":116,"@id":"LsaLookupClientInitializeSidCacheLock"}

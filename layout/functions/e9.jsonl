@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":123276,"/size":20,"@id":"??$assign_null_to_opt_param@PEBD@wil@@YAXPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386944,"/size":96,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402340,"/size":104,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125392,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186016,"/size":208,"@id":"ConvertStringSDToSDDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122348,"/size":20,"@id":"??$assign_null_to_opt_param@PEBD@wil@@YAXPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384384,"/size":96,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399780,"/size":104,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124464,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183232,"/size":208,"@id":"ConvertStringSDToSDDomainW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69504,"/size":112,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340784,"/size":128,"@id":"CredpEncodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338224,"/size":128,"@id":"CredpEncodeCredential"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33200,"/size":144,"@id":"OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119464,"/size":18,"@id":"__imp_load_CreateAppContainerProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119176,"/size":18,"@id":"__imp_load_CreateAppContainerProfile"}

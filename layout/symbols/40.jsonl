@@ -1,10 +1,10 @@
-{"/rva":530792,"/size":0,"/vaddr":6442981736,"@id":"??_C@_1BC@LIIOFJIB@?$AAD?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt@"}
-{"/rva":322292,"/size":84,"/vaddr":6442773236,"@id":"?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z"}
-{"/rva":393808,"/size":48,"/vaddr":6442844752,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":125280,"/size":16,"/vaddr":6442576224,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
-{"/rva":592400,"/size":0,"/vaddr":6443043344,"@id":"?g_ScTlsIndex@@3KA"}
-{"/rva":478760,"/size":0,"/vaddr":6442929704,"@id":"HeapGuid"}
+{"/rva":526616,"/size":0,"/vaddr":6442977560,"@id":"??_C@_1BC@LIIOFJIB@?$AAD?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt@"}
+{"/rva":319732,"/size":84,"/vaddr":6442770676,"@id":"?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z"}
+{"/rva":391248,"/size":48,"/vaddr":6442842192,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":124352,"/size":16,"/vaddr":6442575296,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/rva":588304,"/size":0,"/vaddr":6443039248,"@id":"?g_ScTlsIndex@@3KA"}
+{"/rva":474664,"/size":0,"/vaddr":6442925608,"@id":"HeapGuid"}
 {"/rva":85472,"/size":52,"/vaddr":6442536416,"@id":"LookupAccountNameLocalW"}
-{"/rva":328880,"/size":172,"/vaddr":6442779824,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
-{"/rva":470400,"/size":0,"/vaddr":6442921344,"@id":"__imp_EtwDeliverDataBlock"}
-{"/procedure_size":199,"/rva":89928,"/size":199,"/vaddr":6442540872,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > > > > >::_Reallocate"}
+{"/rva":326320,"/size":172,"/vaddr":6442777264,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
+{"/rva":466304,"/size":0,"/vaddr":6442917248,"@id":"__imp_EtwDeliverDataBlock"}
+{"/procedure_size":199,"/rva":89640,"/size":199,"/vaddr":6442540584,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > > > > >::_Reallocate"}
