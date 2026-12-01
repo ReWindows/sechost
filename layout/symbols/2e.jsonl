@@ -1,3 +1,5 @@
-{"/procedure_size":28,"/rva":105173,"/size":28,"/vaddr":6442556117,"@id":"CredReadW$filt$0"}
-{"/rva":252616,"/size":0,"/vaddr":6442703560,"@id":"__imp_NtQuerySystemInformation"}
-{"/rva":250776,"/size":0,"/vaddr":6442701720,"@id":"__imp_wcschr"}
+{"/rva":266000,"/size":0,"/vaddr":6442716944,"@id":"??_C@_1BK@GPNIFMAA@?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAL?$AAe?$AAn?$AAg?$AAt?$AAh?$AA?$AA@"}
+{"/procedure_size":28,"/rva":105253,"/size":28,"/vaddr":6442556197,"@id":"CredReadW$filt$0"}
+{"/rva":258312,"/size":0,"/vaddr":6442709256,"@id":"__imp_NtQuerySystemInformation"}
+{"/rva":256296,"/size":0,"/vaddr":6442707240,"@id":"__imp_wcschr"}
+{"/rva":104258,"/size":12,"/vaddr":6442555202,"@id":"memcmp"}

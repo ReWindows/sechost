@@ -1,7 +1,8 @@
-{"/rva":259672,"/size":0,"/vaddr":6442710616,"@id":"??_C@_0BA@COKNPACC@I_RpcSNCHOption?$AA@"}
-{"/rva":291184,"/size":0,"/vaddr":6442742128,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW?$AA?$AA@"}
-{"/rva":254200,"/size":0,"/vaddr":6442705144,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA?$AA?$AA@"}
-{"/procedure_size":28,"/rva":191816,"/size":28,"/vaddr":6442642760,"@id":"AuditpQueryGlobalSacl$filt$0"}
+{"/rva":265304,"/size":0,"/vaddr":6442716248,"@id":"??_C@_0BA@COKNPACC@I_RpcSNCHOption?$AA@"}
+{"/rva":298000,"/size":0,"/vaddr":6442748944,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW?$AA?$AA@"}
+{"/rva":259832,"/size":0,"/vaddr":6442710776,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA?$AA?$AA@"}
+{"/procedure_size":28,"/rva":194280,"/size":28,"/vaddr":6442645224,"@id":"AuditpQueryGlobalSacl$filt$0"}
 {"/rva":46320,"/size":356,"/vaddr":6442497264,"@id":"LsaLookupTranslateSids"}
-{"/rva":252912,"/size":0,"/vaddr":6442703856,"@id":"__guard_dispatch_icall_fptr"}
-{"/rva":251720,"/size":0,"/vaddr":6442702664,"@id":"__imp_SubmitThreadpoolWork"}
+{"/rva":208028,"/size":74,"/vaddr":6442658972,"@id":"LsapFreeAesClearValue"}
+{"/rva":258544,"/size":0,"/vaddr":6442709488,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":257224,"/size":0,"/vaddr":6442708168,"@id":"__imp_SubmitThreadpoolWork"}
