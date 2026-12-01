@@ -4,9 +4,9 @@
 {"/rva":414496,"/size":16,"/vaddr":6442865440,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"}
 {"/procedure_size":150,"/rva":29168,"/size":150,"/vaddr":6442480112,"@id":"DeviceNotifyEventCallback"}
 {"/procedure_size":105,"/rva":26832,"/size":105,"/vaddr":6442477776,"@id":"I_ScOpenServiceStatusHandle"}
-{"/rva":85956,"/size":364,"/vaddr":6442536900,"@id":"LsaInternalClientLookupNames"}
+{"/rva":86276,"/size":364,"/vaddr":6442537220,"@id":"LsaInternalClientLookupNames"}
 {"/rva":594144,"/size":0,"/vaddr":6443045088,"@id":"RootDomSidBuf"}
 {"/rva":469112,"/size":0,"/vaddr":6442920056,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":467952,"/size":0,"/vaddr":6442918896,"@id":"__imp_UuidEqual"}
 {"/rva":468240,"/size":0,"/vaddr":6442919184,"@id":"__imp__wcsicmp"}
-{"/rva":121372,"/size":232,"/vaddr":6442572316,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
+{"/rva":121692,"/size":232,"/vaddr":6442572636,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

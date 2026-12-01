@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":396908,"/size":32,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400512,"/size":128,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336128,"/size":294,"@id":"CredReadByTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127404,"/size":34,"@id":"LsaOpenPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59440,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126177,"/size":34,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127836,"/size":34,"@id":"LsaOpenPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59760,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126609,"/size":34,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}

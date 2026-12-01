@@ -6,8 +6,8 @@
 {"/rva":168944,"/size":20,"/vaddr":6442619888,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/rva":396128,"/size":96,"/vaddr":6442847072,"@id":"?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
 {"/rva":583712,"/size":0,"/vaddr":6443034656,"@id":"?g_SccNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/rva":105344,"/size":16,"/vaddr":6442556288,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
-{"/rva":58304,"/size":176,"/vaddr":6442509248,"@id":"I_ScUnregisterDeviceNotification"}
+{"/rva":105664,"/size":16,"/vaddr":6442556608,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/rva":58624,"/size":176,"/vaddr":6442509568,"@id":"I_ScUnregisterDeviceNotification"}
 {"/rva":516080,"/size":0,"/vaddr":6442967024,"@id":"IptGuid"}
 {"/rva":594808,"/size":0,"/vaddr":6443045752,"@id":"LpacServicesManagementCapabilitySid"}
 {"/procedure_size":414,"/rva":26012,"/size":414,"/vaddr":6442476956,"@id":"ScSendResponseReceiveControls"}

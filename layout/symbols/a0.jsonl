@@ -6,9 +6,9 @@
 {"/rva":5376,"/size":0,"/vaddr":6442456320,"@id":"?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/procedure_size":34,"/rva":334213,"/size":34,"/vaddr":6442785157,"@id":"CredEnumerateA$filt$0"}
 {"/procedure_size":34,"/rva":336087,"/size":34,"/vaddr":6442787031,"@id":"CredReadA$filt$0"}
-{"/rva":51472,"/size":200,"/vaddr":6442502416,"@id":"EnumerateIdentityProviders"}
-{"/rva":67932,"/size":36,"/vaddr":6442518876,"@id":"GetOperatorIndexByToken"}
-{"/rva":89816,"/size":120,"/vaddr":6442540760,"@id":"MitigationPolicyInitialize"}
-{"/rva":113760,"/size":32,"/vaddr":6442564704,"@id":"StopTraceW"}
+{"/rva":51792,"/size":200,"/vaddr":6442502736,"@id":"EnumerateIdentityProviders"}
+{"/rva":68252,"/size":36,"/vaddr":6442519196,"@id":"GetOperatorIndexByToken"}
+{"/rva":90136,"/size":120,"/vaddr":6442541080,"@id":"MitigationPolicyInitialize"}
+{"/rva":114080,"/size":32,"/vaddr":6442565024,"@id":"StopTraceW"}
 {"/rva":316496,"/size":1800,"/vaddr":6442767440,"@id":"TraceSetInformation"}
 {"/rva":469304,"/size":0,"/vaddr":6442920248,"@id":"__imp_ReleaseSRWLockExclusive"}

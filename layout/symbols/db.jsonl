@@ -5,7 +5,7 @@
 {"/rva":300784,"/size":208,"/vaddr":6442751728,"@id":"?ScClientRetrieveTCPConnectTimeoutOnceCallback@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
 {"/rva":378508,"/size":172,"/vaddr":6442829452,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@$0A@@std@@@std@@QEBA?AV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
 {"/rva":181332,"/size":312,"/vaddr":6442632276,"@id":"LsaLookupClientUpdateCacheUsingSids"}
-{"/rva":55120,"/size":48,"/vaddr":6442506064,"@id":"SVCCTL_HANDLEW_unbind"}
+{"/rva":55440,"/size":48,"/vaddr":6442506384,"@id":"SVCCTL_HANDLEW_unbind"}
 {"/rva":516432,"/size":0,"/vaddr":6442967376,"@id":"UdpIpGuid"}
 {"/rva":482880,"/size":0,"/vaddr":6442933824,"@id":"__sz_ext_ms_win_security_chambers_l1_1_0_dll"}
 {"/procedure_size":25,"/rva":5072,"/size":25,"/vaddr":6442456016,"@id":"`dynamic initializer for 'PredefinedIsolationManifests::m_singleton''"}

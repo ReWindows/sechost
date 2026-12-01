@@ -5,4 +5,4 @@
 {"/rva":595908,"/size":0,"/vaddr":6443046852,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
 {"/rva":416096,"/size":416,"/vaddr":6442867040,"@id":"?output@XmlTagPair@@UEAAHP6AHPEBG@Z@Z"}
 {"/rva":323680,"/size":475,"/vaddr":6442774624,"@id":"LsaICLookupNamesWithCreds"}
-{"/procedure_size":34,"/rva":125351,"/size":34,"/vaddr":6442576295,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":125783,"/size":34,"/vaddr":6442576727,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}

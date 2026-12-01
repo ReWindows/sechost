@@ -4,9 +4,9 @@
 {"/rva":392208,"/size":0,"/vaddr":6442843152,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
 {"/rva":300308,"/size":136,"/vaddr":6442751252,"@id":"?ScClientInitLegacyBindTlsSlot@@YAKXZ"}
 {"/rva":406364,"/size":116,"/vaddr":6442857308,"@id":"?eatWhitespace@XmlInputBuffer@@QEAAXXZ"}
-{"/procedure_size":34,"/rva":127062,"/size":34,"/vaddr":6442578006,"@id":"AuditQuerySystemPolicy$filt$0"}
-{"/rva":109344,"/size":328,"/vaddr":6442560288,"@id":"CredProtectEx"}
-{"/rva":69296,"/size":2496,"/vaddr":6442520240,"@id":"LocalConvertSDToStringSD_Rev1"}
-{"/rva":106368,"/size":96,"/vaddr":6442557312,"@id":"StartServiceA"}
+{"/procedure_size":34,"/rva":127494,"/size":34,"/vaddr":6442578438,"@id":"AuditQuerySystemPolicy$filt$0"}
+{"/rva":109664,"/size":328,"/vaddr":6442560608,"@id":"CredProtectEx"}
+{"/rva":69616,"/size":2496,"/vaddr":6442520560,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/rva":106688,"/size":96,"/vaddr":6442557632,"@id":"StartServiceA"}
 {"/rva":469976,"/size":0,"/vaddr":6442920920,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}
-{"/rva":560112,"/size":0,"/vaddr":6443011056,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":560096,"/size":0,"/vaddr":6443011040,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -9,4 +9,4 @@
 {"/rva":594536,"/size":0,"/vaddr":6443045480,"@id":"HotPatchSpareGlobal9"}
 {"/rva":516528,"/size":0,"/vaddr":6442967472,"@id":"PageFaultGuid"}
 {"/rva":470352,"/size":0,"/vaddr":6442921296,"@id":"__imp_NtCancelIoFile"}
-{"/rva":122612,"/size":244,"/vaddr":6442573556,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}
+{"/rva":122932,"/size":244,"/vaddr":6442573876,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

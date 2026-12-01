@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391664,"/size":96,"@id":"?GetAt@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401344,"/size":92,"@id":"?LogAcProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347532,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59472,"/size":32,"@id":"AuditFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59792,"/size":32,"@id":"AuditFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418696,"/size":137,"@id":"CopyString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120900,"/size":104,"@id":"Feature_Servicing_AccountLookupSid_29045821__private_IsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121220,"/size":104,"@id":"Feature_Servicing_AccountLookupSid_29045821__private_IsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186336,"/size":292,"@id":"LocalGetSidForString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322960,"/size":118,"@id":"LsaAddAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119844,"/size":18,"@id":"__imp_load_WindowsDeleteString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120164,"/size":18,"@id":"__imp_load_WindowsDeleteString"}

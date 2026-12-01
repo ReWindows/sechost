@@ -4,10 +4,10 @@
 {"/rva":345972,"/size":52,"/vaddr":6442796916,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
 {"/rva":172216,"/size":44,"/vaddr":6442623160,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
 {"/procedure_size":34,"/rva":333613,"/size":34,"/vaddr":6442784557,"@id":"CredDeleteA$filt$0"}
-{"/rva":110520,"/size":192,"/vaddr":6442561464,"@id":"CredpMarshalChar"}
+{"/rva":110840,"/size":192,"/vaddr":6442561784,"@id":"CredpMarshalChar"}
 {"/rva":181644,"/size":268,"/vaddr":6442632588,"@id":"GtbpAllocateLeafAndNodes"}
 {"/rva":192464,"/size":64,"/vaddr":6442643408,"@id":"IsLegalAttributeChar2"}
 {"/rva":176128,"/size":164,"/vaddr":6442627072,"@id":"LsaLookupClientCacheEntryAlreadyExists"}
-{"/rva":59472,"/size":32,"/vaddr":6442510416,"@id":"SC_MIDL_user_free"}
-{"/rva":118116,"/size":296,"/vaddr":6442569060,"@id":"__DllMainCRTStartup"}
-{"/procedure_size":34,"/rva":126211,"/size":34,"/vaddr":6442577155,"@id":"`ScProcessServiceHandleClose'::`1'::filt$1"}
+{"/rva":59792,"/size":32,"/vaddr":6442510736,"@id":"SC_MIDL_user_free"}
+{"/rva":118436,"/size":296,"/vaddr":6442569380,"@id":"__DllMainCRTStartup"}
+{"/procedure_size":34,"/rva":126643,"/size":34,"/vaddr":6442577587,"@id":"`ScProcessServiceHandleClose'::`1'::filt$1"}

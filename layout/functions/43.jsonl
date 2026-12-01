@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":346312,"/size":256,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368332,"/size":96,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331552,"/size":34,"@id":"AuditQuerySecurity$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60288,"/size":320,"@id":"ConvertSidToStringSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127102,"/size":34,"@id":"CredEnumerateW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67600,"/size":256,"@id":"CredpConvertOneCredentialSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60608,"/size":320,"@id":"ConvertSidToStringSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127534,"/size":34,"@id":"CredEnumerateW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67920,"/size":256,"@id":"CredpConvertOneCredentialSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301456,"/size":224,"@id":"SVCCTL_HANDLEW_bind"}

@@ -5,7 +5,7 @@
 {"/rva":594480,"/size":0,"/vaddr":6443045424,"@id":"HotPatchSpareGlobal4"}
 {"/procedure_size":381,"/rva":21764,"/size":381,"/vaddr":6442472708,"@id":"ScCreateDispatchTableW"}
 {"/rva":187468,"/size":404,"/vaddr":6442638412,"@id":"SddlAddScopedPolicyIDAce"}
-{"/rva":559872,"/size":0,"/vaddr":6443010816,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_chambers_l1_1_0_dll"}
+{"/rva":559856,"/size":0,"/vaddr":6443010800,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_chambers_l1_1_0_dll"}
 {"/rva":469568,"/size":0,"/vaddr":6442920512,"@id":"__imp_FreeSid"}
 {"/rva":468080,"/size":0,"/vaddr":6442919024,"@id":"__imp_RpcBindingBind"}
 {"/rva":595632,"/size":0,"/vaddr":6443046576,"@id":"g_pfnThrowPlatformException"}

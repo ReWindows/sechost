@@ -2,6 +2,6 @@
 {"/rva":480784,"/size":0,"/vaddr":6442931728,"@id":"??_C@_1CO@PPAMNHG@?$AAr?$AAo?$AAp?$AAs?$AAt?$AAa?$AAc?$AAk?$AAp?$AAi?$AAv?$AAo?$AAt?$AAd?$AAe@"}
 {"/procedure_size":34,"/rva":336772,"/size":34,"/vaddr":6442787716,"@id":"CredReadDomainCredentialsA$filt$0"}
 {"/rva":301392,"/size":16,"/vaddr":6442752336,"@id":"I_ScRpcBindA"}
-{"/rva":54384,"/size":224,"/vaddr":6442505328,"@id":"RpcClientCapabilityCheck"}
+{"/rva":54704,"/size":224,"/vaddr":6442505648,"@id":"RpcClientCapabilityCheck"}
 {"/rva":469208,"/size":0,"/vaddr":6442920152,"@id":"__imp_CompareStringW"}
-{"/procedure_size":34,"/rva":126256,"/size":34,"/vaddr":6442577200,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":126688,"/size":34,"/vaddr":6442577632,"@id":"`ScConvertOffsets64'::`1'::filt$0"}

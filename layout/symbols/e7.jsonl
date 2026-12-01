@@ -5,13 +5,13 @@
 {"/rva":521072,"/size":0,"/vaddr":6442972016,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
 {"/rva":346216,"/size":96,"/vaddr":6442797160,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
 {"/rva":396768,"/size":16,"/vaddr":6442847712,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":124912,"/size":16,"/vaddr":6442575856,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":125344,"/size":16,"/vaddr":6442576288,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":300444,"/size":340,"/vaddr":6442751388,"@id":"?ScClientMarkServerAsNeedingNamedPipeFallback@@YAXPEAXH@Z"}
 {"/rva":308636,"/size":152,"/vaddr":6442759580,"@id":"?_InsertNode@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@PEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@0_K@Z"}
-{"/rva":105264,"/size":0,"/vaddr":6442556208,"@id":"?getName@XmlProcInst@@UEAAPEBGXZ"}
-{"/rva":106464,"/size":32,"/vaddr":6442557408,"@id":"NotifyServiceStatusChangeA"}
+{"/rva":105584,"/size":0,"/vaddr":6442556528,"@id":"?getName@XmlProcInst@@UEAAPEBGXZ"}
+{"/rva":106784,"/size":32,"/vaddr":6442557728,"@id":"NotifyServiceStatusChangeA"}
 {"/rva":287296,"/size":124,"/vaddr":6442738240,"@id":"SetLocalRpcServerProtseqSecurity"}
 {"/rva":618728,"/size":0,"/vaddr":6443069672,"@id":"__imp_CreateAppContainerToken"}
 {"/rva":469016,"/size":0,"/vaddr":6442919960,"@id":"__imp_CreateThread"}
 {"/rva":470384,"/size":0,"/vaddr":6442921328,"@id":"__imp_RtlQueryRegistryValueWithFallback"}
-{"/procedure_size":34,"/rva":125391,"/size":34,"/vaddr":6442576335,"@id":"`ScSendResponseReceiveControls'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":125823,"/size":34,"/vaddr":6442576767,"@id":"`ScSendResponseReceiveControls'::`1'::filt$0"}

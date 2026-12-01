@@ -10,9 +10,9 @@
 {"/rva":179888,"/size":220,"/vaddr":6442630832,"@id":"LsaLookupClientIsWellKnownSid"}
 {"/rva":327204,"/size":344,"/vaddr":6442778148,"@id":"LsaRetrievePrivateData_Old"}
 {"/rva":329244,"/size":148,"/vaddr":6442780188,"@id":"LsapStorePrivateData2"}
-{"/procedure_size":34,"/rva":125983,"/size":34,"/vaddr":6442576927,"@id":"QueryServiceStatusEx$filt$0"}
-{"/rva":568676,"/size":0,"/vaddr":6443019620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/procedure_size":34,"/rva":126415,"/size":34,"/vaddr":6442577359,"@id":"QueryServiceStatusEx$filt$0"}
+{"/rva":568660,"/size":0,"/vaddr":6443019604,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":469056,"/size":0,"/vaddr":6442920000,"@id":"__imp_CreateProcessW"}
-{"/rva":120284,"/size":0,"/vaddr":6442571228,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}
-{"/rva":124592,"/size":32,"/vaddr":6442575536,"@id":"_guard_dispatch_icall_nop"}
-{"/procedure_size":271,"/rva":51180,"/size":271,"/vaddr":6442502124,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Insert_n"}
+{"/rva":120604,"/size":0,"/vaddr":6442571548,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}
+{"/rva":125024,"/size":32,"/vaddr":6442575968,"@id":"_guard_dispatch_icall_nop"}
+{"/procedure_size":271,"/rva":51500,"/size":271,"/vaddr":6442502444,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Insert_n"}

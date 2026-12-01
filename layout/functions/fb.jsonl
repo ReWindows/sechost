@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":370728,"/size":284,"@id":"??$_Insert@AEBU?$pair@$$CB_KK@std@@U_Nil@2@@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@std@@_N@1@AEBU?$pair@$$CB_KK@1@U_Nil@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16516,"/size":72,"@id":"?EtwpGetComparableEventTimeStamp@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAT_LARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49152,"/size":80,"@id":"?EtwpQueryMaximumProcessors@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49472,"/size":80,"@id":"?EtwpQueryMaximumProcessors@@YAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368744,"/size":160,"@id":"?FreeSidArray@IsolationConfig@@SAXPEAU_SID_AND_ATTRIBUTES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397488,"/size":96,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311188,"/size":156,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339088,"/size":384,"@id":"CredProtectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62300,"/size":388,"@id":"LsapLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115772,"/size":372,"@id":"SddlAddProcessTrustLabelAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62620,"/size":388,"@id":"LsapLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116092,"/size":372,"@id":"SddlAddProcessTrustLabelAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173956,"/size":324,"@id":"wil_details_GetCurrentFeatureEnabledState"}

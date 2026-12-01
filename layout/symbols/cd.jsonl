@@ -2,8 +2,8 @@
 {"/rva":395748,"/size":0,"/vaddr":6442846692,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":375748,"/size":76,"/vaddr":6442826692,"@id":"?clear@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAXXZ"}
 {"/procedure_size":34,"/rva":330097,"/size":34,"/vaddr":6442781041,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
-{"/procedure_size":360,"/rva":46072,"/size":360,"/vaddr":6442497016,"@id":"EtwpGetTimeZoneInformation"}
-{"/rva":68036,"/size":48,"/vaddr":6442518980,"@id":"IsValueSizeFixed"}
+{"/procedure_size":360,"/rva":46392,"/size":360,"/vaddr":6442497336,"@id":"EtwpGetTimeZoneInformation"}
+{"/rva":68356,"/size":48,"/vaddr":6442519300,"@id":"IsValueSizeFixed"}
 {"/rva":178884,"/size":396,"/vaddr":6442629828,"@id":"LsaLookupClientInitializeSidCache"}
 {"/rva":469064,"/size":0,"/vaddr":6442920008,"@id":"__imp_GetCurrentThreadId"}
 {"/procedure_size":96,"/rva":386624,"/size":96,"/vaddr":6442837568,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}

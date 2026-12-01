@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":179888,"/size":220,"@id":"LsaLookupClientIsWellKnownSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327204,"/size":344,"@id":"LsaRetrievePrivateData_Old"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329244,"/size":148,"@id":"LsapStorePrivateData2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125983,"/size":34,"@id":"QueryServiceStatusEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124592,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126415,"/size":34,"@id":"QueryServiceStatusEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125024,"/size":32,"@id":"_guard_dispatch_icall_nop"}

@@ -5,9 +5,9 @@
 {"/rva":169852,"/size":244,"/vaddr":6442620796,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/rva":347032,"/size":0,"/vaddr":6442797976,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainer@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":343684,"/size":92,"/vaddr":6442794628,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
-{"/rva":68300,"/size":488,"/vaddr":6442519244,"@id":"GetAttributeName"}
-{"/rva":118782,"/size":12,"/vaddr":6442569726,"@id":"GetProcessHeap"}
-{"/rva":47392,"/size":680,"/vaddr":6442498336,"@id":"I_ScRegisterDeviceNotification"}
+{"/rva":68620,"/size":488,"/vaddr":6442519564,"@id":"GetAttributeName"}
+{"/rva":119102,"/size":12,"/vaddr":6442570046,"@id":"GetProcessHeap"}
+{"/rva":47712,"/size":680,"/vaddr":6442498656,"@id":"I_ScRegisterDeviceNotification"}
 {"/procedure_size":34,"/rva":328712,"/size":34,"/vaddr":6442779656,"@id":"LsaStorePrivateData_Old$filt$1"}
-{"/rva":119162,"/size":139,"/vaddr":6442570106,"@id":"__imp_load_WindowsCreateString"}
+{"/rva":119482,"/size":139,"/vaddr":6442570426,"@id":"__imp_load_WindowsCreateString"}
 {"/rva":618736,"/size":0,"/vaddr":6443069680,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLA"}

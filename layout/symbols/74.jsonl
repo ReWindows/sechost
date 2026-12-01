@@ -3,9 +3,9 @@
 {"/rva":520896,"/size":0,"/vaddr":6442971840,"@id":"??_C@_1BE@JDLPANCI@?$AAl?$AAo?$AAc?$AAa?$AAl?$AAh?$AAo?$AAs?$AAt@"}
 {"/rva":535816,"/size":0,"/vaddr":6442986760,"@id":"??_C@_1CG@HFIALGOB@?$AAD?$AAT?$AAD?$AA?5?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAs?$AAu?$AAp?$AAp?$AAo?$AAr@"}
 {"/rva":386192,"/size":48,"/vaddr":6442837136,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIWeakReference@@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":125024,"/size":16,"/vaddr":6442575968,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":125456,"/size":16,"/vaddr":6442576400,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":348332,"/size":692,"/vaddr":6442799276,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/rva":116144,"/size":272,"/vaddr":6442567088,"@id":"SetServiceObjectSecurity"}
+{"/rva":116464,"/size":272,"/vaddr":6442567408,"@id":"SetServiceObjectSecurity"}
 {"/procedure_size":133,"/rva":287516,"/size":133,"/vaddr":6442738460,"@id":"StringEndsWith"}
-{"/procedure_size":34,"/rva":128026,"/size":34,"/vaddr":6442578970,"@id":"__DllMainCRTStartup$filt$2"}
+{"/procedure_size":34,"/rva":128458,"/size":34,"/vaddr":6442579402,"@id":"__DllMainCRTStartup$filt$2"}
 {"/rva":468960,"/size":0,"/vaddr":6442919904,"@id":"__imp_TlsGetValue"}

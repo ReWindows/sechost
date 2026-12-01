@@ -5,11 +5,11 @@
 {"/rva":595584,"/size":0,"/vaddr":6443046528,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
 {"/rva":595656,"/size":0,"/vaddr":6443046600,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/procedure_size":34,"/rva":289574,"/size":34,"/vaddr":6442740518,"@id":"ControlServiceExA$filt$0"}
-{"/rva":59472,"/size":0,"/vaddr":6442510416,"@id":"CredFree"}
+{"/rva":59792,"/size":0,"/vaddr":6442510736,"@id":"CredFree"}
 {"/procedure_size":437,"/rva":7448,"/size":437,"/vaddr":6442458392,"@id":"EtwpCleanupTraceLog"}
 {"/rva":313072,"/size":592,"/vaddr":6442764016,"@id":"EventAccessQuery"}
-{"/rva":59232,"/size":32,"/vaddr":6442510176,"@id":"I_RegisterSvchostNotificationCallback"}
+{"/rva":59552,"/size":32,"/vaddr":6442510496,"@id":"I_RegisterSvchostNotificationCallback"}
 {"/rva":534096,"/size":0,"/vaddr":6442985040,"@id":"_GUID_07e1dc01_18ba_596a_b745_79f9cde44ccc"}
 {"/rva":468352,"/size":0,"/vaddr":6442919296,"@id":"__imp_strstr"}
-{"/rva":124291,"/size":13,"/vaddr":6442575235,"@id":"wcscmp"}
+{"/rva":124711,"/size":13,"/vaddr":6442575655,"@id":"wcscmp"}
 {"/rva":174768,"/size":760,"/vaddr":6442625712,"@id":"wil_details_StagingConfig_Load"}

@@ -5,7 +5,7 @@
 {"/rva":405640,"/size":44,"/vaddr":6442856584,"@id":"?IsWhitespace@@YAHG@Z"}
 {"/rva":357440,"/size":516,"/vaddr":6442808384,"@id":"?ParseIsolationConfigMitigationsElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
 {"/rva":375824,"/size":140,"/vaddr":6442826768,"@id":"?erase@?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@@Z"}
-{"/procedure_size":40,"/rva":126536,"/size":40,"/vaddr":6442577480,"@id":"ChangeServiceConfigW$filt$0"}
+{"/procedure_size":40,"/rva":126968,"/size":40,"/vaddr":6442577912,"@id":"ChangeServiceConfigW$filt$0"}
 {"/rva":192056,"/size":324,"/vaddr":6442643000,"@id":"GetValueType"}
 {"/procedure_size":35,"/rva":316440,"/size":35,"/vaddr":6442767384,"@id":"TraceQueryInformation$fin$0"}
 {"/rva":470024,"/size":0,"/vaddr":6442920968,"@id":"__imp_RtlSetGroupSecurityDescriptor"}

@@ -1,9 +1,9 @@
 {"/rva":496036,"/size":0,"/vaddr":6442946980,"@id":"??_C@_13MGDFOILI@?$AA?$CB@"}
-{"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/rva":125168,"/size":0,"/vaddr":6442576112,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
 {"/rva":307996,"/size":296,"/vaddr":6442758940,"@id":"?_FindKey@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NV?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_GUID@@_KPEAPEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
 {"/rva":374924,"/size":64,"/vaddr":6442825868,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEBA_KAEBW4OptionIds@@@Z"}
 {"/rva":288528,"/size":687,"/vaddr":6442739472,"@id":"ChangeServiceConfigA"}
 {"/procedure_size":42,"/rva":18716,"/size":42,"/vaddr":6442469660,"@id":"EtwpValidateBuffer"}
-{"/procedure_size":34,"/rva":127210,"/size":34,"/vaddr":6442578154,"@id":"LsaICLookupNames$filt$2"}
+{"/procedure_size":34,"/rva":127642,"/size":34,"/vaddr":6442578586,"@id":"LsaICLookupNames$filt$2"}
 {"/procedure_size":39,"/rva":395860,"/size":39,"/vaddr":6442846804,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>::InternalRelease"}
 {"/rva":470544,"/size":0,"/vaddr":6442921488,"@id":"__imp_EtwProcessPrivateLoggerRequest"}

@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":396768,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300444,"/size":340,"@id":"?ScClientMarkServerAsNeedingNamedPipeFallback@@YAXPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308636,"/size":152,"@id":"?_InsertNode@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@PEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@0_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106464,"/size":32,"@id":"NotifyServiceStatusChangeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106784,"/size":32,"@id":"NotifyServiceStatusChangeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287296,"/size":124,"@id":"SetLocalRpcServerProtseqSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125391,"/size":34,"@id":"`ScSendResponseReceiveControls'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125823,"/size":34,"@id":"`ScSendResponseReceiveControls'::`1'::filt$0"}

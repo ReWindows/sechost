@@ -9,4 +9,4 @@
 {"/procedure_size":34,"/rva":337464,"/size":34,"/vaddr":6442788408,"@id":"CredReadW$filt$0"}
 {"/rva":470440,"/size":0,"/vaddr":6442921384,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":468472,"/size":0,"/vaddr":6442919416,"@id":"__imp_wcschr"}
-{"/rva":124243,"/size":12,"/vaddr":6442575187,"@id":"memcmp"}
+{"/rva":124663,"/size":12,"/vaddr":6442575607,"@id":"memcmp"}

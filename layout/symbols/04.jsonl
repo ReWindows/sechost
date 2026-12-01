@@ -3,8 +3,8 @@
 {"/rva":535392,"/size":0,"/vaddr":6442986336,"@id":"??_C@_1FE@EBNAHJCA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAi?$AAn@"}
 {"/rva":373460,"/size":192,"/vaddr":6442824404,"@id":"?AddOptionStateOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
 {"/rva":375096,"/size":56,"/vaddr":6442826040,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
-{"/procedure_size":34,"/rva":127484,"/size":34,"/vaddr":6442578428,"@id":"LsaLookupGetDomainInfo$filt$0"}
-{"/rva":114440,"/size":568,"/vaddr":6442565384,"@id":"ScCreateStartEventSD"}
+{"/procedure_size":34,"/rva":127916,"/size":34,"/vaddr":6442578860,"@id":"LsaLookupGetDomainInfo$filt$0"}
+{"/rva":114760,"/size":568,"/vaddr":6442565704,"@id":"ScCreateStartEventSD"}
 {"/procedure_size":138,"/rva":28632,"/size":138,"/vaddr":6442479576,"@id":"ScGetClientProcessIdentifier"}
-{"/procedure_size":34,"/rva":127992,"/size":34,"/vaddr":6442578936,"@id":"__DllMainCRTStartup$filt$1"}
+{"/procedure_size":34,"/rva":128424,"/size":34,"/vaddr":6442579368,"@id":"__DllMainCRTStartup$filt$1"}
 {"/rva":470280,"/size":0,"/vaddr":6442921224,"@id":"__imp_RtlReleaseSRWLockShared"}

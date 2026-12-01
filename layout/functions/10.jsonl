@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330468,"/size":34,"@id":"AuditEnumerateSubCategories$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335680,"/size":88,"@id":"CredProfileLoaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336464,"/size":308,"@id":"CredReadDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49232,"/size":39,"@id":"DeferredUnregisterCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97652,"/size":92,"@id":"LsaLookupClientDeleteSidCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49552,"/size":39,"@id":"DeferredUnregisterCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97972,"/size":92,"@id":"LsaLookupClientDeleteSidCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294672,"/size":856,"@id":"QueryLocalUserServiceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99432,"/size":48,"@id":"RtlStringCchLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117816,"/size":232,"@id":"_CRT_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128131,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99752,"/size":48,"@id":"RtlStringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118136,"/size":232,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128563,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}

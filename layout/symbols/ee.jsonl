@@ -3,6 +3,6 @@
 {"/rva":312992,"/size":80,"/vaddr":6442763936,"@id":"EventAccessControl"}
 {"/rva":483608,"/size":0,"/vaddr":6442934552,"@id":"Feature_Servicing_AccountLookupSid_29045821_logged_traits"}
 {"/rva":470480,"/size":0,"/vaddr":6442921424,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":34,"/rva":125505,"/size":34,"/vaddr":6442576449,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/procedure_size":34,"/rva":125937,"/size":34,"/vaddr":6442576881,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
 {"/procedure_size":32,"/rva":395920,"/size":32,"/vaddr":6442846864,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::Invoke"}
-{"/rva":560880,"/size":0,"/vaddr":6443011824,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/rva":560864,"/size":0,"/vaddr":6443011808,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

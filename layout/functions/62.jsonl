@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":318676,"/size":364,"@id":"?EtwpGenerateHeaderEventForRealtime@@YAKKPEAU_TRACE_LOGFILE_HEADER@@PEAPEAU_SYSTEM_TRACE_HEADER@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377508,"/size":56,"@id":"?FailFast_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401900,"/size":76,"@id":"?LogCreateIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58480,"/size":384,"@id":"ChangeServiceConfigW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63636,"/size":116,"@id":"LsapCreatePrivateHandleFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58800,"/size":384,"@id":"ChangeServiceConfigW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63956,"/size":116,"@id":"LsapCreatePrivateHandleFromString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21632,"/size":112,"@id":"StartServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120429,"/size":139,"@id":"__imp_load_GetCapabilitySidsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120749,"/size":139,"@id":"__imp_load_GetCapabilitySidsEx"}

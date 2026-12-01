@@ -6,8 +6,8 @@
 {"/rva":16936,"/size":0,"/vaddr":6442467880,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
 {"/rva":595344,"/size":0,"/vaddr":6443046288,"@id":"?LpacServicesManagementCapabilityGroupSidBuffer@@3PAEA"}
 {"/rva":189240,"/size":56,"/vaddr":6442640184,"@id":"GetDigitFromChar2"}
-{"/rva":107104,"/size":192,"/vaddr":6442558048,"@id":"LsaEnumerateAccountRights"}
-{"/rva":106256,"/size":112,"/vaddr":6442557200,"@id":"OpenServiceA"}
+{"/rva":107424,"/size":192,"/vaddr":6442558368,"@id":"LsaEnumerateAccountRights"}
+{"/rva":106576,"/size":112,"/vaddr":6442557520,"@id":"OpenServiceA"}
 {"/rva":329536,"/size":64,"/vaddr":6442780480,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
 {"/rva":187872,"/size":232,"/vaddr":6442638816,"@id":"SddlpAnsiStringToUnicodeString"}
 {"/rva":533952,"/size":0,"/vaddr":6442984896,"@id":"_GUID_00000003_0000_0000_c000_000000000046"}

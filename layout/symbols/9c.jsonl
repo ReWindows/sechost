@@ -3,12 +3,12 @@
 {"/rva":394144,"/size":208,"/vaddr":6442845088,"@id":"?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z"}
 {"/rva":595184,"/size":0,"/vaddr":6443046128,"@id":"?id@?$numpunct@D@std@@2V0locale@2@A"}
 {"/rva":416832,"/size":16,"/vaddr":6442867776,"@id":"?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"}
-{"/rva":64364,"/size":88,"/vaddr":6442515308,"@id":"CredpNtStatusToWinStatus"}
+{"/rva":64684,"/size":88,"/vaddr":6442515628,"@id":"CredpNtStatusToWinStatus"}
 {"/rva":323520,"/size":116,"/vaddr":6442774464,"@id":"LsaDelete"}
-{"/rva":108716,"/size":232,"/vaddr":6442559660,"@id":"LsapDuplicateSecretName"}
+{"/rva":109036,"/size":232,"/vaddr":6442559980,"@id":"LsapDuplicateSecretName"}
 {"/rva":516320,"/size":0,"/vaddr":6442967264,"@id":"PerfinfoGuid"}
 {"/rva":516336,"/size":0,"/vaddr":6442967280,"@id":"PoolGuid"}
-{"/rva":105936,"/size":100,"/vaddr":6442556880,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/rva":106256,"/size":100,"/vaddr":6442557200,"@id":"RegisterServiceCtrlHandlerExA"}
 {"/procedure_size":102,"/rva":26588,"/size":102,"/vaddr":6442477532,"@id":"ScMonitorHandler"}
 {"/procedure_size":24,"/rva":318296,"/size":24,"/vaddr":6442769240,"@id":"TraceSetInformation$fin$0"}
 {"/rva":468832,"/size":0,"/vaddr":6442919776,"@id":"__imp_DisableThreadLibraryCalls"}

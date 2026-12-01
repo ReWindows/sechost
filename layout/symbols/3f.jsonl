@@ -2,10 +2,10 @@
 {"/rva":534720,"/size":0,"/vaddr":6442985664,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
 {"/rva":522040,"/size":0,"/vaddr":6442972984,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
 {"/rva":405056,"/size":96,"/vaddr":6442856000,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
-{"/rva":43328,"/size":0,"/vaddr":6442494272,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":105800,"/size":0,"/vaddr":6442556744,"@id":"?ScNotifyNdr@@YAKXZ"}
+{"/rva":43648,"/size":0,"/vaddr":6442494592,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":106120,"/size":0,"/vaddr":6442557064,"@id":"?ScNotifyNdr@@YAKXZ"}
 {"/rva":594600,"/size":0,"/vaddr":6443045544,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
 {"/rva":180108,"/size":176,"/vaddr":6442631052,"@id":"LsaLookupClientRtlSplitNames"}
-{"/rva":568576,"/size":0,"/vaddr":6443019520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
-{"/rva":120652,"/size":18,"/vaddr":6442571596,"@id":"__imp_load_SystemFunction004"}
-{"/procedure_size":575,"/rva":94704,"/size":575,"/vaddr":6442545648,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > >::operator[]"}
+{"/rva":568560,"/size":0,"/vaddr":6443019504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":120972,"/size":18,"/vaddr":6442571916,"@id":"__imp_load_SystemFunction004"}
+{"/procedure_size":575,"/rva":95024,"/size":575,"/vaddr":6442545968,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > >::operator[]"}
