@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":102928,"/size":40,"@id":"??2@YAPEAX_KAEBUnothrow_t@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201616,"/size":284,"@id":"CredEnumerateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205936,"/size":112,"@id":"CredMarshalCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69972,"/size":588,"@id":"GetNormalizedObjectPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193232,"/size":514,"@id":"LsaICLookupSidsWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74720,"/size":104,"@id":"LsaLookupClientInitializeSidCacheLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75536,"/size":40,"@id":"??2@YAPEAX_KAEBUnothrow_t@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195904,"/size":284,"@id":"CredEnumerateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200288,"/size":112,"@id":"CredMarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26364,"/size":516,"@id":"GetNormalizedObjectPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184656,"/size":518,"@id":"LsaICLookupSidsWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60388,"/size":104,"@id":"LsaLookupClientInitializeSidCacheLock"}

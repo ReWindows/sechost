@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20048,"/size":126,"@id":"?EtwpGetCurrentBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6896,"/size":363,"@id":"?EtwpSendUmLogRequest@@YAKW4ETWTRACECONTROLCODE@@PEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105056,"/size":6,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69476,"/size":126,"@id":"?EtwpGetCurrentBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41360,"/size":341,"@id":"?EtwpSendUmLogRequest@@YAKW4ETWTRACECONTROLCODE@@PEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76400,"/size":6,"@id":"memcpy"}

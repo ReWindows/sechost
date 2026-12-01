@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4572,"/size":507,"@id":"?EtwpAddFileStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13040,"/size":1808,"@id":"?EtwpProcessTraceLog@@YAKPEAPEAU_TRACELOG_CONTEXT@@K_J1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78640,"/size":115,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172768,"/size":219,"@id":"HandleDeviceInstanceEvents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165432,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62724,"/size":507,"@id":"?EtwpAddFileStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67776,"/size":1349,"@id":"?EtwpProcessTraceLog@@YAKPEAPEAU_TRACELOG_CONTEXT@@K_J1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147240,"/size":136,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158152,"/size":219,"@id":"HandleDeviceInstanceEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144920,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}

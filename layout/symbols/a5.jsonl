@@ -1,7 +1,7 @@
-{"/rva":189852,"/size":172,"/vaddr":6442640796,"@id":"?EtwpGuidToString@@YAPEAGPEAGKPEBU_GUID@@@Z"}
-{"/rva":79792,"/size":80,"/vaddr":6442530736,"@id":"?EtwpRealTimeDisconnect@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":26348,"/size":0,"/vaddr":6442477292,"@id":"?ScCheckServiceSids@@YAKXZ"}
-{"/rva":41872,"/size":80,"/vaddr":6442492816,"@id":"I_ScPnPGetServiceName"}
-{"/rva":325648,"/size":0,"/vaddr":6442776592,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
-{"/rva":257808,"/size":0,"/vaddr":6442708752,"@id":"__imp_RtlQueryWnfStateData"}
-{"/rva":347696,"/size":0,"/vaddr":6442798640,"@id":"gbLookupTableInitialized"}
+{"/rva":178860,"/size":172,"/vaddr":6442629804,"@id":"?EtwpGuidToString@@YAPEAGPEAGKPEBU_GUID@@@Z"}
+{"/rva":176936,"/size":64,"/vaddr":6442627880,"@id":"?EtwpRealTimeDisconnect@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":34988,"/size":0,"/vaddr":6442485932,"@id":"?ScCheckServiceSids@@YAKXZ"}
+{"/rva":7088,"/size":72,"/vaddr":6442458032,"@id":"I_ScPnPGetServiceName"}
+{"/rva":325204,"/size":0,"/vaddr":6442776148,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":257960,"/size":0,"/vaddr":6442708904,"@id":"__imp_RtlQueryWnfStateData"}
+{"/rva":347692,"/size":0,"/vaddr":6442798636,"@id":"gbLookupTableInitialized"}

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":170025,"/size":34,"@id":"CreateServiceA$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195233,"/size":28,"@id":"LsaOpenSecret$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35008,"/size":272,"@id":"QueryServiceConfigW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164544,"/size":120,"@id":"RtlStringCchPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163920,"/size":204,"@id":"??$_TryEmplace@AEBU_GUID@@AEBU1@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA?AU?$pair@V?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@utl@@_N@1@V?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@1@AEBU_GUID@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151085,"/size":34,"@id":"CreateServiceA$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186769,"/size":28,"@id":"LsaOpenSecret$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46816,"/size":272,"@id":"QueryServiceConfigW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144056,"/size":120,"@id":"RtlStringCchPrintfW"}

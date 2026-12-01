@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8016,"/size":2428,"@id":"?EtwpProcessLogHeader@@YAKPEAPEAU_TRACELOG_CONTEXT@@KE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190620,"/size":604,"@id":"?EtwpSetWmiGuidSecurity@@YAKPEAGPEAU_ACL@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176768,"/size":261,"@id":"?ScGetNotifyThread@@YAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104704,"/size":34,"@id":"CreateServiceEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204368,"/size":287,"@id":"CredReadDomainCredentialsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170416,"/size":132,"@id":"I_ScReparseServiceDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67648,"/size":124,"@id":"LsaLookupOpenLocalPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102520,"/size":20,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64736,"/size":2640,"@id":"?EtwpProcessLogHeader@@YAKPEAPEAU_TRACELOG_CONTEXT@@KE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179628,"/size":604,"@id":"?EtwpSetWmiGuidSecurity@@YAKPEAGPEAU_ACL@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162512,"/size":259,"@id":"?ScGetNotifyThread@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152224,"/size":34,"@id":"CreateServiceEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198656,"/size":287,"@id":"CredReadDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154576,"/size":132,"@id":"I_ScReparseServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23664,"/size":144,"@id":"LsaLookupOpenLocalPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75128,"/size":20,"@id":"__report_rangecheckfailure"}

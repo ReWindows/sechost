@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178996,"/size":108,"@id":"?EtwpGetCallbackRoutine@@YAPEAU_EVENT_TRACE_CALLBACK@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202944,"/size":243,"@id":"CredGetTargetInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207504,"/size":32,"@id":"CredpEncodeSecret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150380,"/size":52,"@id":"RtlRestartKeyByIndexGenericTable2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208176,"/size":376,"@id":"ScEncryptPassword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61296,"/size":272,"@id":"SddlFilterSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164984,"/size":120,"@id":"?EtwpGetCallbackRoutine@@YAPEAU_EVENT_TRACE_CALLBACK@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197232,"/size":243,"@id":"CredGetTargetInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203552,"/size":32,"@id":"CredpEncodeSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124616,"/size":40,"@id":"RtlRestartKeyByIndexGenericTable2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206508,"/size":376,"@id":"ScEncryptPassword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18640,"/size":272,"@id":"SddlFilterSacl"}

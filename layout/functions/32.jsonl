@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76768,"/size":189,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106160,"/size":28,"@id":"CloseServiceHandle$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201040,"/size":330,"@id":"CredBackupCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106340,"/size":28,"@id":"QueryServiceConfigA$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171840,"/size":375,"@id":"QueryUserServiceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102890,"/size":6,"@id":"RtlCaptureContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151360,"/size":536,"@id":"SddlAddAccessFilterAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61552,"/size":189,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77716,"/size":28,"@id":"CloseServiceHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195120,"/size":330,"@id":"CredBackupCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156358,"/size":28,"@id":"QueryServiceConfigA$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":360,"@id":"QueryUserServiceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75498,"/size":6,"@id":"RtlCaptureContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125636,"/size":536,"@id":"SddlAddAccessFilterAce"}

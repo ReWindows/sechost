@@ -1,9 +1,9 @@
-{"/rva":297872,"/size":0,"/vaddr":6442748816,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":22112,"/size":0,"/vaddr":6442473056,"@id":"?EtwpValidateBuffer@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":51632,"/size":144,"/vaddr":6442502576,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/procedure_size":34,"/rva":169991,"/size":34,"/vaddr":6442620935,"@id":"CreateServiceA$filt$0"}
-{"/rva":67772,"/size":92,"/vaddr":6442518716,"@id":"LsapVerifyReturnedNames"}
-{"/rva":36048,"/size":80,"/vaddr":6442486992,"@id":"QueryServiceStatus"}
-{"/rva":257952,"/size":0,"/vaddr":6442708896,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
+{"/rva":298272,"/size":0,"/vaddr":6442749216,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
+{"/rva":72376,"/size":0,"/vaddr":6442523320,"@id":"?EtwpValidateBuffer@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":8272,"/size":144,"/vaddr":6442459216,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
+{"/procedure_size":34,"/rva":151051,"/size":34,"/vaddr":6442601995,"@id":"CreateServiceA$filt$0"}
+{"/rva":23900,"/size":100,"/vaddr":6442474844,"@id":"LsapVerifyReturnedNames"}
+{"/rva":46512,"/size":80,"/vaddr":6442497456,"@id":"QueryServiceStatus"}
+{"/rva":258120,"/size":0,"/vaddr":6442709064,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
 {"/rva":347456,"/size":0,"/vaddr":6442798400,"@id":"gDomainSidLookup"}
-{"/rva":347692,"/size":0,"/vaddr":6442798636,"@id":"gbDnsDomainSidCached"}
+{"/rva":347940,"/size":0,"/vaddr":6442798884,"@id":"gbDnsDomainSidCached"}

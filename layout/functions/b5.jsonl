@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178396,"/size":188,"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100432,"/size":20,"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107771,"/size":34,"@id":"ChangeServiceConfigA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78800,"/size":992,"@id":"CreateServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192432,"/size":119,"@id":"LsaRemoveAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164124,"/size":188,"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164312,"/size":20,"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148616,"/size":34,"@id":"ChangeServiceConfigA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152368,"/size":1026,"@id":"CreateServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181664,"/size":119,"@id":"LsaRemoveAccountRights"}

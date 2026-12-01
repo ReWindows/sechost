@@ -1,5 +1,6 @@
-{"/rva":298240,"/size":0,"/vaddr":6442749184,"@id":"??_C@_03MMAOIPAN@?$AD?$AA?$AA?$AA@"}
-{"/rva":100560,"/size":656,"/vaddr":6442551504,"@id":"ChangeServiceConfigA"}
-{"/procedure_size":40,"/rva":22112,"/size":40,"/vaddr":6442473056,"@id":"EtwpValidateBuffer"}
-{"/procedure_size":28,"/rva":107205,"/size":28,"/vaddr":6442558149,"@id":"LsaICLookupNames$filt$2"}
-{"/rva":257600,"/size":0,"/vaddr":6442708544,"@id":"__imp_EtwProcessPrivateLoggerRequest"}
+{"/rva":298640,"/size":0,"/vaddr":6442749584,"@id":"??_C@_03MMAOIPAN@?$AD?$AA?$AA?$AA@"}
+{"/rva":165112,"/size":288,"/vaddr":6442616056,"@id":"?_FindKey@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NV?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_GUID@@_KPEAPEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
+{"/rva":147984,"/size":632,"/vaddr":6442598928,"@id":"ChangeServiceConfigA"}
+{"/procedure_size":40,"/rva":72376,"/size":40,"/vaddr":6442523320,"@id":"EtwpValidateBuffer"}
+{"/procedure_size":28,"/rva":184120,"/size":28,"/vaddr":6442635064,"@id":"LsaICLookupNames$filt$2"}
+{"/rva":257752,"/size":0,"/vaddr":6442708696,"@id":"__imp_EtwProcessPrivateLoggerRequest"}

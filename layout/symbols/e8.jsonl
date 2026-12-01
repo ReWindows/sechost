@@ -1,5 +1,4 @@
-{"/rva":347816,"/size":0,"/vaddr":6442798760,"@id":"?EtwpConsumerLock@@3U_RTL_SRWLOCK@@A"}
-{"/rva":71988,"/size":524,"/vaddr":6442522932,"@id":"GetAppUserSID"}
-{"/rva":63056,"/size":236,"/vaddr":6442514000,"@id":"LocalConvertSidToStringSidW"}
-{"/procedure_size":28,"/rva":171801,"/size":28,"/vaddr":6442622745,"@id":"QueryServiceObjectSecurity$filt$0"}
-{"/rva":258024,"/size":0,"/vaddr":6442708968,"@id":"__imp_RtlSubAuthorityCountSid"}
+{"/rva":347808,"/size":0,"/vaddr":6442798752,"@id":"?EtwpConsumerLock@@3U_RTL_SRWLOCK@@A"}
+{"/rva":27932,"/size":532,"/vaddr":6442478876,"@id":"GetAppUserSID"}
+{"/procedure_size":28,"/rva":156553,"/size":28,"/vaddr":6442607497,"@id":"QueryServiceObjectSecurity$filt$0"}
+{"/rva":258096,"/size":0,"/vaddr":6442709040,"@id":"__imp_RtlSubAuthorityCountSid"}

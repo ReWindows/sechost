@@ -1,4 +1,4 @@
-{"/procedure_size":28,"/rva":198429,"/size":28,"/vaddr":6442649373,"@id":"AuditEnumerateCategories$filt$0"}
-{"/rva":166432,"/size":256,"/vaddr":6442617376,"@id":"LocalRpcBindingSetAuthInfoEx"}
-{"/rva":256160,"/size":0,"/vaddr":6442707104,"@id":"__imp_GetLastError"}
-{"/rva":257144,"/size":0,"/vaddr":6442708088,"@id":"__imp_RtlGetControlSecurityDescriptor"}
+{"/procedure_size":28,"/rva":192189,"/size":28,"/vaddr":6442643133,"@id":"AuditEnumerateCategories$filt$0"}
+{"/rva":145984,"/size":256,"/vaddr":6442596928,"@id":"LocalRpcBindingSetAuthInfoEx"}
+{"/rva":256328,"/size":0,"/vaddr":6442707272,"@id":"__imp_GetLastError"}
+{"/rva":257304,"/size":0,"/vaddr":6442708248,"@id":"__imp_RtlGetControlSecurityDescriptor"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48100,"/size":494,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAGPEAU_TRACE_LOGFILE_HEADER@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191224,"/size":124,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179660,"/size":52,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170187,"/size":28,"@id":"DeleteService$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65168,"/size":144,"@id":"LsaLookupGetDomainInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106064,"/size":28,"@id":"OpenSCManagerW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175696,"/size":496,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAGPEAU_TRACE_LOGFILE_HEADER@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180232,"/size":124,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165676,"/size":52,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153579,"/size":28,"@id":"DeleteService$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21328,"/size":144,"@id":"LsaLookupGetDomainInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77660,"/size":28,"@id":"OpenSCManagerW$filt$0"}
