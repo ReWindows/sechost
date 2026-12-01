@@ -1,7 +1,7 @@
 {"/rva":308056,"/size":0,"/vaddr":6442759000,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
 {"/rva":222296,"/size":0,"/vaddr":6442673240,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs?$AA?$AA@"}
-{"/rva":34828,"/size":340,"/vaddr":6442485772,"@id":"LsaInternalClientLookupSids"}
-{"/procedure_size":409,"/rva":74464,"/size":409,"/vaddr":6442525408,"@id":"ScClientBindToServer"}
+{"/rva":34908,"/size":340,"/vaddr":6442485852,"@id":"LsaInternalClientLookupSids"}
+{"/procedure_size":409,"/rva":74544,"/size":409,"/vaddr":6442525488,"@id":"ScClientBindToServer"}
 {"/rva":305024,"/size":0,"/vaddr":6442755968,"@id":"UmsEventGuid"}
 {"/rva":218384,"/size":0,"/vaddr":6442669328,"@id":"__imp_GetSystemDirectoryW"}
 {"/rva":219544,"/size":0,"/vaddr":6442670488,"@id":"__imp_RtlCopySid"}

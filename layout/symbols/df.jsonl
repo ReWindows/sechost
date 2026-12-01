@@ -1,6 +1,6 @@
-{"/procedure_size":28,"/rva":109255,"/size":28,"/vaddr":6442560199,"@id":"ControlServiceExW$filt$0"}
-{"/rva":67808,"/size":268,"/vaddr":6442518752,"@id":"LsaRetrievePrivateData"}
-{"/procedure_size":146,"/rva":81940,"/size":146,"/vaddr":6442532884,"@id":"NotifyEventSubscriber"}
-{"/procedure_size":110,"/rva":37252,"/size":110,"/vaddr":6442488196,"@id":"RtlStringCopyWorkerW"}
+{"/procedure_size":28,"/rva":109335,"/size":28,"/vaddr":6442560279,"@id":"ControlServiceExW$filt$0"}
+{"/rva":67888,"/size":276,"/vaddr":6442518832,"@id":"LsaRetrievePrivateData"}
+{"/procedure_size":146,"/rva":82020,"/size":146,"/vaddr":6442532964,"@id":"NotifyEventSubscriber"}
+{"/procedure_size":110,"/rva":37332,"/size":110,"/vaddr":6442488276,"@id":"RtlStringCopyWorkerW"}
 {"/rva":218656,"/size":0,"/vaddr":6442669600,"@id":"__imp_BCryptOpenAlgorithmProvider"}
 {"/rva":218424,"/size":0,"/vaddr":6442669368,"@id":"__imp_CloseThreadpoolWork"}

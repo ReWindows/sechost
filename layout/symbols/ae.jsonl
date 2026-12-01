@@ -2,7 +2,7 @@
 {"/rva":222160,"/size":0,"/vaddr":6442673104,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":310300,"/size":0,"/vaddr":6442761244,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2?$AA?$AA@"}
 {"/rva":221896,"/size":0,"/vaddr":6442672840,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT?$AA?$AA@"}
-{"/procedure_size":28,"/rva":108554,"/size":28,"/vaddr":6442559498,"@id":"LsaLookupClose$filt$0"}
-{"/rva":68344,"/size":348,"/vaddr":6442519288,"@id":"LsapRetrievePrivateData2"}
-{"/rva":103072,"/size":32,"/vaddr":6442554016,"@id":"QueryAllTracesW"}
-{"/procedure_size":28,"/rva":110045,"/size":28,"/vaddr":6442560989,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":108634,"/size":28,"/vaddr":6442559578,"@id":"LsaLookupClose$filt$0"}
+{"/rva":68432,"/size":348,"/vaddr":6442519376,"@id":"LsapRetrievePrivateData2"}
+{"/rva":103152,"/size":32,"/vaddr":6442554096,"@id":"QueryAllTracesW"}
+{"/procedure_size":28,"/rva":110125,"/size":28,"/vaddr":6442561069,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}

@@ -1,9 +1,9 @@
 {"/rva":305056,"/size":0,"/vaddr":6442756000,"@id":"CritSecGuid"}
-{"/rva":187260,"/size":892,"/vaddr":6442638204,"@id":"EtwpLogCpuInfo"}
-{"/rva":6544,"/size":288,"/vaddr":6442457488,"@id":"LsaCreateSecret"}
-{"/rva":35168,"/size":96,"/vaddr":6442486112,"@id":"LsaLookupClose"}
-{"/procedure_size":28,"/rva":196716,"/size":28,"/vaddr":6442647660,"@id":"LsaSetSecret_Old$filt$1"}
-{"/rva":43344,"/size":448,"/vaddr":6442494288,"@id":"OpenTraceW"}
+{"/rva":187340,"/size":892,"/vaddr":6442638284,"@id":"EtwpLogCpuInfo"}
+{"/rva":6560,"/size":320,"/vaddr":6442457504,"@id":"LsaCreateSecret"}
+{"/rva":35248,"/size":96,"/vaddr":6442486192,"@id":"LsaLookupClose"}
+{"/procedure_size":28,"/rva":196804,"/size":28,"/vaddr":6442647748,"@id":"LsaSetSecret_Old$filt$1"}
+{"/rva":43424,"/size":448,"/vaddr":6442494368,"@id":"OpenTraceW"}
 {"/rva":217808,"/size":0,"/vaddr":6442668752,"@id":"__imp_GetProcessHeap"}
 {"/rva":217336,"/size":0,"/vaddr":6442668280,"@id":"__imp_NdrClientCall2"}
 {"/rva":219104,"/size":0,"/vaddr":6442670048,"@id":"__imp_NlsMbCodePageTag"}

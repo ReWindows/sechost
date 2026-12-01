@@ -1,8 +1,8 @@
 {"/rva":309952,"/size":0,"/vaddr":6442760896,"@id":"??_C@_1BE@KKNKODGH@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAI?$AAd?$AA?$AA@"}
-{"/procedure_size":28,"/rva":201098,"/size":28,"/vaddr":6442652042,"@id":"AuditSetPerUserPolicy$filt$0"}
-{"/rva":179928,"/size":264,"/vaddr":6442630872,"@id":"EtwpDecompressStreamBuffer"}
-{"/rva":31868,"/size":336,"/vaddr":6442482812,"@id":"SddlAddMandatoryAce"}
+{"/procedure_size":28,"/rva":201210,"/size":28,"/vaddr":6442652154,"@id":"AuditSetPerUserPolicy$filt$0"}
+{"/rva":180008,"/size":264,"/vaddr":6442630952,"@id":"EtwpDecompressStreamBuffer"}
+{"/rva":31948,"/size":336,"/vaddr":6442482892,"@id":"SddlAddMandatoryAce"}
 {"/rva":217208,"/size":0,"/vaddr":6442668152,"@id":"__imp_RpcStringFreeW"}
 {"/rva":219384,"/size":0,"/vaddr":6442670328,"@id":"__imp_RtlImpersonateSelf"}
-{"/rva":106960,"/size":32,"/vaddr":6442557904,"@id":"__imp_load_SystemFunction040"}
+{"/rva":107040,"/size":32,"/vaddr":6442557984,"@id":"__imp_load_SystemFunction040"}
 {"/rva":218640,"/size":0,"/vaddr":6442669584,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}
