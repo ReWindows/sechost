@@ -10,7 +10,7 @@
 {"/rva":549424,"/size":0,"/vaddr":6443000368,"@id":"FileIoGuid"}
 {"/rva":517456,"/size":0,"/vaddr":6442968400,"@id":"LegalAttributeChar"}
 {"/rva":351344,"/size":132,"/vaddr":6442802288,"@id":"LsaRemoveAccountRights"}
-{"/rva":602480,"/size":0,"/vaddr":6443053424,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":602496,"/size":0,"/vaddr":6443053440,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":500040,"/size":0,"/vaddr":6442950984,"@id":"__imp_RtlGetNativeSystemInformation"}
 {"/rva":500368,"/size":0,"/vaddr":6442951312,"@id":"__imp_RtlUnicodeStringToAnsiString"}
 {"/procedure_size":96,"/rva":410336,"/size":96,"/vaddr":6442861280,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::`scalar deleting destructor'"}

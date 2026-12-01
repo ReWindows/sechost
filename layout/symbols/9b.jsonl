@@ -8,7 +8,7 @@
 {"/rva":133444,"/size":504,"/vaddr":6442584388,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
 {"/rva":90288,"/size":152,"/vaddr":6442541232,"@id":"?_Init@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/rva":428236,"/size":236,"/vaddr":6442879180,"@id":"LsapCrEncryptValue"}
-{"/rva":593984,"/size":0,"/vaddr":6443044928,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_eventing_rundown_l1_1_0_dll"}
+{"/rva":594000,"/size":0,"/vaddr":6443044944,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":497632,"/size":0,"/vaddr":6442948576,"@id":"__imp_NdrClientCall3"}
 {"/rva":497816,"/size":0,"/vaddr":6442948760,"@id":"__imp_memmove_s"}
 {"/procedure_size":34,"/rva":149055,"/size":34,"/vaddr":6442599999,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$0"}

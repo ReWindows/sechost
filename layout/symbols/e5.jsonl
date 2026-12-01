@@ -9,7 +9,7 @@
 {"/rva":120202,"/size":12,"/vaddr":6442571146,"@id":"SetLastError"}
 {"/rva":567168,"/size":0,"/vaddr":6443018112,"@id":"_GUID_00000036_0000_0000_c000_000000000046"}
 {"/rva":562816,"/size":0,"/vaddr":6443013760,"@id":"_GUID_a4ed5c81_76c9_40bd_8be6_b1d90fb20ae7"}
-{"/rva":602640,"/size":0,"/vaddr":6443053584,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
+{"/rva":602656,"/size":0,"/vaddr":6443053600,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
 {"/rva":630784,"/size":0,"/vaddr":6443081728,"@id":"__hmod__api_ms_win_core_winrt_string_l1_1_0_dll"}
 {"/procedure_size":107,"/rva":408516,"/size":107,"/vaddr":6442859460,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::FTMEventDelegate"}
 {"/rva":139460,"/size":116,"/vaddr":6442590404,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

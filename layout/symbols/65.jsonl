@@ -4,7 +4,7 @@
 {"/rva":59060,"/size":0,"/vaddr":6442510004,"@id":"?ScLowerThreadPriorityAndResume@@YAKPEAXPEAU_INTERNAL_DISPATCH_ENTRY@@@Z"}
 {"/rva":65720,"/size":536,"/vaddr":6442516664,"@id":"CredpConvertOneCredential"}
 {"/procedure_size":121,"/rva":106904,"/size":121,"/vaddr":6442557848,"@id":"ScNotifyNdr"}
-{"/rva":602440,"/size":0,"/vaddr":6443053384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
+{"/rva":602456,"/size":0,"/vaddr":6443053400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
 {"/rva":498880,"/size":0,"/vaddr":6442949824,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":499472,"/size":0,"/vaddr":6442950416,"@id":"__imp_RtlAddAuditAccessAceEx"}
 {"/rva":498416,"/size":0,"/vaddr":6442949360,"@id":"__imp_SetThreadPriority"}

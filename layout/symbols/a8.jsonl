@@ -6,5 +6,5 @@
 {"/procedure_size":42,"/rva":19164,"/size":42,"/vaddr":6442470108,"@id":"EtwpValidateBuffer"}
 {"/procedure_size":34,"/rva":150868,"/size":34,"/vaddr":6442601812,"@id":"LsaICLookupNames$filt$2"}
 {"/procedure_size":39,"/rva":419460,"/size":39,"/vaddr":6442870404,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>::InternalRelease"}
-{"/rva":602900,"/size":0,"/vaddr":6443053844,"@id":"__IMPORT_DESCRIPTOR_bcrypt"}
+{"/rva":602916,"/size":0,"/vaddr":6443053860,"@id":"__IMPORT_DESCRIPTOR_bcrypt"}
 {"/rva":500096,"/size":0,"/vaddr":6442951040,"@id":"__imp_EtwProcessPrivateLoggerRequest"}

@@ -8,7 +8,7 @@
 {"/rva":441600,"/size":240,"/vaddr":6442892544,"@id":"?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"}
 {"/procedure_size":34,"/rva":354254,"/size":34,"/vaddr":6442805198,"@id":"LsaCreateSecret$filt$0"}
 {"/rva":89604,"/size":176,"/vaddr":6442540548,"@id":"WilInitialize"}
-{"/rva":593728,"/size":0,"/vaddr":6443044672,"@id":"__DELAY_IMPORT_DESCRIPTOR_CRYPTBASE_dll"}
-{"/rva":602800,"/size":0,"/vaddr":6443053744,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":593744,"/size":0,"/vaddr":6443044688,"@id":"__DELAY_IMPORT_DESCRIPTOR_CRYPTBASE_dll"}
+{"/rva":602816,"/size":0,"/vaddr":6443053760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":499752,"/size":0,"/vaddr":6442950696,"@id":"__imp_RtlSetThreadSubProcessTag"}
 {"/rva":498712,"/size":0,"/vaddr":6442949656,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}

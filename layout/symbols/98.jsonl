@@ -10,7 +10,7 @@
 {"/rva":549040,"/size":0,"/vaddr":6442999984,"@id":"HypervisorTraceGuid"}
 {"/rva":427132,"/size":124,"/vaddr":6442878076,"@id":"ScAddWStrToWStrArray"}
 {"/procedure_size":552,"/rva":28204,"/size":552,"/vaddr":6442479148,"@id":"ScNotifyServiceStatusChangeLight"}
-{"/rva":602980,"/size":0,"/vaddr":6443053924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":602996,"/size":0,"/vaddr":6443053940,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":497760,"/size":0,"/vaddr":6442948704,"@id":"__imp__errno"}
 {"/procedure_size":170,"/rva":91948,"/size":170,"/vaddr":6442542892,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::assign"}
-{"/rva":595096,"/size":0,"/vaddr":6443046040,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":595112,"/size":0,"/vaddr":6443046056,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}

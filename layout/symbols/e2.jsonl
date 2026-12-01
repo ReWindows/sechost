@@ -5,5 +5,5 @@
 {"/rva":148592,"/size":16,"/vaddr":6442599536,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":134368,"/size":272,"/vaddr":6442585312,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
 {"/procedure_size":34,"/rva":360656,"/size":34,"/vaddr":6442811600,"@id":"AuditSetSystemPolicy$filt$0"}
-{"/rva":593608,"/size":0,"/vaddr":6443044552,"@id":"Feature_PPLEnforcement__private_descriptor"}
+{"/rva":593624,"/size":0,"/vaddr":6443044568,"@id":"Feature_PPLEnforcement__private_descriptor"}
 {"/rva":500248,"/size":0,"/vaddr":6442951192,"@id":"__imp_RtlEqualPrefixSid"}

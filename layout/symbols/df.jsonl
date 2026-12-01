@@ -9,4 +9,4 @@
 {"/procedure_size":200,"/rva":404616,"/size":200,"/vaddr":6442855560,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_f38b7ce0bd6773de2dd72b4a069cdc7c>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}
 {"/rva":499368,"/size":0,"/vaddr":6442950312,"@id":"__imp_BCryptOpenAlgorithmProvider"}
 {"/rva":498960,"/size":0,"/vaddr":6442949904,"@id":"__imp_CloseThreadpoolWork"}
-{"/rva":595128,"/size":0,"/vaddr":6443046072,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":595144,"/size":0,"/vaddr":6443046088,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}

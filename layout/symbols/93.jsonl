@@ -5,7 +5,7 @@
 {"/rva":364112,"/size":279,"/vaddr":6442815056,"@id":"CredReadA"}
 {"/procedure_size":186,"/rva":405268,"/size":186,"/vaddr":6442856212,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>"}
 {"/rva":22192,"/size":20,"/vaddr":6442473136,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/rva":593920,"/size":0,"/vaddr":6443044864,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
+{"/rva":593936,"/size":0,"/vaddr":6443044880,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
 {"/rva":498984,"/size":0,"/vaddr":6442949928,"@id":"__imp_CreateThreadpoolWork"}
 {"/rva":499488,"/size":0,"/vaddr":6442950432,"@id":"__imp_RtlAddAccessAllowedAceEx"}
 {"/rva":500384,"/size":0,"/vaddr":6442951328,"@id":"__imp_RtlRunOnceExecuteOnce"}
