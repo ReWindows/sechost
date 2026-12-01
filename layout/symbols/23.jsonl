@@ -1,10 +1,10 @@
-{"/rva":347136,"/size":20,"/vaddr":6442798080,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
-{"/rva":395412,"/size":108,"/vaddr":6442846356,"@id":"??0?$unordered_map@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@U?$hash@_K@2@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@AEBV01@@Z"}
-{"/rva":381924,"/size":64,"/vaddr":6442832868,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":315440,"/size":32,"/vaddr":6442766384,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
+{"/rva":396244,"/size":108,"/vaddr":6442847188,"@id":"??0?$unordered_map@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@U?$hash@_K@2@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@AEBV01@@Z"}
+{"/rva":382756,"/size":64,"/vaddr":6442833700,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":571080,"/size":0,"/vaddr":6443022024,"@id":"??_C@_1BI@NKKDCBJB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAo?$AAr?$AA?5?$AAs?$AAi?$AAd@"}
 {"/rva":575344,"/size":0,"/vaddr":6443026288,"@id":"??_C@_1GO@DCPMOHIJ@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAB?$AAl?$AAo?$AAc?$AAk?$AAO?$AAn?$AAC?$AAo@"}
-{"/rva":159952,"/size":880,"/vaddr":6442610896,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
-{"/rva":511480,"/size":0,"/vaddr":6442962424,"@id":"__imp_OpenThread"}
+{"/rva":159456,"/size":880,"/vaddr":6442610400,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
+{"/rva":511536,"/size":0,"/vaddr":6442962480,"@id":"__imp_OpenThread"}
 {"/rva":510832,"/size":0,"/vaddr":6442961776,"@id":"__imp__stricmp"}
 {"/rva":511008,"/size":0,"/vaddr":6442961952,"@id":"__imp_wcscpy_s"}
-{"/rva":645256,"/size":0,"/vaddr":6443096200,"@id":"g_wil_details_apiGetFeatureEnabledState"}
+{"/rva":645288,"/size":0,"/vaddr":6443096232,"@id":"g_wil_details_apiGetFeatureEnabledState"}

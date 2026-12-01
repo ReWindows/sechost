@@ -1,11 +1,11 @@
-{"/procedure_size":103,"/rva":339712,"/size":103,"/vaddr":6442790656,"@id":"<lambda_fecc74ac59a942a665e6d8ac6a25ab36>::operator()"}
-{"/procedure_size":12,"/rva":317396,"/size":12,"/vaddr":6442768340,"@id":"<lambda_ffcf65062e366d93c40b4fa18467543c>::<lambda_ffcf65062e366d93c40b4fa18467543c>"}
+{"/procedure_size":103,"/rva":342620,"/size":103,"/vaddr":6442793564,"@id":"<lambda_fecc74ac59a942a665e6d8ac6a25ab36>::operator()"}
 {"/rva":571552,"/size":0,"/vaddr":6443022496,"@id":"??_C@_0DE@OEHGAPKG@STL?5Recoverable?5Exception?5?9?5std@"}
 {"/rva":528820,"/size":0,"/vaddr":6442979764,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD@"}
 {"/rva":529432,"/size":0,"/vaddr":6442980376,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd@"}
 {"/rva":644200,"/size":0,"/vaddr":6443095144,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA"}
-{"/rva":369348,"/size":332,"/vaddr":6442820292,"@id":"AuditpSetGlobalSacl"}
-{"/rva":646240,"/size":0,"/vaddr":6443097184,"@id":"HotPatchSpareGlobals"}
+{"/rva":645160,"/size":0,"/vaddr":6443096104,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_168721721@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_168721721@@@details@3@XZ@4V453@A"}
+{"/rva":370180,"/size":332,"/vaddr":6442821124,"@id":"AuditpSetGlobalSacl"}
+{"/rva":646272,"/size":0,"/vaddr":6443097216,"@id":"HotPatchSpareGlobals"}
 {"/rva":578900,"/size":0,"/vaddr":6443029844,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":513184,"/size":0,"/vaddr":6442964128,"@id":"__imp_NtQueryPerformanceCounter"}
 {"/rva":513032,"/size":0,"/vaddr":6442963976,"@id":"__imp_RtlGetPersistedStateLocation"}
