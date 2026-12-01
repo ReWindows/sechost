@@ -1,10 +1,10 @@
-{"/rva":520560,"/size":0,"/vaddr":6442971504,"@id":"??_C@_1BK@HCAHJHON@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF@"}
-{"/rva":526632,"/size":0,"/vaddr":6442977576,"@id":"??_C@_1DC@DBOCMLEK@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
-{"/rva":579360,"/size":0,"/vaddr":6443030304,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp@"}
-{"/rva":584544,"/size":0,"/vaddr":6443035488,"@id":"??_C@_1EM@BHAEFFDO@?$AAu?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAh?$AAa?$AAr@"}
+{"/rva":516464,"/size":0,"/vaddr":6442967408,"@id":"??_C@_1BK@HCAHJHON@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF@"}
+{"/rva":522536,"/size":0,"/vaddr":6442973480,"@id":"??_C@_1DC@DBOCMLEK@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
+{"/rva":575264,"/size":0,"/vaddr":6443026208,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp@"}
+{"/rva":580448,"/size":0,"/vaddr":6443031392,"@id":"??_C@_1EM@BHAEFFDO@?$AAu?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAh?$AAa?$AAr@"}
 {"/rva":311460,"/size":412,"/vaddr":6442762404,"@id":"?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z"}
-{"/rva":404376,"/size":112,"/vaddr":6442855320,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/rva":405624,"/size":0,"/vaddr":6442856568,"@id":"?reserve@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":402968,"/size":112,"/vaddr":6442853912,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":404216,"/size":0,"/vaddr":6442855160,"@id":"?reserve@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
 {"/rva":294176,"/size":464,"/vaddr":6442745120,"@id":"ChangeServiceConfig2A"}
 {"/procedure_size":171,"/rva":18368,"/size":171,"/vaddr":6442469312,"@id":"EtwpDoEventTraceCallbacks"}
-{"/rva":637440,"/size":0,"/vaddr":6443088384,"@id":"__security_cookie"}
+{"/rva":633344,"/size":0,"/vaddr":6443084288,"@id":"__security_cookie"}
