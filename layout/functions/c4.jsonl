@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":400096,"/size":240,"@id":"??0?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAA@AEBU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389772,"/size":36,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6APEAXPEAX@Z$1?FreeSid@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390416,"/size":168,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48900,"/size":156,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296032,"/size":48,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89516,"/size":248,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394452,"/size":64,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97743,"/size":18,"@id":"__imp_load_RpcServerUseProtseqW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395856,"/size":240,"@id":"??0?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAA@AEBU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385532,"/size":36,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6APEAXPEAX@Z$1?FreeSid@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386176,"/size":168,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48756,"/size":156,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292992,"/size":48,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89084,"/size":248,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390212,"/size":64,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97311,"/size":18,"@id":"__imp_load_RpcServerUseProtseqW"}
