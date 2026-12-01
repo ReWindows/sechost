@@ -545,7 +545,7 @@ pub unsafe fn EtwpRemovePlaybackEngineBufferReference(p0: *mut ::core::ffi::c_vo
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0PredefinedIsolationManifests@@AEAA@XZ
 pub unsafe fn PredefinedIsolationManifests_PredefinedIsolationManifests() -> () {
-    let address = crate::resolve(0x1e110);
+    let address = crate::resolve(0x1e2f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()

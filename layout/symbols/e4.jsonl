@@ -6,7 +6,7 @@
 {"/rva":81764,"/size":76,"/vaddr":6442532708,"@id":"LocalConvertStringSidToSid"}
 {"/rva":166920,"/size":120,"/vaddr":6442617864,"@id":"RtlStringCbCatW"}
 {"/rva":659752,"/size":0,"/vaddr":6443110696,"@id":"__imp_RpcServerInqCallAttributesA"}
-{"/rva":509072,"/size":0,"/vaddr":6442960016,"@id":"__imp__onexit"}
+{"/rva":509648,"/size":0,"/vaddr":6442960592,"@id":"__imp__onexit"}
 {"/rva":172417,"/size":139,"/vaddr":6442623361,"@id":"__imp_load_RoActivateInstance"}
-{"/rva":509160,"/size":0,"/vaddr":6442960104,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":509352,"/size":0,"/vaddr":6442960296,"@id":"api-ms-win-core-io-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":509736,"/size":0,"/vaddr":6442960680,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":509928,"/size":0,"/vaddr":6442960872,"@id":"api-ms-win-core-io-l1-1-0_NULL_THUNK_DATA"}
