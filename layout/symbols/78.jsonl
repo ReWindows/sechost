@@ -1,5 +1,5 @@
-{"/procedure_size":116,"/rva":74888,"/size":116,"/vaddr":6442525832,"@id":"ScWaitForStart"}
-{"/rva":252072,"/size":0,"/vaddr":6442703016,"@id":"__imp_RtlGetCompressionWorkSpaceSize"}
-{"/rva":250488,"/size":0,"/vaddr":6442701432,"@id":"__imp_strchr"}
-{"/rva":102952,"/size":76,"/vaddr":6442553896,"@id":"__security_init_cookie"}
-{"/rva":251088,"/size":0,"/vaddr":6442702032,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
+{"/procedure_size":116,"/rva":74952,"/size":116,"/vaddr":6442525896,"@id":"ScWaitForStart"}
+{"/rva":252488,"/size":0,"/vaddr":6442703432,"@id":"__imp_RtlGetCompressionWorkSpaceSize"}
+{"/rva":250904,"/size":0,"/vaddr":6442701848,"@id":"__imp_strchr"}
+{"/rva":103016,"/size":76,"/vaddr":6442553960,"@id":"__security_init_cookie"}
+{"/rva":251504,"/size":0,"/vaddr":6442702448,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

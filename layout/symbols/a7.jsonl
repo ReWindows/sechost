@@ -1,7 +1,7 @@
-{"/rva":290964,"/size":0,"/vaddr":6442741908,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD?$AA?$AA@"}
+{"/rva":291444,"/size":0,"/vaddr":6442742388,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD?$AA?$AA@"}
 {"/rva":194864,"/size":259,"/vaddr":6442645808,"@id":"CredReadByTokenHandle"}
-{"/procedure_size":28,"/rva":105047,"/size":28,"/vaddr":6442555991,"@id":"LsaOpenPolicy$filt$0"}
-{"/rva":84640,"/size":32,"/vaddr":6442535584,"@id":"RegisterServiceCtrlHandlerW"}
-{"/rva":251488,"/size":0,"/vaddr":6442702432,"@id":"__imp_GetSecurityDescriptorSacl"}
-{"/rva":252352,"/size":0,"/vaddr":6442703296,"@id":"__imp_RtlAnsiStringToUnicodeString"}
-{"/procedure_size":28,"/rva":106861,"/size":28,"/vaddr":6442557805,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":105111,"/size":28,"/vaddr":6442556055,"@id":"LsaOpenPolicy$filt$0"}
+{"/rva":84704,"/size":32,"/vaddr":6442535648,"@id":"RegisterServiceCtrlHandlerW"}
+{"/rva":251904,"/size":0,"/vaddr":6442702848,"@id":"__imp_GetSecurityDescriptorSacl"}
+{"/rva":252768,"/size":0,"/vaddr":6442703712,"@id":"__imp_RtlAnsiStringToUnicodeString"}
+{"/procedure_size":28,"/rva":106925,"/size":28,"/vaddr":6442557869,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}

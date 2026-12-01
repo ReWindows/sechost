@@ -1,5 +1,5 @@
 {"/rva":161896,"/size":328,"/vaddr":6442612840,"@id":"IsTokenUserGrantedCapability"}
-{"/rva":79304,"/size":44,"/vaddr":6442530248,"@id":"LsaLookupClientFreeMemory"}
-{"/procedure_size":60,"/rva":83920,"/size":60,"/vaddr":6442534864,"@id":"ScServiceChangeNotificationCallback"}
-{"/rva":250120,"/size":0,"/vaddr":6442701064,"@id":"__imp_I_RpcExceptionFilter"}
-{"/rva":290048,"/size":0,"/vaddr":6442740992,"@id":"g_LsapLocalSystemSid"}
+{"/rva":79368,"/size":44,"/vaddr":6442530312,"@id":"LsaLookupClientFreeMemory"}
+{"/procedure_size":60,"/rva":83984,"/size":60,"/vaddr":6442534928,"@id":"ScServiceChangeNotificationCallback"}
+{"/rva":250536,"/size":0,"/vaddr":6442701480,"@id":"__imp_I_RpcExceptionFilter"}
+{"/rva":290528,"/size":0,"/vaddr":6442741472,"@id":"g_LsapLocalSystemSid"}

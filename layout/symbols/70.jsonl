@@ -1,7 +1,7 @@
-{"/rva":292184,"/size":0,"/vaddr":6442743128,"@id":"??_C@_1M@NJBLEBAG@?$AA?$CF?$AAI?$AA6?$AA4?$AAo?$AA?$AA@"}
-{"/procedure_size":79,"/rva":104832,"/size":79,"/vaddr":6442555776,"@id":"EtwpDoEventCallbacks$filt$0"}
-{"/rva":84560,"/size":80,"/vaddr":6442535504,"@id":"EtwpQueryMaximumProcessors"}
-{"/rva":64848,"/size":224,"/vaddr":6442515792,"@id":"I_ScValidatePnPService"}
+{"/rva":292664,"/size":0,"/vaddr":6442743608,"@id":"??_C@_1M@NJBLEBAG@?$AA?$CF?$AAI?$AA6?$AA4?$AAo?$AA?$AA@"}
+{"/procedure_size":79,"/rva":104896,"/size":79,"/vaddr":6442555840,"@id":"EtwpDoEventCallbacks$filt$0"}
+{"/rva":84624,"/size":80,"/vaddr":6442535568,"@id":"EtwpQueryMaximumProcessors"}
+{"/rva":64912,"/size":224,"/vaddr":6442515856,"@id":"I_ScValidatePnPService"}
 {"/procedure_size":28,"/rva":183383,"/size":28,"/vaddr":6442634327,"@id":"LsaRemoveAccountRights$filt$0"}
-{"/procedure_size":32,"/rva":106501,"/size":32,"/vaddr":6442557445,"@id":"SetServiceStatus$filt$0"}
-{"/rva":252184,"/size":0,"/vaddr":6442703128,"@id":"__imp_NtSetIntervalProfile"}
+{"/procedure_size":32,"/rva":106565,"/size":32,"/vaddr":6442557509,"@id":"SetServiceStatus$filt$0"}
+{"/rva":252600,"/size":0,"/vaddr":6442703544,"@id":"__imp_NtSetIntervalProfile"}

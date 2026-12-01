@@ -2,9 +2,9 @@
 {"/rva":195488,"/size":287,"/vaddr":6442646432,"@id":"CredReadDomainCredentialsW"}
 {"/rva":333112,"/size":0,"/vaddr":6442784056,"@id":"EtwpTraceHandleList"}
 {"/rva":165152,"/size":132,"/vaddr":6442616096,"@id":"I_ScReparseServiceDatabase"}
-{"/rva":47056,"/size":132,"/vaddr":6442498000,"@id":"LsaLookupOpenLocalPolicy"}
-{"/rva":84544,"/size":0,"/vaddr":6442535488,"@id":"MIDL_user_free"}
-{"/rva":289600,"/size":0,"/vaddr":6442740544,"@id":"ThreadPoolGuid"}
-{"/rva":252376,"/size":0,"/vaddr":6442703320,"@id":"__imp_RtlAddAccessDeniedAceEx"}
-{"/rva":251456,"/size":0,"/vaddr":6442702400,"@id":"__imp_SetSecurityDescriptorSacl"}
-{"/rva":102784,"/size":28,"/vaddr":6442553728,"@id":"__report_rangecheckfailure"}
+{"/rva":47120,"/size":132,"/vaddr":6442498064,"@id":"LsaLookupOpenLocalPolicy"}
+{"/rva":84608,"/size":0,"/vaddr":6442535552,"@id":"MIDL_user_free"}
+{"/rva":290080,"/size":0,"/vaddr":6442741024,"@id":"ThreadPoolGuid"}
+{"/rva":252792,"/size":0,"/vaddr":6442703736,"@id":"__imp_RtlAddAccessDeniedAceEx"}
+{"/rva":251872,"/size":0,"/vaddr":6442702816,"@id":"__imp_SetSecurityDescriptorSacl"}
+{"/rva":102848,"/size":28,"/vaddr":6442553792,"@id":"__report_rangecheckfailure"}

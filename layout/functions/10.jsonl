@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":189916,"/size":28,"@id":"AuditEnumerateSubCategories$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47188,"/size":36,"@id":"BaseSetLastNTError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47252,"/size":36,"@id":"BaseSetLastNTError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194352,"/size":75,"@id":"CredProfileLoaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195168,"/size":283,"@id":"CredReadDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58000,"/size":39,"@id":"DeferredUnregisterCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79216,"/size":88,"@id":"LsaLookupClientDeleteSidCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60352,"/size":704,"@id":"QueryLocalUserServiceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58064,"/size":39,"@id":"DeferredUnregisterCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79280,"/size":88,"@id":"LsaLookupClientDeleteSidCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60416,"/size":704,"@id":"QueryLocalUserServiceName"}

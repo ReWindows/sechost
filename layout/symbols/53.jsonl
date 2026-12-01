@@ -1,9 +1,9 @@
-{"/rva":253844,"/size":0,"/vaddr":6442704788,"@id":"??_C@_13NIHIEAGH@?$AAG?$AA?$AA@"}
-{"/rva":76944,"/size":0,"/vaddr":6442527888,"@id":"?ScAdjustSidState@@YAKPEAU_INTERNAL_DISPATCH_ENTRY@@HPEAH@Z"}
+{"/rva":254260,"/size":0,"/vaddr":6442705204,"@id":"??_C@_13NIHIEAGH@?$AAG?$AA?$AA@"}
+{"/rva":77008,"/size":0,"/vaddr":6442527952,"@id":"?ScAdjustSidState@@YAKPEAU_INTERNAL_DISPATCH_ENTRY@@HPEAH@Z"}
 {"/rva":194464,"/size":75,"/vaddr":6442645408,"@id":"CredProfileUnloaded"}
 {"/rva":198032,"/size":592,"/vaddr":6442648976,"@id":"CredpConvertTargetInfo"}
 {"/rva":150004,"/size":192,"/vaddr":6442600948,"@id":"EncloseSubCondition"}
 {"/rva":151444,"/size":1628,"/vaddr":6442602388,"@id":"GetPrintableOperandValue"}
-{"/procedure_size":28,"/rva":105833,"/size":28,"/vaddr":6442556777,"@id":"LsaLookupOpenLocalPolicy$filt$0"}
-{"/rva":319548,"/size":0,"/vaddr":6442770492,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
-{"/rva":251800,"/size":0,"/vaddr":6442702744,"@id":"__imp_NtQueryValueKey"}
+{"/procedure_size":28,"/rva":105897,"/size":28,"/vaddr":6442556841,"@id":"LsaLookupOpenLocalPolicy$filt$0"}
+{"/rva":319996,"/size":0,"/vaddr":6442770940,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":252216,"/size":0,"/vaddr":6442703160,"@id":"__imp_NtQueryValueKey"}

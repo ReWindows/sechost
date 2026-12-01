@@ -1,9 +1,9 @@
-{"/rva":253908,"/size":0,"/vaddr":6442704852,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD?$AA?$AA@"}
-{"/procedure_size":34,"/rva":107342,"/size":34,"/vaddr":6442558286,"@id":"ChangeServiceConfigA$filt$0"}
+{"/rva":254324,"/size":0,"/vaddr":6442705268,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD?$AA?$AA@"}
+{"/procedure_size":34,"/rva":107406,"/size":34,"/vaddr":6442558350,"@id":"ChangeServiceConfigA$filt$0"}
 {"/rva":164048,"/size":725,"/vaddr":6442614992,"@id":"CreateServiceW"}
-{"/rva":289968,"/size":0,"/vaddr":6442740912,"@id":"FileIoGuid"}
-{"/rva":291360,"/size":0,"/vaddr":6442742304,"@id":"LegalAttributeChar"}
+{"/rva":290448,"/size":0,"/vaddr":6442741392,"@id":"FileIoGuid"}
+{"/rva":291840,"/size":0,"/vaddr":6442742784,"@id":"LegalAttributeChar"}
 {"/rva":183264,"/size":119,"/vaddr":6442634208,"@id":"LsaRemoveAccountRights"}
-{"/rva":319388,"/size":0,"/vaddr":6442770332,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
-{"/rva":252112,"/size":0,"/vaddr":6442703056,"@id":"__imp_RtlGetNativeSystemInformation"}
-{"/rva":252320,"/size":0,"/vaddr":6442703264,"@id":"__imp_RtlUnicodeStringToAnsiString"}
+{"/rva":319836,"/size":0,"/vaddr":6442770780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":252528,"/size":0,"/vaddr":6442703472,"@id":"__imp_RtlGetNativeSystemInformation"}
+{"/rva":252736,"/size":0,"/vaddr":6442703680,"@id":"__imp_RtlUnicodeStringToAnsiString"}

@@ -1,8 +1,8 @@
-{"/rva":292992,"/size":0,"/vaddr":6442743936,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":29792,"/size":144,"/vaddr":6442480736,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
+{"/rva":293472,"/size":0,"/vaddr":6442744416,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
+{"/rva":29856,"/size":144,"/vaddr":6442480800,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
 {"/procedure_size":34,"/rva":163971,"/size":34,"/vaddr":6442614915,"@id":"CreateServiceA$filt$0"}
-{"/rva":27608,"/size":96,"/vaddr":6442478552,"@id":"LsapVerifyReturnedNames"}
-{"/rva":71088,"/size":80,"/vaddr":6442522032,"@id":"QueryServiceStatus"}
-{"/rva":252384,"/size":0,"/vaddr":6442703328,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
+{"/rva":27672,"/size":96,"/vaddr":6442478616,"@id":"LsapVerifyReturnedNames"}
+{"/rva":71152,"/size":80,"/vaddr":6442522096,"@id":"QueryServiceStatus"}
+{"/rva":252800,"/size":0,"/vaddr":6442703744,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
 {"/rva":341856,"/size":0,"/vaddr":6442792800,"@id":"gDomainSidLookup"}
 {"/rva":341964,"/size":0,"/vaddr":6442792908,"@id":"gbDnsDomainSidCached"}
