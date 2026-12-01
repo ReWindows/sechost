@@ -4,4 +4,5 @@
 {"@id":"AuditpQueryGlobalSacl$filt$0","symbol_ids":["AuditpQueryGlobalSacl$filt$0"]}
 {"@id":"GetCurrentProcessId","symbol_ids":["GetCurrentProcessId"]}
 {"@id":"LsaLookupTranslateSids","symbol_ids":["LsaLookupTranslateSids"]}
+{"@id":"LsapFreeAesClearValue","symbol_ids":["LsapFreeAesClearValue"]}
 {"@id":"__imp_load_RpcBindingSetAuthInfoW","symbol_ids":["__imp_load_RpcBindingSetAuthInfoW"]}

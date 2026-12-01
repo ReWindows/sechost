@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":113728,"/size":160,"@id":"AuditQueryPerUserPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59376,"/size":320,"@id":"CredpConvertCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201184,"/size":464,"@id":"DecodeAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296768,"/size":432,"@id":"LocalRpcBindingCreateWithSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209728,"/size":464,"@id":"DecodeAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305312,"/size":432,"@id":"LocalRpcBindingCreateWithSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58308,"/size":104,"@id":"LsapCreateNullTerminatedServerName"}

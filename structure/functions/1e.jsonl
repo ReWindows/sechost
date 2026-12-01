@@ -4,6 +4,8 @@
 {"@id":"FormatSecurityDescriptor","symbol_ids":["FormatSecurityDescriptor"]}
 {"@id":"GetServiceKeyNameW$filt$0","symbol_ids":["GetServiceKeyNameW$filt$0"]}
 {"@id":"LsaSetInformationPolicy","symbol_ids":["LsaSetInformationPolicy"]}
+{"@id":"LsapDecryptUnicodeStringAes","symbol_ids":["LsapDecryptUnicodeStringAes"]}
 {"@id":"LspUpdatePrivateData","symbol_ids":["LspUpdatePrivateData"]}
 {"@id":"RpcBindingBind","symbol_ids":["RpcBindingBind"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}
+{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}
