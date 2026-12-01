@@ -1,12 +1,12 @@
-{"/rva":119084,"/size":0,"/vaddr":6442570028,"@id":"??2@YAPEAX_K@Z"}
+{"/rva":119068,"/size":0,"/vaddr":6442570012,"@id":"??2@YAPEAX_K@Z"}
 {"/rva":478800,"/size":0,"/vaddr":6442929744,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
 {"/rva":478856,"/size":0,"/vaddr":6442929800,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":494192,"/size":0,"/vaddr":6442945136,"@id":"??_C@_1BK@MKCCKLCD@?$AAb?$AAo?$AAt?$AAt?$AAo?$AAm?$AAu?$AAp?$AAa?$AAs?$AAl?$AAr@"}
 {"/rva":535584,"/size":0,"/vaddr":6442986528,"@id":"??_C@_1CC@LECIHOHD@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAR?$AAp?$AAc?$AAA?$AAc?$AAc?$AAe?$AAs@"}
-{"/rva":394544,"/size":16,"/vaddr":6442845488,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":394432,"/size":16,"/vaddr":6442845376,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/procedure_size":255,"/rva":7024,"/size":255,"/vaddr":6442457968,"@id":"EtwpGetLastBufferWithMarker"}
-{"/rva":125120,"/size":248,"/vaddr":6442576064,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
-{"/procedure_size":34,"/rva":135344,"/size":34,"/vaddr":6442586288,"@id":"LspReadPrivateData$filt$0"}
+{"/rva":125044,"/size":248,"/vaddr":6442575988,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
+{"/procedure_size":34,"/rva":135264,"/size":34,"/vaddr":6442586208,"@id":"LspReadPrivateData$filt$0"}
 {"/procedure_size":414,"/rva":34688,"/size":414,"/vaddr":6442485632,"@id":"ScClientBindToLocalMachineUsingAlpc"}
 {"/rva":531120,"/size":0,"/vaddr":6442982064,"@id":"WnfGuid"}
 {"/rva":481880,"/size":0,"/vaddr":6442932824,"@id":"__imp_EqualSid"}
