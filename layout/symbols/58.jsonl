@@ -1,8 +1,8 @@
 {"/rva":298960,"/size":0,"/vaddr":6442749904,"@id":"??_C@_0BG@ICCLOMHM@NeutralizeNt4Emulator?$AA@"}
 {"/rva":259808,"/size":0,"/vaddr":6442710752,"@id":"??_C@_1HE@EPADLGDB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":175036,"/size":116,"/vaddr":6442625980,"@id":"?EtwpDeliverDebugInfoEvents@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":174796,"/size":116,"/vaddr":6442625740,"@id":"?EtwpDeliverDebugInfoEvents@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":295824,"/size":0,"/vaddr":6442746768,"@id":"EventTraceConfigGuid"}
-{"/rva":156016,"/size":298,"/vaddr":6442606960,"@id":"QueryServiceConfigA"}
-{"/rva":166336,"/size":208,"/vaddr":6442617280,"@id":"QueryTraceProcessingHandle"}
+{"/rva":155776,"/size":298,"/vaddr":6442606720,"@id":"QueryServiceConfigA"}
+{"/rva":166096,"/size":208,"/vaddr":6442617040,"@id":"QueryTraceProcessingHandle"}
 {"/rva":360496,"/size":0,"/vaddr":6442811440,"@id":"__imp_EtwLogHeapRundown"}
 {"/rva":258008,"/size":0,"/vaddr":6442708952,"@id":"__imp_RtlAcquireSRWLockExclusive"}

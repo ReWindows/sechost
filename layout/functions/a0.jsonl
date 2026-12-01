@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174720,"/size":316,"@id":"?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196172,"/size":28,"@id":"CredEnumerateA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197982,"/size":28,"@id":"CredReadA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59728,"/size":192,"@id":"EnumerateIdentityProviders"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131460,"/size":28,"@id":"GetOperatorIndexByToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172304,"/size":32,"@id":"StopTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173168,"/size":1504,"@id":"TraceSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174480,"/size":316,"@id":"?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195932,"/size":28,"@id":"CredEnumerateA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197742,"/size":28,"@id":"CredReadA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60912,"/size":192,"@id":"EnumerateIdentityProviders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131220,"/size":28,"@id":"GetOperatorIndexByToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172064,"/size":32,"@id":"StopTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172928,"/size":1504,"@id":"TraceSetInformation"}

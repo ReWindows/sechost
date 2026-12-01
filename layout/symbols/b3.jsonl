@@ -1,9 +1,9 @@
-{"/rva":70624,"/size":0,"/vaddr":6442521568,"@id":"?EtwpAddTraceStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@GG_J2@Z"}
+{"/rva":72352,"/size":0,"/vaddr":6442523296,"@id":"?EtwpAddTraceStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@GG_J2@Z"}
 {"/rva":295648,"/size":0,"/vaddr":6442746592,"@id":"CritSecGuid"}
-{"/rva":186288,"/size":209,"/vaddr":6442637232,"@id":"LsaCreateSecret"}
+{"/rva":186048,"/size":209,"/vaddr":6442636992,"@id":"LsaCreateSecret"}
 {"/rva":23808,"/size":92,"/vaddr":6442474752,"@id":"LsaLookupClose"}
-{"/procedure_size":28,"/rva":188640,"/size":28,"/vaddr":6442639584,"@id":"LsaSetSecret_Old$filt$1"}
-{"/rva":63248,"/size":376,"/vaddr":6442514192,"@id":"OpenTraceW"}
+{"/procedure_size":28,"/rva":188400,"/size":28,"/vaddr":6442639344,"@id":"LsaSetSecret_Old$filt$1"}
+{"/rva":64432,"/size":376,"/vaddr":6442515376,"@id":"OpenTraceW"}
 {"/rva":256432,"/size":0,"/vaddr":6442707376,"@id":"__imp_GetProcessHeap"}
 {"/rva":255712,"/size":0,"/vaddr":6442706656,"@id":"__imp_NdrClientCall2"}
 {"/rva":257288,"/size":0,"/vaddr":6442708232,"@id":"__imp_NlsMbCodePageTag"}

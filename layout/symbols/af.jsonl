@@ -1,9 +1,9 @@
 {"/rva":297224,"/size":0,"/vaddr":6442748168,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
 {"/rva":260272,"/size":0,"/vaddr":6442711216,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs?$AA?$AA@"}
-{"/rva":167316,"/size":836,"/vaddr":6442618260,"@id":"?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":168152,"/size":72,"/vaddr":6442619096,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":167076,"/size":836,"/vaddr":6442618020,"@id":"?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":167912,"/size":72,"/vaddr":6442618856,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/rva":23316,"/size":348,"/vaddr":6442474260,"@id":"LsaInternalClientLookupSids"}
-{"/procedure_size":401,"/rva":39480,"/size":401,"/vaddr":6442490424,"@id":"ScClientBindToServer"}
+{"/procedure_size":401,"/rva":40664,"/size":401,"/vaddr":6442491608,"@id":"ScClientBindToServer"}
 {"/rva":295616,"/size":0,"/vaddr":6442746560,"@id":"UmsEventGuid"}
 {"/rva":256976,"/size":0,"/vaddr":6442707920,"@id":"__imp_GetSystemDirectoryW"}
 {"/rva":258168,"/size":0,"/vaddr":6442709112,"@id":"__imp_RtlCopySid"}

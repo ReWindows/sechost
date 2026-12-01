@@ -1,8 +1,8 @@
-{"/rva":160488,"/size":232,"/vaddr":6442611432,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
-{"/procedure_size":28,"/rva":191871,"/size":28,"/vaddr":6442642815,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
-{"/rva":151152,"/size":1056,"/vaddr":6442602096,"@id":"CreateServiceEx"}
-{"/rva":114688,"/size":336,"/vaddr":6442565632,"@id":"LookupAccountNameLocalA"}
-{"/rva":156384,"/size":153,"/vaddr":6442607328,"@id":"QueryServiceObjectSecurity"}
+{"/rva":160248,"/size":232,"/vaddr":6442611192,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
+{"/procedure_size":28,"/rva":191631,"/size":28,"/vaddr":6442642575,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
+{"/rva":150912,"/size":1056,"/vaddr":6442601856,"@id":"CreateServiceEx"}
+{"/rva":114448,"/size":336,"/vaddr":6442565392,"@id":"LookupAccountNameLocalA"}
+{"/rva":156144,"/size":153,"/vaddr":6442607088,"@id":"QueryServiceObjectSecurity"}
 {"/rva":256480,"/size":0,"/vaddr":6442707424,"@id":"__imp_GetOverlappedResult"}
 {"/rva":299344,"/size":0,"/vaddr":6442750288,"@id":"__pfnDefaultDliFailureHook2"}
-{"/rva":74704,"/size":32,"/vaddr":6442525648,"@id":"__security_check_cookie"}
+{"/rva":76480,"/size":32,"/vaddr":6442527424,"@id":"__security_check_cookie"}

@@ -1,5 +1,4 @@
 {"/rva":294824,"/size":0,"/vaddr":6442745768,"@id":"??_C@_15EOFANBEN@?$AAC?$AAC?$AA?$AA@"}
-{"/rva":32860,"/size":0,"/vaddr":6442483804,"@id":"?EtwpAddBufferToStream@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/procedure_size":28,"/rva":197579,"/size":28,"/vaddr":6442648523,"@id":"CredProfileLoaded$filt$0"}
-{"/procedure_size":1349,"/rva":67776,"/size":1349,"/vaddr":6442518720,"@id":"EtwpProcessTraceLog"}
-{"/procedure_size":45,"/rva":164878,"/size":45,"/vaddr":6442615822,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}
+{"/rva":34044,"/size":0,"/vaddr":6442484988,"@id":"?EtwpAddBufferToStream@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/procedure_size":28,"/rva":197339,"/size":28,"/vaddr":6442648283,"@id":"CredProfileLoaded$filt$0"}
+{"/procedure_size":45,"/rva":164638,"/size":45,"/vaddr":6442615582,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}

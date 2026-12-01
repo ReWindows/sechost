@@ -1,9 +1,9 @@
-{"/rva":72556,"/size":92,"/vaddr":6442523500,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":145224,"/size":328,"/vaddr":6442596168,"@id":"IsTokenUserGrantedCapability"}
+{"/rva":74344,"/size":92,"/vaddr":6442525288,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":144984,"/size":328,"/vaddr":6442595928,"@id":"IsTokenUserGrantedCapability"}
 {"/rva":295808,"/size":0,"/vaddr":6442746752,"@id":"LbrGuid"}
-{"/rva":60576,"/size":36,"/vaddr":6442511520,"@id":"LsaLookupClientFreeMemory"}
+{"/rva":61760,"/size":36,"/vaddr":6442512704,"@id":"LsaLookupClientFreeMemory"}
 {"/procedure_size":60,"/rva":4336,"/size":60,"/vaddr":6442455280,"@id":"ScServiceChangeNotificationCallback"}
 {"/rva":255792,"/size":0,"/vaddr":6442706736,"@id":"__imp_I_RpcExceptionFilter"}
-{"/rva":76058,"/size":0,"/vaddr":6442527002,"@id":"__tailMerge_cryptbase_dll"}
+{"/rva":77834,"/size":0,"/vaddr":6442528778,"@id":"__tailMerge_cryptbase_dll"}
 {"/rva":294192,"/size":0,"/vaddr":6442745136,"@id":"g_LsapLocalSystemSid"}
 {"/rva":256392,"/size":0,"/vaddr":6442707336,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193568,"/size":141,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193328,"/size":141,"@id":"AuditQuerySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17824,"/size":816,"@id":"InitializeSidLookupTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75510,"/size":6,"@id":"RtlVirtualUnwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206436,"/size":56,"@id":"ScWStrArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161473,"/size":28,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77286,"/size":6,"@id":"RtlVirtualUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206196,"/size":56,"@id":"ScWStrArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161233,"/size":28,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
