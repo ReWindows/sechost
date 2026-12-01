@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":381568,"/size":152,"@id":"??$insert@U?$pair@_KE@std@@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@_KE@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399072,"/size":20,"@id":"?Append@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402856,"/size":68,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373228,"/size":2428,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381344,"/size":152,"@id":"??$insert@U?$pair@_KE@std@@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@_KE@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398848,"/size":20,"@id":"?Append@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402632,"/size":68,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373004,"/size":2428,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19520,"/size":176,"@id":"I_ScQueryServiceConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136258,"/size":34,"@id":"I_ScQueryServiceTagInfo$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133908,"/size":96,"@id":"LsapFreeAesCipherValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134156,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136082,"/size":34,"@id":"I_ScQueryServiceTagInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131408,"/size":96,"@id":"LsapFreeAesCipherValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133978,"/size":12,"@id":"memset"}

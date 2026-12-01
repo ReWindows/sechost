@@ -1,9 +1,10 @@
-{"/rva":327504,"/size":0,"/vaddr":6442778448,"@id":"#ordinal1000"}
+{"/rva":327328,"/size":0,"/vaddr":6442778272,"@id":"#ordinal1000"}
 {"/rva":439592,"/size":0,"/vaddr":6442890536,"@id":"??_7XmlText@@6B@"}
-{"/rva":543640,"/size":0,"/vaddr":6442994584,"@id":"??_C@_1BG@GLFHKKME@?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@"}
-{"/rva":134672,"/size":32,"/vaddr":6442585616,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
-{"/rva":359284,"/size":0,"/vaddr":6442810228,"@id":"?InternalRelease@?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":197416,"/size":56,"/vaddr":6442648360,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":342992,"/size":293,"/vaddr":6442793936,"@id":"AuditEnumerateCategories"}
+{"/rva":543624,"/size":0,"/vaddr":6442994568,"@id":"??_C@_1BG@GLFHKKME@?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@"}
+{"/rva":134496,"/size":32,"/vaddr":6442585440,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
+{"/rva":359060,"/size":0,"/vaddr":6442810004,"@id":"?InternalRelease@?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":355472,"/size":48,"/vaddr":6442806416,"@id":"?InvalidateRect@WARBIRD_DELAY_LOAD@@YAHPEAUHWND__@@PEBUtagRECT@@H@Z"}
+{"/rva":197240,"/size":56,"/vaddr":6442648184,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
+{"/rva":342768,"/size":293,"/vaddr":6442793712,"@id":"AuditEnumerateCategories"}
 {"/rva":82052,"/size":892,"/vaddr":6442532996,"@id":"LookupAccountSidInternal"}
-{"/rva":122264,"/size":29,"/vaddr":6442573208,"@id":"atexit"}
+{"/rva":122248,"/size":29,"/vaddr":6442573192,"@id":"atexit"}

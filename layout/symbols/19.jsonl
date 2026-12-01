@@ -1,10 +1,10 @@
-{"/rva":397932,"/size":116,"/vaddr":6442848876,"@id":"??R<lambda_fa64469882e503b6cffad8318f3c52cd>@@QEBAJXZ"}
-{"/rva":539848,"/size":0,"/vaddr":6442990792,"@id":"??_C@_0DH@IKCLNCEC@Microsoft?5LSAD?5MAC?5key?5AEAD?9AES@"}
-{"/rva":552816,"/size":0,"/vaddr":6443003760,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl@"}
-{"/rva":543384,"/size":0,"/vaddr":6442994328,"@id":"??_C@_1CM@HLINPMPE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAT?$AAe?$AAm?$AAp?$AAl@"}
-{"/rva":412256,"/size":116,"/vaddr":6442863200,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
+{"/rva":397708,"/size":116,"/vaddr":6442848652,"@id":"??R<lambda_fa64469882e503b6cffad8318f3c52cd>@@QEBAJXZ"}
+{"/rva":539832,"/size":0,"/vaddr":6442990776,"@id":"??_C@_0DH@IKCLNCEC@Microsoft?5LSAD?5MAC?5key?5AEAD?9AES@"}
+{"/rva":552800,"/size":0,"/vaddr":6443003744,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl@"}
+{"/rva":543368,"/size":0,"/vaddr":6442994312,"@id":"??_C@_1CM@HLINPMPE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAT?$AAe?$AAm?$AAp?$AAl@"}
+{"/rva":412032,"/size":116,"/vaddr":6442862976,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
 {"/rva":103668,"/size":524,"/vaddr":6442554612,"@id":"CredpEncodeSecretEx"}
 {"/rva":607944,"/size":0,"/vaddr":6443058888,"@id":"SddlSidLookupCritical"}
 {"/rva":494508,"/size":0,"/vaddr":6442945452,"@id":"__guard_iat_table"}
-{"/rva":125096,"/size":24,"/vaddr":6442576040,"@id":"__imp_load_SystemFunction005"}
+{"/rva":125080,"/size":24,"/vaddr":6442576024,"@id":"__imp_load_SystemFunction005"}
 {"/procedure_size":257,"/rva":85588,"/size":257,"/vaddr":6442536532,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::_Insert<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > >"}

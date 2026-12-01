@@ -1,16 +1,16 @@
 {"/rva":494824,"/size":0,"/vaddr":6442945768,"@id":"??_C@_0CC@BIGIMOGP@System?2CurrentControlSet?2Servic@"}
-{"/rva":539312,"/size":0,"/vaddr":6442990256,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP@"}
-{"/rva":559728,"/size":0,"/vaddr":6443010672,"@id":"??_C@_19LCAMPGPM@?$AA?$DM?$AA?$CB?$AA?9?$AA?9@"}
-{"/rva":553040,"/size":0,"/vaddr":6443003984,"@id":"??_C@_1BO@FMGJDMCA@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAg?$AAr?$AAo?$AAu?$AAp@"}
-{"/rva":410328,"/size":32,"/vaddr":6442861272,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
+{"/rva":539296,"/size":0,"/vaddr":6442990240,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP@"}
+{"/rva":559712,"/size":0,"/vaddr":6443010656,"@id":"??_C@_19LCAMPGPM@?$AA?$DM?$AA?$CB?$AA?9?$AA?9@"}
+{"/rva":553024,"/size":0,"/vaddr":6443003968,"@id":"??_C@_1BO@FMGJDMCA@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAg?$AAr?$AAo?$AAu?$AAp@"}
+{"/rva":410104,"/size":32,"/vaddr":6442861048,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
 {"/rva":92284,"/size":0,"/vaddr":6442543228,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":414080,"/size":128,"/vaddr":6442865024,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/rva":349520,"/size":294,"/vaddr":6442800464,"@id":"CredReadByTokenHandle"}
-{"/procedure_size":34,"/rva":137024,"/size":34,"/vaddr":6442587968,"@id":"LsaOpenPolicy$filt$0"}
+{"/rva":413856,"/size":128,"/vaddr":6442864800,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/rva":349296,"/size":294,"/vaddr":6442800240,"@id":"CredReadByTokenHandle"}
+{"/procedure_size":34,"/rva":136848,"/size":34,"/vaddr":6442587792,"@id":"LsaOpenPolicy$filt$0"}
 {"/rva":7760,"/size":32,"/vaddr":6442458704,"@id":"RegisterServiceCtrlHandlerW"}
 {"/rva":491272,"/size":0,"/vaddr":6442942216,"@id":"__guard_eh_cont_table"}
 {"/rva":489880,"/size":0,"/vaddr":6442940824,"@id":"__imp_GetSecurityDescriptorSacl"}
 {"/rva":491056,"/size":0,"/vaddr":6442942000,"@id":"__imp_RtlAnsiStringToUnicodeString"}
-{"/procedure_size":34,"/rva":136730,"/size":34,"/vaddr":6442587674,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":136554,"/size":34,"/vaddr":6442587498,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
 {"/procedure_size":105,"/rva":85852,"/size":105,"/vaddr":6442536796,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::lower_bound"}
 {"/rva":489000,"/size":0,"/vaddr":6442939944,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

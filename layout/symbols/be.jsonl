@@ -1,9 +1,9 @@
 {"/rva":502816,"/size":0,"/vaddr":6442953760,"@id":"??_C@_1CA@EENCKHKG@?$AAh?$AAi?$AAg?$AAh?$AAe?$AAn?$AAt?$AAr?$AAo?$AAp?$AAy?$AAa?$AAs?$AAl?$AAr@"}
 {"/rva":503512,"/size":0,"/vaddr":6442954456,"@id":"??_C@_1M@OHDLHOBP@?$AA?$AH?$AA?$AI?$AA?$AM?$AA?6?$AA?$AN@"}
-{"/rva":355828,"/size":0,"/vaddr":6442806772,"@id":"?MemoryAlloc@@YAPEAX_K@Z"}
+{"/rva":355604,"/size":0,"/vaddr":6442806548,"@id":"?MemoryAlloc@@YAPEAX_K@Z"}
 {"/procedure_size":589,"/rva":37008,"/size":589,"/vaddr":6442487952,"@id":"EtwpAdvanceToNewEventEx"}
-{"/rva":210928,"/size":32,"/vaddr":6442661872,"@id":"GetCharFromDigit"}
-{"/procedure_size":34,"/rva":340688,"/size":34,"/vaddr":6442791632,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/rva":341568,"/size":302,"/vaddr":6442792512,"@id":"LsaStorePrivateData_Old"}
-{"/rva":428544,"/size":196,"/vaddr":6442879488,"@id":"XmlDocumentFromString"}
-{"/procedure_size":34,"/rva":136058,"/size":34,"/vaddr":6442587002,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}
+{"/rva":210752,"/size":32,"/vaddr":6442661696,"@id":"GetCharFromDigit"}
+{"/procedure_size":34,"/rva":340616,"/size":34,"/vaddr":6442791560,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/rva":341476,"/size":302,"/vaddr":6442792420,"@id":"LsaStorePrivateData_Old"}
+{"/rva":428320,"/size":196,"/vaddr":6442879264,"@id":"XmlDocumentFromString"}
+{"/procedure_size":34,"/rva":135882,"/size":34,"/vaddr":6442586826,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}
