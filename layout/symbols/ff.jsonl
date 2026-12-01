@@ -1,12 +1,12 @@
-{"/rva":543736,"/size":0,"/vaddr":6442994680,"@id":"??_C@_0N@NAGBDEPH@?$CFSystemRoot?$CF@"}
-{"/rva":530912,"/size":0,"/vaddr":6442981856,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":581408,"/size":0,"/vaddr":6443032352,"@id":"??_C@_1CM@FDHOEIGK@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAr?$AAe?$AAm?$AAo?$AAt?$AAe?$AAi?$AAm?$AAa?$AAg@"}
-{"/rva":452848,"/size":96,"/vaddr":6442903792,"@id":"?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"}
-{"/rva":454016,"/size":112,"/vaddr":6442904960,"@id":"?shallowCopy@XmlText@@UEAAPEAVXmlNode@@XZ"}
-{"/procedure_size":34,"/rva":458811,"/size":34,"/vaddr":6442909755,"@id":"AuditpSetGlobalSacl$filt$0"}
+{"/rva":539640,"/size":0,"/vaddr":6442990584,"@id":"??_C@_0N@NAGBDEPH@?$CFSystemRoot?$CF@"}
+{"/rva":526816,"/size":0,"/vaddr":6442977760,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":577312,"/size":0,"/vaddr":6443028256,"@id":"??_C@_1CM@FDHOEIGK@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAr?$AAe?$AAm?$AAo?$AAt?$AAe?$AAi?$AAm?$AAa?$AAg@"}
+{"/rva":451456,"/size":96,"/vaddr":6442902400,"@id":"?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"}
+{"/rva":452624,"/size":112,"/vaddr":6442903568,"@id":"?shallowCopy@XmlText@@UEAAPEAVXmlNode@@XZ"}
+{"/procedure_size":34,"/rva":457419,"/size":34,"/vaddr":6442908363,"@id":"AuditpSetGlobalSacl$filt$0"}
 {"/rva":185044,"/size":148,"/vaddr":6442635988,"@id":"LsaLookupClientFreeReferencedDomains"}
 {"/rva":139064,"/size":152,"/vaddr":6442590008,"@id":"LsapFreePrivateHandle"}
 {"/rva":192484,"/size":224,"/vaddr":6442643428,"@id":"RtlLookupElementGenericTable2"}
-{"/rva":521344,"/size":0,"/vaddr":6442972288,"@id":"__imp_RtlQueryPerformanceFrequency"}
-{"/procedure_size":45,"/rva":456352,"/size":45,"/vaddr":6442907296,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$0"}
+{"/rva":517248,"/size":0,"/vaddr":6442968192,"@id":"__imp_RtlQueryPerformanceFrequency"}
+{"/procedure_size":45,"/rva":454960,"/size":45,"/vaddr":6442905904,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$0"}
 {"/procedure_size":21,"/rva":157960,"/size":21,"/vaddr":6442608904,"@id":"tlx::_UndoSolo<<lambda_9f4f99076a1953907600e230b3075a98> >::~_UndoSolo<<lambda_9f4f99076a1953907600e230b3075a98> >"}

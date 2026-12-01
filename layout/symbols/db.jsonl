@@ -1,13 +1,13 @@
 {"/procedure_size":103,"/rva":320364,"/size":103,"/vaddr":6442771308,"@id":"<lambda_3db02ee13336660231ee5febeeb32f7d>::operator()"}
 {"/procedure_size":103,"/rva":159376,"/size":103,"/vaddr":6442610320,"@id":"<lambda_b1e5182d2cc269ceadd9f9329cd3dffb>::operator()"}
-{"/rva":403944,"/size":232,"/vaddr":6442854888,"@id":"??$_Insert@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@@Z"}
-{"/rva":532976,"/size":0,"/vaddr":6442983920,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
-{"/rva":433216,"/size":108,"/vaddr":6442884160,"@id":"?LogCreateNormalProcessError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/rva":392340,"/size":256,"/vaddr":6442843284,"@id":"?ParseIsolationManifest@@YAJPEBU_UNICODE_STRING@@PEAVIsolationConfig@@PEAH@Z"}
+{"/rva":402552,"/size":232,"/vaddr":6442853496,"@id":"??$_Insert@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@@Z"}
+{"/rva":528880,"/size":0,"/vaddr":6442979824,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
+{"/rva":431824,"/size":108,"/vaddr":6442882768,"@id":"?LogCreateNormalProcessError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/rva":390948,"/size":256,"/vaddr":6442841892,"@id":"?ParseIsolationManifest@@YAJPEBU_UNICODE_STRING@@PEAVIsolationConfig@@PEAH@Z"}
 {"/rva":312016,"/size":204,"/vaddr":6442762960,"@id":"?ScClientRetrieveTCPConnectTimeoutOnceCallback@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
 {"/rva":188440,"/size":312,"/vaddr":6442639384,"@id":"LsaLookupClientUpdateCacheUsingSids"}
 {"/rva":134544,"/size":44,"/vaddr":6442585488,"@id":"SVCCTL_HANDLEW_unbind"}
 {"/rva":103776,"/size":100,"/vaddr":6442554720,"@id":"SddlBaseInitialize"}
-{"/rva":530520,"/size":0,"/vaddr":6442981464,"@id":"UdpIpGuid"}
-{"/rva":532688,"/size":0,"/vaddr":6442983632,"@id":"__sz_ext_ms_win_security_chambers_l1_1_0_dll"}
+{"/rva":526424,"/size":0,"/vaddr":6442977368,"@id":"UdpIpGuid"}
+{"/rva":528592,"/size":0,"/vaddr":6442979536,"@id":"__sz_ext_ms_win_security_chambers_l1_1_0_dll"}
 {"/procedure_size":25,"/rva":121120,"/size":25,"/vaddr":6442572064,"@id":"`dynamic initializer for 'PredefinedIsolationManifests::m_singleton''"}
