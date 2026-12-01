@@ -4,7 +4,7 @@
 {"/procedure_size":34,"/rva":450235,"/size":34,"/vaddr":6442901179,"@id":"AuditSetSecurity$filt$0"}
 {"/rva":295276,"/size":84,"/vaddr":6442746220,"@id":"IsAppContainer"}
 {"/rva":142324,"/size":36,"/vaddr":6442593268,"@id":"LsarClose"}
-{"/rva":510104,"/size":0,"/vaddr":6442961048,"@id":"__imp_GetCurrentProcess"}
-{"/rva":510112,"/size":0,"/vaddr":6442961056,"@id":"__imp_GetThreadPriority"}
-{"/rva":510624,"/size":0,"/vaddr":6442961568,"@id":"__imp_SetThreadpoolTimer"}
-{"/rva":509456,"/size":0,"/vaddr":6442960400,"@id":"__imp_strncmp"}
+{"/rva":510264,"/size":0,"/vaddr":6442961208,"@id":"__imp_GetCurrentProcess"}
+{"/rva":510272,"/size":0,"/vaddr":6442961216,"@id":"__imp_GetThreadPriority"}
+{"/rva":510784,"/size":0,"/vaddr":6442961728,"@id":"__imp_SetThreadpoolTimer"}
+{"/rva":509616,"/size":0,"/vaddr":6442960560,"@id":"__imp_strncmp"}

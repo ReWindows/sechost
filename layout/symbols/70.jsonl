@@ -1,6 +1,6 @@
-{"/rva":570320,"/size":0,"/vaddr":6443021264,"@id":"??_C@_17PNHKLAKC@?$AAd?$AAe?$AAp@"}
-{"/rva":515040,"/size":0,"/vaddr":6442965984,"@id":"??_C@_1CC@EOPECBIH@?$AAN?$AAT?$AA?5?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?5?$AAL?$AAo?$AAg?$AAg?$AAe@"}
-{"/rva":520024,"/size":0,"/vaddr":6442970968,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs@"}
+{"/rva":570496,"/size":0,"/vaddr":6443021440,"@id":"??_C@_17PNHKLAKC@?$AAd?$AAe?$AAp@"}
+{"/rva":515200,"/size":0,"/vaddr":6442966144,"@id":"??_C@_1CC@EOPECBIH@?$AAN?$AAT?$AA?5?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?5?$AAL?$AAo?$AAg?$AAg?$AAe@"}
+{"/rva":520184,"/size":0,"/vaddr":6442971128,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs@"}
 {"/rva":140732,"/size":180,"/vaddr":6442591676,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
 {"/rva":176688,"/size":68,"/vaddr":6442627632,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":402532,"/size":92,"/vaddr":6442853476,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@0_K@Z"}
@@ -8,8 +8,8 @@
 {"/procedure_size":34,"/rva":450387,"/size":34,"/vaddr":6442901331,"@id":"LsaRemoveAccountRights$filt$0"}
 {"/rva":308128,"/size":160,"/vaddr":6442759072,"@id":"QueryUserServiceNameForContext"}
 {"/procedure_size":38,"/rva":448424,"/size":38,"/vaddr":6442899368,"@id":"SetServiceStatus$filt$0"}
-{"/rva":510744,"/size":0,"/vaddr":6442961688,"@id":"__imp_EventRegister"}
-{"/rva":511696,"/size":0,"/vaddr":6442962640,"@id":"__imp_NtSetIntervalProfile"}
-{"/rva":511824,"/size":0,"/vaddr":6442962768,"@id":"__imp_RtlGetCurrentServiceSessionId"}
+{"/rva":510904,"/size":0,"/vaddr":6442961848,"@id":"__imp_EventRegister"}
+{"/rva":511856,"/size":0,"/vaddr":6442962800,"@id":"__imp_NtSetIntervalProfile"}
+{"/rva":511984,"/size":0,"/vaddr":6442962928,"@id":"__imp_RtlGetCurrentServiceSessionId"}
 {"/rva":173466,"/size":18,"/vaddr":6442624410,"@id":"__imp_load_BCryptHashData"}
 {"/rva":171241,"/size":18,"/vaddr":6442622185,"@id":"__imp_load_RpcRevertToSelfEx"}
