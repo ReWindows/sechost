@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59600,"/size":523,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383056,"/size":48,"@id":"?SetTextColor@WARBIRD_DELAY_LOAD@@YAKPEAUHDC__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413760,"/size":336,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311531,"/size":40,"@id":"CreateServiceW$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377924,"/size":812,"@id":"CredpDecodeSecretEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114706,"/size":35,"@id":"TraceQueryInformation$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59456,"/size":523,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411504,"/size":336,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309787,"/size":40,"@id":"CreateServiceW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375668,"/size":812,"@id":"CredpDecodeSecretEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112914,"/size":35,"@id":"TraceQueryInformation$fin$1"}

@@ -1,16 +1,16 @@
-{"/rva":409088,"/size":240,"/vaddr":6442860032,"@id":"??0?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAA@AEBU01@@Z"}
-{"/rva":398764,"/size":36,"/vaddr":6442849708,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6APEAXPEAX@Z$1?FreeSid@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":526776,"/size":0,"/vaddr":6442977720,"@id":"??_C@_1BC@DGJGIGFF@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
-{"/rva":580920,"/size":0,"/vaddr":6443031864,"@id":"??_C@_1BI@PPFGCNOM@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA2?$AA?$CJ@"}
-{"/rva":530712,"/size":0,"/vaddr":6442981656,"@id":"??_C@_1CC@DMMMEHOM@?$AAH?$AAa?$AAs?$AAh?$AAD?$AAi?$AAg?$AAe?$AAs?$AAt?$AAL?$AAe?$AAn?$AAg?$AAt@"}
-{"/rva":399408,"/size":168,"/vaddr":6442850352,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
-{"/rva":48964,"/size":156,"/vaddr":6442499908,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
-{"/rva":434256,"/size":208,"/vaddr":6442885200,"@id":"?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z"}
-{"/rva":304992,"/size":0,"/vaddr":6442755936,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
-{"/rva":89708,"/size":248,"/vaddr":6442540652,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
-{"/rva":403444,"/size":64,"/vaddr":6442854388,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
+{"/rva":406832,"/size":240,"/vaddr":6442857776,"@id":"??0?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAA@AEBU01@@Z"}
+{"/rva":396508,"/size":36,"/vaddr":6442847452,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6APEAXPEAX@Z$1?FreeSid@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":526744,"/size":0,"/vaddr":6442977688,"@id":"??_C@_1BC@DGJGIGFF@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
+{"/rva":580744,"/size":0,"/vaddr":6443031688,"@id":"??_C@_1BI@PPFGCNOM@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA2?$AA?$CJ@"}
+{"/rva":530664,"/size":0,"/vaddr":6442981608,"@id":"??_C@_1CC@DMMMEHOM@?$AAH?$AAa?$AAs?$AAh?$AAD?$AAi?$AAg?$AAe?$AAs?$AAt?$AAL?$AAe?$AAn?$AAg?$AAt@"}
+{"/rva":397152,"/size":168,"/vaddr":6442848096,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
+{"/rva":48900,"/size":156,"/vaddr":6442499844,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
+{"/rva":432000,"/size":208,"/vaddr":6442882944,"@id":"?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z"}
+{"/rva":303248,"/size":0,"/vaddr":6442754192,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
+{"/rva":89580,"/size":248,"/vaddr":6442540524,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
+{"/rva":401188,"/size":64,"/vaddr":6442852132,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
 {"/rva":516280,"/size":0,"/vaddr":6442967224,"@id":"__imp_EtwSendNotification"}
 {"/rva":514680,"/size":0,"/vaddr":6442965624,"@id":"__imp_ResumeThread"}
-{"/rva":97935,"/size":18,"/vaddr":6442548879,"@id":"__imp_load_RpcServerUseProtseqW"}
-{"/rva":527040,"/size":0,"/vaddr":6442977984,"@id":"__sz_api_ms_win_core_winrt_error_l1_1_0_dll"}
-{"/procedure_size":63,"/rva":78884,"/size":63,"/vaddr":6442529828,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (__cdecl*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t> >::reset"}
+{"/rva":97807,"/size":18,"/vaddr":6442548751,"@id":"__imp_load_RpcServerUseProtseqW"}
+{"/rva":527008,"/size":0,"/vaddr":6442977952,"@id":"__sz_api_ms_win_core_winrt_error_l1_1_0_dll"}
+{"/procedure_size":63,"/rva":78812,"/size":63,"/vaddr":6442529756,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (__cdecl*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t> >::reset"}

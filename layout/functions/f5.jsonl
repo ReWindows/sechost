@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427104,"/size":228,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351324,"/size":340,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58676,"/size":14,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382496,"/size":48,"@id":"?GetUserObjectInformationW@WARBIRD_DELAY_LOAD@@YAHPEAXH0KPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191944,"/size":56,"@id":"GetDigitFromChar2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354080,"/size":192,"@id":"LsaEnumerateAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105132,"/size":184,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94480,"/size":104,"@id":"OpenServiceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189280,"/size":220,"@id":"SddlpAnsiStringToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424848,"/size":228,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349056,"/size":340,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58532,"/size":14,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190200,"/size":56,"@id":"GetDigitFromChar2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351824,"/size":192,"@id":"LsaEnumerateAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102292,"/size":184,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94352,"/size":104,"@id":"OpenServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187536,"/size":220,"@id":"SddlpAnsiStringToUnicodeString"}

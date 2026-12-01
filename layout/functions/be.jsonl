@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":382724,"/size":60,"@id":"?MemoryAlloc@@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340440,"/size":52,"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191696,"/size":28,"@id":"GetCharFromDigit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11544,"/size":160,"@id":"LookupAceTypeInTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359276,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360132,"/size":302,"@id":"LsaStorePrivateData_Old"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456740,"/size":196,"@id":"XmlDocumentFromString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114459,"/size":34,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380468,"/size":144,"@id":"?MemoryAlloc@@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189952,"/size":28,"@id":"GetCharFromDigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11480,"/size":160,"@id":"LookupAceTypeInTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357020,"/size":34,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357876,"/size":302,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454484,"/size":196,"@id":"XmlDocumentFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112667,"/size":34,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}

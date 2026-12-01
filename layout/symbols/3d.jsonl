@@ -1,8 +1,6 @@
 {"/rva":511576,"/size":0,"/vaddr":6442962520,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
-{"/rva":84596,"/size":88,"/vaddr":6442535540,"@id":"?EtwpIsPathExpandableA@@YAEPEBD@Z"}
-{"/rva":170340,"/size":108,"/vaddr":6442621284,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/rva":85656,"/size":0,"/vaddr":6442536600,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
-{"/rva":113424,"/size":15,"/vaddr":6442564368,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
-{"/procedure_size":403,"/rva":50240,"/size":403,"/vaddr":6442501184,"@id":"EtwpBuildEventTable"}
-{"/rva":320608,"/size":40,"/vaddr":6442771552,"@id":"SVCCTL_HANDLEA_bind"}
-{"/rva":649504,"/size":0,"/vaddr":6443100448,"@id":"g_wil_details_RecordSRUMFeatureUsage"}
+{"/rva":84532,"/size":88,"/vaddr":6442535476,"@id":"?EtwpIsPathExpandableA@@YAEPEBD@Z"}
+{"/rva":168596,"/size":108,"/vaddr":6442619540,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":111632,"/size":15,"/vaddr":6442562576,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
+{"/procedure_size":403,"/rva":50176,"/size":403,"/vaddr":6442501120,"@id":"EtwpBuildEventTable"}
+{"/rva":318864,"/size":40,"/vaddr":6442769808,"@id":"SVCCTL_HANDLEA_bind"}
