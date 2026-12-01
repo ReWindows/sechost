@@ -1,6 +1,7 @@
 {"/procedure_size":103,"/rva":338672,"/size":103,"/vaddr":6442789616,"@id":"<lambda_9bb885746611bb81ccf2c05b263e9549>::operator()"}
 {"/rva":375700,"/size":48,"/vaddr":6442826644,"@id":"??4?$SP@EV?$SP_HLOCAL@E@@@@QEAAAEAV0@V?$CTypeWrapper@PEAE@@@Z"}
 {"/rva":376972,"/size":236,"/vaddr":6442827916,"@id":"?GetContainerInfo@@YAJPEBVIsolationContainer@@PEAU_ISOLATION_CONTAINER@@_K@Z"}
+{"/rva":375808,"/size":0,"/vaddr":6442826752,"@id":"?GetTickCount64@WARBIRD_DELAY_LOAD@@YA_KXZ"}
 {"/procedure_size":34,"/rva":444840,"/size":34,"/vaddr":6442895784,"@id":"GetServiceDirectory$filt$0"}
 {"/procedure_size":520,"/rva":95488,"/size":520,"/vaddr":6442546432,"@id":"HandleDeviceHandleEvents"}
 {"/rva":301824,"/size":224,"/vaddr":6442752768,"@id":"I_ScSendTSMessage"}

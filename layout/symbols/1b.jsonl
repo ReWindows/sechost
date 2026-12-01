@@ -8,6 +8,7 @@
 {"/rva":569840,"/size":0,"/vaddr":6443020784,"@id":"?RuntimeClass_Windows_ApplicationModel_Core_RestrictedAppContainer@@3QBGB"}
 {"/rva":377780,"/size":136,"/vaddr":6442828724,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
 {"/rva":636216,"/size":0,"/vaddr":6443087160,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
+{"/rva":560600,"/size":0,"/vaddr":6443011544,"@id":"?wStringIds@?1??GetAllPreferredStrings@?$CUxDisplayStringsT@VCEmptyType@@@@SAJPEAGIPEAPEAPEAGPEAHPEAU_LANG_FONT_NAMES@@@Z@4QBGB"}
 {"/rva":332472,"/size":488,"/vaddr":6442783416,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":508888,"/size":0,"/vaddr":6442959832,"@id":"DiskIoGuid"}
 {"/rva":175375,"/size":18,"/vaddr":6442626319,"@id":"__imp_load_NdrClientCall2"}
