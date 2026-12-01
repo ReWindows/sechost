@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2166290279U || rva >= image_size) return nullptr;
+if (live_timestamp != 117823328U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "2cc9eda2d33777bffb4f29520f7784cff70b69c2b8738beb55d9f78c4fe1ce99"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "8297130c69b1c06b9b0d27bf22ceb40b595c0e5cb99605051adbc1e13d225a4b"; }
 
 // RVA 0x2314; ?EtwpGetLastBufferWithMarker@@YAKPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpGetLastBufferWithMarker(void* p0) {
