@@ -15,8 +15,8 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const XmlTagPair::`vftable'", rva: 0x69348, first_slot: 7, slot_count: 12, confidence: "likely" },
     VTableInfo { name: "const XmlAttr::`vftable'", rva: 0x693A8, first_slot: 19, slot_count: 12, confidence: "likely" },
     VTableInfo { name: "const XmlComment::`vftable'", rva: 0x69408, first_slot: 31, slot_count: 12, confidence: "likely" },
-    VTableInfo { name: "const XmlProcInst::`vftable'", rva: 0x69468, first_slot: 43, slot_count: 12, confidence: "likely" },
-    VTableInfo { name: "const XmlDocument::`vftable'", rva: 0x694C8, first_slot: 55, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const XmlDocument::`vftable'", rva: 0x69468, first_slot: 43, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const XmlProcInst::`vftable'", rva: 0x694C8, first_slot: 55, slot_count: 12, confidence: "likely" },
     VTableInfo { name: "const XmlText::`vftable'", rva: 0x69528, first_slot: 67, slot_count: 12, confidence: "likely" },
     VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>, class Microsoft::WRL::FtmBase>::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct Microsoft::WRL::Details::ImplementsMarker<class Microsoft::WRL::FtmBase> >'}", rva: 0x74BF0, first_slot: 79, slot_count: 9, confidence: "likely" },
     VTableInfo { name: "const Windows::Foundation::Collections::Internal::Vector<struct HSTRING__*, struct Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<struct HSTRING__*>, struct Windows::Foundation::Collections::Internal::DefaultVectorOptions<struct HSTRING__*> >::`vftable'", rva: 0x74C38, first_slot: 88, slot_count: 24, confidence: "likely" },
@@ -93,30 +93,30 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0x69408, slot: 9, byte_offset: 72, target_rva: 0x67BA0, target_id: Some("?syncParent@XmlComment@@UEAAPEAVXmlNode@@PEAV2@@Z"), target_name: Some("public: virtual class XmlNode * __cdecl XmlComment::syncParent(class XmlNode *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x69408, slot: 10, byte_offset: 80, target_rva: 0x678C0, target_id: Some("?shallowCopy@XmlComment@@UEAAPEAVXmlNode@@XZ"), target_name: Some("public: virtual class XmlNode * __cdecl XmlComment::shallowCopy(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x69408, slot: 11, byte_offset: 88, target_rva: 0x674F0, target_id: Some("?output@XmlComment@@UEAAHP6AHPEBG@Z@Z"), target_name: Some("public: virtual int __cdecl XmlComment::output(int (__cdecl *)(unsigned short const *))"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x69468, slot: 0, byte_offset: 0, target_rva: 0x66E70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x69468, slot: 0, byte_offset: 0, target_rva: 0x66DB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x69468, slot: 1, byte_offset: 8, target_rva: 0x68050, target_id: Some("?release@ObjBase@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl ObjBase::release(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x69468, slot: 2, byte_offset: 16, target_rva: 0x19DB0, target_id: Some("?getParent@XmlNode@@UEAAPEAV1@XZ"), target_name: Some("public: virtual class XmlNode * __cdecl XmlNode::getParent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x69468, slot: 3, byte_offset: 24, target_rva: 0x19DF0, target_id: Some("?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"), target_name: Some("public: virtual enum _XML_TYPE __cdecl XmlProcInst::getType(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x69468, slot: 4, byte_offset: 32, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x69468, slot: 5, byte_offset: 40, target_rva: 0x19D90, target_id: Some("?getName@XmlProcInst@@UEAAPEBGXZ"), target_name: Some("public: virtual unsigned short const * __cdecl XmlProcInst::getName(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x69468, slot: 3, byte_offset: 24, target_rva: 0x19DE0, target_id: Some("?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"), target_name: Some("public: virtual enum _XML_TYPE __cdecl XmlDocument::getType(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x69468, slot: 4, byte_offset: 32, target_rva: 0x19D90, target_id: Some("?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"), target_name: Some("public: virtual class XmlNodeSet * __cdecl XmlDocument::getContents(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x69468, slot: 5, byte_offset: 40, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x69468, slot: 6, byte_offset: 48, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x69468, slot: 7, byte_offset: 56, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x69468, slot: 8, byte_offset: 64, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x69468, slot: 9, byte_offset: 72, target_rva: 0x67DC0, target_id: Some("?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"), target_name: Some("public: virtual class XmlNode * __cdecl XmlProcInst::syncParent(class XmlNode *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x69468, slot: 10, byte_offset: 80, target_rva: 0x67940, target_id: Some("?shallowCopy@XmlProcInst@@UEAAPEAVXmlNode@@XZ"), target_name: Some("public: virtual class XmlNode * __cdecl XmlProcInst::shallowCopy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x69468, slot: 11, byte_offset: 88, target_rva: 0x675C0, target_id: Some("?output@XmlProcInst@@UEAAHP6AHPEBG@Z@Z"), target_name: Some("public: virtual int __cdecl XmlProcInst::output(int (__cdecl *)(unsigned short const *))"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x694C8, slot: 0, byte_offset: 0, target_rva: 0x66DB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x69468, slot: 7, byte_offset: 56, target_rva: 0x67010, target_id: Some("?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"), target_name: Some("public: virtual int __cdecl XmlDocument::addContents(class XmlNodeSet *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x69468, slot: 8, byte_offset: 64, target_rva: 0x67000, target_id: Some("?addContents@XmlDocument@@UEAAHPEAVXmlNode@@@Z"), target_name: Some("public: virtual int __cdecl XmlDocument::addContents(class XmlNode *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x69468, slot: 9, byte_offset: 72, target_rva: 0x67C30, target_id: Some("?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"), target_name: Some("public: virtual class XmlNode * __cdecl XmlDocument::syncParent(class XmlNode *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x69468, slot: 10, byte_offset: 80, target_rva: 0x67930, target_id: Some("?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"), target_name: Some("public: virtual class XmlNode * __cdecl XmlDocument::shallowCopy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x69468, slot: 11, byte_offset: 88, target_rva: 0x67560, target_id: Some("?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"), target_name: Some("public: virtual int __cdecl XmlDocument::output(int (__cdecl *)(unsigned short const *))"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x694C8, slot: 0, byte_offset: 0, target_rva: 0x66E70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x694C8, slot: 1, byte_offset: 8, target_rva: 0x68050, target_id: Some("?release@ObjBase@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl ObjBase::release(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x694C8, slot: 2, byte_offset: 16, target_rva: 0x19DB0, target_id: Some("?getParent@XmlNode@@UEAAPEAV1@XZ"), target_name: Some("public: virtual class XmlNode * __cdecl XmlNode::getParent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x694C8, slot: 3, byte_offset: 24, target_rva: 0x19DE0, target_id: Some("?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"), target_name: Some("public: virtual enum _XML_TYPE __cdecl XmlDocument::getType(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x694C8, slot: 4, byte_offset: 32, target_rva: 0x19D90, target_id: Some("?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"), target_name: Some("public: virtual class XmlNodeSet * __cdecl XmlDocument::getContents(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x694C8, slot: 5, byte_offset: 40, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x694C8, slot: 3, byte_offset: 24, target_rva: 0x19DF0, target_id: Some("?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"), target_name: Some("public: virtual enum _XML_TYPE __cdecl XmlProcInst::getType(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x694C8, slot: 4, byte_offset: 32, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x694C8, slot: 5, byte_offset: 40, target_rva: 0x19D90, target_id: Some("?getName@XmlProcInst@@UEAAPEBGXZ"), target_name: Some("public: virtual unsigned short const * __cdecl XmlProcInst::getName(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x694C8, slot: 6, byte_offset: 48, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x694C8, slot: 7, byte_offset: 56, target_rva: 0x67010, target_id: Some("?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"), target_name: Some("public: virtual int __cdecl XmlDocument::addContents(class XmlNodeSet *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x694C8, slot: 8, byte_offset: 64, target_rva: 0x67000, target_id: Some("?addContents@XmlDocument@@UEAAHPEAVXmlNode@@@Z"), target_name: Some("public: virtual int __cdecl XmlDocument::addContents(class XmlNode *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x694C8, slot: 9, byte_offset: 72, target_rva: 0x67C30, target_id: Some("?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"), target_name: Some("public: virtual class XmlNode * __cdecl XmlDocument::syncParent(class XmlNode *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x694C8, slot: 10, byte_offset: 80, target_rva: 0x67930, target_id: Some("?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"), target_name: Some("public: virtual class XmlNode * __cdecl XmlDocument::shallowCopy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x694C8, slot: 11, byte_offset: 88, target_rva: 0x67560, target_id: Some("?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"), target_name: Some("public: virtual int __cdecl XmlDocument::output(int (__cdecl *)(unsigned short const *))"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x694C8, slot: 7, byte_offset: 56, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x694C8, slot: 8, byte_offset: 64, target_rva: 0x19D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x694C8, slot: 9, byte_offset: 72, target_rva: 0x67DC0, target_id: Some("?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"), target_name: Some("public: virtual class XmlNode * __cdecl XmlProcInst::syncParent(class XmlNode *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x694C8, slot: 10, byte_offset: 80, target_rva: 0x67940, target_id: Some("?shallowCopy@XmlProcInst@@UEAAPEAVXmlNode@@XZ"), target_name: Some("public: virtual class XmlNode * __cdecl XmlProcInst::shallowCopy(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x694C8, slot: 11, byte_offset: 88, target_rva: 0x675C0, target_id: Some("?output@XmlProcInst@@UEAAHP6AHPEBG@Z@Z"), target_name: Some("public: virtual int __cdecl XmlProcInst::output(int (__cdecl *)(unsigned short const *))"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x69528, slot: 0, byte_offset: 0, target_rva: 0x66F90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x69528, slot: 1, byte_offset: 8, target_rva: 0x68050, target_id: Some("?release@ObjBase@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl ObjBase::release(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x69528, slot: 2, byte_offset: 16, target_rva: 0x19DB0, target_id: Some("?getParent@XmlNode@@UEAAPEAV1@XZ"), target_name: Some("public: virtual class XmlNode * __cdecl XmlNode::getParent(void)"), ambiguous: false, this_adjustment: None },
@@ -740,90 +740,6 @@ pub unsafe fn XmlComment_vslot_11_output(this: *mut c_void, p0: *mut ::core::ffi
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn XmlProcInst_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 1: public: virtual void __cdecl ObjBase::release(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn XmlProcInst_vslot_1_release(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 2: public: virtual class XmlNode * __cdecl XmlNode::getParent(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn XmlProcInst_vslot_2_getParent(this: *mut c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 5: public: virtual unsigned short const * __cdecl XmlProcInst::getName(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn XmlProcInst_vslot_5_getName(this: *mut c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 9: public: virtual class XmlNode * __cdecl XmlProcInst::syncParent(class XmlNode *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn XmlProcInst_vslot_9_syncParent(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 10: public: virtual class XmlNode * __cdecl XmlProcInst::shallowCopy(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn XmlProcInst_vslot_10_shallowCopy(this: *mut c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 11: public: virtual int __cdecl XmlProcInst::output(int (__cdecl *)(unsigned short const *))
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn XmlProcInst_vslot_11_output(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
 pub unsafe fn XmlDocument_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
@@ -921,6 +837,90 @@ pub unsafe fn XmlDocument_vslot_10_shallowCopy(this: *mut c_void) -> *mut ::core
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
 pub unsafe fn XmlDocument_vslot_11_output(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn XmlProcInst_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 1: public: virtual void __cdecl ObjBase::release(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn XmlProcInst_vslot_1_release(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 2: public: virtual class XmlNode * __cdecl XmlNode::getParent(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn XmlProcInst_vslot_2_getParent(this: *mut c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 5: public: virtual unsigned short const * __cdecl XmlProcInst::getName(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn XmlProcInst_vslot_5_getName(this: *mut c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 9: public: virtual class XmlNode * __cdecl XmlProcInst::syncParent(class XmlNode *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn XmlProcInst_vslot_9_syncParent(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 10: public: virtual class XmlNode * __cdecl XmlProcInst::shallowCopy(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn XmlProcInst_vslot_10_shallowCopy(this: *mut c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 11: public: virtual int __cdecl XmlProcInst::output(int (__cdecl *)(unsigned short const *))
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn XmlProcInst_vslot_11_output(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
