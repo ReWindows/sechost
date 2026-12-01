@@ -1,6 +1,6 @@
 {"/rva":290808,"/size":0,"/vaddr":6442741752,"@id":"??_C@_15PGDIHAAE@?$AAF?$AAR?$AA?$AA@"}
 {"/rva":18240,"/size":332,"/vaddr":6442469184,"@id":"EtwpAdvanceToNextBuffer"}
-{"/rva":49932,"/size":692,"/vaddr":6442500876,"@id":"EtwpCheckForEnoughFreeSpace"}
-{"/rva":26784,"/size":576,"/vaddr":6442477728,"@id":"LsaICLookupSids"}
-{"/procedure_size":28,"/rva":105851,"/size":28,"/vaddr":6442556795,"@id":"LsaLookupManageSidNameMapping$filt$0"}
-{"/rva":188952,"/size":120,"/vaddr":6442639896,"@id":"LsarOpenPolicy3"}
+{"/rva":49948,"/size":692,"/vaddr":6442500892,"@id":"EtwpCheckForEnoughFreeSpace"}
+{"/rva":26800,"/size":576,"/vaddr":6442477744,"@id":"LsaICLookupSids"}
+{"/procedure_size":28,"/rva":105867,"/size":28,"/vaddr":6442556811,"@id":"LsaLookupManageSidNameMapping$filt$0"}
+{"/rva":188984,"/size":120,"/vaddr":6442639928,"@id":"LsarOpenPolicy3"}

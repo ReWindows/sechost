@@ -1,11 +1,11 @@
 {"/rva":259248,"/size":0,"/vaddr":6442710192,"@id":"??_C@_13JOFGPIOO@?$AA?4?$AA?$AA@"}
 {"/rva":290664,"/size":0,"/vaddr":6442741608,"@id":"??_C@_15MEHGPIAC@?$AAR?$AAP?$AA?$AA@"}
-{"/rva":61040,"/size":0,"/vaddr":6442511984,"@id":"?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z"}
-{"/rva":94024,"/size":156,"/vaddr":6442544968,"@id":"AppendCondition"}
-{"/rva":94876,"/size":320,"/vaddr":6442545820,"@id":"CredpUnmarshalBytes"}
-{"/rva":176144,"/size":192,"/vaddr":6442627088,"@id":"EventAccessRemove"}
-{"/rva":103680,"/size":96,"/vaddr":6442554624,"@id":"IsGetCapabilitySidsExPresent"}
-{"/procedure_size":164,"/rva":82068,"/size":164,"/vaddr":6442533012,"@id":"QueryRegValueHelper"}
+{"/rva":61056,"/size":0,"/vaddr":6442512000,"@id":"?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z"}
+{"/rva":94040,"/size":156,"/vaddr":6442544984,"@id":"AppendCondition"}
+{"/rva":94892,"/size":320,"/vaddr":6442545836,"@id":"CredpUnmarshalBytes"}
+{"/rva":176160,"/size":192,"/vaddr":6442627104,"@id":"EventAccessRemove"}
+{"/rva":103696,"/size":96,"/vaddr":6442554640,"@id":"IsGetCapabilitySidsExPresent"}
+{"/procedure_size":164,"/rva":82084,"/size":164,"/vaddr":6442533028,"@id":"QueryRegValueHelper"}
 {"/rva":251808,"/size":0,"/vaddr":6442702752,"@id":"__imp_RtlFreeHeap"}
 {"/rva":356376,"/size":0,"/vaddr":6442807320,"@id":"__imp_SystemFunction028"}
 {"/rva":205552,"/size":0,"/vaddr":6442656496,"@id":"_load_config_used"}

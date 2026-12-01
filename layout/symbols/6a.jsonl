@@ -1,6 +1,6 @@
 {"/rva":291832,"/size":0,"/vaddr":6442742776,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN?$AA?$AA@"}
-{"/rva":171540,"/size":100,"/vaddr":6442622484,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/rva":171556,"/size":100,"/vaddr":6442622500,"@id":"?ScInitializeNotify@@YAKXZ"}
 {"/rva":4504,"/size":68,"/vaddr":6442455448,"@id":"EtwpRealTimeDisconnect"}
-{"/rva":103392,"/size":0,"/vaddr":6442554336,"@id":"IsEtwLogHeapRundownPresent"}
-{"/procedure_size":36,"/rva":161644,"/size":36,"/vaddr":6442612588,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/rva":103408,"/size":0,"/vaddr":6442554352,"@id":"IsEtwLogHeapRundownPresent"}
+{"/procedure_size":36,"/rva":161660,"/size":36,"/vaddr":6442612604,"@id":"RtlStringExHandleFillBehindNullW"}
 {"/rva":250976,"/size":0,"/vaddr":6442701920,"@id":"__imp_GetCurrentThread"}

@@ -1,6 +1,6 @@
-{"/procedure_size":166,"/rva":69392,"/size":166,"/vaddr":6442520336,"@id":"DeviceNotifyEventCallback"}
-{"/procedure_size":98,"/rva":65772,"/size":98,"/vaddr":6442516716,"@id":"I_ScOpenServiceStatusHandle"}
-{"/rva":45240,"/size":344,"/vaddr":6442496184,"@id":"LsaInternalClientLookupNames"}
+{"/procedure_size":166,"/rva":69408,"/size":166,"/vaddr":6442520352,"@id":"DeviceNotifyEventCallback"}
+{"/procedure_size":98,"/rva":65788,"/size":98,"/vaddr":6442516732,"@id":"I_ScOpenServiceStatusHandle"}
+{"/rva":45256,"/size":344,"/vaddr":6442496200,"@id":"LsaInternalClientLookupNames"}
 {"/rva":341760,"/size":0,"/vaddr":6442792704,"@id":"RootDomSidBuf"}
 {"/rva":251048,"/size":0,"/vaddr":6442701992,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":250248,"/size":0,"/vaddr":6442701192,"@id":"__imp_UuidEqual"}
