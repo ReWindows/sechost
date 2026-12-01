@@ -8,38 +8,6 @@
 
 namespace windissect_vcalls {
 
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* wistd____function____base_bool___cdecl__void____uint64_t__void____uint64_t__unsigned_int_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_3_destroy(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    function_ptr(self);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline bool wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f1e28___bool_109e50c63b9838ef_vslot_4_operator(void* self, void* p0, void* p1, void* p2, void* p3, void* p4) {
-    using Fn = bool (*)(void*, void*, void*, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0, p1, p2, p3, p4);
-}
-
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t Microsoft__WRL__Details__WeakReferenceImpl_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
@@ -136,6 +104,14 @@ inline void XmlTagPair_vslot_1_release(void* self) {
     return function_ptr(self);
 }
 
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* XmlTagPair_vslot_6_getValue(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self);
+}
+
 // Slot 7; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t XmlTagPair_vslot_7_addContents(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
@@ -200,6 +176,14 @@ inline void XmlAttr_vslot_1_release(void* self) {
     return function_ptr(self);
 }
 
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* XmlAttr_vslot_4_getContents(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self);
+}
+
 // Slot 5; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline const void* XmlAttr_vslot_5_getName(void* self) {
     using Fn = const void* (*)(void*);
@@ -214,6 +198,22 @@ inline void XmlAttr_vslot_1_release(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
     return function_ptr(self);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t XmlAttr_vslot_7_addContents(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t XmlAttr_vslot_8_addContents(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
 }
 
 // Slot 9; identity_ambiguous=false; ABI-equivalent=true.
@@ -262,6 +262,46 @@ inline void XmlComment_vslot_1_release(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
     return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* XmlComment_vslot_4_getContents(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* XmlComment_vslot_5_getName(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* XmlComment_vslot_6_getValue(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t XmlComment_vslot_7_addContents(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t XmlComment_vslot_8_addContents(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
 }
 
 // Slot 9; identity_ambiguous=false; ABI-equivalent=true.
@@ -317,6 +357,22 @@ inline void XmlDocument_vslot_1_release(void* self) {
     using Fn = void* (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* XmlDocument_vslot_5_getName(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* XmlDocument_vslot_6_getValue(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
     return function_ptr(self);
 }
 
@@ -384,12 +440,44 @@ inline void XmlProcInst_vslot_1_release(void* self) {
     return function_ptr(self);
 }
 
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* XmlProcInst_vslot_4_getContents(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self);
+}
+
 // Slot 5; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline const void* XmlProcInst_vslot_5_getName(void* self) {
     using Fn = const void* (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
     return function_ptr(self);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* XmlProcInst_vslot_6_getValue(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t XmlProcInst_vslot_7_addContents(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t XmlProcInst_vslot_8_addContents(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
 }
 
 // Slot 9; identity_ambiguous=false; ABI-equivalent=true.
@@ -438,6 +526,46 @@ inline void XmlText_vslot_1_release(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
     return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* XmlText_vslot_4_getContents(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* XmlText_vslot_5_getName(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* XmlText_vslot_6_getValue(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t XmlText_vslot_7_addContents(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t XmlText_vslot_8_addContents(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
 }
 
 // Slot 9; identity_ambiguous=false; ABI-equivalent=true.
@@ -664,12 +792,20 @@ inline void XmlText_vslot_1_release(void* self) {
     return function_ptr(self, p0);
 }
 
-// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Windows__Foundation__Collections__Internal__Vector_struct_HSTRING_____struct_Wi_035b084449aa0214_vslot_19_QueryInterface(void* self, const void* p0, void* p1) {
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
     return function_ptr(self, p0, p1);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -752,6 +888,14 @@ inline void XmlText_vslot_1_release(void* self) {
     return function_ptr(self, p0);
 }
 
+// Slot 9; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Microsoft__WRL__RuntimeClass_struct_Windows__Foundation__Collections__IVectorVi_6c4e71b066fadfd9_vslot_9_GetMany(void* self, std::uint32_t p0, std::uint32_t p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[9]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
 // Slot 10; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* Microsoft__WRL__RuntimeClass_struct_Windows__Foundation__Collections__IVectorVi_6c4e71b066fadfd9_vslot_10_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
@@ -768,12 +912,20 @@ inline void XmlText_vslot_1_release(void* self) {
     return function_ptr(self, p0);
 }
 
-// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_15296950ad1ff45b_vslot_7_QueryInterface(void* self, const void* p0, void* p1) {
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncActionCompletedHandler_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
     return function_ptr(self, p0, p1);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Windows__Foundation__IAsyncActionCompletedHandler_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
 }
 
 // Slot 3; identity_ambiguous=true; ABI-equivalent=true.
@@ -849,7 +1001,7 @@ inline void XmlText_vslot_1_release(void* self) {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncActionCompletedHandler_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncActionCompletedHandler_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -873,7 +1025,7 @@ inline void XmlText_vslot_1_release(void* self) {
 }
 
 // Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Windows__Foundation__IAsyncActionCompletedHandler_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+[[nodiscard]] inline void* Windows__Foundation__IAsyncActionCompletedHandler_vslot_4_abi_equivalent_2(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -1208,12 +1360,20 @@ inline void XmlText_vslot_1_release(void* self) {
     return function_ptr(self, p0);
 }
 
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_IWeakReference_vslot_5_QueryInterface(void* self, const void* p0, void* p1) {
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
     return function_ptr(self, p0, p1);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_4_abi_equivalent_2(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
@@ -1320,6 +1480,14 @@ inline void XmlText_vslot_1_release(void* self) {
     return function_ptr(self, p0);
 }
 
+// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Microsoft__WRL__RuntimeClass_struct_Windows__Foundation__Collections__IVector_s_dd9d5421845e2ddc_vslot_16_GetMany(void* self, std::uint32_t p0, std::uint32_t p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
 // Slot 17; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t Microsoft__WRL__RuntimeClass_struct_Windows__Foundation__Collections__IVector_s_dd9d5421845e2ddc_vslot_17_ReplaceAll(void* self, std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
@@ -1337,7 +1505,7 @@ inline void XmlText_vslot_1_release(void* self) {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -1361,7 +1529,7 @@ inline void XmlText_vslot_1_release(void* self) {
 }
 
 // Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_4_abi_equivalent_2(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));

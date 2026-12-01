@@ -1,6 +1,6 @@
 {"@id":"ConvertStringSidToSidW","symbol_ids":["ConvertStringSidToSidW"]}
 {"@id":"DeleteService","symbol_ids":["DeleteService"]}
 {"@id":"GetServiceDirectory","symbol_ids":["GetServiceDirectory"]}
+{"@id":"GetSharedServiceRegistryStateKey","symbol_ids":["GetSharedServiceRegistryStateKey"]}
 {"@id":"LsapCopyPrivateDataValueToUnicodeString","symbol_ids":["LsapCopyPrivateDataValueToUnicodeString"]}
-{"@id":"LsapCrPrepareDataForHMACSignature","symbol_ids":["LsapCrPrepareDataForHMACSignature"]}
 {"@id":"_initterm_e","symbol_ids":["_initterm_e"]}

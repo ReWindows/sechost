@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from sechost.dll by Windissect. 8 member(s).
+// Reconstructed from sechost.dll by Windissect. 9 member(s).
 class XmlParserState {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,4 +22,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?setMode@XmlParserState@@QEAAXW4_XML_MODE@@@Z
     void setMode(int);
+protected:
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1XmlParserState@@MEAA@XZ
+    virtual ~XmlParserState();
 };

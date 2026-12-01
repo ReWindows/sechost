@@ -1,7 +1,7 @@
-{"/rva":7188,"/size":28,"/vaddr":6442458132,"@id":"?ETL_VER_LESS_THAN_1_3@@YAEPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
-{"/rva":428240,"/size":68,"/vaddr":6442879184,"@id":"?IsValidChar@@YAHG@Z"}
-{"/rva":91544,"/size":0,"/vaddr":6442542488,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEBA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
-{"/rva":627264,"/size":0,"/vaddr":6443078208,"@id":"HotPatchSpareGlobal12"}
-{"/procedure_size":34,"/rva":150396,"/size":34,"/vaddr":6442601340,"@id":"LsaQueryInformationPolicy$filt$0"}
-{"/rva":495496,"/size":0,"/vaddr":6442946440,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
-{"/procedure_size":86,"/rva":5024,"/size":86,"/vaddr":6442455968,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/rva":41376,"/size":32,"/vaddr":6442492320,"@id":"?ETL_VER_LESS_THAN_1_3@@YAEPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
+{"/rva":410408,"/size":68,"/vaddr":6442861352,"@id":"?IsValidChar@@YAHG@Z"}
+{"/rva":98172,"/size":0,"/vaddr":6442549116,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEBA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
+{"/rva":187872,"/size":88,"/vaddr":6442638816,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/procedure_size":34,"/rva":304454,"/size":34,"/vaddr":6442755398,"@id":"GetSharedServiceRegistryStateKey$filt$0"}
+{"/procedure_size":34,"/rva":128564,"/size":34,"/vaddr":6442579508,"@id":"LsaQueryInformationPolicy$filt$0"}
+{"/rva":473936,"/size":0,"/vaddr":6442924880,"@id":"__imp_RtlGetDaclSecurityDescriptor"}

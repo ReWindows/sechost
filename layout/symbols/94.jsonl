@@ -1,10 +1,11 @@
-{"/rva":559432,"/size":0,"/vaddr":6443010376,"@id":"??_C@_0DE@OEHGAPKG@STL?5Recoverable?5Exception?5?9?5std@"}
-{"/rva":546308,"/size":0,"/vaddr":6442997252,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD@"}
-{"/rva":549432,"/size":0,"/vaddr":6443000376,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd@"}
-{"/rva":360152,"/size":295,"/vaddr":6442811096,"@id":"AuditpSetGlobalSacl"}
-{"/rva":563160,"/size":0,"/vaddr":6443014104,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":495960,"/size":0,"/vaddr":6442946904,"@id":"__imp_NtQueryPerformanceCounter"}
-{"/rva":495832,"/size":0,"/vaddr":6442946776,"@id":"__imp_RtlGetPersistedStateLocation"}
-{"/rva":495512,"/size":0,"/vaddr":6442946456,"@id":"__imp_RtlInitializeCriticalSectionEx"}
-{"/procedure_size":12,"/rva":5248,"/size":12,"/vaddr":6442456192,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
-{"/rva":494816,"/size":0,"/vaddr":6442945760,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":534104,"/size":0,"/vaddr":6442985048,"@id":"??_C@_0DE@OEHGAPKG@STL?5Recoverable?5Exception?5?9?5std@"}
+{"/rva":520660,"/size":0,"/vaddr":6442971604,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD@"}
+{"/rva":524240,"/size":0,"/vaddr":6442975184,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd@"}
+{"/rva":598840,"/size":0,"/vaddr":6443049784,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA"}
+{"/rva":336360,"/size":295,"/vaddr":6442787304,"@id":"AuditpSetGlobalSacl"}
+{"/rva":598688,"/size":0,"/vaddr":6443049632,"@id":"HotPatchSpareGlobals"}
+{"/rva":538724,"/size":0,"/vaddr":6442989668,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":474424,"/size":0,"/vaddr":6442925368,"@id":"__imp_NtQueryPerformanceCounter"}
+{"/rva":474272,"/size":0,"/vaddr":6442925216,"@id":"__imp_RtlGetPersistedStateLocation"}
+{"/rva":473952,"/size":0,"/vaddr":6442924896,"@id":"__imp_RtlInitializeCriticalSectionEx"}
+{"/rva":473264,"/size":0,"/vaddr":6442924208,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from sechost.dll by Windissect. 6 member(s).
+// Reconstructed from sechost.dll by Windissect. 7 member(s).
 class XmlNodeSet {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,4 +16,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?syncParent@XmlNodeSet@@QEAAPEAV1@PEAVXmlNode@@@Z
     XmlNodeSet * syncParent(XmlNode *);
+private:
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1XmlNodeSet@@EEAA@XZ
+    virtual ~XmlNodeSet();
 };

@@ -1,12 +1,11 @@
-{"/rva":548724,"/size":0,"/vaddr":6442999668,"@id":"??_C@_15DPDOADAK@?$AAT?$AAI@"}
-{"/rva":505344,"/size":0,"/vaddr":6442956288,"@id":"??_C@_1CO@IMLFIAEG@?$AAd?$AAe?$AAv?$AAi?$AAc?$AAe?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt@"}
-{"/rva":563176,"/size":0,"/vaddr":6443014120,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2@"}
-{"/rva":5316,"/size":0,"/vaddr":6442456260,"@id":"?EtwpQueryAllTraces@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAKK@Z"}
-{"/rva":400216,"/size":64,"/vaddr":6442851160,"@id":"?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/rva":371748,"/size":0,"/vaddr":6442822692,"@id":"?InternalRelease@?$ComPtr@UICoreApplication@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":93108,"/size":0,"/vaddr":6442544052,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
-{"/rva":367552,"/size":32,"/vaddr":6442818496,"@id":"CredUnprotectW"}
-{"/rva":563080,"/size":0,"/vaddr":6443014024,"@id":"_GUID_af86e2e0_b12d_4c6a_9c5a_d7aa65101e90"}
-{"/rva":147412,"/size":100,"/vaddr":6442598356,"@id":"__GSHandlerCheckCommon"}
-{"/rva":120908,"/size":18,"/vaddr":6442571852,"@id":"__imp_load_CoWaitForMultipleHandles"}
-{"/procedure_size":277,"/rva":51808,"/size":277,"/vaddr":6442502752,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > > > > >::_Insert_n"}
+{"/rva":523708,"/size":0,"/vaddr":6442974652,"@id":"??_C@_15DPDOADAK@?$AAT?$AAI@"}
+{"/rva":484400,"/size":0,"/vaddr":6442935344,"@id":"??_C@_1CO@IMLFIAEG@?$AAd?$AAe?$AAv?$AAi?$AAc?$AAe?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt@"}
+{"/rva":538736,"/size":0,"/vaddr":6442989680,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2@"}
+{"/rva":26576,"/size":0,"/vaddr":6442477520,"@id":"?EtwpQueryAllTraces@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAKK@Z"}
+{"/rva":378332,"/size":44,"/vaddr":6442829276,"@id":"?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/rva":349652,"/size":0,"/vaddr":6442800596,"@id":"?InternalRelease@?$ComPtr@UICoreApplication@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":343904,"/size":32,"/vaddr":6442794848,"@id":"CredUnprotectW"}
+{"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"_GUID_af86e2e0_b12d_4c6a_9c5a_d7aa65101e90"}
+{"/rva":124892,"/size":100,"/vaddr":6442575836,"@id":"__GSHandlerCheckCommon"}
+{"/rva":123407,"/size":18,"/vaddr":6442574351,"@id":"__imp_load_CoWaitForMultipleHandles"}
+{"/procedure_size":247,"/rva":57760,"/size":247,"/vaddr":6442508704,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > > > > >::_Insert_n"}

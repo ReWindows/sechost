@@ -1,11 +1,8 @@
-{"/rva":561856,"/size":0,"/vaddr":6443012800,"@id":"??_C@_1GI@HDGGDFHP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
-{"/rva":418532,"/size":0,"/vaddr":6442869476,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":398520,"/size":76,"/vaddr":6442849464,"@id":"?clear@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAXXZ"}
-{"/procedure_size":34,"/rva":357585,"/size":34,"/vaddr":6442808529,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
-{"/procedure_size":360,"/rva":46984,"/size":360,"/vaddr":6442497928,"@id":"EtwpGetTimeZoneInformation"}
-{"/rva":69124,"/size":48,"/vaddr":6442520068,"@id":"IsValueSizeFixed"}
-{"/rva":199412,"/size":396,"/vaddr":6442650356,"@id":"LsaLookupClientInitializeSidCache"}
-{"/rva":494456,"/size":0,"/vaddr":6442945400,"@id":"__imp_GetCurrentThreadId"}
-{"/procedure_size":96,"/rva":409408,"/size":96,"/vaddr":6442860352,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
-{"/procedure_size":16,"/rva":5120,"/size":16,"/vaddr":6442456064,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}
-{"/rva":651440,"/size":0,"/vaddr":6443102384,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":537088,"/size":0,"/vaddr":6442988032,"@id":"??_C@_1GI@HDGGDFHP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
+{"/rva":376376,"/size":76,"/vaddr":6442827320,"@id":"?clear@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":333793,"/size":34,"/vaddr":6442784737,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
+{"/procedure_size":360,"/rva":51804,"/size":360,"/vaddr":6442502748,"@id":"EtwpGetTimeZoneInformation"}
+{"/rva":112640,"/size":48,"/vaddr":6442563584,"@id":"IsValueSizeFixed"}
+{"/rva":191748,"/size":396,"/vaddr":6442642692,"@id":"LsaLookupClientInitializeSidCache"}
+{"/rva":472864,"/size":0,"/vaddr":6442923808,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":623048,"/size":0,"/vaddr":6443073992,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLA"}

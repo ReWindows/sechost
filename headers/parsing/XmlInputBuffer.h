@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from sechost.dll by Windissect. 7 member(s).
+// Reconstructed from sechost.dll by Windissect. 8 member(s).
 class XmlInputBuffer {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,4 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?postBuffer@XmlInputBuffer@@QEAAHPEBGK@Z
     int postBuffer(unsigned short const *, unsigned long);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1XmlInputBuffer@@UEAA@XZ
+    virtual ~XmlInputBuffer();
 };

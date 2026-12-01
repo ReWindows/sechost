@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from sechost.dll by Windissect. 5 member(s).
+// Reconstructed from sechost.dll by Windissect. 6 member(s).
 class XmlStreamProcessor {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,4 +13,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ
     XmlDocument * retrieveDocument();
+protected:
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1XmlStreamProcessor@@MEAA@XZ
+    virtual ~XmlStreamProcessor();
 };

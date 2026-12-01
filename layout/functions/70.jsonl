@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127472,"/size":196,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41268,"/size":158,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191536,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122468,"/size":96,"@id":"Feature_SystemCapability__private_ReportDeviceUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44576,"/size":232,"@id":"I_ScValidatePnPService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350660,"/size":34,"@id":"LsaRemoveAccountRights$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320048,"/size":160,"@id":"QueryUserServiceNameForContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148857,"/size":38,"@id":"SetServiceStatus$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30788,"/size":158,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181088,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14416,"/size":232,"@id":"I_ScValidatePnPService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327172,"/size":34,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307168,"/size":160,"@id":"QueryUserServiceNameForContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127050,"/size":38,"@id":"SetServiceStatus$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122545,"/size":18,"@id":"__imp_load_RpcRevertToSelfEx"}

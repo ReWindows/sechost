@@ -1,7 +1,5 @@
-{"/rva":408180,"/size":56,"/vaddr":6442859124,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_PROC_THREAD_ATTRIBUTE_LIST@@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":563408,"/size":0,"/vaddr":6443014352,"@id":"??_C@_1FG@BAECOMFL@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
-{"/rva":340288,"/size":80,"/vaddr":6442791232,"@id":"EventAccessControl"}
-{"/rva":495936,"/size":0,"/vaddr":6442946880,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":34,"/rva":148577,"/size":34,"/vaddr":6442599521,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/procedure_size":32,"/rva":418704,"/size":32,"/vaddr":6442869648,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate::Invoke"}
-{"/rva":590848,"/size":0,"/vaddr":6443041792,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/rva":539136,"/size":0,"/vaddr":6442990080,"@id":"??_C@_1FG@BAECOMFL@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
+{"/rva":319568,"/size":80,"/vaddr":6442770512,"@id":"EventAccessControl"}
+{"/rva":474376,"/size":0,"/vaddr":6442925320,"@id":"__imp_NtWaitForMultipleObjects"}
+{"/procedure_size":34,"/rva":126530,"/size":34,"/vaddr":6442577474,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/rva":565496,"/size":0,"/vaddr":6443016440,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":436672,"/size":96,"@id":"??_EXmlDocument@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106464,"/size":16,"@id":"?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206752,"/size":112,"@id":"ConvertStringSDToSDRootDomainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331024,"/size":414,"@id":"EtwpDoEventRecordCallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321168,"/size":112,"@id":"RegisterServiceCtrlHandlerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54944,"/size":40,"@id":"ReleaseIdentityProviderEnumContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388052,"/size":120,"@id":"??R<lambda_733c2e4cfdf718b1cf39189056f9595e>@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419856,"/size":64,"@id":"??_EXmlDocument@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346576,"/size":48,"@id":"?SleepEx@WARBIRD_DELAY_LOAD@@YAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109280,"/size":16,"@id":"?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199328,"/size":112,"@id":"ConvertStringSDToSDRootDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138070,"/size":423,"@id":"EtwpDoEventRecordCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308400,"/size":112,"@id":"RegisterServiceCtrlHandlerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60560,"/size":40,"@id":"ReleaseIdentityProviderEnumContext"}

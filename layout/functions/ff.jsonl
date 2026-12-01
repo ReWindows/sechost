@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":438640,"/size":96,"@id":"?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439888,"/size":112,"@id":"?shallowCopy@XmlText@@UEAAPEAVXmlNode@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360447,"/size":34,"@id":"AuditpSetGlobalSacl$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198528,"/size":148,"@id":"LsaLookupClientFreeReferencedDomains"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65216,"/size":128,"@id":"LsapFreePrivateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205836,"/size":220,"@id":"RtlLookupElementGenericTable2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331664,"/size":45,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139324,"/size":428,"@id":"wil_details_StagingConfig_FireNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421728,"/size":112,"@id":"?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423168,"/size":112,"@id":"?shallowCopy@XmlText@@UEAAPEAVXmlNode@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336655,"/size":34,"@id":"AuditpSetGlobalSacl$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190700,"/size":148,"@id":"LsaLookupClientFreeReferencedDomains"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74384,"/size":128,"@id":"LsapFreePrivateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198368,"/size":252,"@id":"RtlLookupElementGenericTable2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138740,"/size":45,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$0"}

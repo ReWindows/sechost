@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":415792,"/size":512,"@id":"?GetMany@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419584,"/size":108,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35732,"/size":265,"@id":"?ScWaitForStart@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312294,"/size":34,"@id":"ControlServiceExA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340368,"/size":592,"@id":"EventAccessQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60144,"/size":32,"@id":"I_RegisterSvchostNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147363,"/size":13,"@id":"wcscmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307308,"/size":788,"@id":"wil_details_StagingConfig_Load"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396960,"/size":512,"@id":"?GetMany@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400560,"/size":136,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24320,"/size":265,"@id":"?ScWaitForStart@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299478,"/size":34,"@id":"ControlServiceExA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319648,"/size":592,"@id":"EventAccessQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69312,"/size":32,"@id":"I_RegisterSvchostNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124842,"/size":14,"@id":"wcscmp"}

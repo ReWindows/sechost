@@ -1,13 +1,8 @@
-{"/rva":117920,"/size":160,"/vaddr":6442568864,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":523432,"/size":0,"/vaddr":6442974376,"@id":"??_C@_13GEEGGHPK@?$AA?$DM@"}
-{"/rva":548740,"/size":0,"/vaddr":6442999684,"@id":"??_C@_15MNFENLNH@?$AAT?$AAD@"}
-{"/rva":559184,"/size":0,"/vaddr":6443010128,"@id":"??_C@_1BG@NIBOEEAH@?$AAs?$AAo?$AAm?$AAe?$AAt?$AAh?$AAi?$AAn?$AAg?$AAs@"}
-{"/rva":128680,"/size":52,"/vaddr":6442579624,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":135380,"/size":176,"/vaddr":6442586324,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/rva":400640,"/size":52,"/vaddr":6442851584,"@id":"?_Xinvalid_argument@std@@YAXPEBD@Z"}
-{"/rva":364992,"/size":333,"/vaddr":6442815936,"@id":"CredRestoreCredentials"}
-{"/procedure_size":34,"/rva":148941,"/size":34,"/vaddr":6442599885,"@id":"EnumServicesStatusExW$filt$0"}
-{"/rva":627328,"/size":0,"/vaddr":6443078272,"@id":"HotPatchSpareGlobal10"}
-{"/rva":494768,"/size":0,"/vaddr":6442945712,"@id":"__imp_CreateEventExW"}
-{"/rva":513320,"/size":0,"/vaddr":6442964264,"@id":"__real@43e0000000000000"}
-{"/procedure_size":25,"/rva":4912,"/size":25,"/vaddr":6442455856,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/rva":521432,"/size":0,"/vaddr":6442972376,"@id":"??_C@_13GEEGGHPK@?$AA?$DM@"}
+{"/rva":523724,"/size":0,"/vaddr":6442974668,"@id":"??_C@_15MNFENLNH@?$AAT?$AAD@"}
+{"/rva":533856,"/size":0,"/vaddr":6442984800,"@id":"??_C@_1BG@NIBOEEAH@?$AAs?$AAo?$AAm?$AAe?$AAt?$AAh?$AAi?$AAn?$AAg?$AAs@"}
+{"/rva":378452,"/size":52,"/vaddr":6442829396,"@id":"?_Xinvalid_argument@std@@YAXPEBD@Z"}
+{"/rva":341280,"/size":333,"/vaddr":6442792224,"@id":"CredRestoreCredentials"}
+{"/procedure_size":34,"/rva":127134,"/size":34,"/vaddr":6442578078,"@id":"EnumServicesStatusExW$filt$0"}
+{"/rva":473216,"/size":0,"/vaddr":6442924160,"@id":"__imp_CreateEventExW"}
+{"/rva":490792,"/size":0,"/vaddr":6442941736,"@id":"__real@43e0000000000000"}

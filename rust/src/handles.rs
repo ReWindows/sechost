@@ -29,6 +29,15 @@ pub struct Microsoft_WRL_ComPtr_class_Windows__Foundation__Collections__Internal
 pub struct Microsoft_WRL_ComPtr_class_Windows__Foundation__Collections__Internal__Vector_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultVectorOptions_struct_HSTRING { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class__long___cdecl_WaitForCompletion_struct_Windows__Foundation__IAsyncActionCompletedHandler__struct_Windows__Foundation__IAsyncAction__struct_Windows__Foundation__IAsyncAction____enum_tagCOWAIT_FLAGS__void_______2___FTMEventDelegate { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class__long___cdecl_WaitForCompletion_struct_Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__ApplicationModel__Core__RestrictedAppContainer_____struct_Windows__Foundation__IAsyncOperation_class_Windows__ApplicationModel__Core__RestrictedAppContainer______struct_Windows__Foundation__IAsyncOperation_class_Windows__ApplicationModel__Core__RestrictedAppContainer_______enum_tagCOWAIT_FLAGS__void_______2___FTMEventDelegate { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Microsoft_WRL_ComPtr_class__long___cdecl_WaitForCompletion_struct_Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult___struct_Windows__Foundation__IAsyncOperation_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult____struct_Windows__Foundation__IAsyncOperation_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult_____enum_tagCOWAIT_FLAGS__void_______2___FTMEventDelegate { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IAsyncInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -77,12 +86,6 @@ pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_1___1__struct_IWeakReferenceSource__struct_Windows__Foundation__Collections__IIterable_struct_HSTRING { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_2___0__struct_Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__ApplicationModel__Core__RestrictedAppContainer_____class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFlags_2___0__struct_Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult___class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassBaseT_1 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -108,9 +111,6 @@ pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__Runtime
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult___class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_StrongReference { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_WeakReferenceImpl { _opaque: [u8; 0] }
@@ -176,6 +176,9 @@ pub struct SP_unsigned_short__class_SP_MEM_unsigned_short { _opaque: [u8; 0] }
 pub struct TRACELOG_CONTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct WARBIRD_DELAY_LOAD { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Windows_Foundation { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -210,6 +213,12 @@ pub struct XWinRT_AutoValue_struct_HSTRING_____struct_Windows__Foundation__Colle
 
 #[repr(C)]
 pub struct XWinRT_SerializingLockPolicy { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct XWinRT_detail_AtomicUpdates { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct XWinRT_detail_InvalidationChecker_class_Windows__Foundation__Collections__Internal__Vector_struct_HSTRING_____struct_Windows__Foundation__Collections__Internal__DefaultEqualityPredicate_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultLifetimeTraits_struct_HSTRING______struct_Windows__Foundation__Collections__Internal__DefaultVectorOptions_struct_HSTRING________struct_XWinRT__IntVersionTag { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct XWinRT_detail_ReentrancyGuard_0 { _opaque: [u8; 0] }
@@ -251,19 +260,31 @@ pub struct XmlTagPair { _opaque: [u8; 0] }
 pub struct XmlText { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_0ae89f7ca77040da3af7dd229dfecfb4 { _opaque: [u8; 0] }
+pub struct lambda_003cee29089a4cc48f3dc5efe772f063 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
+pub struct lambda_6089f78501fa2a700e048392a9efae9d { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
+pub struct lambda_733c2e4cfdf718b1cf39189056f9595e { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
+pub struct lambda_9e1085e85d4cc44578c0a406426b19ad { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
+pub struct lambda_c24a92934f4eb227d8d38f396df28faa { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_fa64469882e503b6cffad8318f3c52cd { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct long___cdecl_WaitForCompletion_struct_Windows_Foundation_IAsyncActionCompletedHandler__struct_Windows_Foundation_IAsyncAction__struct_Windows_Foundation_IAsyncAction____enum_tagCOWAIT_FLAGS__void______2__FTMEventDelegate { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct long___cdecl_WaitForCompletion_struct_Windows_Foundation_IAsyncOperationCompletedHandler_class_Windows_ApplicationModel_Core_RestrictedAppContainer_____struct_Windows_Foundation_IAsyncOperation_class_Windows_ApplicationModel_Core_RestrictedAppContainer______struct_Windows_Foundation_IAsyncOperation_class_Windows_ApplicationModel_Core_RestrictedAppContainer_______enum_tagCOWAIT_FLAGS__void______2__FTMEventDelegate { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct long___cdecl_WaitForCompletion_struct_Windows_Foundation_IAsyncOperationCompletedHandler_enum_Windows_ApplicationModel_ExtendedExecution_Foreground_ExtendedExecutionForegroundResult___struct_Windows_Foundation_IAsyncOperation_enum_Windows_ApplicationModel_ExtendedExecution_Foreground_ExtendedExecutionForegroundResult____struct_Windows_Foundation_IAsyncOperation_enum_Windows_ApplicationModel_ExtendedExecution_Foreground_ExtendedExecutionForegroundResult_____enum_tagCOWAIT_FLAGS__void______2__FTMEventDelegate { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct tlx { _opaque: [u8; 0] }

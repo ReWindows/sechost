@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from sechost.dll by Windissect. 9 member(s).
+// Reconstructed from sechost.dll by Windissect. 10 member(s).
 class XmlAttr {
 public:
     // Category: Method | Source: PDB Internal
@@ -25,4 +25,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?syncParent@XmlAttr@@UEAAPEAVXmlNode@@PEAV2@@Z
     virtual XmlNode * syncParent(XmlNode *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1XmlAttr@@UEAA@XZ
+    virtual ~XmlAttr();
 };

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":191172,"/size":188,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359376,"/size":305,"@id":"AuditSetSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149734,"/size":34,"@id":"GetServiceDisplayNameW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309792,"/size":224,"@id":"SetLocalRpcServerInterfaceSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179664,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335584,"/size":305,"@id":"AuditSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128056,"/size":34,"@id":"GetServiceDisplayNameW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91296,"/size":384,"@id":"LocalGetAceCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297072,"/size":240,"@id":"SetLocalRpcServerInterfaceSecurity"}

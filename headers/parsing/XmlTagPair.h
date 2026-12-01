@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from sechost.dll by Windissect. 12 member(s).
+// Reconstructed from sechost.dll by Windissect. 13 member(s).
 class XmlTagPair {
 public:
     // Category: Method | Source: PDB Internal
@@ -34,4 +34,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?syncParent@XmlTagPair@@UEAAPEAVXmlNode@@PEAV2@@Z
     virtual XmlNode * syncParent(XmlNode *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1XmlTagPair@@UEAA@XZ
+    virtual ~XmlTagPair();
 };

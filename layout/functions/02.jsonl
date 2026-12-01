@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":147824,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315363,"/size":40,"@id":"CreateServiceEx$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147512,"/size":152,"@id":"__GSHandlerCheck_SEH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120096,"/size":9,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125408,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302547,"/size":40,"@id":"CreateServiceEx$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124992,"/size":160,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121952,"/size":22,"@id":"_guard_check_icall_nop"}

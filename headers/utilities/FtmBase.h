@@ -1,13 +1,16 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from sechost.dll by Windissect. 6 member(s).
+// Reconstructed from sechost.dll by Windissect. 7 member(s).
 namespace Microsoft::WRL {
 class FtmBase {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z
     virtual long DisconnectObject(unsigned long);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0FtmBase@WRL@Microsoft@@QEAA@XZ
+    FtmBase();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z
     virtual long GetMarshalSizeMax(_GUID const &, void *, unsigned long, void *, unsigned long, unsigned long *);

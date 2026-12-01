@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126604,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136264,"/size":88,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212376,"/size":208,"@id":"GetStringOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204092,"/size":248,"@id":"GtbpSplitNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141264,"/size":212,"@id":"LsapSetSecretAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202112,"/size":32,"@id":"GetOperatorCodeAtIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137704,"/size":224,"@id":"GetStringOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196488,"/size":248,"@id":"GtbpSplitNode"}

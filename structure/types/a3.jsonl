@@ -1,1 +1,1 @@
-{"@id":"XmlText","confidence":"certain","evidence_symbol":"?shallowCopy@XmlText@@UEAAPEAVXmlNode@@XZ","identity":"vftable","kind":"allocation-size-evidence","name":"XmlText","size":32,"source":"pe-allocation-vftable-dataflow"}
+{"@id":"XmlText","confidence":"certain","evidence_symbol":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"XmlText","size":32,"source":"pe-allocation-vftable-dataflow"}

@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":404192,"/size":68,"@id":"??$GetActivationFactoryHelper@V?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408120,"/size":60,"@id":"??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396424,"/size":196,"@id":"?CombinedOptionState@MitigationOptions@@QEBAEW4OptionIds@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435936,"/size":32,"@id":"?reportError@XmlParserState@@QEAAXPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55264,"/size":32,"@id":"MIDL_user_allocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382948,"/size":68,"@id":"??$GetActivationFactoryHelper@V?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409980,"/size":132,"@id":"??1XmlStreamProcessor@@MEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374284,"/size":192,"@id":"?CombinedOptionState@MitigationOptions@@QEBAEW4OptionIds@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180592,"/size":96,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345728,"/size":48,"@id":"?GetStockObject@WARBIRD_DELAY_LOAD@@YAPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418568,"/size":32,"@id":"?reportError@XmlParserState@@QEAAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65504,"/size":32,"@id":"MIDL_user_allocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122653,"/size":18,"@id":"__imp_load_RpcAsyncCancelCall"}

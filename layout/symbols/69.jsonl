@@ -1,8 +1,7 @@
-{"/rva":546040,"/size":0,"/vaddr":6442996984,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
-{"/rva":17296,"/size":772,"/vaddr":6442468240,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":399620,"/size":344,"/vaddr":6442850564,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
-{"/procedure_size":40,"/rva":316619,"/size":40,"/vaddr":6442767563,"@id":"CreateServiceW$filt$1"}
-{"/rva":113464,"/size":808,"/vaddr":6442564408,"@id":"CredpDecodeSecretEx"}
-{"/rva":627840,"/size":0,"/vaddr":6443078784,"@id":"Feature_SystemCapability__private_featureState"}
-{"/rva":495232,"/size":0,"/vaddr":6442946176,"@id":"__imp_BCryptSetProperty"}
-{"/procedure_size":199,"/rva":90440,"/size":199,"/vaddr":6442541384,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Reallocate"}
+{"/rva":520392,"/size":0,"/vaddr":6442971336,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
+{"/rva":36992,"/size":0,"/vaddr":6442487936,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/rva":346528,"/size":48,"/vaddr":6442797472,"@id":"?SetTextColor@WARBIRD_DELAY_LOAD@@YAKPEAUHDC__@@K@Z"}
+{"/rva":377440,"/size":344,"/vaddr":6442828384,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/procedure_size":40,"/rva":303803,"/size":40,"/vaddr":6442754747,"@id":"CreateServiceW$filt$1"}
+{"/rva":62776,"/size":552,"/vaddr":6442513720,"@id":"CredpDecodeSecretEx"}
+{"/procedure_size":154,"/rva":96092,"/size":154,"/vaddr":6442547036,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Reallocate"}
