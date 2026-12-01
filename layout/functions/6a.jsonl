@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":167184,"/size":120,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392292,"/size":44,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315572,"/size":120,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171724,"/size":205,"@id":"IsEtwLogHeapRundownPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293928,"/size":37,"@id":"RtlStringExHandleFillBehindNullW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169806,"/size":12,"@id":"WaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167216,"/size":120,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392388,"/size":44,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315604,"/size":120,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171756,"/size":205,"@id":"IsEtwLogHeapRundownPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293960,"/size":37,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169838,"/size":12,"@id":"WaitForSingleObject"}

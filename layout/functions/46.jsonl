@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10528,"/size":480,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178536,"/size":40,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455143,"/size":34,"@id":"I_ScSendPnPMessage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433716,"/size":940,"@id":"ScCreateAndSetSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178568,"/size":40,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354064,"/size":28,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456567,"/size":34,"@id":"I_ScSendPnPMessage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433812,"/size":940,"@id":"ScCreateAndSetSD"}

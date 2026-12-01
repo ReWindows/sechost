@@ -1,13 +1,13 @@
-{"/rva":163472,"/size":56,"/vaddr":6442614416,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":576936,"/size":0,"/vaddr":6443027880,"@id":"??_C@_1CG@MLKCJKLI@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAh?$AAa?$AAn?$AAd?$AAl?$AAe?$AAc?$AAh?$AAe@"}
-{"/rva":575616,"/size":0,"/vaddr":6443026560,"@id":"??_C@_1CI@DPMKIOBM@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr@"}
-{"/rva":580048,"/size":0,"/vaddr":6443030992,"@id":"??_C@_1FK@CFGDEIAD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAT?$AAo?$AAk?$AAe?$AAn?$AAI@"}
-{"/rva":419088,"/size":232,"/vaddr":6442870032,"@id":"?LogFormatError@TelemetryHelper@IsolationPolicy@@CAXW4ParseOperation@2@PEBG111W4_XML_TYPE@@@Z"}
-{"/rva":308624,"/size":292,"/vaddr":6442759568,"@id":"?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z"}
-{"/rva":192880,"/size":336,"/vaddr":6442643824,"@id":"ConvertStringSDToSDDomainA"}
-{"/rva":388124,"/size":332,"/vaddr":6442839068,"@id":"CredpUnmarshalChar"}
-{"/rva":195820,"/size":100,"/vaddr":6442646764,"@id":"GetBinaryOperandLen"}
-{"/rva":526408,"/size":0,"/vaddr":6442977352,"@id":"JobGuid"}
-{"/procedure_size":34,"/rva":455818,"/size":34,"/vaddr":6442906762,"@id":"LsaLookupClose$filt$1"}
-{"/rva":647736,"/size":0,"/vaddr":6443098680,"@id":"__hmod__USERENV_dll"}
-{"/procedure_size":21,"/rva":167980,"/size":21,"/vaddr":6442618924,"@id":"tlx::_UndoSolo<<lambda_ccd32262e7889df1ace4b1110ea40956> >::~_UndoSolo<<lambda_ccd32262e7889df1ace4b1110ea40956> >"}
+{"/rva":163504,"/size":56,"/vaddr":6442614448,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":581048,"/size":0,"/vaddr":6443031992,"@id":"??_C@_1CG@MLKCJKLI@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAh?$AAa?$AAn?$AAd?$AAl?$AAe?$AAc?$AAh?$AAe@"}
+{"/rva":579728,"/size":0,"/vaddr":6443030672,"@id":"??_C@_1CI@DPMKIOBM@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr@"}
+{"/rva":584160,"/size":0,"/vaddr":6443035104,"@id":"??_C@_1FK@CFGDEIAD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAT?$AAo?$AAk?$AAe?$AAn?$AAI@"}
+{"/rva":419184,"/size":232,"/vaddr":6442870128,"@id":"?LogFormatError@TelemetryHelper@IsolationPolicy@@CAXW4ParseOperation@2@PEBG111W4_XML_TYPE@@@Z"}
+{"/rva":308656,"/size":292,"/vaddr":6442759600,"@id":"?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z"}
+{"/rva":192912,"/size":336,"/vaddr":6442643856,"@id":"ConvertStringSDToSDDomainA"}
+{"/rva":388220,"/size":332,"/vaddr":6442839164,"@id":"CredpUnmarshalChar"}
+{"/rva":195852,"/size":100,"/vaddr":6442646796,"@id":"GetBinaryOperandLen"}
+{"/rva":530520,"/size":0,"/vaddr":6442981464,"@id":"JobGuid"}
+{"/procedure_size":34,"/rva":457242,"/size":34,"/vaddr":6442908186,"@id":"LsaLookupClose$filt$1"}
+{"/rva":651832,"/size":0,"/vaddr":6443102776,"@id":"__hmod__USERENV_dll"}
+{"/procedure_size":21,"/rva":168012,"/size":21,"/vaddr":6442618956,"@id":"tlx::_UndoSolo<<lambda_ccd32262e7889df1ace4b1110ea40956> >::~_UndoSolo<<lambda_ccd32262e7889df1ace4b1110ea40956> >"}
