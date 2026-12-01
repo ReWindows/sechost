@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":152928,"/size":40,"@id":"??1_TRACELOG_CONTEXT@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84656,"/size":576,"@id":"ConvertStringSidToSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304048,"/size":112,"@id":"DeleteService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304592,"/size":128,"@id":"GetServiceDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305168,"/size":128,"@id":"GetSharedServiceRegistryStateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368108,"/size":152,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435632,"/size":220,"@id":"LsapCrPrepareDataForHMACSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170707,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152832,"/size":40,"@id":"??1_TRACELOG_CONTEXT@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82144,"/size":576,"@id":"ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303952,"/size":112,"@id":"DeleteService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304496,"/size":128,"@id":"GetServiceDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305072,"/size":128,"@id":"GetSharedServiceRegistryStateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368012,"/size":152,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435536,"/size":220,"@id":"LsapCrPrepareDataForHMACSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170611,"/size":12,"@id":"_initterm_e"}

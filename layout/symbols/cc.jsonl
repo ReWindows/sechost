@@ -1,11 +1,11 @@
-{"/rva":322360,"/size":36,"/vaddr":6442773304,"@id":"??1?$_UninitializedAllocation@V?$allocator@U?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@utl@@@utl@@@utl@@QEAA@XZ"}
-{"/rva":524020,"/size":0,"/vaddr":6442974964,"@id":"??_C@_13BNMMGIII@?$AAO@"}
+{"/rva":322264,"/size":36,"/vaddr":6442773208,"@id":"??1?$_UninitializedAllocation@V?$allocator@U?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@utl@@@utl@@@utl@@QEAA@XZ"}
+{"/rva":524004,"/size":0,"/vaddr":6442974948,"@id":"??_C@_13BNMMGIII@?$AAO@"}
 {"/rva":573208,"/size":0,"/vaddr":6443024152,"@id":"??_C@_1BA@BCPHNIGF@?$AAC?$AAo?$AAm?$AAm?$AAe?$AAn?$AAt@"}
-{"/rva":525456,"/size":0,"/vaddr":6442976400,"@id":"??_C@_1CA@GIFHGMIH@?$AAl?$AAs?$AAa?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAl?$AAo?$AAo?$AAk?$AAu?$AAp@"}
-{"/rva":175696,"/size":192,"/vaddr":6442626640,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/rva":374368,"/size":320,"/vaddr":6442825312,"@id":"AuditSetSecurity"}
-{"/procedure_size":34,"/rva":455107,"/size":34,"/vaddr":6442906051,"@id":"GetServiceDisplayNameW$filt$0"}
+{"/rva":525440,"/size":0,"/vaddr":6442976384,"@id":"??_C@_1CA@GIFHGMIH@?$AAl?$AAs?$AAa?$AAp?$AAo?$AAl?$AAi?$AAc?$AAy?$AAl?$AAo?$AAo?$AAk?$AAu?$AAp@"}
+{"/rva":175600,"/size":192,"/vaddr":6442626544,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/rva":374272,"/size":320,"/vaddr":6442825216,"@id":"AuditSetSecurity"}
+{"/procedure_size":34,"/rva":455019,"/size":34,"/vaddr":6442905963,"@id":"GetServiceDisplayNameW$filt$0"}
 {"/rva":531216,"/size":0,"/vaddr":6442982160,"@id":"NotEncodedAttributeChar"}
-{"/rva":296656,"/size":224,"/vaddr":6442747600,"@id":"SetLocalRpcServerInterfaceSecurity"}
+{"/rva":296560,"/size":224,"/vaddr":6442747504,"@id":"SetLocalRpcServerInterfaceSecurity"}
 {"/rva":663752,"/size":0,"/vaddr":6443114696,"@id":"__imp_UuidCreate"}
-{"/procedure_size":16,"/rva":167792,"/size":16,"/vaddr":6442618736,"@id":"tlx::make_undo<<lambda_b1e5182d2cc269ceadd9f9329cd3dffb> >"}
+{"/procedure_size":16,"/rva":167696,"/size":16,"/vaddr":6442618640,"@id":"tlx::make_undo<<lambda_b1e5182d2cc269ceadd9f9329cd3dffb> >"}

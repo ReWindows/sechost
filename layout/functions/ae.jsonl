@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":447068,"/size":100,"@id":"??1XmlTagPair@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357480,"/size":108,"@id":"?EtwpRealtimeTransition@@YAKPEAU_WMI_LOGGER_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390088,"/size":232,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389900,"/size":88,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453512,"/size":34,"@id":"LsaLookupClose$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369076,"/size":420,"@id":"LsapRetrievePrivateData2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446972,"/size":100,"@id":"??1XmlTagPair@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357384,"/size":108,"@id":"?EtwpRealtimeTransition@@YAKPEAU_WMI_LOGGER_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389992,"/size":232,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389804,"/size":88,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453384,"/size":34,"@id":"LsaLookupClose$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368980,"/size":420,"@id":"LsapRetrievePrivateData2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46752,"/size":400,"@id":"QueryAllTracesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453768,"/size":34,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344868,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453640,"/size":34,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344772,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":320408,"/size":328,"@id":"??$_TryEmplace@AEBU_GUID@@AEBU1@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA?AU?$pair@V?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@utl@@_N@1@AEBU_GUID@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424244,"/size":68,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403476,"/size":2440,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140148,"/size":168,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124736,"/size":192,"@id":"I_ScQueryServiceConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452880,"/size":34,"@id":"I_ScQueryServiceTagInfo$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437872,"/size":96,"@id":"LsapFreeAesCipherValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452055,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320312,"/size":328,"@id":"??$_TryEmplace@AEBU_GUID@@AEBU1@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA?AU?$pair@V?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@utl@@_N@1@AEBU_GUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424148,"/size":68,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403380,"/size":2440,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137636,"/size":168,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122224,"/size":192,"@id":"I_ScQueryServiceConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452784,"/size":34,"@id":"I_ScQueryServiceTagInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437776,"/size":96,"@id":"LsapFreeAesCipherValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451959,"/size":12,"@id":"memset"}

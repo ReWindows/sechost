@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":429952,"/size":120,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426816,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194368,"/size":208,"@id":"ConvertStringSDToSDDomainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109728,"/size":96,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383760,"/size":144,"@id":"CredpEncodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52336,"/size":420,"@id":"OpenSCManagerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172138,"/size":139,"@id":"__imp_load_CreateAppContainerProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173460,"/size":18,"@id":"__imp_load_RpcSsGetContextBinding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171295,"/size":18,"@id":"__imp_load_UuidFromStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322136,"/size":21,"@id":"tlx::_UndoSolo<<lambda_79c48bfd56e0328cbcef51ba2b226cae> >::~_UndoSolo<<lambda_79c48bfd56e0328cbcef51ba2b226cae> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429856,"/size":120,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426720,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194272,"/size":208,"@id":"ConvertStringSDToSDDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107216,"/size":96,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383664,"/size":144,"@id":"CredpEncodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54688,"/size":432,"@id":"OpenSCManagerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172042,"/size":139,"@id":"__imp_load_CreateAppContainerProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173364,"/size":18,"@id":"__imp_load_RpcSsGetContextBinding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171199,"/size":18,"@id":"__imp_load_UuidFromStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322040,"/size":21,"@id":"tlx::_UndoSolo<<lambda_79c48bfd56e0328cbcef51ba2b226cae> >::~_UndoSolo<<lambda_79c48bfd56e0328cbcef51ba2b226cae> >"}

@@ -1,15 +1,15 @@
 {"/rva":4612,"/size":96,"/vaddr":6442455556,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@@Z"}
-{"/rva":322592,"/size":88,"/vaddr":6442773536,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/rva":322496,"/size":88,"/vaddr":6442773440,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/rva":573392,"/size":0,"/vaddr":6443024336,"@id":"??_C@_1BI@DEAKPOEJ@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA3?$AA?$CJ@"}
 {"/rva":576824,"/size":0,"/vaddr":6443027768,"@id":"??_C@_1DA@ODDKBKDO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAO?$AAp?$AAe?$AAn?$AAT?$AAh?$AAr?$AAe?$AAa@"}
 {"/rva":574136,"/size":0,"/vaddr":6443025080,"@id":"??_C@_1DC@LJFIMMIC@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAn?$AAo?$AAn?$AAm?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":447440,"/size":0,"/vaddr":6442898384,"@id":"??_EXmlNodeSet@@EEAAPEAXI@Z"}
-{"/rva":314652,"/size":176,"/vaddr":6442765596,"@id":"?ScCleanupNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@@Z"}
-{"/rva":185676,"/size":520,"/vaddr":6442636620,"@id":"LsaLookupClientFindTranslationsBySidInCache"}
-{"/rva":364400,"/size":172,"/vaddr":6442815344,"@id":"LsaQuerySecret"}
-{"/rva":295316,"/size":44,"/vaddr":6442746260,"@id":"RtlULongLongMult"}
+{"/rva":447344,"/size":0,"/vaddr":6442898288,"@id":"??_EXmlNodeSet@@EEAAPEAXI@Z"}
+{"/rva":314556,"/size":176,"/vaddr":6442765500,"@id":"?ScCleanupNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@@Z"}
+{"/rva":185580,"/size":520,"/vaddr":6442636524,"@id":"LsaLookupClientFindTranslationsBySidInCache"}
+{"/rva":364304,"/size":172,"/vaddr":6442815248,"@id":"LsaQuerySecret"}
+{"/rva":295220,"/size":44,"/vaddr":6442746164,"@id":"RtlULongLongMult"}
 {"/rva":634936,"/size":0,"/vaddr":6443085880,"@id":"SizeofRootDomSidBuf"}
 {"/rva":663824,"/size":0,"/vaddr":6443114768,"@id":"__imp_RpcBindingSetOption"}
-{"/rva":172120,"/size":18,"/vaddr":6442623064,"@id":"__imp_load_DeriveAppContainerSidFromAppContainerName"}
-{"/procedure_size":25,"/rva":320840,"/size":25,"/vaddr":6442771784,"@id":"tlx::make_undo<<lambda_c59a96b993772167b34450c775417165> >"}
+{"/rva":172024,"/size":18,"/vaddr":6442622968,"@id":"__imp_load_DeriveAppContainerSidFromAppContainerName"}
+{"/procedure_size":25,"/rva":320744,"/size":25,"/vaddr":6442771688,"@id":"tlx::make_undo<<lambda_c59a96b993772167b34450c775417165> >"}
 {"/rva":664136,"/size":0,"/vaddr":6443115080,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLA"}

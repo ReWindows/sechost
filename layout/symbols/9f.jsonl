@@ -1,10 +1,10 @@
-{"/rva":319856,"/size":164,"/vaddr":6442770800,"@id":"??$_FindFirst@U_FindFirstFind@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@U_GUID@@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEBA?AU_FindFirstFind@01@AEBU_GUID@@@Z"}
-{"/rva":320872,"/size":768,"/vaddr":6442771816,"@id":"??$string_to_guid@PEAG@tlx@@YAPEAGPEAU_GUID@@AEBQEAG@Z"}
-{"/rva":402028,"/size":36,"/vaddr":6442852972,"@id":"??1?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@XZ"}
+{"/rva":319760,"/size":164,"/vaddr":6442770704,"@id":"??$_FindFirst@U_FindFirstFind@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@U_GUID@@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEBA?AU_FindFirstFind@01@AEBU_GUID@@@Z"}
+{"/rva":320776,"/size":768,"/vaddr":6442771720,"@id":"??$string_to_guid@PEAG@tlx@@YAPEAGPEAU_GUID@@AEBQEAG@Z"}
+{"/rva":401932,"/size":36,"/vaddr":6442852876,"@id":"??1?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@XZ"}
 {"/rva":530852,"/size":0,"/vaddr":6442981796,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL@"}
 {"/rva":13516,"/size":88,"/vaddr":6442464460,"@id":"?EtwpFreeBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":449248,"/size":144,"/vaddr":6442900192,"@id":"?output@XmlProcInst@@UEAAHP6AHPEBG@Z@Z"}
-{"/procedure_size":26,"/rva":455843,"/size":26,"/vaddr":6442906787,"@id":"TraceSetInformation$fin$1"}
+{"/rva":449152,"/size":144,"/vaddr":6442900096,"@id":"?output@XmlProcInst@@UEAAHP6AHPEBG@Z@Z"}
+{"/procedure_size":26,"/rva":455755,"/size":26,"/vaddr":6442906699,"@id":"TraceSetInformation$fin$1"}
 {"/rva":514200,"/size":0,"/vaddr":6442965144,"@id":"__imp_DecodePointer"}
 {"/rva":515432,"/size":0,"/vaddr":6442966376,"@id":"__imp_RtlCapabilityCheck"}
-{"/rva":171205,"/size":18,"/vaddr":6442622149,"@id":"__imp_load_NdrClientCall3"}
+{"/rva":171109,"/size":18,"/vaddr":6442622053,"@id":"__imp_load_NdrClientCall3"}
