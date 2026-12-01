@@ -1,11 +1,11 @@
-{"/rva":383936,"/size":0,"/vaddr":6442834880,"@id":"??0?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":496132,"/size":0,"/vaddr":6442947076,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
-{"/rva":393808,"/size":0,"/vaddr":6442844752,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":401528,"/size":104,"/vaddr":6442852472,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/rva":423600,"/size":0,"/vaddr":6442874544,"@id":"EtwpGuidMap"}
+{"/rva":381376,"/size":0,"/vaddr":6442832320,"@id":"??0?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":492004,"/size":0,"/vaddr":6442942948,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
+{"/rva":391248,"/size":0,"/vaddr":6442842192,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":398968,"/size":104,"/vaddr":6442849912,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":419504,"/size":0,"/vaddr":6442870448,"@id":"EtwpGuidMap"}
 {"/rva":30480,"/size":320,"/vaddr":6442481424,"@id":"I_ScSendPnPMessage"}
-{"/rva":89024,"/size":100,"/vaddr":6442539968,"@id":"LsaLookupInitialize"}
+{"/rva":88736,"/size":100,"/vaddr":6442539680,"@id":"LsaLookupInitialize"}
 {"/rva":62256,"/size":320,"/vaddr":6442513200,"@id":"LsaQueryInformationPolicy"}
-{"/rva":559888,"/size":0,"/vaddr":6443010832,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
-{"/rva":468896,"/size":0,"/vaddr":6442919840,"@id":"__imp_VirtualFreeEx"}
+{"/rva":555496,"/size":0,"/vaddr":6443006440,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":464800,"/size":0,"/vaddr":6442915744,"@id":"__imp_VirtualFreeEx"}
 {"/procedure_size":33,"/rva":7892,"/size":33,"/vaddr":6442458836,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}

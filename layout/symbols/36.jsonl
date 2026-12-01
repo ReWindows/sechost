@@ -1,7 +1,7 @@
-{"/rva":391968,"/size":0,"/vaddr":6442842912,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/rva":405524,"/size":52,"/vaddr":6442856468,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
-{"/rva":357956,"/size":1516,"/vaddr":6442808900,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
-{"/rva":347388,"/size":144,"/vaddr":6442798332,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
-{"/rva":185568,"/size":128,"/vaddr":6442636512,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/rva":389408,"/size":0,"/vaddr":6442840352,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/rva":402964,"/size":52,"/vaddr":6442853908,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
+{"/rva":355396,"/size":1516,"/vaddr":6442806340,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
+{"/rva":344828,"/size":144,"/vaddr":6442795772,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
+{"/rva":182784,"/size":128,"/vaddr":6442633728,"@id":"ConvertSDToStringSDRootDomainW"}
 {"/procedure_size":247,"/rva":43648,"/size":247,"/vaddr":6442494592,"@id":"EtwpStartLogger"}
-{"/rva":518048,"/size":0,"/vaddr":6442968992,"@id":"_TraceLoggingMetadata"}
+{"/rva":513920,"/size":0,"/vaddr":6442964864,"@id":"_TraceLoggingMetadata"}

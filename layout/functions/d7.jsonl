@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":376520,"/size":64,"@id":"??1Capability@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170992,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302304,"/size":172,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415152,"/size":32,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186628,"/size":260,"@id":"LocalGetStringForSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295568,"/size":1082,"@id":"QueryServiceConfig2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380416,"/size":211,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_4cfa93e23b0209351033db97acb88f76>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373960,"/size":64,"@id":"??1Capability@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170400,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299744,"/size":172,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412592,"/size":32,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183844,"/size":260,"@id":"LocalGetStringForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293008,"/size":1082,"@id":"QueryServiceConfig2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377856,"/size":211,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_4cfa93e23b0209351033db97acb88f76>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}

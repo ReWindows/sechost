@@ -1,14 +1,14 @@
-{"/rva":495944,"/size":0,"/vaddr":6442946888,"@id":"??_C@_1CC@OAGDEENH@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
-{"/rva":480304,"/size":0,"/vaddr":6442931248,"@id":"??_C@_1DK@CAFFFMFO@?$AAr?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAr?$AAe?$AAl?$AAo?$AAc?$AAa?$AAt?$AAi@"}
-{"/rva":533808,"/size":0,"/vaddr":6442984752,"@id":"??_C@_1DO@NPFPFJMA@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?9?$AA?$DO@"}
-{"/rva":125184,"/size":0,"/vaddr":6442576128,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":594644,"/size":0,"/vaddr":6443045588,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
-{"/rva":105728,"/size":192,"/vaddr":6442556672,"@id":"GetServiceDisplayNameW"}
-{"/rva":200396,"/size":456,"/vaddr":6442651340,"@id":"SddlpGetRootDomainSid"}
-{"/rva":119054,"/size":12,"/vaddr":6442569998,"@id":"SetLastError"}
-{"/rva":534016,"/size":0,"/vaddr":6442984960,"@id":"_GUID_00000036_0000_0000_c000_000000000046"}
-{"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"_GUID_a4ed5c81_76c9_40bd_8be6_b1d90fb20ae7"}
-{"/rva":568480,"/size":0,"/vaddr":6443019424,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
-{"/rva":593920,"/size":0,"/vaddr":6443044864,"@id":"__hmod__api_ms_win_core_winrt_string_l1_1_0_dll"}
-{"/procedure_size":107,"/rva":384928,"/size":107,"/vaddr":6442835872,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::FTMEventDelegate"}
-{"/rva":469520,"/size":0,"/vaddr":6442920464,"@id":"api-ms-win-core-wow64-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":491816,"/size":0,"/vaddr":6442942760,"@id":"??_C@_1CC@OAGDEENH@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
+{"/rva":476208,"/size":0,"/vaddr":6442927152,"@id":"??_C@_1DK@CAFFFMFO@?$AAr?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAr?$AAe?$AAl?$AAo?$AAc?$AAa?$AAt?$AAi@"}
+{"/rva":529632,"/size":0,"/vaddr":6442980576,"@id":"??_C@_1DO@NPFPFJMA@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?9?$AA?$DO@"}
+{"/rva":124256,"/size":0,"/vaddr":6442575200,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":590548,"/size":0,"/vaddr":6443041492,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
+{"/rva":105440,"/size":192,"/vaddr":6442556384,"@id":"GetServiceDisplayNameW"}
+{"/rva":197612,"/size":456,"/vaddr":6442648556,"@id":"SddlpGetRootDomainSid"}
+{"/rva":118766,"/size":12,"/vaddr":6442569710,"@id":"SetLastError"}
+{"/rva":529840,"/size":0,"/vaddr":6442980784,"@id":"_GUID_00000036_0000_0000_c000_000000000046"}
+{"/rva":525496,"/size":0,"/vaddr":6442976440,"@id":"_GUID_a4ed5c81_76c9_40bd_8be6_b1d90fb20ae7"}
+{"/rva":564080,"/size":0,"/vaddr":6443015024,"@id":"__IMPORT_DESCRIPTOR_RPCRT4"}
+{"/rva":589824,"/size":0,"/vaddr":6443040768,"@id":"__hmod__api_ms_win_core_winrt_string_l1_1_0_dll"}
+{"/procedure_size":107,"/rva":382368,"/size":107,"/vaddr":6442833312,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::FTMEventDelegate"}
+{"/rva":465424,"/size":0,"/vaddr":6442916368,"@id":"api-ms-win-core-wow64-l1-1-1_NULL_THUNK_DATA"}

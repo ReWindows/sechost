@@ -1,15 +1,15 @@
-{"/rva":480912,"/size":0,"/vaddr":6442931856,"@id":"??_C@_1FC@NNIAGCJ@?$AAo?$AAn?$AAl?$AAy?$AAa?$AAl?$AAl?$AAo?$AAw?$AAc?$AAo?$AAn?$AAt?$AAr?$AAo@"}
-{"/rva":347032,"/size":0,"/vaddr":6442797976,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerProcess@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":366088,"/size":0,"/vaddr":6442817032,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
+{"/rva":476816,"/size":0,"/vaddr":6442927760,"@id":"??_C@_1FC@NNIAGCJ@?$AAo?$AAn?$AAl?$AAy?$AAa?$AAl?$AAl?$AAo?$AAw?$AAc?$AAo?$AAn?$AAt?$AAr?$AAo@"}
+{"/rva":344472,"/size":0,"/vaddr":6442795416,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerProcess@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":363528,"/size":0,"/vaddr":6442814472,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
 {"/rva":51216,"/size":0,"/vaddr":6442502160,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@@Z"}
-{"/procedure_size":40,"/rva":293859,"/size":40,"/vaddr":6442744803,"@id":"CreateServiceW$filt$0"}
-{"/rva":200852,"/size":280,"/vaddr":6442651796,"@id":"GetIntegrityLevel"}
-{"/rva":178152,"/size":88,"/vaddr":6442629096,"@id":"LsaLookupClientFreeTranslatedNames"}
-{"/procedure_size":103,"/rva":380096,"/size":103,"/vaddr":6442831040,"@id":"XWinRT::detail::AtomicUpdates::AtomicUpdate<<lambda_003cee29089a4cc48f3dc5efe772f063>,<lambda_c3aa61c5c2a0becae2b05c1e1ce9ead9> >"}
-{"/rva":469216,"/size":0,"/vaddr":6442920160,"@id":"__imp_CompareStringOrdinal"}
-{"/rva":469336,"/size":0,"/vaddr":6442920280,"@id":"__imp_InitializeSRWLock"}
-{"/rva":470640,"/size":0,"/vaddr":6442921584,"@id":"__imp_NtTerminateProcess"}
-{"/rva":469912,"/size":0,"/vaddr":6442920856,"@id":"__imp_RtlGetAce"}
-{"/rva":470296,"/size":0,"/vaddr":6442921240,"@id":"__imp_RtlUnsubscribeWnfStateChangeNotification"}
-{"/rva":468264,"/size":0,"/vaddr":6442919208,"@id":"__imp_wcstok_s"}
-{"/rva":469480,"/size":0,"/vaddr":6442920424,"@id":"api-ms-win-core-threadpool-l1-2-0_NULL_THUNK_DATA"}
+{"/procedure_size":40,"/rva":291299,"/size":40,"/vaddr":6442742243,"@id":"CreateServiceW$filt$0"}
+{"/rva":198068,"/size":280,"/vaddr":6442649012,"@id":"GetIntegrityLevel"}
+{"/rva":175376,"/size":88,"/vaddr":6442626320,"@id":"LsaLookupClientFreeTranslatedNames"}
+{"/procedure_size":103,"/rva":377536,"/size":103,"/vaddr":6442828480,"@id":"XWinRT::detail::AtomicUpdates::AtomicUpdate<<lambda_003cee29089a4cc48f3dc5efe772f063>,<lambda_c3aa61c5c2a0becae2b05c1e1ce9ead9> >"}
+{"/rva":465120,"/size":0,"/vaddr":6442916064,"@id":"__imp_CompareStringOrdinal"}
+{"/rva":465240,"/size":0,"/vaddr":6442916184,"@id":"__imp_InitializeSRWLock"}
+{"/rva":466544,"/size":0,"/vaddr":6442917488,"@id":"__imp_NtTerminateProcess"}
+{"/rva":465816,"/size":0,"/vaddr":6442916760,"@id":"__imp_RtlGetAce"}
+{"/rva":466200,"/size":0,"/vaddr":6442917144,"@id":"__imp_RtlUnsubscribeWnfStateChangeNotification"}
+{"/rva":464168,"/size":0,"/vaddr":6442915112,"@id":"__imp_wcstok_s"}
+{"/rva":465384,"/size":0,"/vaddr":6442916328,"@id":"api-ms-win-core-threadpool-l1-2-0_NULL_THUNK_DATA"}

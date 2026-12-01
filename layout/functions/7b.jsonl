@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125376,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127254,"/size":34,"@id":"CredProfileUnloaded$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338663,"/size":34,"@id":"CredWriteDomainCredentialsW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124448,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126326,"/size":34,"@id":"CredProfileUnloaded$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336103,"/size":34,"@id":"CredWriteDomainCredentialsW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68288,"/size":68,"@id":"FreeOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192380,"/size":84,"@id":"IsEncodedAttributeChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108568,"/size":84,"@id":"LspSecureFreeSecretValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173800,"/size":156,"@id":"wil_StagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189596,"/size":84,"@id":"IsEncodedAttributeChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108280,"/size":84,"@id":"LspSecureFreeSecretValue"}

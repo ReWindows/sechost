@@ -1,7 +1,7 @@
-{"/rva":342280,"/size":232,"/vaddr":6442793224,"@id":"?GetContainerInfo@@YAJPEBVIsolationContainer@@PEAU_ISOLATION_CONTAINER@@_K@Z"}
-{"/rva":125200,"/size":0,"/vaddr":6442576144,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/procedure_size":34,"/rva":126888,"/size":34,"/vaddr":6442577832,"@id":"GetServiceDirectory$filt$0"}
+{"/rva":339720,"/size":232,"/vaddr":6442790664,"@id":"?GetContainerInfo@@YAJPEBVIsolationContainer@@PEAU_ISOLATION_CONTAINER@@_K@Z"}
+{"/rva":124272,"/size":0,"/vaddr":6442575216,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/procedure_size":34,"/rva":125960,"/size":34,"/vaddr":6442576904,"@id":"GetServiceDirectory$filt$0"}
 {"/procedure_size":236,"/rva":29324,"/size":236,"/vaddr":6442480268,"@id":"HandleDeviceHandleEvents"}
-{"/rva":113648,"/size":192,"/vaddr":6442564592,"@id":"I_ScSendTSMessage"}
-{"/rva":468656,"/size":0,"/vaddr":6442919600,"@id":"__imp_CreateFileW"}
-{"/rva":118863,"/size":13,"/vaddr":6442569807,"@id":"_initterm"}
+{"/rva":113360,"/size":192,"/vaddr":6442564304,"@id":"I_ScSendTSMessage"}
+{"/rva":464560,"/size":0,"/vaddr":6442915504,"@id":"__imp_CreateFileW"}
+{"/rva":118575,"/size":13,"/vaddr":6442569519,"@id":"_initterm"}
