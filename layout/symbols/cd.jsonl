@@ -1,11 +1,10 @@
-{"/procedure_size":123,"/rva":318576,"/size":123,"/vaddr":6442769520,"@id":"<lambda_1004df423c42c3f60d170a8457e86a8d>::operator()"}
-{"/procedure_size":132,"/rva":162084,"/size":132,"/vaddr":6442613028,"@id":"<lambda_ccd32262e7889df1ace4b1110ea40956>::operator()"}
+{"/procedure_size":132,"/rva":161684,"/size":132,"/vaddr":6442612628,"@id":"<lambda_ccd32262e7889df1ace4b1110ea40956>::operator()"}
 {"/rva":6280,"/size":180,"/vaddr":6442457224,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperArray@$0BA@@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperArray@$0BA@@@@Z"}
 {"/rva":577040,"/size":0,"/vaddr":6443027984,"@id":"??_C@_1GI@HDGGDFHP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
-{"/rva":409456,"/size":76,"/vaddr":6442860400,"@id":"?clear@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAXXZ"}
-{"/procedure_size":34,"/rva":451824,"/size":34,"/vaddr":6442902768,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
-{"/rva":91872,"/size":80,"/vaddr":6442542816,"@id":"IsValueSizeFixed"}
-{"/rva":190996,"/size":396,"/vaddr":6442641940,"@id":"LsaLookupClientInitializeSidCache"}
+{"/rva":410288,"/size":76,"/vaddr":6442861232,"@id":"?clear@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":452656,"/size":34,"/vaddr":6442903600,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
+{"/rva":95616,"/size":80,"/vaddr":6442546560,"@id":"IsValueSizeFixed"}
+{"/rva":191092,"/size":396,"/vaddr":6442642036,"@id":"LsaLookupClientInitializeSidCache"}
 {"/rva":511472,"/size":0,"/vaddr":6442962416,"@id":"__imp_GetCurrentThreadId"}
 {"/procedure_size":16,"/rva":9216,"/size":16,"/vaddr":6442460160,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}
 {"/rva":668064,"/size":0,"/vaddr":6443119008,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLA"}

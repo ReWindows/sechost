@@ -1,13 +1,13 @@
-{"/rva":316184,"/size":312,"/vaddr":6442767128,"@id":"??$_TryEmplace@AEBU_GUID@@AEBU1@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA?AU?$pair@V?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@utl@@_N@1@AEBU_GUID@@0@Z"}
+{"/rva":316328,"/size":312,"/vaddr":6442767272,"@id":"??$_TryEmplace@AEBU_GUID@@AEBU1@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA?AU?$pair@V?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@utl@@_N@1@AEBU_GUID@@0@Z"}
 {"/rva":528520,"/size":0,"/vaddr":6442979464,"@id":"??_C@_15MEHGPIAC@?$AAR?$AAP@"}
-{"/rva":418652,"/size":68,"/vaddr":6442869596,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
-{"/rva":397856,"/size":2328,"/vaddr":6442848800,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
-{"/rva":136424,"/size":168,"/vaddr":6442587368,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/rva":124320,"/size":208,"/vaddr":6442575264,"@id":"I_ScQueryServiceConfig"}
-{"/procedure_size":34,"/rva":449312,"/size":34,"/vaddr":6442900256,"@id":"I_ScQueryServiceTagInfo$filt$0"}
-{"/rva":646112,"/size":0,"/vaddr":6443097056,"@id":"LsaLookupClientSidCacheTable"}
-{"/rva":433880,"/size":108,"/vaddr":6442884824,"@id":"LsapFreeAesCipherValue"}
-{"/rva":617836,"/size":0,"/vaddr":6443068780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":419484,"/size":68,"/vaddr":6442870428,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/rva":398688,"/size":2328,"/vaddr":6442849632,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
+{"/rva":137752,"/size":168,"/vaddr":6442588696,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/rva":125648,"/size":208,"/vaddr":6442576592,"@id":"I_ScQueryServiceConfig"}
+{"/procedure_size":34,"/rva":450064,"/size":34,"/vaddr":6442901008,"@id":"I_ScQueryServiceTagInfo$filt$0"}
+{"/rva":646144,"/size":0,"/vaddr":6443097088,"@id":"LsaLookupClientSidCacheTable"}
+{"/rva":434712,"/size":108,"/vaddr":6442885656,"@id":"LsapFreeAesCipherValue"}
+{"/rva":617900,"/size":0,"/vaddr":6443068844,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":512144,"/size":0,"/vaddr":6442963088,"@id":"__imp_EventActivityIdControl"}
 {"/procedure_size":12,"/rva":9184,"/size":12,"/vaddr":6442460128,"@id":"`dynamic initializer for 'EtwpGlobalBufferReferenceLock''"}
-{"/rva":448327,"/size":12,"/vaddr":6442899271,"@id":"memset"}
+{"/rva":449159,"/size":12,"/vaddr":6442900103,"@id":"memset"}

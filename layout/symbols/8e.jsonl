@@ -1,10 +1,10 @@
-{"/rva":343812,"/size":40,"/vaddr":6442794756,"@id":"??1?$unique_lock@Vmutex@utl@@@utl@@QEAA@XZ"}
+{"/rva":346724,"/size":40,"/vaddr":6442797668,"@id":"??1?$unique_lock@Vmutex@utl@@@utl@@QEAA@XZ"}
 {"/rva":460584,"/size":0,"/vaddr":6442911528,"@id":"??_7?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
 {"/rva":461856,"/size":0,"/vaddr":6442912800,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
 {"/rva":523424,"/size":0,"/vaddr":6442974368,"@id":"??_C@_1IO@MAOKFONG@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
-{"/rva":320684,"/size":368,"/vaddr":6442771628,"@id":"?EtwpCopyLogfileInfoFromOptions@@YAKPEAU_TRACELOG_CONTEXT@@PEBUETW_OPEN_TRACE_OPTIONS@@PEBG2@Z"}
-{"/rva":407580,"/size":76,"/vaddr":6442858524,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":383744,"/size":332,"/vaddr":6442834688,"@id":"GetEmbeddedContainerIsolationPolicy"}
-{"/rva":617796,"/size":0,"/vaddr":6443068740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
-{"/rva":176316,"/size":18,"/vaddr":6442627260,"@id":"__imp_load_BCryptSetProperty"}
-{"/rva":174001,"/size":18,"/vaddr":6442624945,"@id":"__imp_load_RpcBindingBind"}
+{"/rva":320968,"/size":368,"/vaddr":6442771912,"@id":"?EtwpCopyLogfileInfoFromOptions@@YAKPEAU_TRACELOG_CONTEXT@@PEBUETW_OPEN_TRACE_OPTIONS@@PEBG2@Z"}
+{"/rva":408412,"/size":76,"/vaddr":6442859356,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":384576,"/size":332,"/vaddr":6442835520,"@id":"GetEmbeddedContainerIsolationPolicy"}
+{"/rva":617860,"/size":0,"/vaddr":6443068804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":176412,"/size":18,"/vaddr":6442627356,"@id":"__imp_load_BCryptSetProperty"}
+{"/rva":174097,"/size":18,"/vaddr":6442625041,"@id":"__imp_load_RpcBindingBind"}

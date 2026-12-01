@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":421760,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306672,"/size":256,"@id":"?ScClientBindToServerLegacy@@YAKPEAGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150704,"/size":128,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124640,"/size":192,"@id":"GetIdentityProviderInfoByGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450418,"/size":34,"@id":"I_ScQueryServiceConfig$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190576,"/size":32,"@id":"LsaLookupClientGenericTable2Free"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176082,"/size":18,"@id":"__imp_load_RpcServerInqCallAttributesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318608,"/size":103,"@id":"<lambda_8a8fc4f9d4f4a4e00b72c6285fb901ed>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422592,"/size":36,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306768,"/size":256,"@id":"?ScClientBindToServerLegacy@@YAKPEAGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150208,"/size":128,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125968,"/size":192,"@id":"GetIdentityProviderInfoByGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451250,"/size":34,"@id":"I_ScQueryServiceConfig$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190672,"/size":32,"@id":"LsaLookupClientGenericTable2Free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176178,"/size":18,"@id":"__imp_load_RpcServerInqCallAttributesA"}

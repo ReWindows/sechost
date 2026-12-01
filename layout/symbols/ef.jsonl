@@ -1,10 +1,10 @@
 {"/rva":573568,"/size":0,"/vaddr":6443024512,"@id":"??_C@_1CG@LALAFHAF@?$AAr?$AAo?$AAp?$AAg?$AAa?$AAd?$AAg?$AAe?$AAt?$AAd?$AAe?$AAt?$AAe?$AAc?$AAt@"}
 {"/rva":574016,"/size":0,"/vaddr":6443024960,"@id":"??_C@_1EO@NAILCNAM@?$AAa?$AAl?$AAl?$AAo?$AAw?$AAt?$AAh?$AAr?$AAe?$AAa?$AAd?$AAs?$AAo?$AAp?$AAt@"}
-{"/rva":414992,"/size":0,"/vaddr":6442865936,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":329024,"/size":128,"/vaddr":6442779968,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/rva":329900,"/size":48,"/vaddr":6442780844,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":128856,"/size":72,"/vaddr":6442579800,"@id":"ROpenSCManager2"}
-{"/rva":606224,"/size":0,"/vaddr":6443057168,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcrypt_dll"}
+{"/rva":415824,"/size":0,"/vaddr":6442866768,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":330768,"/size":128,"/vaddr":6442781712,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/rva":331688,"/size":48,"/vaddr":6442782632,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":130184,"/size":72,"/vaddr":6442581128,"@id":"ROpenSCManager2"}
+{"/rva":606288,"/size":0,"/vaddr":6443057232,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcrypt_dll"}
 {"/rva":513424,"/size":0,"/vaddr":6442964368,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":667768,"/size":0,"/vaddr":6443118712,"@id":"__imp_RpcRevertToSelfEx"}
 {"/rva":512584,"/size":0,"/vaddr":6442963528,"@id":"__imp_RtlGetOwnerSecurityDescriptor"}

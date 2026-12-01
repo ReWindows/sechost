@@ -1,5 +1,6 @@
+{"/procedure_size":123,"/rva":318720,"/size":123,"/vaddr":6442769664,"@id":"<lambda_8bb0b8637fe992789734bc0930e1290c>::operator()"}
 {"/rva":535924,"/size":0,"/vaddr":6442986868,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd@"}
-{"/rva":98992,"/size":1168,"/vaddr":6442549936,"@id":"?EtwpAddBufferToStream@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":150640,"/size":0,"/vaddr":6442601584,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@_K@Z"}
-{"/procedure_size":34,"/rva":451864,"/size":34,"/vaddr":6442902808,"@id":"CredProfileLoaded$filt$0"}
-{"/procedure_size":36,"/rva":449012,"/size":36,"/vaddr":6442899956,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}
+{"/rva":98352,"/size":1168,"/vaddr":6442549296,"@id":"?EtwpAddBufferToStream@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":150144,"/size":0,"/vaddr":6442601088,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@_K@Z"}
+{"/procedure_size":34,"/rva":452696,"/size":34,"/vaddr":6442903640,"@id":"CredProfileLoaded$filt$0"}
+{"/procedure_size":36,"/rva":449844,"/size":36,"/vaddr":6442900788,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":405604,"/size":152,"@id":"??$insert@U?$pair@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44900,"/size":128,"@id":"?EtwpQueryLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170100,"/size":232,"@id":"?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446000,"/size":176,"@id":"?shallowCopy@XmlAttr@@UEAAPEAVXmlNode@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91952,"/size":224,"@id":"AppendCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379836,"/size":340,"@id":"CredpUnmarshalBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161264,"/size":820,"@id":"EventAccessRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383664,"/size":80,"@id":"FreeContainer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175944,"/size":84,"@id":"IsGetCapabilitySidsExPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187396,"/size":184,"@id":"QueryRegValueHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338928,"/size":21,"@id":"tlx::_UndoSolo<<lambda_2b29f7573f494d7ec67cb75ee897d296> >::~_UndoSolo<<lambda_2b29f7573f494d7ec67cb75ee897d296> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406436,"/size":152,"@id":"??$insert@U?$pair@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40100,"/size":128,"@id":"?EtwpQueryLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170196,"/size":232,"@id":"?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446832,"/size":176,"@id":"?shallowCopy@XmlAttr@@UEAAPEAVXmlNode@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95696,"/size":224,"@id":"AppendCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380668,"/size":340,"@id":"CredpUnmarshalBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160864,"/size":820,"@id":"EventAccessRemove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384496,"/size":80,"@id":"FreeContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176040,"/size":84,"@id":"IsGetCapabilitySidsExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187492,"/size":184,"@id":"QueryRegValueHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341836,"/size":21,"@id":"tlx::_UndoSolo<<lambda_2b29f7573f494d7ec67cb75ee897d296> >::~_UndoSolo<<lambda_2b29f7573f494d7ec67cb75ee897d296> >"}

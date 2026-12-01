@@ -18,6 +18,7 @@ extern "C" {
 #  define WINDISSECT_C_STANDARD __STDC_VERSION__
 #endif
 
+// Export: OpenTraceW (ABI unverified)
 // Export: ProcessTrace (ABI unverified)
 // Export: ControlTraceA (ABI unverified)
 // Export: CloseTrace (ABI unverified)
@@ -93,7 +94,6 @@ extern "C" {
 // Export: NotifyServiceStatusChange (ABI unverified)
 // Export: NotifyServiceStatusChangeW (ABI unverified)
 // Export: LsaOpenPolicy (ABI unverified)
-// Export: OpenTraceW (ABI unverified)
 // Export: LsaClose (ABI unverified)
 // Export: CredIsProtectedW (ABI unverified)
 // Export: CredUnmarshalCredentialW (ABI unverified)

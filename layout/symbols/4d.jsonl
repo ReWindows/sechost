@@ -1,10 +1,10 @@
-{"/procedure_size":134,"/rva":101136,"/size":134,"/vaddr":6442552080,"@id":"<lambda_c27b5e9b4ba8ebb94b4f50b68ce23140>::operator()"}
+{"/procedure_size":134,"/rva":100496,"/size":134,"/vaddr":6442551440,"@id":"<lambda_c27b5e9b4ba8ebb94b4f50b68ce23140>::operator()"}
 {"/rva":462224,"/size":0,"/vaddr":6442913168,"@id":"??_7XmlNodeSet@@6B@"}
-{"/rva":329532,"/size":48,"/vaddr":6442780476,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/procedure_size":34,"/rva":450612,"/size":34,"/vaddr":6442901556,"@id":"LsaICLookupNames$filt$0"}
-{"/rva":523072,"/size":0,"/vaddr":6442974016,"@id":"_RpcTransferSyntax_2_0"}
+{"/rva":331320,"/size":48,"/vaddr":6442782264,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/procedure_size":34,"/rva":451444,"/size":34,"/vaddr":6442902388,"@id":"LsaICLookupNames$filt$0"}
+{"/rva":523080,"/size":0,"/vaddr":6442974024,"@id":"_RpcTransferSyntax_2_0"}
 {"/rva":511792,"/size":0,"/vaddr":6442962736,"@id":"__imp_CreateMutexExW"}
 {"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"__imp_RtlCompareMemory"}
 {"/rva":512760,"/size":0,"/vaddr":6442963704,"@id":"__imp_RtlCopySecurityDescriptor"}
 {"/rva":512624,"/size":0,"/vaddr":6442963568,"@id":"__imp_RtlMultiByteToUnicodeN"}
-{"/rva":164128,"/size":12,"/vaddr":6442615072,"@id":"wil_StagingConfig_LogFeatureProcessUsage"}
+{"/rva":163472,"/size":12,"/vaddr":6442614416,"@id":"wil_StagingConfig_LogFeatureProcessUsage"}
