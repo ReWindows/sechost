@@ -1,0 +1,13 @@
+{"/rva":370128,"/size":100,"/vaddr":6442821072,"@id":"??$?0PEBD@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBD0PEAPEAX@Z"}
+{"/rva":370228,"/size":56,"/vaddr":6442821172,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
+{"/rva":498784,"/size":0,"/vaddr":6442949728,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
+{"/rva":553616,"/size":0,"/vaddr":6443004560,"@id":"??_C@_1BG@IAIKOKIO@?$AAN?$AAo?$AAt?$AA_?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs@"}
+{"/rva":550032,"/size":0,"/vaddr":6443000976,"@id":"??_C@_1GI@GGBJOIEE@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA7?$AA8?$AA7?$AA4?$AA4?$AA8@"}
+{"/rva":101056,"/size":32,"/vaddr":6442552000,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/rva":92432,"/size":300,"/vaddr":6442543376,"@id":"ControlServiceExW"}
+{"/procedure_size":34,"/rva":360268,"/size":34,"/vaddr":6442811212,"@id":"CredWriteW$filt$0"}
+{"/procedure_size":866,"/rva":47884,"/size":866,"/vaddr":6442498828,"@id":"EtwpSetupRealTimeContext"}
+{"/rva":168032,"/size":156,"/vaddr":6442618976,"@id":"LsaLookupClientGrowTranslatedNamesList"}
+{"/procedure_size":34,"/rva":102865,"/size":34,"/vaddr":6442553809,"@id":"LsaOpenPolicy$filt$1"}
+{"/rva":500720,"/size":0,"/vaddr":6442951664,"@id":"__imp_VirtualAllocEx"}
+{"/rva":595208,"/size":0,"/vaddr":6443046152,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLB"}

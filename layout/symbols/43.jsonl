@@ -1,0 +1,15 @@
+{"/rva":498488,"/size":0,"/vaddr":6442949432,"@id":"??_7?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@6BIWeakReferenceSource@@@"}
+{"/rva":506296,"/size":0,"/vaddr":6442957240,"@id":"??_C@_13NIHIEAGH@?$AAG@"}
+{"/rva":66312,"/size":0,"/vaddr":6442517256,"@id":"?EtwpFreeTraceContextWithLock@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":56432,"/size":0,"/vaddr":6442507376,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
+{"/rva":159032,"/size":256,"/vaddr":6442609976,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/rva":122530,"/size":30050,"/vaddr":6442573474,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
+{"/rva":628840,"/size":0,"/vaddr":6443079784,"@id":"?g_wil_details_internalRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
+{"/procedure_size":34,"/rva":352352,"/size":34,"/vaddr":6442803296,"@id":"AuditQuerySecurity$filt$0"}
+{"/rva":18128,"/size":80,"/vaddr":6442469072,"@id":"ConvertSidToStringSidW"}
+{"/procedure_size":34,"/rva":355557,"/size":34,"/vaddr":6442806501,"@id":"CredEnumerateW$filt$0"}
+{"/rva":121408,"/size":288,"/vaddr":6442572352,"@id":"CredpConvertOneCredentialSize"}
+{"/procedure_size":322,"/rva":89124,"/size":322,"/vaddr":6442540068,"@id":"ScCopyTriggerInfo"}
+{"/rva":454144,"/size":0,"/vaddr":6442905088,"@id":"g_LsapBindingHandleSecurityQos"}
+{"/rva":593208,"/size":0,"/vaddr":6443044152,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":651824,"/size":0,"/vaddr":6443102768,"@id":"ext-ms-win-security-chambers-l1-1-0_NULL_THUNK_DATA_DLA"}

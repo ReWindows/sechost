@@ -1,0 +1,22 @@
+{"/rva":403084,"/size":180,"/vaddr":6442854028,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$00@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":403784,"/size":184,"/vaddr":6442854728,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":541680,"/size":0,"/vaddr":6442992624,"@id":"??_C@_15CFBLIDLO@?$AAK?$AAX@"}
+{"/rva":564912,"/size":0,"/vaddr":6443015856,"@id":"??_C@_1CI@PAGAOGD@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi@"}
+{"/rva":556256,"/size":0,"/vaddr":6443007200,"@id":"??_C@_1EK@PENFFGPM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
+{"/rva":569968,"/size":0,"/vaddr":6443020912,"@id":"??_C@_1EO@HDEACDNC@?$AAm?$AAu?$AAl?$AAt?$AAi?$AAp?$AAl?$AAe?$AA?5?$AAa?$AAt?$AAt?$AAr?$AAi?$AAb@"}
+{"/rva":325044,"/size":400,"/vaddr":6442775988,"@id":"?EtwpCleanupBufferStreamState@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":59844,"/size":108,"/vaddr":6442510788,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":94336,"/size":16,"/vaddr":6442545280,"@id":"?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"}
+{"/procedure_size":195,"/rva":68584,"/size":195,"/vaddr":6442519528,"@id":"EtwpQueryRealTimeTraceProperties"}
+{"/rva":291292,"/size":388,"/vaddr":6442742236,"@id":"IsTokenUserGrantedCapability"}
+{"/rva":525744,"/size":0,"/vaddr":6442976688,"@id":"LbrGuid"}
+{"/rva":76964,"/size":44,"/vaddr":6442527908,"@id":"LsaLookupClientFreeMemory"}
+{"/procedure_size":71,"/rva":89712,"/size":71,"/vaddr":6442540656,"@id":"ScServiceChangeNotificationCallback"}
+{"/procedure_size":41,"/rva":48912,"/size":41,"/vaddr":6442499856,"@id":"_TRACE_STREAM_CONTEXT::`scalar deleting destructor'"}
+{"/rva":651648,"/size":0,"/vaddr":6443102592,"@id":"__imp_CoGetApartmentType"}
+{"/rva":651600,"/size":0,"/vaddr":6443102544,"@id":"__imp_DeriveAppContainerSidFromAppContainerName"}
+{"/rva":651512,"/size":0,"/vaddr":6443102456,"@id":"__imp_I_RpcExceptionFilter"}
+{"/rva":99280,"/size":18,"/vaddr":6442550224,"@id":"__imp_load_RpcBindingServerFromClient"}
+{"/rva":97421,"/size":0,"/vaddr":6442548365,"@id":"__tailMerge_cryptbase_dll"}
+{"/rva":538552,"/size":0,"/vaddr":6442989496,"@id":"g_LsapLocalSystemSid"}
+{"/rva":500496,"/size":0,"/vaddr":6442951440,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}
