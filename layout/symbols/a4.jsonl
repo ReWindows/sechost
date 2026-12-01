@@ -1,5 +1,4 @@
-{"/rva":207156,"/size":996,"/vaddr":6442658100,"@id":"LsapEncryptUnicodeStringAes"}
-{"/rva":257672,"/size":0,"/vaddr":6442708616,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":257960,"/size":0,"/vaddr":6442708904,"@id":"__imp_GetSecurityDescriptorDacl"}
-{"/rva":258640,"/size":0,"/vaddr":6442709584,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
-{"/rva":348356,"/size":0,"/vaddr":6442799300,"@id":"g_fNoSupportForIdp"}
+{"/rva":248488,"/size":0,"/vaddr":6442699432,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":248776,"/size":0,"/vaddr":6442699720,"@id":"__imp_GetSecurityDescriptorDacl"}
+{"/rva":249336,"/size":0,"/vaddr":6442700280,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
+{"/rva":337920,"/size":0,"/vaddr":6442788864,"@id":"g_fNoSupportForIdp"}

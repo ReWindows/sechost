@@ -1,8 +1,5 @@
-{"/procedure_size":166,"/rva":69744,"/size":166,"/vaddr":6442520688,"@id":"DeviceNotifyEventCallback"}
-{"/procedure_size":98,"/rva":66124,"/size":98,"/vaddr":6442517068,"@id":"I_ScOpenServiceStatusHandle"}
-{"/rva":45592,"/size":344,"/vaddr":6442496536,"@id":"LsaInternalClientLookupNames"}
-{"/rva":187244,"/size":359,"/vaddr":6442638188,"@id":"LsaQuerySecretAes"}
-{"/rva":349952,"/size":0,"/vaddr":6442800896,"@id":"RootDomSidBuf"}
-{"/rva":257560,"/size":0,"/vaddr":6442708504,"@id":"__imp_RegNotifyChangeKeyValue"}
-{"/rva":256736,"/size":0,"/vaddr":6442707680,"@id":"__imp_UuidEqual"}
-{"/rva":256808,"/size":0,"/vaddr":6442707752,"@id":"__imp__wcsicmp"}
+{"/rva":55428,"/size":348,"/vaddr":6442506372,"@id":"LsaInternalClientLookupNames"}
+{"/rva":337600,"/size":0,"/vaddr":6442788544,"@id":"RootDomSidBuf"}
+{"/rva":248360,"/size":0,"/vaddr":6442699304,"@id":"__imp_RegNotifyChangeKeyValue"}
+{"/rva":247560,"/size":0,"/vaddr":6442698504,"@id":"__imp_UuidEqual"}
+{"/rva":247840,"/size":0,"/vaddr":6442698784,"@id":"__imp__wcsicmp"}

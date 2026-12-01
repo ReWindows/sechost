@@ -1,6 +1,5 @@
-{"/rva":300516,"/size":0,"/vaddr":6442751460,"@id":"??_C@_15JKLEPB@?$AAT?$AAS?$AA?$AA@"}
-{"/rva":193824,"/size":257,"/vaddr":6442644768,"@id":"AuditSetSecurity"}
-{"/procedure_size":28,"/rva":107674,"/size":28,"/vaddr":6442558618,"@id":"GetServiceDisplayNameW$filt$0"}
-{"/rva":43056,"/size":384,"/vaddr":6442494000,"@id":"LocalGetAceCount"}
-{"/rva":300800,"/size":0,"/vaddr":6442751744,"@id":"NotEncodedAttributeChar"}
-{"/rva":256760,"/size":0,"/vaddr":6442707704,"@id":"__imp_UuidCreate"}
+{"/rva":288180,"/size":0,"/vaddr":6442739124,"@id":"??_C@_15JKLEPB@?$AAT?$AAS?$AA?$AA@"}
+{"/rva":191488,"/size":304,"/vaddr":6442642432,"@id":"AuditSetSecurity"}
+{"/rva":52912,"/size":400,"/vaddr":6442503856,"@id":"LocalGetAceCount"}
+{"/rva":288464,"/size":0,"/vaddr":6442739408,"@id":"NotEncodedAttributeChar"}
+{"/rva":247584,"/size":0,"/vaddr":6442698528,"@id":"__imp_UuidCreate"}

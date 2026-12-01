@@ -1,8 +1,7 @@
-{"/rva":300704,"/size":0,"/vaddr":6442751648,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/rva":261136,"/size":0,"/vaddr":6442712080,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs?$AA?$AA@"}
-{"/rva":46948,"/size":348,"/vaddr":6442497892,"@id":"LsaInternalClientLookupSids"}
-{"/procedure_size":401,"/rva":63344,"/size":401,"/vaddr":6442514288,"@id":"ScClientBindToServer"}
-{"/rva":297904,"/size":0,"/vaddr":6442748848,"@id":"UmsEventGuid"}
-{"/rva":257768,"/size":0,"/vaddr":6442708712,"@id":"__imp_GetSystemDirectoryW"}
-{"/rva":258720,"/size":0,"/vaddr":6442709664,"@id":"__imp_RtlCopySid"}
-{"/rva":348352,"/size":0,"/vaddr":6442799296,"@id":"g_fUpdatingIdpCache"}
+{"/rva":288368,"/size":0,"/vaddr":6442739312,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
+{"/rva":255736,"/size":0,"/vaddr":6442706680,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs?$AA?$AA@"}
+{"/rva":56840,"/size":344,"/vaddr":6442507784,"@id":"LsaInternalClientLookupSids"}
+{"/rva":286224,"/size":0,"/vaddr":6442737168,"@id":"UmsEventGuid"}
+{"/rva":248584,"/size":0,"/vaddr":6442699528,"@id":"__imp_GetSystemDirectoryW"}
+{"/rva":248848,"/size":0,"/vaddr":6442699792,"@id":"__imp_RtlCopySid"}
+{"/rva":337880,"/size":0,"/vaddr":6442788824,"@id":"g_fUpdatingIdpCache"}

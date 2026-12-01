@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195354,"/size":28,"@id":"CredDeleteA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90012,"/size":188,"@id":"CredpMarshalChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144516,"/size":272,"@id":"GtbpAllocateLeafAndNodes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153620,"/size":60,"@id":"IsLegalAttributeChar2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139304,"/size":152,"@id":"LsaLookupClientCacheEntryAlreadyExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191235,"/size":28,"@id":"LsapSetSecretAes$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107289,"/size":28,"@id":"`ScProcessServiceHandleClose'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91964,"/size":184,"@id":"CredpMarshalChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140684,"/size":264,"@id":"GtbpAllocateLeafAndNodes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150232,"/size":56,"@id":"IsLegalAttributeChar2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135624,"/size":144,"@id":"LsaLookupClientCacheEntryAlreadyExists"}

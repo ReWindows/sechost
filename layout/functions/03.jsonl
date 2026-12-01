@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":171232,"/size":274,"@id":"?ScGetNotifyThread@@YAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198144,"/size":287,"@id":"CredReadDomainCredentialsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165136,"/size":132,"@id":"I_ScReparseServiceDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47392,"/size":132,"@id":"LsaLookupOpenLocalPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103168,"/size":28,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169840,"/size":292,"@id":"?ScGetNotifyThread@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195792,"/size":336,"@id":"CredReadDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162672,"/size":176,"@id":"I_ScReparseServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57280,"/size":124,"@id":"LsaLookupOpenLocalPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95960,"/size":20,"@id":"__report_rangecheckfailure"}

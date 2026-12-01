@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195146,"/size":28,"@id":"CredBackupCredentials$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97180,"/size":112,"@id":"GetCurrentProcessAppUserSID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41440,"/size":1120,"@id":"LocalpConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141292,"/size":100,"@id":"LsaLookupClientFreeTranslatedSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141860,"/size":72,"@id":"LsaLookupClientInitializeReferencedDomains"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29788,"/size":108,"@id":"GetCurrentProcessAppUserSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51600,"/size":1096,"@id":"LocalpConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137568,"/size":80,"@id":"LsaLookupClientFreeTranslatedSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138084,"/size":68,"@id":"LsaLookupClientInitializeReferencedDomains"}

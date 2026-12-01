@@ -1,8 +1,7 @@
-{"/rva":265904,"/size":0,"/vaddr":6442716848,"@id":"??_C@_1BE@GLAMIBKP@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
-{"/rva":300120,"/size":0,"/vaddr":6442751064,"@id":"??_C@_1BK@OGFIFIKJ@?$AAN?$AAo?$AAt?$AA_?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAs?$AA?$AA@"}
-{"/rva":302192,"/size":0,"/vaddr":6442753136,"@id":"??_C@_1FC@MNBJNKPF@?$AAL?$AAs?$AAa?$AAr?$AAp?$AAc?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAA?$AAl?$AAl?$AAo?$AAw?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAd?$AAS?$AAe?$AAc?$AAr?$AAe?$AAt?$AAO?$AAp@"}
-{"/procedure_size":28,"/rva":184712,"/size":28,"/vaddr":6442635656,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/rva":139780,"/size":152,"/vaddr":6442590724,"@id":"LsaLookupClientFindCacheEntryBySid"}
-{"/rva":141408,"/size":112,"/vaddr":6442592352,"@id":"LsaLookupClientGenericTable2Compare"}
-{"/rva":257256,"/size":0,"/vaddr":6442708200,"@id":"__imp_LocalFree"}
-{"/rva":257704,"/size":0,"/vaddr":6442708648,"@id":"__imp_Sleep"}
+{"/rva":255984,"/size":0,"/vaddr":6442706928,"@id":"??_C@_1BE@GLAMIBKP@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
+{"/rva":266384,"/size":0,"/vaddr":6442717328,"@id":"??_C@_1BK@OGFIFIKJ@?$AAN?$AAo?$AAt?$AA_?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAs?$AA?$AA@"}
+{"/rva":289968,"/size":0,"/vaddr":6442740912,"@id":"??_C@_1FC@MNBJNKPF@?$AAL?$AAs?$AAa?$AAr?$AAp?$AAc?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAA?$AAl?$AAl?$AAo?$AAw?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAd?$AAS?$AAe?$AAc?$AAr?$AAe?$AAt?$AAO?$AAp@"}
+{"/rva":136084,"/size":144,"/vaddr":6442587028,"@id":"LsaLookupClientFindCacheEntryBySid"}
+{"/rva":137664,"/size":96,"/vaddr":6442588608,"@id":"LsaLookupClientGenericTable2Compare"}
+{"/rva":248080,"/size":0,"/vaddr":6442699024,"@id":"__imp_LocalFree"}
+{"/rva":248520,"/size":0,"/vaddr":6442699464,"@id":"__imp_Sleep"}

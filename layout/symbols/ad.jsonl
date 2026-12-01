@@ -1,6 +1,4 @@
-{"/rva":260400,"/size":0,"/vaddr":6442711344,"@id":"??_C@_15DCAAPKNL@?$AAE?$AAA?$AA?$AA@"}
-{"/procedure_size":28,"/rva":107504,"/size":28,"/vaddr":6442558448,"@id":"EnumDependentServicesW$filt$0"}
-{"/rva":172756,"/size":40,"/vaddr":6442623700,"@id":"EvaluateCurrentState"}
-{"/rva":203692,"/size":52,"/vaddr":6442654636,"@id":"LsapCrClearValueToUnicode"}
-{"/rva":49180,"/size":72,"/vaddr":6442500124,"@id":"RtlStringCbCopyW"}
-{"/rva":182820,"/size":128,"/vaddr":6442633764,"@id":"StringCbPrintfW"}
+{"/rva":256312,"/size":0,"/vaddr":6442707256,"@id":"??_C@_15DCAAPKNL@?$AAE?$AAA?$AA?$AA@"}
+{"/rva":201740,"/size":44,"/vaddr":6442652684,"@id":"LsapCrClearValueToUnicode"}
+{"/rva":59036,"/size":64,"/vaddr":6442509980,"@id":"RtlStringCbCopyW"}
+{"/rva":180380,"/size":124,"/vaddr":6442631324,"@id":"StringCbPrintfW"}

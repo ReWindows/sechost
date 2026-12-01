@@ -1,4 +1,5 @@
-{"/rva":54996,"/size":96,"/vaddr":6442505940,"@id":"EtwpQueryLogger"}
-{"/rva":162208,"/size":32,"/vaddr":6442613152,"@id":"I_ScSetServiceBitsA"}
-{"/rva":257528,"/size":0,"/vaddr":6442708472,"@id":"__imp_RegQueryValueExW"}
-{"/rva":256872,"/size":0,"/vaddr":6442707816,"@id":"__imp__wcstoui64"}
+{"/rva":10144,"/size":312,"/vaddr":6442461088,"@id":"?ScReadServiceAliasFromRegistry@@YAKPEAUHKEY__@@PEAGPEAPEAG@Z"}
+{"/rva":68172,"/size":96,"/vaddr":6442519116,"@id":"EtwpQueryLogger"}
+{"/rva":159072,"/size":32,"/vaddr":6442610016,"@id":"I_ScSetServiceBitsA"}
+{"/rva":248392,"/size":0,"/vaddr":6442699336,"@id":"__imp_RegQueryValueExW"}
+{"/rva":247696,"/size":0,"/vaddr":6442698640,"@id":"__imp__wcstoui64"}

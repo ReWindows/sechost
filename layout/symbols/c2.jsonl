@@ -1,5 +1,3 @@
-{"/procedure_size":28,"/rva":106369,"/size":28,"/vaddr":6442557313,"@id":"QueryLocalUserServiceName$filt$0"}
-{"/rva":80396,"/size":352,"/vaddr":6442531340,"@id":"SecpReferenceIdpCache"}
-{"/rva":258096,"/size":0,"/vaddr":6442709040,"@id":"__imp_BCryptGenRandom"}
-{"/rva":102788,"/size":44,"/vaddr":6442553732,"@id":"__raise_securityfailure"}
-{"/rva":350164,"/size":0,"/vaddr":6442801108,"@id":"gbDomainSidCached"}
+{"/rva":26148,"/size":348,"/vaddr":6442477092,"@id":"SecpReferenceIdpCache"}
+{"/rva":95592,"/size":40,"/vaddr":6442546536,"@id":"__raise_securityfailure"}
+{"/rva":337936,"/size":0,"/vaddr":6442788880,"@id":"gbDomainSidCached"}

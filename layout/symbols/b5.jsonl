@@ -1,9 +1,8 @@
-{"/rva":260516,"/size":0,"/vaddr":6442711460,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD?$AA?$AA@"}
-{"/procedure_size":34,"/rva":107742,"/size":34,"/vaddr":6442558686,"@id":"ChangeServiceConfigA$filt$0"}
-{"/rva":164032,"/size":725,"/vaddr":6442614976,"@id":"CreateServiceW"}
-{"/rva":298224,"/size":0,"/vaddr":6442749168,"@id":"FileIoGuid"}
-{"/rva":299744,"/size":0,"/vaddr":6442750688,"@id":"LegalAttributeChar"}
-{"/rva":183952,"/size":119,"/vaddr":6442634896,"@id":"LsaRemoveAccountRights"}
-{"/rva":328188,"/size":0,"/vaddr":6442779132,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
-{"/rva":259080,"/size":0,"/vaddr":6442710024,"@id":"__imp_RtlGetNativeSystemInformation"}
-{"/rva":258816,"/size":0,"/vaddr":6442709760,"@id":"__imp_RtlUnicodeStringToAnsiString"}
+{"/rva":256428,"/size":0,"/vaddr":6442707372,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD?$AA?$AA@"}
+{"/rva":161568,"/size":800,"/vaddr":6442612512,"@id":"CreateServiceW"}
+{"/rva":286544,"/size":0,"/vaddr":6442737488,"@id":"FileIoGuid"}
+{"/rva":257528,"/size":0,"/vaddr":6442708472,"@id":"LegalAttributeChar"}
+{"/rva":181536,"/size":160,"/vaddr":6442632480,"@id":"LsaRemoveAccountRights"}
+{"/rva":315960,"/size":0,"/vaddr":6442766904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":249424,"/size":0,"/vaddr":6442700368,"@id":"__imp_RtlGetNativeSystemInformation"}
+{"/rva":249632,"/size":0,"/vaddr":6442700576,"@id":"__imp_RtlUnicodeStringToAnsiString"}

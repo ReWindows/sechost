@@ -1,10 +1,7 @@
-{"/procedure_size":28,"/rva":192572,"/size":28,"/vaddr":6442643516,"@id":"AuditEnumerateSubCategories$filt$0"}
-{"/rva":47524,"/size":36,"/vaddr":6442498468,"@id":"BaseSetLastNTError"}
-{"/rva":197008,"/size":75,"/vaddr":6442647952,"@id":"CredProfileLoaded"}
-{"/rva":197824,"/size":283,"/vaddr":6442648768,"@id":"CredReadDomainCredentialsA"}
-{"/procedure_size":39,"/rva":58336,"/size":39,"/vaddr":6442509280,"@id":"DeferredUnregisterCallback"}
-{"/rva":79552,"/size":88,"/vaddr":6442530496,"@id":"LsaLookupClientDeleteSidCache"}
-{"/rva":60688,"/size":704,"/vaddr":6442511632,"@id":"QueryLocalUserServiceName"}
-{"/rva":258544,"/size":0,"/vaddr":6442709488,"@id":"__imp_DbgPrintEx"}
-{"/rva":257816,"/size":0,"/vaddr":6442708760,"@id":"__imp_IsWow64Process"}
-{"/rva":302368,"/size":0,"/vaddr":6442753312,"@id":"__pfnDliFailureHook2"}
+{"/rva":194656,"/size":112,"/vaddr":6442645600,"@id":"CredProfileLoaded"}
+{"/rva":195472,"/size":320,"/vaddr":6442646416,"@id":"CredReadDomainCredentialsA"}
+{"/rva":25344,"/size":84,"/vaddr":6442476288,"@id":"LsaLookupClientDeleteSidCache"}
+{"/rva":5440,"/size":960,"/vaddr":6442456384,"@id":"QueryLocalUserServiceName"}
+{"/rva":249000,"/size":0,"/vaddr":6442699944,"@id":"__imp_DbgPrintEx"}
+{"/rva":248632,"/size":0,"/vaddr":6442699576,"@id":"__imp_IsWow64Process"}
+{"/rva":290192,"/size":0,"/vaddr":6442741136,"@id":"__pfnDliFailureHook2"}

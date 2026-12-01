@@ -1,6 +1,4 @@
-{"/rva":21920,"/size":60,"/vaddr":6442472864,"@id":"EtwpCalculateTimeMultipler"}
-{"/procedure_size":157,"/rva":61756,"/size":157,"/vaddr":6442512700,"@id":"ScCreateDispatchTableW"}
-{"/rva":149076,"/size":352,"/vaddr":6442600020,"@id":"SddlAddScopedPolicyIDAce"}
-{"/rva":321512,"/size":0,"/vaddr":6442772456,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_security_chambers_l1_1_0_dll"}
-{"/rva":257832,"/size":0,"/vaddr":6442708776,"@id":"__imp_FreeSid"}
-{"/rva":256544,"/size":0,"/vaddr":6442707488,"@id":"__imp_RpcBindingBind"}
+{"/rva":61632,"/size":52,"/vaddr":6442512576,"@id":"EtwpCalculateTimeMultipler"}
+{"/rva":145700,"/size":348,"/vaddr":6442596644,"@id":"SddlAddScopedPolicyIDAce"}
+{"/rva":248672,"/size":0,"/vaddr":6442699616,"@id":"__imp_FreeSid"}
+{"/rva":247368,"/size":0,"/vaddr":6442698312,"@id":"__imp_RpcBindingBind"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4240,"/size":264,"@id":"CredReadW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180164,"/size":104,"@id":"EtwpCleanupCompression"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104992,"/size":198,"@id":"EtwpCopyLogHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11040,"/size":1488,"@id":"EtwpLoadEventTrigger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103606,"/size":26,"@id":"RtlUnhandledExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31648,"/size":256,"@id":"CredReadW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177764,"/size":100,"@id":"EtwpCleanupCompression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171212,"/size":188,"@id":"EtwpCopyLogHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71008,"/size":912,"@id":"EtwpLoadEventTrigger"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96348,"/size":6,"@id":"RtlUnhandledExceptionFilter"}

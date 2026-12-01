@@ -1,7 +1,6 @@
-{"/rva":300500,"/size":0,"/vaddr":6442751444,"@id":"??_C@_15CFPBOLCN@?$AAT?$AAU?$AA?$AA@"}
-{"/rva":102316,"/size":116,"/vaddr":6442553260,"@id":"?ScConvertUnicodeToAnsi@@YAHPEAD_KPEBG@Z"}
-{"/rva":24232,"/size":280,"/vaddr":6442475176,"@id":"EtwpCleanupRealTimeState"}
-{"/rva":139456,"/size":212,"/vaddr":6442590400,"@id":"LsaLookupClientFillDomainInfoFromCacheEntry"}
-{"/rva":141552,"/size":0,"/vaddr":6442592496,"@id":"LsaLookupClientGrowReferencedDomainList"}
-{"/procedure_size":230,"/rva":75508,"/size":230,"/vaddr":6442526452,"@id":"ScAdjustServiceMainThreadPriority"}
-{"/rva":257680,"/size":0,"/vaddr":6442708624,"@id":"__imp_EnterCriticalSection"}
+{"/rva":288164,"/size":0,"/vaddr":6442739108,"@id":"??_C@_15CFPBOLCN@?$AAT?$AAU?$AA?$AA@"}
+{"/rva":201640,"/size":100,"/vaddr":6442652584,"@id":"?ScConvertUnicodeToAnsi@@YAHPEAD_KPEBG@Z"}
+{"/rva":84992,"/size":316,"/vaddr":6442535936,"@id":"EtwpCleanupRealTimeState"}
+{"/rva":135768,"/size":208,"/vaddr":6442586712,"@id":"LsaLookupClientFillDomainInfoFromCacheEntry"}
+{"/rva":137784,"/size":0,"/vaddr":6442588728,"@id":"LsaLookupClientGrowReferencedDomainList"}
+{"/rva":248496,"/size":0,"/vaddr":6442699440,"@id":"__imp_EnterCriticalSection"}

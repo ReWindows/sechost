@@ -1,4 +1,4 @@
-{"/procedure_size":28,"/rva":105837,"/size":28,"/vaddr":6442556781,"@id":"AuditQuerySystemPolicy$filt$0"}
-{"/rva":31392,"/size":2320,"/vaddr":6442482336,"@id":"LocalConvertSDToStringSD_Rev1"}
-{"/rva":78496,"/size":96,"/vaddr":6442529440,"@id":"StartServiceA"}
-{"/rva":258304,"/size":0,"/vaddr":6442709248,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}
+{"/rva":44064,"/size":2240,"/vaddr":6442495008,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/rva":4336,"/size":96,"/vaddr":6442455280,"@id":"StartServiceA"}
+{"/rva":249832,"/size":0,"/vaddr":6442700776,"@id":"__guard_ss_verify_failure_fptr"}
+{"/rva":249688,"/size":0,"/vaddr":6442700632,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}
