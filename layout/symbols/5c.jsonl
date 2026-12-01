@@ -1,7 +1,7 @@
 {"/rva":289040,"/size":0,"/vaddr":6442739984,"@id":"??_C@_1BK@HBPLAKCM@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AAs?$AAv?$AAc?$AAc?$AAt?$AAl?$AA?$AA@"}
 {"/rva":266248,"/size":0,"/vaddr":6442717192,"@id":"??_C@_1CC@OAGDEENH@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
-{"/rva":7688,"/size":72,"/vaddr":6442458632,"@id":"?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z"}
-{"/rva":191888,"/size":93,"/vaddr":6442642832,"@id":"AuditSetSystemPolicy"}
-{"/rva":178656,"/size":368,"/vaddr":6442629600,"@id":"EtwpChangePrivs"}
+{"/rva":69448,"/size":72,"/vaddr":6442520392,"@id":"?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z"}
+{"/rva":191376,"/size":93,"/vaddr":6442642320,"@id":"AuditSetSystemPolicy"}
+{"/rva":178144,"/size":368,"/vaddr":6442629088,"@id":"EtwpChangePrivs"}
 {"/rva":249440,"/size":0,"/vaddr":6442700384,"@id":"__imp_EtwpGetCpuSpeed"}
 {"/rva":249208,"/size":0,"/vaddr":6442700152,"@id":"__imp_RtlDeleteCriticalSection"}

@@ -1,12 +1,12 @@
 {"/rva":288344,"/size":0,"/vaddr":6442739288,"@id":"??_C@_1BE@KAFBMKIO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/rva":37476,"/size":68,"/vaddr":6442488420,"@id":"CredpNtStatusToWinStatus"}
-{"/rva":181792,"/size":103,"/vaddr":6442632736,"@id":"LsaDelete"}
-{"/rva":90660,"/size":224,"/vaddr":6442541604,"@id":"LsapDuplicateSecretName"}
+{"/rva":35316,"/size":68,"/vaddr":6442486260,"@id":"CredpNtStatusToWinStatus"}
+{"/rva":181280,"/size":103,"/vaddr":6442632224,"@id":"LsaDelete"}
+{"/rva":91924,"/size":224,"/vaddr":6442542868,"@id":"LsapDuplicateSecretName"}
 {"/rva":286368,"/size":0,"/vaddr":6442737312,"@id":"PerfinfoGuid"}
 {"/rva":286384,"/size":0,"/vaddr":6442737328,"@id":"PoolGuid"}
 {"/rva":4608,"/size":88,"/vaddr":6442455552,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/procedure_size":121,"/rva":14296,"/size":121,"/vaddr":6442465240,"@id":"ScMonitorHandler"}
-{"/procedure_size":42,"/rva":99790,"/size":42,"/vaddr":6442550734,"@id":"TraceSetInformation$fin$0"}
+{"/procedure_size":121,"/rva":76056,"/size":121,"/vaddr":6442527000,"@id":"ScMonitorHandler"}
+{"/procedure_size":42,"/rva":101064,"/size":42,"/vaddr":6442552008,"@id":"TraceSetInformation$fin$0"}
 {"/rva":248120,"/size":0,"/vaddr":6442699064,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":249080,"/size":0,"/vaddr":6442700024,"@id":"__imp_NtQueryInformationToken"}
 {"/rva":248704,"/size":0,"/vaddr":6442699648,"@id":"__imp_SetKernelObjectSecurity"}
