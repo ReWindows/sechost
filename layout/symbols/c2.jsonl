@@ -1,12 +1,12 @@
-{"/rva":365100,"/size":152,"/vaddr":6442816044,"@id":"??$insert@U?$pair@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@1@@Z"}
-{"/rva":113376,"/size":32,"/vaddr":6442564320,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":133056,"/size":0,"/vaddr":6442584000,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/rva":384020,"/size":2608,"/vaddr":6442834964,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
-{"/rva":92544,"/size":0,"/vaddr":6442543488,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
-{"/procedure_size":28,"/rva":314505,"/size":28,"/vaddr":6442765449,"@id":"QueryLocalUserServiceName$filt$0"}
-{"/rva":95524,"/size":352,"/vaddr":6442546468,"@id":"SecpReferenceIdpCache"}
-{"/rva":545072,"/size":0,"/vaddr":6442996016,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
-{"/rva":128580,"/size":44,"/vaddr":6442579524,"@id":"__raise_securityfailure"}
-{"/rva":606852,"/size":0,"/vaddr":6443057796,"@id":"gbDomainSidCached"}
-{"/procedure_size":256,"/rva":92272,"/size":256,"/vaddr":6442543216,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >"}
-{"/procedure_size":71,"/rva":37076,"/size":71,"/vaddr":6442488020,"@id":"wil::details_abi::FeatureStateData::RetrieveUsageUnderLock"}
+{"/rva":367116,"/size":152,"/vaddr":6442818060,"@id":"??$insert@U?$pair@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@1@@Z"}
+{"/rva":113680,"/size":32,"/vaddr":6442564624,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":133440,"/size":0,"/vaddr":6442584384,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/rva":386036,"/size":2608,"/vaddr":6442836980,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/rva":92848,"/size":0,"/vaddr":6442543792,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
+{"/procedure_size":28,"/rva":316649,"/size":28,"/vaddr":6442767593,"@id":"QueryLocalUserServiceName$filt$0"}
+{"/rva":95828,"/size":352,"/vaddr":6442546772,"@id":"SecpReferenceIdpCache"}
+{"/rva":549200,"/size":0,"/vaddr":6443000144,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
+{"/rva":128884,"/size":44,"/vaddr":6442579828,"@id":"__raise_securityfailure"}
+{"/rva":610948,"/size":0,"/vaddr":6443061892,"@id":"gbDomainSidCached"}
+{"/procedure_size":256,"/rva":92576,"/size":256,"/vaddr":6442543520,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >"}
+{"/procedure_size":71,"/rva":37380,"/size":71,"/vaddr":6442488324,"@id":"wil::details_abi::FeatureStateData::RetrieveUsageUnderLock"}
