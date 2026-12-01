@@ -1,9 +1,9 @@
-{"/rva":171672,"/size":452,"/vaddr":6442622616,"@id":"?ScNotifyThreadCallback@@YAXPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@PEAU_SCC_SERVER_NOTIFY_LIST@@@Z"}
-{"/procedure_size":373,"/rva":81252,"/size":373,"/vaddr":6442532196,"@id":"EnumIdProviderHelper"}
-{"/rva":90708,"/size":268,"/vaddr":6442541652,"@id":"LspReadPrivateData"}
-{"/procedure_size":29,"/rva":104918,"/size":29,"/vaddr":6442555862,"@id":"ProcessTrace$fin$0"}
-{"/rva":149460,"/size":32,"/vaddr":6442600404,"@id":"SddlpUuidFromString"}
-{"/rva":177748,"/size":88,"/vaddr":6442628692,"@id":"StringCchCopyNA"}
+{"/rva":171656,"/size":452,"/vaddr":6442622600,"@id":"?ScNotifyThreadCallback@@YAXPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@PEAU_SCC_SERVER_NOTIFY_LIST@@@Z"}
+{"/procedure_size":373,"/rva":81540,"/size":373,"/vaddr":6442532484,"@id":"EnumIdProviderHelper"}
+{"/rva":90996,"/size":268,"/vaddr":6442541940,"@id":"LspReadPrivateData"}
+{"/procedure_size":29,"/rva":105206,"/size":29,"/vaddr":6442556150,"@id":"ProcessTrace$fin$0"}
+{"/rva":149444,"/size":32,"/vaddr":6442600388,"@id":"SddlpUuidFromString"}
+{"/rva":178420,"/size":88,"/vaddr":6442629364,"@id":"StringCchCopyNA"}
 {"/rva":258024,"/size":0,"/vaddr":6442708968,"@id":"__imp_BCryptGetProperty"}
-{"/rva":266856,"/size":0,"/vaddr":6442717800,"@id":"__real@416312d000000000"}
+{"/rva":266936,"/size":0,"/vaddr":6442717880,"@id":"__real@416312d000000000"}
 {"/rva":266192,"/size":0,"/vaddr":6442717136,"@id":"__sz_ext_ms_win_eventing_rundown_l1_1_0_dll"}

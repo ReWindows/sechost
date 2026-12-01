@@ -1,6 +1,6 @@
-{"/rva":69312,"/size":160,"/vaddr":6442520256,"@id":"I_ScQueryServiceConfig"}
-{"/procedure_size":28,"/rva":106063,"/size":28,"/vaddr":6442557007,"@id":"I_ScQueryServiceTagInfo$filt$0"}
+{"/rva":69600,"/size":160,"/vaddr":6442520544,"@id":"I_ScQueryServiceConfig"}
+{"/procedure_size":28,"/rva":106351,"/size":28,"/vaddr":6442557295,"@id":"I_ScQueryServiceTagInfo$filt$0"}
 {"/rva":348256,"/size":0,"/vaddr":6442799200,"@id":"LsaLookupClientSidCacheTable"}
-{"/rva":208324,"/size":80,"/vaddr":6442659268,"@id":"LsapFreeAesCipherValue"}
-{"/rva":328388,"/size":0,"/vaddr":6442779332,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
-{"/rva":104266,"/size":12,"/vaddr":6442555210,"@id":"memset"}
+{"/rva":208228,"/size":80,"/vaddr":6442659172,"@id":"LsapFreeAesCipherValue"}
+{"/rva":328436,"/size":0,"/vaddr":6442779380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
+{"/rva":104554,"/size":12,"/vaddr":6442555498,"@id":"memset"}

@@ -1,8 +1,8 @@
-{"/procedure_size":28,"/rva":196003,"/size":28,"/vaddr":6442646947,"@id":"CredGetTargetInfoA$filt$0"}
-{"/procedure_size":28,"/rva":107368,"/size":28,"/vaddr":6442558312,"@id":"GetServiceKeyNameW$filt$0"}
-{"/rva":184656,"/size":229,"/vaddr":6442635600,"@id":"LsaSetInformationPolicy"}
-{"/rva":206348,"/size":968,"/vaddr":6442657292,"@id":"LsapDecryptUnicodeStringAes"}
-{"/rva":190744,"/size":80,"/vaddr":6442641688,"@id":"LspUpdatePrivateData"}
-{"/rva":297792,"/size":0,"/vaddr":6442748736,"@id":"SplitIoGuid"}
+{"/procedure_size":28,"/rva":196707,"/size":28,"/vaddr":6442647651,"@id":"CredGetTargetInfoA$filt$0"}
+{"/procedure_size":28,"/rva":107656,"/size":28,"/vaddr":6442558600,"@id":"GetServiceKeyNameW$filt$0"}
+{"/rva":185360,"/size":229,"/vaddr":6442636304,"@id":"LsaSetInformationPolicy"}
+{"/rva":206236,"/size":976,"/vaddr":6442657180,"@id":"LsapDecryptUnicodeStringAes"}
+{"/rva":191448,"/size":80,"/vaddr":6442642392,"@id":"LspUpdatePrivateData"}
+{"/rva":297872,"/size":0,"/vaddr":6442748816,"@id":"SplitIoGuid"}
 {"/rva":257104,"/size":0,"/vaddr":6442708048,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":257144,"/size":0,"/vaddr":6442708088,"@id":"__imp_GetFullPathNameW"}
