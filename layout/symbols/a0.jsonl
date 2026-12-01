@@ -1,12 +1,12 @@
 {"/rva":408184,"/size":444,"/vaddr":6442859128,"@id":"??$Write@U?$_tlgWrapSz@G@@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@33333@Z"}
 {"/rva":414980,"/size":28,"/vaddr":6442865924,"@id":"??0?$ReentrancyGuard@$0A@@detail@XWinRT@@QEAA@ZZ"}
-{"/rva":553616,"/size":0,"/vaddr":6443004560,"@id":"??_C@_15EKKGGDNK@?$AAK?$AAR@"}
-{"/rva":523616,"/size":0,"/vaddr":6442974560,"@id":"??_C@_1EG@DKDFBANN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAv?$AAe?$AAn@"}
+{"/rva":552784,"/size":0,"/vaddr":6443003728,"@id":"??_C@_15EKKGGDNK@?$AAK?$AAR@"}
+{"/rva":523056,"/size":0,"/vaddr":6442974000,"@id":"??_C@_1EG@DKDFBANN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAv?$AAe?$AAn@"}
 {"/rva":451216,"/size":0,"/vaddr":6442902160,"@id":"??_EXmlText@@UEAAPEAXI@Z"}
 {"/rva":163572,"/size":40,"/vaddr":6442614516,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
 {"/rva":332052,"/size":372,"/vaddr":6442782996,"@id":"?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":94448,"/size":16,"/vaddr":6442545392,"@id":"?GdiGradientFill@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@PEAU_TRIVERTEX@@KPEAXKK@Z"}
-{"/rva":645304,"/size":0,"/vaddr":6443096248,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":641208,"/size":0,"/vaddr":6443092152,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
 {"/procedure_size":34,"/rva":361701,"/size":34,"/vaddr":6442812645,"@id":"CredEnumerateA$filt$0"}
 {"/procedure_size":34,"/rva":364263,"/size":34,"/vaddr":6442815207,"@id":"CredReadA$filt$0"}
 {"/rva":78624,"/size":188,"/vaddr":6442529568,"@id":"EnumerateIdentityProviders"}
@@ -14,5 +14,5 @@
 {"/rva":75120,"/size":76,"/vaddr":6442526064,"@id":"MitigationPolicyInitialize"}
 {"/rva":329376,"/size":32,"/vaddr":6442780320,"@id":"StopTraceW"}
 {"/rva":329408,"/size":1947,"/vaddr":6442780352,"@id":"TraceSetInformation"}
-{"/rva":511472,"/size":0,"/vaddr":6442962416,"@id":"__imp_ReleaseSRWLockExclusive"}
-{"/rva":512128,"/size":0,"/vaddr":6442963072,"@id":"bcrypt_NULL_THUNK_DATA"}
+{"/rva":510912,"/size":0,"/vaddr":6442961856,"@id":"__imp_ReleaseSRWLockExclusive"}
+{"/rva":511568,"/size":0,"/vaddr":6442962512,"@id":"bcrypt_NULL_THUNK_DATA"}

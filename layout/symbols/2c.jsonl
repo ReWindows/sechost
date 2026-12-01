@@ -1,7 +1,7 @@
 {"/rva":403096,"/size":136,"/vaddr":6442854040,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
-{"/rva":576032,"/size":0,"/vaddr":6443026976,"@id":"??_C@_19MLBBEMBH@?$AAd?$AAa?$AAt?$AAa@"}
-{"/rva":576000,"/size":0,"/vaddr":6443026944,"@id":"??_C@_1BA@BKMGIBPB@?$AAe?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd@"}
-{"/rva":524264,"/size":0,"/vaddr":6442975208,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
+{"/rva":575264,"/size":0,"/vaddr":6443026208,"@id":"??_C@_19MLBBEMBH@?$AAd?$AAa?$AAt?$AAa@"}
+{"/rva":575232,"/size":0,"/vaddr":6443026176,"@id":"??_C@_1BA@BKMGIBPB@?$AAe?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd@"}
+{"/rva":523704,"/size":0,"/vaddr":6442974648,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
 {"/rva":31908,"/size":0,"/vaddr":6442482852,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
 {"/rva":375808,"/size":48,"/vaddr":6442826752,"@id":"?GetUserPreferredUILanguages@WARBIRD_DELAY_LOAD@@YAHKPEAKPEAG0@Z"}
 {"/rva":435848,"/size":108,"/vaddr":6442886792,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
@@ -9,8 +9,8 @@
 {"/rva":171204,"/size":16,"/vaddr":6442622148,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/rva":188620,"/size":436,"/vaddr":6442639564,"@id":"GetOperatorIndexByName"}
 {"/rva":34880,"/size":92,"/vaddr":6442485824,"@id":"I_QueryTagInformation"}
-{"/rva":509584,"/size":0,"/vaddr":6442960528,"@id":"Operators"}
+{"/rva":509024,"/size":0,"/vaddr":6442959968,"@id":"Operators"}
 {"/rva":311360,"/size":160,"/vaddr":6442762304,"@id":"QueryServiceDynamicInformation"}
 {"/procedure_size":260,"/rva":33196,"/size":260,"/vaddr":6442484140,"@id":"ScReadServiceAliasFromRegistry"}
 {"/rva":77744,"/size":176,"/vaddr":6442528688,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
-{"/rva":512024,"/size":0,"/vaddr":6442962968,"@id":"__imp_BCryptGenerateSymmetricKey"}
+{"/rva":511464,"/size":0,"/vaddr":6442962408,"@id":"__imp_BCryptGenerateSymmetricKey"}

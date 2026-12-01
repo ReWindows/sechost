@@ -1,4 +1,4 @@
-{"/rva":517216,"/size":0,"/vaddr":6442968160,"@id":"??_C@_1HE@EPADLGDB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":516656,"/size":0,"/vaddr":6442967600,"@id":"??_C@_1HE@EPADLGDB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":64816,"/size":0,"/vaddr":6442515760,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@K@Z"}
 {"/rva":64172,"/size":0,"/vaddr":6442515116,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":430528,"/size":112,"/vaddr":6442881472,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
@@ -7,5 +7,5 @@
 {"/rva":172624,"/size":172,"/vaddr":6442623568,"@id":"LsaLookupClientFindCacheEntryBySid"}
 {"/rva":174336,"/size":112,"/vaddr":6442625280,"@id":"LsaLookupClientGenericTable2Compare"}
 {"/rva":325504,"/size":48,"/vaddr":6442776448,"@id":"OpenTraceFromRealTimeLogger"}
-{"/rva":510960,"/size":0,"/vaddr":6442961904,"@id":"__imp_LocalFree"}
-{"/rva":511656,"/size":0,"/vaddr":6442962600,"@id":"__imp_Sleep"}
+{"/rva":510400,"/size":0,"/vaddr":6442961344,"@id":"__imp_LocalFree"}
+{"/rva":511096,"/size":0,"/vaddr":6442962040,"@id":"__imp_Sleep"}

@@ -4,5 +4,5 @@
 {"/rva":428432,"/size":16,"/vaddr":6442879376,"@id":"?InsertAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
 {"/rva":107616,"/size":0,"/vaddr":6442558560,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":127328,"/size":32,"/vaddr":6442578272,"@id":"CredProtectW"}
-{"/rva":511616,"/size":0,"/vaddr":6442962560,"@id":"__imp_CreateEventW"}
-{"/rva":668128,"/size":0,"/vaddr":6443119072,"@id":"__imp_WindowsDuplicateString"}
+{"/rva":511056,"/size":0,"/vaddr":6442962000,"@id":"__imp_CreateEventW"}
+{"/rva":664032,"/size":0,"/vaddr":6443114976,"@id":"__imp_WindowsDuplicateString"}
