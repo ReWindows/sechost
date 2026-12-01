@@ -1,3 +1,4 @@
-{"/rva":22888,"/size":136,"/vaddr":6442473832,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
+{"/rva":22888,"/size":0,"/vaddr":6442473832,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
 {"/rva":335968,"/size":0,"/vaddr":6442786912,"@id":"EtwpTracelogHandleNumber"}
+{"/procedure_size":28,"/rva":99118,"/size":28,"/vaddr":6442550062,"@id":"LsaICLookupSids$filt$0"}
 {"/rva":59396,"/size":112,"/vaddr":6442510340,"@id":"RtlStringCbLengthW"}

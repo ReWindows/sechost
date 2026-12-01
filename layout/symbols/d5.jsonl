@@ -1,5 +1,7 @@
-{"/rva":91964,"/size":184,"/vaddr":6442542908,"@id":"CredpMarshalChar"}
-{"/rva":140684,"/size":264,"/vaddr":6442591628,"@id":"GtbpAllocateLeafAndNodes"}
-{"/rva":150232,"/size":56,"/vaddr":6442601176,"@id":"IsLegalAttributeChar2"}
-{"/rva":135624,"/size":144,"/vaddr":6442586568,"@id":"LsaLookupClientCacheEntryAlreadyExists"}
-{"/rva":30704,"/size":88,"/vaddr":6442481648,"@id":"SC_MIDL_user_free"}
+{"/procedure_size":28,"/rva":193098,"/size":28,"/vaddr":6442644042,"@id":"CredDeleteA$filt$0"}
+{"/rva":92060,"/size":184,"/vaddr":6442543004,"@id":"CredpMarshalChar"}
+{"/rva":140780,"/size":264,"/vaddr":6442591724,"@id":"GtbpAllocateLeafAndNodes"}
+{"/rva":150328,"/size":56,"/vaddr":6442601272,"@id":"IsLegalAttributeChar2"}
+{"/rva":135720,"/size":144,"/vaddr":6442586664,"@id":"LsaLookupClientCacheEntryAlreadyExists"}
+{"/rva":30704,"/size":16,"/vaddr":6442481648,"@id":"SC_MIDL_user_free"}
+{"/procedure_size":28,"/rva":98468,"/size":28,"/vaddr":6442549412,"@id":"`ScProcessServiceHandleClose'::`1'::filt$1"}

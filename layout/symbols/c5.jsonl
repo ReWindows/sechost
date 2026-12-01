@@ -3,7 +3,8 @@
 {"/rva":256632,"/size":0,"/vaddr":6442707576,"@id":"??_C@_1CC@EJCOHNJL@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAR?$AAp?$AAc?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
 {"/rva":24104,"/size":104,"/vaddr":6442475048,"@id":"?ScRemoveDispatchEntry@@YAKPEAUSC_HANDLE__@@PEAPEAX1@Z"}
 {"/rva":30416,"/size":80,"/vaddr":6442481360,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
-{"/rva":77564,"/size":436,"/vaddr":6442528508,"@id":"EtwpLookupNextBufferIndex"}
+{"/rva":77648,"/size":436,"/vaddr":6442528592,"@id":"EtwpLookupNextBufferIndex"}
 {"/rva":286416,"/size":0,"/vaddr":6442737360,"@id":"EventTraceSpare1"}
-{"/rva":93072,"/size":232,"/vaddr":6442544016,"@id":"GetIdentityProviderInfoByName"}
+{"/rva":93168,"/size":232,"/vaddr":6442544112,"@id":"GetIdentityProviderInfoByName"}
+{"/procedure_size":28,"/rva":181895,"/size":28,"/vaddr":6442632839,"@id":"LsaDelete$filt$0"}
 {"/rva":247528,"/size":0,"/vaddr":6442698472,"@id":"__imp_RpcAsyncInitializeHandle"}

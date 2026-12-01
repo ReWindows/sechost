@@ -1,3 +1,5 @@
-{"/rva":76276,"/size":212,"/vaddr":6442527220,"@id":"EtwpAddBufferToStream"}
+{"/rva":76356,"/size":212,"/vaddr":6442527300,"@id":"EtwpAddBufferToStream"}
+{"/procedure_size":28,"/rva":99146,"/size":28,"/vaddr":6442550090,"@id":"LsaICLookupSids$filt$1"}
+{"/procedure_size":28,"/rva":99286,"/size":28,"/vaddr":6442550230,"@id":"LsaInternalClientLookupNames$filt$0"}
 {"/rva":28576,"/size":0,"/vaddr":6442479520,"@id":"SVCCTL_HANDLEA_unbind"}
-{"/rva":316000,"/size":0,"/vaddr":6442766944,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
+{"/rva":316032,"/size":0,"/vaddr":6442766976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}

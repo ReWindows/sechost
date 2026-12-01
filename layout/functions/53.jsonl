@@ -1,5 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11292,"/size":344,"@id":"?ScAdjustSidState@@YAKPEAU_INTERNAL_DISPATCH_ENTRY@@HPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194768,"/size":112,"@id":"CredProfileUnloaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198336,"/size":592,"@id":"CredpConvertTargetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146536,"/size":184,"@id":"EncloseSubCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148000,"/size":1880,"@id":"GetPrintableOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194864,"/size":75,"@id":"CredProfileUnloaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198432,"/size":592,"@id":"CredpConvertTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146632,"/size":184,"@id":"EncloseSubCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148096,"/size":1880,"@id":"GetPrintableOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99398,"/size":28,"@id":"LsaLookupOpenLocalPolicy$filt$0"}

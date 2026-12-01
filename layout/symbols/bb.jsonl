@@ -1,4 +1,5 @@
-{"/rva":191344,"/size":144,"/vaddr":6442642288,"@id":"AuditSetPerUserPolicy"}
+{"/rva":191440,"/size":106,"/vaddr":6442642384,"@id":"AuditSetPerUserPolicy"}
+{"/procedure_size":28,"/rva":196713,"/size":28,"/vaddr":6442647657,"@id":"CredWriteA$filt$0"}
 {"/rva":338176,"/size":0,"/vaddr":6442789120,"@id":"LsaLookupClientSidCacheEnabled"}
 {"/rva":17632,"/size":256,"/vaddr":6442468576,"@id":"SetServiceStatus"}
 {"/rva":249352,"/size":0,"/vaddr":6442700296,"@id":"__imp_NtSetEvent"}

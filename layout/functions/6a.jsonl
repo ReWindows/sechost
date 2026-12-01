@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":170132,"/size":96,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85308,"/size":68,"@id":"EtwpRealTimeDisconnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96496,"/size":78,"@id":"IsEtwLogHeapRundownPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170228,"/size":96,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85404,"/size":68,"@id":"EtwpRealTimeDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96592,"/size":78,"@id":"IsEtwLogHeapRundownPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158612,"/size":36,"@id":"RtlStringExHandleFillBehindNullW"}

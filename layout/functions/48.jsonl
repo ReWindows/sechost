@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":135500,"/size":84,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96336,"/size":6,"@id":"RtlLookupFunctionEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98754,"/size":28,"@id":"ChangeServiceConfig2W$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135596,"/size":84,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98272,"/size":28,"@id":"QueryServiceConfigW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96432,"/size":6,"@id":"RtlLookupFunctionEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":220,"@id":"SDllBaseInitialize"}

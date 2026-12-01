@@ -1,6 +1,8 @@
 {"/rva":251104,"/size":0,"/vaddr":6442702048,"@id":"??_C@_0BL@BPJLCNBF@CM_Unregister_Notification?$AA@"}
 {"/rva":266004,"/size":0,"/vaddr":6442716948,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI?$AA?$AA@"}
 {"/rva":255752,"/size":0,"/vaddr":6442706696,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?$AA@"}
-{"/rva":201104,"/size":536,"/vaddr":6442652048,"@id":"ScCreateStartEventSD"}
+{"/procedure_size":28,"/rva":99258,"/size":28,"/vaddr":6442550202,"@id":"LsaLookupGetDomainInfo$filt$0"}
+{"/rva":201200,"/size":536,"/vaddr":6442652144,"@id":"ScCreateStartEventSD"}
+{"/procedure_size":125,"/rva":22888,"/size":125,"/vaddr":6442473832,"@id":"ScGetClientProcessIdentifier"}
 {"/rva":249600,"/size":0,"/vaddr":6442700544,"@id":"__imp_RtlReleaseSRWLockShared"}
 {"/rva":257200,"/size":0,"/vaddr":6442708144,"@id":"__sz_ext_ms_win_security_chambers_l1_1_1_dll"}

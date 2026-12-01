@@ -1,4 +1,5 @@
 {"/rva":287384,"/size":0,"/vaddr":6442738328,"@id":"??_C@_15PGDIHAAE@?$AAF?$AAR?$AA?$AA@"}
-{"/rva":76488,"/size":140,"/vaddr":6442527432,"@id":"EtwpAdvanceToNextBuffer"}
+{"/rva":76568,"/size":140,"/vaddr":6442527512,"@id":"EtwpAdvanceToNextBuffer"}
 {"/rva":60952,"/size":680,"/vaddr":6442511896,"@id":"EtwpCheckForEnoughFreeSpace"}
 {"/rva":35904,"/size":576,"/vaddr":6442486848,"@id":"LsaICLookupSids"}
+{"/procedure_size":28,"/rva":99454,"/size":28,"/vaddr":6442550398,"@id":"LsaLookupManageSidNameMapping$filt$0"}

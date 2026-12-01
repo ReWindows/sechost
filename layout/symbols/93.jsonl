@@ -1,4 +1,5 @@
-{"/rva":194880,"/size":288,"/vaddr":6442645824,"@id":"CredReadA"}
+{"/procedure_size":28,"/rva":194707,"/size":28,"/vaddr":6442645651,"@id":"CredGetTargetInfoW$filt$0"}
+{"/rva":194976,"/size":254,"/vaddr":6442645920,"@id":"CredReadA"}
 {"/rva":11280,"/size":12,"/vaddr":6442462224,"@id":"RegisterServiceCtrlHandlerExW"}
 {"/rva":248608,"/size":0,"/vaddr":6442699552,"@id":"__imp_CreateThreadpoolWork"}
 {"/rva":249288,"/size":0,"/vaddr":6442700232,"@id":"__imp_RtlAddAccessAllowedAceEx"}

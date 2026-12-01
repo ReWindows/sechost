@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76876,"/size":40,"@id":"EtwpHeapPop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194939,"/size":28,"@id":"CredProfileUnloaded$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197246,"/size":28,"@id":"CredWriteDomainCredentialsW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76956,"/size":40,"@id":"EtwpHeapPop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38908,"/size":48,"@id":"FreeOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150160,"/size":72,"@id":"IsEncodedAttributeChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90240,"/size":68,"@id":"LspSecureFreeSecretValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150256,"/size":72,"@id":"IsEncodedAttributeChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90336,"/size":68,"@id":"LspSecureFreeSecretValue"}

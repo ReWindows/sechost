@@ -1,4 +1,5 @@
-{"/rva":158736,"/size":336,"/vaddr":6442609680,"@id":"IsTokenUserGrantedCapability"}
+{"/rva":158832,"/size":336,"/vaddr":6442609776,"@id":"IsTokenUserGrantedCapability"}
 {"/rva":25428,"/size":36,"/vaddr":6442476372,"@id":"LsaLookupClientFreeMemory"}
+{"/procedure_size":60,"/rva":31232,"/size":60,"/vaddr":6442482176,"@id":"ScServiceChangeNotificationCallback"}
 {"/rva":247432,"/size":0,"/vaddr":6442698376,"@id":"__imp_I_RpcExceptionFilter"}
 {"/rva":286624,"/size":0,"/vaddr":6442737568,"@id":"g_LsapLocalSystemSid"}

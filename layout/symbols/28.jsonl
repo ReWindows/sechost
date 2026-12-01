@@ -1,4 +1,5 @@
 {"/rva":266496,"/size":0,"/vaddr":6442717440,"@id":"??_C@_1BG@IAIKOKIO@?$AAN?$AAo?$AAt?$AA_?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs?$AA?$AA@"}
-{"/rva":89328,"/size":112,"/vaddr":6442540272,"@id":"AuditQuerySystemPolicy"}
+{"/rva":89424,"/size":112,"/vaddr":6442540368,"@id":"AuditQuerySystemPolicy"}
+{"/procedure_size":71,"/rva":30720,"/size":71,"/vaddr":6442481664,"@id":"ScWaitServiceStateCallback"}
 {"/rva":247488,"/size":0,"/vaddr":6442698432,"@id":"__imp_UuidToStringW"}
 {"/rva":337904,"/size":0,"/vaddr":6442788848,"@id":"g_hkeyIdpRoot"}

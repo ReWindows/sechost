@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195168,"/size":304,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195264,"/size":259,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99174,"/size":28,"@id":"LsaOpenPolicy$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4992,"/size":12,"@id":"RegisterServiceCtrlHandlerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98440,"/size":28,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}

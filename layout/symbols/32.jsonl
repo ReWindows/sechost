@@ -1,8 +1,10 @@
 {"/rva":288280,"/size":0,"/vaddr":6442739224,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/rva":30496,"/size":208,"/vaddr":6442481440,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
-{"/rva":192464,"/size":368,"/vaddr":6442643408,"@id":"CredBackupCredentials"}
-{"/rva":164464,"/size":416,"/vaddr":6442615408,"@id":"QueryUserServiceName"}
-{"/rva":96330,"/size":6,"/vaddr":6442547274,"@id":"RtlCaptureContext"}
-{"/rva":144824,"/size":536,"/vaddr":6442595768,"@id":"SddlAddAccessFilterAce"}
+{"/rva":30496,"/size":0,"/vaddr":6442481440,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
+{"/procedure_size":28,"/rva":98412,"/size":28,"/vaddr":6442549356,"@id":"CloseServiceHandle$filt$0"}
+{"/rva":192560,"/size":330,"/vaddr":6442643504,"@id":"CredBackupCredentials"}
+{"/procedure_size":28,"/rva":164325,"/size":28,"/vaddr":6442615269,"@id":"QueryServiceConfigA$filt$1"}
+{"/rva":164560,"/size":375,"/vaddr":6442615504,"@id":"QueryUserServiceName"}
+{"/rva":96426,"/size":6,"/vaddr":6442547370,"@id":"RtlCaptureContext"}
+{"/rva":144920,"/size":536,"/vaddr":6442595864,"@id":"SddlAddAccessFilterAce"}
 {"/rva":338352,"/size":0,"/vaddr":6442789296,"@id":"WorldSid"}
 {"/rva":249056,"/size":0,"/vaddr":6442700000,"@id":"__imp_RtlValidSid"}

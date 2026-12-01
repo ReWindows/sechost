@@ -1,6 +1,6 @@
 {"/rva":289696,"/size":0,"/vaddr":6442740640,"@id":"??_C@_0ED@LMBGCJEI@SYSTEM?2CurrentControlSet?2Service@"}
 {"/rva":329344,"/size":0,"/vaddr":6442780288,"@id":"?g_SccPendingCallbackListHead@@3U_SCC_PENDING_CALLBACK_LIST_HEAD@@A"}
-{"/rva":178112,"/size":144,"/vaddr":6442629056,"@id":"EtwpInitializeCompression"}
+{"/rva":178208,"/size":144,"/vaddr":6442629152,"@id":"EtwpInitializeCompression"}
 {"/rva":248680,"/size":0,"/vaddr":6442699624,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":249696,"/size":0,"/vaddr":6442700640,"@id":"__imp_RtlGetGroupSecurityDescriptor"}
 {"/rva":249312,"/size":0,"/vaddr":6442700256,"@id":"__imp__vsnwprintf"}

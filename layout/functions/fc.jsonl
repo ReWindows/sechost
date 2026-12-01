@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":191916,"/size":244,"@id":"AuditpQueryGlobalSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192012,"/size":216,"@id":"AuditpQueryGlobalSacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69076,"/size":24,"@id":"EtwpCalculateCurrentTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79248,"/size":28,"@id":"EtwpCheckFlagExtensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79332,"/size":28,"@id":"EtwpCheckFlagExtensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9424,"/size":262,"@id":"ScNotifyServiceStatusChangeCallback"}

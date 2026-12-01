@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74160,"/size":416,"@id":"EtwpAdvanceToNewEventEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188464,"/size":328,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74224,"/size":416,"@id":"EtwpAdvanceToNewEventEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187807,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188560,"/size":271,"@id":"LsaStorePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97876,"/size":28,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}
