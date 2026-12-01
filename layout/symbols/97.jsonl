@@ -1,10 +1,10 @@
 {"/rva":508256,"/size":0,"/vaddr":6442959200,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5?$AA?$AA@"}
 {"/rva":506288,"/size":0,"/vaddr":6442957232,"@id":"??_C@_1GK@LKMPFAMF@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA8?$AA4?$AA5?$AA2?$AA7?$AA3?$AA4?$AA6?$AA3?$AA?9?$AA1?$AA3?$AA3?$AA1?$AA4?$AA2?$AA7?$AA7?$AA0?$AA2?$AA?9?$AA1@"}
-{"/rva":417120,"/size":16,"/vaddr":6442868064,"@id":"?QueryInterface@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":418384,"/size":48,"/vaddr":6442869328,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/rva":418016,"/size":16,"/vaddr":6442868960,"@id":"?QueryInterface@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":419280,"/size":48,"/vaddr":6442870224,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
 {"/rva":41000,"/size":0,"/vaddr":6442491944,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":124912,"/size":208,"/vaddr":6442575856,"@id":"GetIdentityProviderInfoByGUID"}
-{"/procedure_size":28,"/rva":140242,"/size":28,"/vaddr":6442591186,"@id":"I_ScQueryServiceConfig$filt$0"}
-{"/procedure_size":28,"/rva":342185,"/size":28,"/vaddr":6442793129,"@id":"LsaAddAccountRights$filt$0"}
-{"/rva":188560,"/size":32,"/vaddr":6442639504,"@id":"LsaLookupClientGenericTable2Free"}
-{"/rva":561392,"/size":0,"/vaddr":6443012336,"@id":"_GUID_701ec95f_a027_5ac8_9947_618fd2f0c4cd"}
+{"/procedure_size":28,"/rva":141138,"/size":28,"/vaddr":6442592082,"@id":"I_ScQueryServiceConfig$filt$0"}
+{"/procedure_size":28,"/rva":343081,"/size":28,"/vaddr":6442794025,"@id":"LsaAddAccountRights$filt$0"}
+{"/rva":189456,"/size":32,"/vaddr":6442640400,"@id":"LsaLookupClientGenericTable2Free"}
+{"/rva":561504,"/size":0,"/vaddr":6443012448,"@id":"_GUID_701ec95f_a027_5ac8_9947_618fd2f0c4cd"}

@@ -1,13 +1,13 @@
-{"/rva":544060,"/size":0,"/vaddr":6442995004,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
-{"/rva":510832,"/size":0,"/vaddr":6442961776,"@id":"??_C@_1CA@NDPDKCGP@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAC?$AAB?$AAC?$AA?$AA@"}
-{"/rva":558992,"/size":0,"/vaddr":6443009936,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAi?$AAe?$AAs?$AAB?$AAy?$AAN?$AAa?$AAm?$AAe?$AAA?$AAs@"}
-{"/rva":182160,"/size":80,"/vaddr":6442633104,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":184544,"/size":80,"/vaddr":6442635488,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/rva":544172,"/size":0,"/vaddr":6442995116,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
+{"/rva":510944,"/size":0,"/vaddr":6442961888,"@id":"??_C@_1CA@NDPDKCGP@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAC?$AAB?$AAC?$AA?$AA@"}
+{"/rva":559104,"/size":0,"/vaddr":6443010048,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAi?$AAe?$AAs?$AAB?$AAy?$AAN?$AAa?$AAm?$AAe?$AAA?$AAs@"}
+{"/rva":183056,"/size":80,"/vaddr":6442634000,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":185440,"/size":80,"/vaddr":6442636384,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":624592,"/size":0,"/vaddr":6443075536,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
-{"/rva":343776,"/size":16,"/vaddr":6442794720,"@id":"LsaLookupSids2"}
+{"/rva":344672,"/size":16,"/vaddr":6442795616,"@id":"LsaLookupSids2"}
 {"/rva":508416,"/size":0,"/vaddr":6442959360,"@id":"NullGuid"}
 {"/rva":493712,"/size":0,"/vaddr":6442944656,"@id":"__imp_GetFileAttributesExW"}
 {"/rva":493048,"/size":0,"/vaddr":6442943992,"@id":"__imp_RpcRevertToSelf"}
 {"/rva":495640,"/size":0,"/vaddr":6442946584,"@id":"__imp_RtlInterlockedClearBitRun"}
 {"/rva":493464,"/size":0,"/vaddr":6442944408,"@id":"__imp_memset"}
-{"/procedure_size":25,"/rva":416736,"/size":25,"/vaddr":6442867680,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate::Invoke"}
+{"/procedure_size":25,"/rva":417632,"/size":25,"/vaddr":6442868576,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate::Invoke"}

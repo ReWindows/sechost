@@ -1,11 +1,11 @@
-{"/rva":404164,"/size":208,"/vaddr":6442855108,"@id":"??$_IteratorGetMany@U?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IIterator_impl@PEAUHSTRING__@@$00@123@IPEAPEAUHSTRING__@@PEAI@Z"}
-{"/rva":548080,"/size":0,"/vaddr":6442999024,"@id":"??_C@_1FM@KJIPLCFH@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":409004,"/size":148,"/vaddr":6442859948,"@id":"?CreateIsolationContainerInternal@@YAJPEBG0PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
+{"/rva":405060,"/size":208,"/vaddr":6442856004,"@id":"??$_IteratorGetMany@U?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IIterator_impl@PEAUHSTRING__@@$00@123@IPEAPEAUHSTRING__@@PEAI@Z"}
+{"/rva":548192,"/size":0,"/vaddr":6442999136,"@id":"??_C@_1FM@KJIPLCFH@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
+{"/rva":409900,"/size":148,"/vaddr":6442860844,"@id":"?CreateIsolationContainerInternal@@YAJPEBG0PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
 {"/rva":81912,"/size":0,"/vaddr":6442532856,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@E@Z"}
 {"/rva":83336,"/size":0,"/vaddr":6442534280,"@id":"?EtwpCleanupTraceLog@@YAXPEAU_TRACELOG_CONTEXT@@E@Z"}
-{"/rva":364872,"/size":136,"/vaddr":6442815816,"@id":"?_Grow@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_N_K_N@Z"}
+{"/rva":365768,"/size":136,"/vaddr":6442816712,"@id":"?_Grow@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_N_K_N@Z"}
 {"/rva":624576,"/size":0,"/vaddr":6443075520,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@ZEA"}
-{"/rva":351840,"/size":170,"/vaddr":6442802784,"@id":"CredDeleteA"}
+{"/rva":352736,"/size":170,"/vaddr":6442803680,"@id":"CredDeleteA"}
 {"/procedure_size":283,"/rva":55024,"/size":283,"/vaddr":6442505968,"@id":"EtwpProcessRealTimeTraces"}
 {"/rva":108960,"/size":880,"/vaddr":6442559904,"@id":"LsaICLookupNames"}
 {"/rva":124816,"/size":96,"/vaddr":6442575760,"@id":"LsaLookupTranslateNames"}

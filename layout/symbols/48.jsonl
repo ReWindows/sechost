@@ -1,10 +1,10 @@
-{"/rva":556848,"/size":0,"/vaddr":6443007792,"@id":"??_C@_1BC@BPKMNJNA@?$AAP?$AAr?$AAo?$AAc?$AAI?$AAn?$AAs?$AAt?$AA?$AA@"}
-{"/rva":138928,"/size":16,"/vaddr":6442589872,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
+{"/rva":556960,"/size":0,"/vaddr":6443007904,"@id":"??_C@_1BC@BPKMNJNA@?$AAP?$AAr?$AAo?$AAc?$AAI?$AAn?$AAs?$AAt?$AA?$AA@"}
+{"/rva":139824,"/size":16,"/vaddr":6442590768,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
 {"/rva":112576,"/size":0,"/vaddr":6442563520,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
-{"/procedure_size":28,"/rva":141960,"/size":28,"/vaddr":6442592904,"@id":"ChangeServiceConfig2W$filt$0"}
-{"/rva":186200,"/size":88,"/vaddr":6442637144,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
-{"/procedure_size":28,"/rva":139910,"/size":28,"/vaddr":6442590854,"@id":"QueryServiceConfigW$filt$1"}
+{"/procedure_size":28,"/rva":142856,"/size":28,"/vaddr":6442593800,"@id":"ChangeServiceConfig2W$filt$0"}
+{"/rva":187096,"/size":88,"/vaddr":6442638040,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
+{"/procedure_size":28,"/rva":140806,"/size":28,"/vaddr":6442591750,"@id":"QueryServiceConfigW$filt$1"}
 {"/rva":129454,"/size":12,"/vaddr":6442580398,"@id":"RtlLookupFunctionEntry"}
 {"/rva":85856,"/size":368,"/vaddr":6442536800,"@id":"SDllBaseInitialize"}
-{"/procedure_size":5,"/rva":142208,"/size":5,"/vaddr":6442593152,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":26,"/rva":142224,"/size":26,"/vaddr":6442593168,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/procedure_size":5,"/rva":143104,"/size":5,"/vaddr":6442594048,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":26,"/rva":143120,"/size":26,"/vaddr":6442594064,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

@@ -1,9 +1,9 @@
 {"/rva":507352,"/size":0,"/vaddr":6442958296,"@id":"??_C@_1M@OHDLHOBP@?$AA?$AH?$AA?$AI?$AA?$AM?$AA?6?$AA?$AN?$AA?$AA@"}
 {"/rva":14272,"/size":416,"/vaddr":6442465216,"@id":"ConvertStringSidToSidW"}
-{"/rva":318768,"/size":75,"/vaddr":6442769712,"@id":"DeleteService"}
+{"/rva":319664,"/size":75,"/vaddr":6442770608,"@id":"DeleteService"}
 {"/rva":125552,"/size":112,"/vaddr":6442576496,"@id":"GetServiceDirectory"}
 {"/rva":119724,"/size":132,"/vaddr":6442570668,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
-{"/rva":136136,"/size":236,"/vaddr":6442587080,"@id":"LsapCrPrepareDataForHMACSignature"}
+{"/rva":136952,"/size":236,"/vaddr":6442587896,"@id":"LsapCrPrepareDataForHMACSignature"}
 {"/rva":494168,"/size":0,"/vaddr":6442945112,"@id":"__imp_RegDeleteValueW"}
 {"/rva":493992,"/size":0,"/vaddr":6442944936,"@id":"__imp_TlsAlloc"}
 {"/rva":129319,"/size":12,"/vaddr":6442580263,"@id":"_initterm_e"}
