@@ -1,14 +1,13 @@
-{"/procedure_size":103,"/rva":342620,"/size":103,"/vaddr":6442793564,"@id":"<lambda_fecc74ac59a942a665e6d8ac6a25ab36>::operator()"}
-{"/rva":571552,"/size":0,"/vaddr":6443022496,"@id":"??_C@_0DE@OEHGAPKG@STL?5Recoverable?5Exception?5?9?5std@"}
-{"/rva":528820,"/size":0,"/vaddr":6442979764,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD@"}
-{"/rva":529432,"/size":0,"/vaddr":6442980376,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd@"}
-{"/rva":644200,"/size":0,"/vaddr":6443095144,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA"}
-{"/rva":645160,"/size":0,"/vaddr":6443096104,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_168721721@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_168721721@@@details@3@XZ@4V453@A"}
-{"/rva":370180,"/size":332,"/vaddr":6442821124,"@id":"AuditpSetGlobalSacl"}
-{"/rva":646272,"/size":0,"/vaddr":6443097216,"@id":"HotPatchSpareGlobals"}
-{"/rva":578900,"/size":0,"/vaddr":6443029844,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":513184,"/size":0,"/vaddr":6442964128,"@id":"__imp_NtQueryPerformanceCounter"}
-{"/rva":513032,"/size":0,"/vaddr":6442963976,"@id":"__imp_RtlGetPersistedStateLocation"}
-{"/rva":512696,"/size":0,"/vaddr":6442963640,"@id":"__imp_RtlInitializeCriticalSectionEx"}
-{"/procedure_size":12,"/rva":9248,"/size":12,"/vaddr":6442460192,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
-{"/rva":511944,"/size":0,"/vaddr":6442962888,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/procedure_size":102,"/rva":354784,"/size":102,"/vaddr":6442805728,"@id":"<lambda_fecc74ac59a942a665e6d8ac6a25ab36>::operator()"}
+{"/rva":526484,"/size":0,"/vaddr":6442977428,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD@"}
+{"/rva":569200,"/size":0,"/vaddr":6443020144,"@id":"??_C@_1CI@DPMKIOBM@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr?$AAm@"}
+{"/rva":640104,"/size":0,"/vaddr":6443091048,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA"}
+{"/rva":641064,"/size":0,"/vaddr":6443092008,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_168721721@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_168721721@@@details@3@XZ@4V453@A"}
+{"/rva":376420,"/size":332,"/vaddr":6442827364,"@id":"AuditpSetGlobalSacl"}
+{"/rva":642112,"/size":0,"/vaddr":6443093056,"@id":"HotPatchSpareGlobals"}
+{"/rva":575396,"/size":0,"/vaddr":6443026340,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":509576,"/size":0,"/vaddr":6442960520,"@id":"__imp_NtQueryPerformanceCounter"}
+{"/rva":509424,"/size":0,"/vaddr":6442960368,"@id":"__imp_RtlGetPersistedStateLocation"}
+{"/rva":509088,"/size":0,"/vaddr":6442960032,"@id":"__imp_RtlInitializeCriticalSectionEx"}
+{"/procedure_size":12,"/rva":9312,"/size":12,"/vaddr":6442460256,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/rva":508360,"/size":0,"/vaddr":6442959304,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

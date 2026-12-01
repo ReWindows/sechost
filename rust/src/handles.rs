@@ -152,6 +152,9 @@ pub struct TRACELOG_CONTEXT { _opaque: [u8; 0] }
 pub struct TRACE_STREAM_CONTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct WARBIRD_DELAY_LOAD { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Windows_Foundation { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -192,6 +195,9 @@ pub struct XmlTagPair { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct XmlText { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct gshandler_internal__GsFailureOnError { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }

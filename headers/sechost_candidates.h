@@ -31,3 +31,4 @@
 #include "utilities/TRACE_STREAM_CONTEXT.h"
 #include "utilities/PredefinedIsolationManifests.h"
 #include "utilities/TelemetryHelper_bf933811a0ac973c.h"
+#include "utilities/GsFailureOnError.h"

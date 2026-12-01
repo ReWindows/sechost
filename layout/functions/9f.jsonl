@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":315768,"/size":172,"@id":"??$_FindFirst@U_FindFirstFind@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@U_GUID@@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEBA?AU_FindFirstFind@01@AEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316776,"/size":764,"@id":"??$string_to_guid@PEAG@tlx@@YAPEAGPEAU_GUID@@AEBQEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397256,"/size":36,"@id":"??1?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142768,"/size":100,"@id":"?EtwpFreeBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446288,"/size":144,"@id":"?output@XmlProcInst@@UEAAHP6AHPEBG@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452312,"/size":26,"@id":"TraceSetInformation$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173941,"/size":18,"@id":"__imp_load_NdrClientCall3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331736,"/size":1000,"@id":"??$string_to_guid@PEAG@tlx@@YAPEAGPEAU_GUID@@AEBQEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402388,"/size":36,"@id":"??1?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144516,"/size":88,"@id":"?EtwpFreeBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441808,"/size":144,"@id":"?output@XmlProcInst@@UEAAHP6AHPEBG@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448072,"/size":26,"@id":"TraceSetInformation$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194357,"/size":18,"@id":"__imp_load_NdrClientCall3"}
