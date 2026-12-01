@@ -1,11 +1,11 @@
 {"/rva":435056,"/size":0,"/vaddr":6442886000,"@id":"??_7WeakReferenceImpl@Details@WRL@Microsoft@@6B@"}
 {"/rva":544696,"/size":0,"/vaddr":6442995640,"@id":"??_C@_1BI@DEAKPOEJ@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA3?$AA?$CJ?$AA?$AA@"}
 {"/rva":544104,"/size":0,"/vaddr":6442995048,"@id":"??_C@_1CE@FMDJLBKC@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAE?$AAl?$AAe?$AAm?$AAe?$AAn?$AAt?$AA?$AA@"}
-{"/rva":401824,"/size":80,"/vaddr":6442852768,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
+{"/rva":401856,"/size":80,"/vaddr":6442852800,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
 {"/rva":612320,"/size":0,"/vaddr":6443063264,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":360048,"/size":48,"/vaddr":6442810992,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/rva":360080,"/size":48,"/vaddr":6442811024,"@id":"?wil_details_SetHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
 {"/rva":28896,"/size":352,"/vaddr":6442479840,"@id":"CacheDomainAndDnsDomainSids"}
 {"/rva":493032,"/size":0,"/vaddr":6442943976,"@id":"KernelRundownGuid"}
-{"/rva":67904,"/size":20,"/vaddr":6442518848,"@id":"NotifyServiceStatusChangeW"}
+{"/rva":67920,"/size":20,"/vaddr":6442518864,"@id":"NotifyServiceStatusChangeW"}
 {"/procedure_size":12,"/rva":4384,"/size":12,"/vaddr":6442455328,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
 {"/procedure_size":91,"/rva":34684,"/size":91,"/vaddr":6442485628,"@id":"wil::details_abi::SemaphoreValue::TryGetPointer"}

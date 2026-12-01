@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":399124,"/size":196,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81524,"/size":44,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67072,"/size":401,"@id":"?ScClientBindToServer@@YAKPEAGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378072,"/size":84,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101488,"/size":240,"@id":"CapabilityCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316451,"/size":28,"@id":"StartServiceA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136464,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130899,"/size":139,"@id":"__imp_load_CoTaskMemAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399156,"/size":196,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81540,"/size":44,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67088,"/size":401,"@id":"?ScClientBindToServer@@YAKPEAGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378104,"/size":84,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101504,"/size":240,"@id":"CapabilityCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316467,"/size":28,"@id":"StartServiceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136480,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130915,"/size":139,"@id":"__imp_load_CoTaskMemAlloc"}

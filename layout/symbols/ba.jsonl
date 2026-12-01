@@ -1,10 +1,10 @@
 {"/rva":531800,"/size":0,"/vaddr":6442982744,"@id":"??_C@_15CFBLIDLO@?$AAK?$AAX?$AA?$AA@"}
 {"/rva":531584,"/size":0,"/vaddr":6442982528,"@id":"??_C@_15CNLFACFL@?$AAN?$AAW?$AA?$AA@"}
-{"/rva":354336,"/size":44,"/vaddr":6442805280,"@id":"??_G?$_Func_base@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@UEAAPEAXI@Z"}
-{"/rva":401984,"/size":0,"/vaddr":6442852928,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":378864,"/size":48,"/vaddr":6442829808,"@id":"?_Tidy@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAXXZ"}
+{"/rva":354368,"/size":44,"/vaddr":6442805312,"@id":"??_G?$_Func_base@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@UEAAPEAXI@Z"}
+{"/rva":402016,"/size":0,"/vaddr":6442852960,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":378896,"/size":48,"/vaddr":6442829840,"@id":"?_Tidy@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAXXZ"}
 {"/rva":612492,"/size":0,"/vaddr":6443063436,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
-{"/rva":430320,"/size":416,"/vaddr":6442881264,"@id":"?output@XmlTagPair@@UEAAHP6AHPEBG@Z@Z"}
-{"/rva":337472,"/size":456,"/vaddr":6442788416,"@id":"LsaICLookupNamesWithCreds"}
-{"/procedure_size":353,"/rva":115160,"/size":353,"/vaddr":6442566104,"@id":"ScCreateDispatchTableA"}
-{"/procedure_size":28,"/rva":134793,"/size":28,"/vaddr":6442585737,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}
+{"/rva":430352,"/size":416,"/vaddr":6442881296,"@id":"?output@XmlTagPair@@UEAAHP6AHPEBG@Z@Z"}
+{"/rva":337504,"/size":456,"/vaddr":6442788448,"@id":"LsaICLookupNamesWithCreds"}
+{"/procedure_size":353,"/rva":115176,"/size":353,"/vaddr":6442566120,"@id":"ScCreateDispatchTableA"}
+{"/procedure_size":28,"/rva":134809,"/size":28,"/vaddr":6442585753,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}

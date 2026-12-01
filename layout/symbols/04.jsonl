@@ -2,10 +2,10 @@
 {"/rva":509268,"/size":0,"/vaddr":6442960212,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI?$AA?$AA@"}
 {"/rva":493080,"/size":0,"/vaddr":6442944024,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?$AA@"}
 {"/rva":43008,"/size":164,"/vaddr":6442493952,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/rva":375208,"/size":60,"/vaddr":6442826152,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
-{"/rva":305808,"/size":0,"/vaddr":6442756752,"@id":"?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
-{"/procedure_size":28,"/rva":133776,"/size":28,"/vaddr":6442584720,"@id":"LsaLookupGetDomainInfo$filt$0"}
-{"/rva":124440,"/size":536,"/vaddr":6442575384,"@id":"ScCreateStartEventSD"}
-{"/procedure_size":125,"/rva":66836,"/size":125,"/vaddr":6442517780,"@id":"ScGetClientProcessIdentifier"}
-{"/procedure_size":34,"/rva":136396,"/size":34,"/vaddr":6442587340,"@id":"__DllMainCRTStartup$filt$1"}
+{"/rva":375240,"/size":60,"/vaddr":6442826184,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":305824,"/size":0,"/vaddr":6442756768,"@id":"?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/procedure_size":28,"/rva":133792,"/size":28,"/vaddr":6442584736,"@id":"LsaLookupGetDomainInfo$filt$0"}
+{"/rva":124456,"/size":536,"/vaddr":6442575400,"@id":"ScCreateStartEventSD"}
+{"/procedure_size":125,"/rva":66852,"/size":125,"/vaddr":6442517796,"@id":"ScGetClientProcessIdentifier"}
+{"/procedure_size":34,"/rva":136412,"/size":34,"/vaddr":6442587356,"@id":"__DllMainCRTStartup$filt$1"}
 {"/rva":484824,"/size":0,"/vaddr":6442935768,"@id":"__imp_RtlReleaseSRWLockShared"}
