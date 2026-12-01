@@ -1,6 +1,6 @@
-{"/rva":505764,"/size":0,"/vaddr":6442956708,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI@"}
-{"/rva":528816,"/size":0,"/vaddr":6442979760,"@id":"??_C@_15LEJEIIHF@?$AAF?$AAA@"}
-{"/rva":533136,"/size":0,"/vaddr":6442984080,"@id":"??_C@_1GC@MIJCAPDC@?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9@"}
+{"/rva":505924,"/size":0,"/vaddr":6442956868,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI@"}
+{"/rva":529072,"/size":0,"/vaddr":6442980016,"@id":"??_C@_15LEJEIIHF@?$AAF?$AAA@"}
+{"/rva":533392,"/size":0,"/vaddr":6442984336,"@id":"??_C@_1GC@MIJCAPDC@?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9@"}
 {"/rva":6364,"/size":0,"/vaddr":6442457308,"@id":"?EtwpCalculateMaxStreams@@YAKKPEAPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":346436,"/size":228,"/vaddr":6442797380,"@id":"?ExtractIsolationManifestResource@@YAJPEAUHINSTANCE__@@_KAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAH@Z"}
 {"/rva":595696,"/size":0,"/vaddr":6443046640,"@id":"?SccCritsec@@3U_RTL_CRITICAL_SECTION@@A"}
@@ -10,8 +10,8 @@
 {"/procedure_size":14,"/rva":17048,"/size":14,"/vaddr":6442467992,"@id":"EtwpIsQpcDeltaEvent"}
 {"/procedure_size":34,"/rva":133126,"/size":34,"/vaddr":6442584070,"@id":"GetServiceRegistryStateKey$filt$0"}
 {"/procedure_size":633,"/rva":22620,"/size":633,"/vaddr":6442473564,"@id":"ScCheckServiceSids"}
-{"/rva":487592,"/size":0,"/vaddr":6442938536,"@id":"SystemTraceControlGuid"}
+{"/rva":487752,"/size":0,"/vaddr":6442938696,"@id":"SystemTraceControlGuid"}
 {"/rva":630840,"/size":0,"/vaddr":6443081784,"@id":"__imp_DeleteAppContainerProfile"}
-{"/rva":478784,"/size":0,"/vaddr":6442929728,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
-{"/rva":479448,"/size":0,"/vaddr":6442930392,"@id":"__imp_RtlGUIDFromString"}
+{"/rva":478944,"/size":0,"/vaddr":6442929888,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
+{"/rva":479608,"/size":0,"/vaddr":6442930552,"@id":"__imp_RtlGUIDFromString"}
 {"/rva":131168,"/size":80,"/vaddr":6442582112,"@id":"_alloca_probe"}

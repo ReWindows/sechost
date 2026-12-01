@@ -1,5 +1,5 @@
-{"/rva":488072,"/size":0,"/vaddr":6442939016,"@id":"??_C@_0BA@COKNPACC@I_RpcSNCHOption@"}
-{"/rva":488280,"/size":0,"/vaddr":6442939224,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs@"}
+{"/rva":488232,"/size":0,"/vaddr":6442939176,"@id":"??_C@_0BA@COKNPACC@I_RpcSNCHOption@"}
+{"/rva":488440,"/size":0,"/vaddr":6442939384,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs@"}
 {"/rva":131296,"/size":16,"/vaddr":6442582240,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":409960,"/size":64,"/vaddr":6442860904,"@id":"?IsValidIdChar@@YAHG@Z"}
 {"/rva":370592,"/size":0,"/vaddr":6442821536,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
@@ -8,7 +8,7 @@
 {"/rva":182320,"/size":160,"/vaddr":6442633264,"@id":"LsaLookupClientGrowTranslatedSidsList"}
 {"/procedure_size":39,"/rva":400244,"/size":39,"/vaddr":6442851188,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate>::InternalRelease"}
 {"/rva":98192,"/size":576,"/vaddr":6442549136,"@id":"QuerySecurityDescriptorValue"}
-{"/rva":571624,"/size":0,"/vaddr":6443022568,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_l1_1_0_dll"}
-{"/rva":477056,"/size":0,"/vaddr":6442928000,"@id":"__imp__i64tow_s"}
+{"/rva":571880,"/size":0,"/vaddr":6443022824,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_l1_1_0_dll"}
+{"/rva":477216,"/size":0,"/vaddr":6442928160,"@id":"__imp__i64tow_s"}
 {"/rva":120928,"/size":139,"/vaddr":6442571872,"@id":"__imp_load_EtwLogSysConfigRundown"}
 {"/rva":120536,"/size":18,"/vaddr":6442571480,"@id":"__imp_load_WindowsGetStringRawBuffer"}
