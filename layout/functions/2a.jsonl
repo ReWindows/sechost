@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164640,"/size":144,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95056,"/size":16,"@id":"?MulDiv@WARBIRD_DELAY_LOAD@@YAHHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89956,"/size":322,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322240,"/size":696,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370524,"/size":34,"@id":"CredProfileLoadedEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107520,"/size":12,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77836,"/size":196,"@id":"LsapCreateBindingHandleForLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115435,"/size":34,"@id":"QueryServiceConfigA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162904,"/size":144,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89828,"/size":322,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320496,"/size":696,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368268,"/size":34,"@id":"CredProfileLoadedEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105716,"/size":12,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77692,"/size":196,"@id":"LsapCreateBindingHandleForLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113643,"/size":34,"@id":"QueryServiceConfigA$filt$0"}

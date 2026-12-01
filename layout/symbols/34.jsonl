@@ -1,11 +1,11 @@
-{"/rva":569324,"/size":0,"/vaddr":6443020268,"@id":"??_C@_13GEEGGHPK@?$AA?$DM@"}
-{"/rva":569772,"/size":0,"/vaddr":6443020716,"@id":"??_C@_15MNFENLNH@?$AAT?$AAD@"}
-{"/rva":580048,"/size":0,"/vaddr":6443030992,"@id":"??_C@_1BG@NIBOEEAH@?$AAs?$AAo?$AAm?$AAe?$AAt?$AAh?$AAi?$AAn?$AAg?$AAs@"}
-{"/rva":330616,"/size":52,"/vaddr":6442781560,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":336316,"/size":176,"/vaddr":6442787260,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/rva":414764,"/size":52,"/vaddr":6442865708,"@id":"?_Xinvalid_argument@std@@YAXPEBD@Z"}
-{"/rva":372112,"/size":333,"/vaddr":6442823056,"@id":"CredRestoreCredentials"}
-{"/procedure_size":34,"/rva":113793,"/size":34,"/vaddr":6442564737,"@id":"EnumServicesStatusExW$filt$0"}
+{"/rva":569164,"/size":0,"/vaddr":6443020108,"@id":"??_C@_13GEEGGHPK@?$AA?$DM@"}
+{"/rva":569612,"/size":0,"/vaddr":6443020556,"@id":"??_C@_15MNFENLNH@?$AAT?$AAD@"}
+{"/rva":579872,"/size":0,"/vaddr":6443030816,"@id":"??_C@_1BG@NIBOEEAH@?$AAs?$AAo?$AAm?$AAe?$AAt?$AAh?$AAi?$AAn?$AAg?$AAs@"}
+{"/rva":340928,"/size":52,"/vaddr":6442791872,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":346252,"/size":176,"/vaddr":6442797196,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/rva":412508,"/size":52,"/vaddr":6442863452,"@id":"?_Xinvalid_argument@std@@YAXPEBD@Z"}
+{"/rva":369856,"/size":333,"/vaddr":6442820800,"@id":"CredRestoreCredentials"}
+{"/procedure_size":34,"/rva":112001,"/size":34,"/vaddr":6442562945,"@id":"EnumServicesStatusExW$filt$0"}
 {"/rva":515144,"/size":0,"/vaddr":6442966088,"@id":"__imp_CreateEventExW"}
-{"/rva":531024,"/size":0,"/vaddr":6442981968,"@id":"__real@43e0000000000000"}
-{"/procedure_size":25,"/rva":4528,"/size":25,"/vaddr":6442455472,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/rva":530976,"/size":0,"/vaddr":6442981920,"@id":"__real@43e0000000000000"}
+{"/procedure_size":25,"/rva":4560,"/size":25,"/vaddr":6442455504,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
