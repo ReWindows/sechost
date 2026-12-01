@@ -1,11 +1,11 @@
-{"/rva":402916,"/size":0,"/vaddr":6442853860,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":131840,"/size":16,"/vaddr":6442582784,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":107296,"/size":144,"/vaddr":6442558240,"@id":"AuditQueryPerUserPolicy"}
+{"/rva":403156,"/size":0,"/vaddr":6442854100,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":132448,"/size":16,"/vaddr":6442583392,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":107568,"/size":144,"/vaddr":6442558512,"@id":"AuditQueryPerUserPolicy"}
 {"/rva":61220,"/size":316,"/vaddr":6442512164,"@id":"CredpConvertCredentials"}
-{"/rva":192712,"/size":452,"/vaddr":6442643656,"@id":"DecodeAttributeName"}
-{"/rva":293168,"/size":432,"/vaddr":6442744112,"@id":"LocalRpcBindingCreateWithSecurity"}
+{"/rva":192936,"/size":452,"/vaddr":6442643880,"@id":"DecodeAttributeName"}
+{"/rva":293408,"/size":432,"/vaddr":6442744352,"@id":"LocalRpcBindingCreateWithSecurity"}
 {"/rva":60452,"/size":104,"/vaddr":6442511396,"@id":"LsapCreateNullTerminatedServerName"}
-{"/rva":612172,"/size":0,"/vaddr":6443063116,"@id":"RootDomInited"}
+{"/rva":612188,"/size":0,"/vaddr":6443063132,"@id":"RootDomInited"}
 {"/rva":610360,"/size":0,"/vaddr":6443061304,"@id":"__hmod__ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":480528,"/size":0,"/vaddr":6442931472,"@id":"__imp__ultow_s"}
 {"/rva":610400,"/size":0,"/vaddr":6443061344,"@id":"gDnsDomainSidLookup"}
