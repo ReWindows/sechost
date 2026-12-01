@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":59040,"/size":65,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69656,"/size":360,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60932,"/size":164,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170592,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388948,"/size":2532,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401444,"/size":56,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357360,"/size":184,"@id":"LsaStorePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359972,"/size":248,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170912,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389268,"/size":2532,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401764,"/size":56,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357680,"/size":184,"@id":"LsaStorePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360292,"/size":248,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4960,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

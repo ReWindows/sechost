@@ -1,10 +1,11 @@
-{"/rva":164716,"/size":32,"/vaddr":6442615660,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":579568,"/size":0,"/vaddr":6443030512,"@id":"??_C@_1BE@MNHOIDFP@?$AAn?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
+{"/rva":165036,"/size":32,"/vaddr":6442615980,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":579584,"/size":0,"/vaddr":6443030528,"@id":"??_C@_1BE@MNHOIDFP@?$AAn?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
+{"/rva":379360,"/size":48,"/vaddr":6442830304,"@id":"?CreateDIBSection@WARBIRD_DELAY_LOAD@@YAPEAUHBITMAP__@@PEAUHDC__@@PEBUtagBITMAPINFO@@IPEAPEAXPEAXK@Z"}
 {"/rva":58904,"/size":0,"/vaddr":6442509848,"@id":"?EtwpGetCurrentBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
 {"/rva":47656,"/size":0,"/vaddr":6442498600,"@id":"?EtwpSendUmLogRequest@@YAKW4ETWTRACECONTROLCODE@@PEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":571216,"/size":0,"/vaddr":6443022160,"@id":"DefaultTraceSecurityGuid"}
+{"/rva":571232,"/size":0,"/vaddr":6443022176,"@id":"DefaultTraceSecurityGuid"}
 {"/rva":514840,"/size":0,"/vaddr":6442965784,"@id":"__imp_GetProcessMitigationPolicy"}
 {"/rva":667656,"/size":0,"/vaddr":6443118600,"@id":"__imp_SystemFunction004"}
 {"/rva":644272,"/size":0,"/vaddr":6443095216,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
-{"/rva":109017,"/size":12,"/vaddr":6442559961,"@id":"memcpy"}
-{"/rva":102456,"/size":248,"/vaddr":6442553400,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":109341,"/size":12,"/vaddr":6442560285,"@id":"memcpy"}
+{"/rva":102480,"/size":252,"/vaddr":6442553424,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

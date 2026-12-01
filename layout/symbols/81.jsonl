@@ -1,7 +1,9 @@
-{"/rva":381680,"/size":232,"/vaddr":6442832624,"@id":"?GetContainerInfo@@YAJPEBVIsolationContainer@@PEAU_ISOLATION_CONTAINER@@_K@Z"}
-{"/rva":109648,"/size":0,"/vaddr":6442560592,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/procedure_size":34,"/rva":309436,"/size":34,"/vaddr":6442760380,"@id":"GetServiceDirectory$filt$0"}
+{"/rva":382000,"/size":232,"/vaddr":6442832944,"@id":"?GetContainerInfo@@YAJPEBVIsolationContainer@@PEAU_ISOLATION_CONTAINER@@_K@Z"}
+{"/rva":109968,"/size":0,"/vaddr":6442560912,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/rva":380320,"/size":48,"/vaddr":6442831264,"@id":"?GetTickCount64@WARBIRD_DELAY_LOAD@@YA_KXZ"}
+{"/rva":645176,"/size":0,"/vaddr":6443096120,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_reporting"}
+{"/procedure_size":34,"/rva":309756,"/size":34,"/vaddr":6442760700,"@id":"GetServiceDirectory$filt$0"}
 {"/procedure_size":236,"/rva":38048,"/size":236,"/vaddr":6442488992,"@id":"HandleDeviceHandleEvents"}
-{"/rva":310272,"/size":195,"/vaddr":6442761216,"@id":"I_ScSendTSMessage"}
+{"/rva":310592,"/size":195,"/vaddr":6442761536,"@id":"I_ScSendTSMessage"}
 {"/rva":514384,"/size":0,"/vaddr":6442965328,"@id":"__imp_CreateFileW"}
 {"/rva":97031,"/size":13,"/vaddr":6442547975,"@id":"_initterm"}
