@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38244,"/size":56,"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420088,"/size":64,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204792,"/size":65536,"@id":"CreateSystemCapabilitySecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336576,"/size":156,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426632,"/size":64,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211016,"/size":65536,"@id":"CreateSystemCapabilitySecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342800,"/size":156,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132422,"/size":28,"@id":"LsaRetrievePrivateDataAes$filt$0"}

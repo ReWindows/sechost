@@ -1,12 +1,11 @@
-{"/rva":435592,"/size":0,"/vaddr":6442886536,"@id":"??_7XmlText@@6B@"}
-{"/rva":532148,"/size":0,"/vaddr":6442983092,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL?$AA?$AA@"}
-{"/rva":495808,"/size":0,"/vaddr":6442946752,"@id":"??_C@_1CI@ONNLFMCD@?$AAs?$AAt?$AAa?$AAn?$AAd?$AAa?$AAr?$AAd?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":133232,"/size":16,"/vaddr":6442584176,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
-{"/rva":410616,"/size":0,"/vaddr":6442861560,"@id":"?InternalRelease@?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":352816,"/size":0,"/vaddr":6442803760,"@id":"?InvalidateRect@WARBIRD_DELAY_LOAD@@YAHPEAUHWND__@@PEBUtagRECT@@H@Z"}
+{"/rva":443784,"/size":0,"/vaddr":6442894728,"@id":"??_7XmlText@@6B@"}
+{"/rva":543012,"/size":0,"/vaddr":6442993956,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL?$AA?$AA@"}
+{"/rva":505520,"/size":0,"/vaddr":6442956464,"@id":"??_C@_1CI@ONNLFMCD@?$AAs?$AAt?$AAa?$AAn?$AAd?$AAa?$AAr?$AAd?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
+{"/rva":139520,"/size":16,"/vaddr":6442590464,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
+{"/rva":417160,"/size":0,"/vaddr":6442868104,"@id":"?InternalRelease@?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":42324,"/size":48,"/vaddr":6442493268,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":342624,"/size":253,"/vaddr":6442793568,"@id":"AuditEnumerateCategories"}
+{"/rva":349168,"/size":253,"/vaddr":6442800112,"@id":"AuditEnumerateCategories"}
 {"/rva":30480,"/size":808,"/vaddr":6442481424,"@id":"LookupAccountSidInternal"}
-{"/rva":484208,"/size":0,"/vaddr":6442935152,"@id":"__imp_CloseThreadpoolTimer"}
-{"/rva":129324,"/size":29,"/vaddr":6442580268,"@id":"atexit"}
+{"/rva":493848,"/size":0,"/vaddr":6442944792,"@id":"__imp_CloseThreadpoolTimer"}
+{"/rva":129388,"/size":29,"/vaddr":6442580332,"@id":"atexit"}
 {"/procedure_size":77,"/rva":93412,"/size":77,"/vaddr":6442544356,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>"}

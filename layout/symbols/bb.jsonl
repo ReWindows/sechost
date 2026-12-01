@@ -1,8 +1,8 @@
-{"/rva":344384,"/size":106,"/vaddr":6442795328,"@id":"AuditSetPerUserPolicy"}
-{"/procedure_size":28,"/rva":350089,"/size":28,"/vaddr":6442801033,"@id":"CredWriteA$filt$0"}
-{"/rva":612392,"/size":0,"/vaddr":6443063336,"@id":"LsaLookupClientSidCacheEnabled"}
+{"/rva":350928,"/size":106,"/vaddr":6442801872,"@id":"AuditSetPerUserPolicy"}
+{"/procedure_size":28,"/rva":356633,"/size":28,"/vaddr":6442807577,"@id":"CredWriteA$filt$0"}
+{"/rva":624680,"/size":0,"/vaddr":6443075624,"@id":"LsaLookupClientSidCacheEnabled"}
 {"/rva":44528,"/size":256,"/vaddr":6442495472,"@id":"SetServiceStatus"}
-{"/rva":585112,"/size":0,"/vaddr":6443036056,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
-{"/rva":485344,"/size":0,"/vaddr":6442936288,"@id":"__imp_NtSetEvent"}
-{"/rva":485072,"/size":0,"/vaddr":6442936016,"@id":"__imp_RtlAcquireSRWLockShared"}
-{"/rva":130614,"/size":0,"/vaddr":6442581558,"@id":"__tailMerge_api_ms_win_security_base_private_l1_1_1_dll"}
+{"/rva":596536,"/size":0,"/vaddr":6443047480,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":494960,"/size":0,"/vaddr":6442945904,"@id":"__imp_NtSetEvent"}
+{"/rva":494688,"/size":0,"/vaddr":6442945632,"@id":"__imp_RtlAcquireSRWLockShared"}
+{"/rva":130678,"/size":0,"/vaddr":6442581622,"@id":"__tailMerge_api_ms_win_security_base_private_l1_1_1_dll"}

@@ -1,14 +1,15 @@
-{"/rva":399768,"/size":228,"/vaddr":6442850712,"@id":"??0?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@QEAA@AEBU?$DefaultEqualityPredicate@PEAUHSTRING__@@@1234@Upermission@01234@@Z"}
-{"/rva":494408,"/size":0,"/vaddr":6442945352,"@id":"??_C@_1DE@HABLHOGF@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAc?$AAh?$AAi?$AAl?$AAd?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAc?$AAr?$AAe?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":354924,"/size":60,"/vaddr":6442805868,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/rva":411760,"/size":144,"/vaddr":6442862704,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":406312,"/size":228,"/vaddr":6442857256,"@id":"??0?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@QEAA@AEBU?$DefaultEqualityPredicate@PEAUHSTRING__@@@1234@Upermission@01234@@Z"}
+{"/rva":504120,"/size":0,"/vaddr":6442955064,"@id":"??_C@_1DE@HABLHOGF@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAc?$AAh?$AAi?$AAl?$AAd?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAc?$AAr?$AAe?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":361468,"/size":60,"/vaddr":6442812412,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/rva":418304,"/size":144,"/vaddr":6442869248,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":32224,"/size":164,"/vaddr":6442483168,"@id":"?ReportUsageToService@?$Feature@U__WilFeatureTraits_Feature_DeclarativeIsolation@@@wil@@CAX_NW4ReportingKind@2@_K@Z"}
-{"/rva":318332,"/size":344,"/vaddr":6442769276,"@id":"?ScAddCreatedDeletedServiceNames@@YAXPEAU_SCC_NOTIFY_BLOCK@@PEAPEAGK@Z"}
-{"/rva":379204,"/size":140,"/vaddr":6442830148,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@@Z"}
-{"/rva":612032,"/size":0,"/vaddr":6443062976,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
-{"/rva":429476,"/size":44,"/vaddr":6442880420,"@id":"?iteratorNext@XmlNodeSet@@QEAAPEAVXmlNode@@PEAPEAX@Z"}
-{"/procedure_size":211,"/rva":396752,"/size":211,"/vaddr":6442847696,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate>"}
-{"/rva":324768,"/size":276,"/vaddr":6442775712,"@id":"SetTraceCallback"}
-{"/rva":130566,"/size":18,"/vaddr":6442581510,"@id":"__imp_load_RoOriginateError"}
+{"/rva":324556,"/size":344,"/vaddr":6442775500,"@id":"?ScAddCreatedDeletedServiceNames@@YAXPEAU_SCC_NOTIFY_BLOCK@@PEAPEAGK@Z"}
+{"/rva":385748,"/size":140,"/vaddr":6442836692,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@@Z"}
+{"/rva":624320,"/size":0,"/vaddr":6443075264,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
+{"/rva":436020,"/size":44,"/vaddr":6442886964,"@id":"?iteratorNext@XmlNodeSet@@QEAAPEAVXmlNode@@PEAPEAX@Z"}
+{"/rva":131640,"/size":128,"/vaddr":6442582584,"@id":"EvaluateCurrentStateFromRegistry"}
+{"/procedure_size":211,"/rva":403296,"/size":211,"/vaddr":6442854240,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate>"}
+{"/rva":330992,"/size":276,"/vaddr":6442781936,"@id":"SetTraceCallback"}
+{"/rva":130630,"/size":18,"/vaddr":6442581574,"@id":"__imp_load_RoOriginateError"}
 {"/procedure_size":215,"/rva":92080,"/size":215,"/vaddr":6442543024,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Copy"}
-{"/rva":483280,"/size":0,"/vaddr":6442934224,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":492880,"/size":0,"/vaddr":6442943824,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

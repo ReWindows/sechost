@@ -6,3 +6,4 @@
 {"@id":"GetNormalizedObjectPath","symbol_ids":["GetNormalizedObjectPath"]}
 {"@id":"LsaICLookupSidsWithCreds","symbol_ids":["LsaICLookupSidsWithCreds"]}
 {"@id":"LsaLookupClientInitializeSidCacheLock","symbol_ids":["LsaLookupClientInitializeSidCacheLock"]}
+{"@id":"LsapCrDecryptDataWithAES","symbol_ids":["LsapCrDecryptDataWithAES"]}

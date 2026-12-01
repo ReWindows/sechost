@@ -1,6 +1,6 @@
-{"/rva":532188,"/size":0,"/vaddr":6442983132,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
-{"/rva":496360,"/size":0,"/vaddr":6442947304,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/procedure_size":211,"/rva":396312,"/size":211,"/vaddr":6442847256,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>"}
-{"/rva":328720,"/size":1248,"/vaddr":6442779664,"@id":"StartTraceA"}
-{"/rva":484320,"/size":0,"/vaddr":6442935264,"@id":"__imp_EventSetInformation"}
-{"/rva":130355,"/size":18,"/vaddr":6442581299,"@id":"__imp_load_WindowsCreateStringReference"}
+{"/rva":543052,"/size":0,"/vaddr":6442993996,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
+{"/rva":506072,"/size":0,"/vaddr":6442957016,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/procedure_size":211,"/rva":402856,"/size":211,"/vaddr":6442853800,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>"}
+{"/rva":334944,"/size":1248,"/vaddr":6442785888,"@id":"StartTraceA"}
+{"/rva":493912,"/size":0,"/vaddr":6442944856,"@id":"__imp_EventSetInformation"}
+{"/rva":130419,"/size":18,"/vaddr":6442581363,"@id":"__imp_load_WindowsCreateStringReference"}
