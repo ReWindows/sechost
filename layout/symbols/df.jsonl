@@ -1,14 +1,14 @@
-{"/rva":532664,"/size":0,"/vaddr":6442983608,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO@"}
-{"/rva":526464,"/size":0,"/vaddr":6442977408,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
-{"/rva":403828,"/size":76,"/vaddr":6442854772,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":528568,"/size":0,"/vaddr":6442979512,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO@"}
+{"/rva":522368,"/size":0,"/vaddr":6442973312,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
+{"/rva":402420,"/size":76,"/vaddr":6442853364,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
 {"/rva":150640,"/size":0,"/vaddr":6442601584,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@_K@Z"}
-{"/rva":412132,"/size":40,"/vaddr":6442863076,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXXZ"}
-{"/procedure_size":34,"/rva":453884,"/size":34,"/vaddr":6442904828,"@id":"ControlServiceExW$filt$0"}
-{"/rva":362928,"/size":292,"/vaddr":6442813872,"@id":"LsaRetrievePrivateData"}
+{"/rva":410724,"/size":40,"/vaddr":6442861668,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":452476,"/size":34,"/vaddr":6442903420,"@id":"ControlServiceExW$filt$0"}
+{"/rva":361520,"/size":292,"/vaddr":6442812464,"@id":"LsaRetrievePrivateData"}
 {"/procedure_size":112,"/rva":50592,"/size":112,"/vaddr":6442501536,"@id":"NotifyEventSubscriber"}
 {"/procedure_size":120,"/rva":148080,"/size":120,"/vaddr":6442599024,"@id":"RtlStringCopyWorkerW"}
-{"/rva":672288,"/size":0,"/vaddr":6443123232,"@id":"__imp_BCryptOpenAlgorithmProvider"}
-{"/rva":516136,"/size":0,"/vaddr":6442967080,"@id":"__imp_CloseThreadpoolWork"}
+{"/rva":668192,"/size":0,"/vaddr":6443119136,"@id":"__imp_BCryptOpenAlgorithmProvider"}
+{"/rva":512040,"/size":0,"/vaddr":6442962984,"@id":"__imp_CloseThreadpoolWork"}
 {"/rva":174091,"/size":18,"/vaddr":6442625035,"@id":"__imp_load_RpcImpersonateClient"}
 {"/rva":174127,"/size":18,"/vaddr":6442625071,"@id":"__imp_load_RpcRevertToSelf"}
 {"/procedure_size":16,"/rva":168820,"/size":16,"/vaddr":6442619764,"@id":"tlx::make_undo<<lambda_089337a360e01ae66147e22954d130f5> >"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119952,"/size":72,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181428,"/size":260,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12300,"/size":44,"@id":"?_Uninit@?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405412,"/size":100,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404004,"/size":100,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75936,"/size":320,"@id":"ConvertSidToStringSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453080,"/size":34,"@id":"CredEnumerateW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451672,"/size":34,"@id":"CredEnumerateW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114880,"/size":448,"@id":"CredpConvertOneCredentialSize"}

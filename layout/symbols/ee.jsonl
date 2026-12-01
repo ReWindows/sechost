@@ -1,8 +1,8 @@
-{"/rva":583856,"/size":0,"/vaddr":6443034800,"@id":"??_C@_1FG@BAECOMFL@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
+{"/rva":579760,"/size":0,"/vaddr":6443030704,"@id":"??_C@_1FG@BAECOMFL@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
 {"/rva":323292,"/size":320,"/vaddr":6442774236,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/rva":352232,"/size":144,"/vaddr":6442803176,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ProcessTraceZeroFillPartialReads@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":340048,"/size":544,"/vaddr":6442790992,"@id":"EventAccessControl"}
-{"/rva":517232,"/size":0,"/vaddr":6442968176,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":34,"/rva":453650,"/size":34,"/vaddr":6442904594,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/rva":351180,"/size":144,"/vaddr":6442802124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ProcessTraceZeroFillPartialReads@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":340032,"/size":544,"/vaddr":6442790976,"@id":"EventAccessControl"}
+{"/rva":513136,"/size":0,"/vaddr":6442964080,"@id":"__imp_NtWaitForMultipleObjects"}
+{"/procedure_size":34,"/rva":452242,"/size":34,"/vaddr":6442903186,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
 {"/procedure_size":21,"/rva":317888,"/size":21,"/vaddr":6442768832,"@id":"tlx::_UndoSolo<<lambda_2e7fb4f197e87187578723c2e158430c> >::~_UndoSolo<<lambda_2e7fb4f197e87187578723c2e158430c> >"}
-{"/rva":613200,"/size":0,"/vaddr":6443064144,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/rva":609024,"/size":0,"/vaddr":6443059968,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

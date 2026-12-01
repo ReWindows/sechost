@@ -1,10 +1,10 @@
 {"/rva":108464,"/size":192,"/vaddr":6442559408,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":345620,"/size":404,"/vaddr":6442796564,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
+{"/rva":345604,"/size":404,"/vaddr":6442796548,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
 {"/rva":25632,"/size":224,"/vaddr":6442476576,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
 {"/rva":183488,"/size":216,"/vaddr":6442634432,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":391816,"/size":2340,"/vaddr":6442842760,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
-{"/rva":404320,"/size":56,"/vaddr":6442855264,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
-{"/rva":364464,"/size":172,"/vaddr":6442815408,"@id":"LsaStorePrivateData"}
-{"/rva":367908,"/size":264,"/vaddr":6442818852,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/rva":390408,"/size":2340,"/vaddr":6442841352,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/rva":402912,"/size":56,"/vaddr":6442853856,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":363056,"/size":172,"/vaddr":6442814000,"@id":"LsaStorePrivateData"}
+{"/rva":366500,"/size":264,"/vaddr":6442817444,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
 {"/procedure_size":21,"/rva":317916,"/size":21,"/vaddr":6442768860,"@id":"tlx::_UndoSolo<<lambda_5dcf4ad2a647d2a4e20c6db6faa6070b> >::~_UndoSolo<<lambda_5dcf4ad2a647d2a4e20c6db6faa6070b> >"}
-{"/procedure_size":12,"/rva":455536,"/size":12,"/vaddr":6442906480,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":12,"/rva":454128,"/size":12,"/vaddr":6442905072,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
