@@ -1,7 +1,7 @@
 {"/rva":260460,"/size":0,"/vaddr":6442711404,"@id":"??_C@_13HADIAKP@?$AAS?$AA?$AA@"}
-{"/procedure_size":28,"/rva":198109,"/size":28,"/vaddr":6442649053,"@id":"CredRestoreCredentials$filt$0"}
-{"/procedure_size":28,"/rva":188167,"/size":28,"/vaddr":6442639111,"@id":"LsaRetrievePrivateData_Old$filt$1"}
-{"/rva":184920,"/size":260,"/vaddr":6442635864,"@id":"LsapCreateBindingHandleForLookup"}
-{"/rva":104064,"/size":32,"/vaddr":6442555008,"@id":"__imp_load_SystemFunction041"}
-{"/rva":102560,"/size":336,"/vaddr":6442553504,"@id":"__report_gsfailure"}
+{"/procedure_size":28,"/rva":198813,"/size":28,"/vaddr":6442649757,"@id":"CredRestoreCredentials$filt$0"}
+{"/procedure_size":28,"/rva":188871,"/size":28,"/vaddr":6442639815,"@id":"LsaRetrievePrivateData_Old$filt$1"}
+{"/rva":185624,"/size":260,"/vaddr":6442636568,"@id":"LsapCreateBindingHandleForLookup"}
+{"/rva":104352,"/size":32,"/vaddr":6442555296,"@id":"__imp_load_SystemFunction041"}
+{"/rva":102848,"/size":336,"/vaddr":6442553792,"@id":"__report_gsfailure"}
 {"/rva":364584,"/size":0,"/vaddr":6442815528,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLA"}

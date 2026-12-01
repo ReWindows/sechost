@@ -1,6 +1,6 @@
-{"/rva":173328,"/size":1668,"/vaddr":6442624272,"@id":"ControlTraceA"}
-{"/rva":198336,"/size":227,"/vaddr":6442649280,"@id":"CredWriteDomainCredentialsA"}
-{"/rva":180848,"/size":692,"/vaddr":6442631792,"@id":"EtwpSetOrAddAce"}
-{"/rva":187528,"/size":258,"/vaddr":6442638472,"@id":"LsaRetrievePrivateDataAes"}
+{"/rva":174000,"/size":1668,"/vaddr":6442624944,"@id":"ControlTraceA"}
+{"/rva":199040,"/size":227,"/vaddr":6442649984,"@id":"CredWriteDomainCredentialsA"}
+{"/rva":181548,"/size":692,"/vaddr":6442632492,"@id":"EtwpSetOrAddAce"}
+{"/rva":188232,"/size":258,"/vaddr":6442639176,"@id":"LsaRetrievePrivateDataAes"}
 {"/rva":256600,"/size":0,"/vaddr":6442707544,"@id":"__imp_I_RpcMapWin32Status"}
 {"/rva":258120,"/size":0,"/vaddr":6442709064,"@id":"__imp_RtlCheckTokenMembershipEx"}
