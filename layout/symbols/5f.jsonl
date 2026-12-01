@@ -1,10 +1,10 @@
 {"/rva":5316,"/size":200,"/vaddr":6442456260,"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@@Z"}
 {"/rva":466040,"/size":0,"/vaddr":6442916984,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@@"}
-{"/rva":420608,"/size":80,"/vaddr":6442871552,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":328980,"/size":256,"/vaddr":6442779924,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/rva":420512,"/size":80,"/vaddr":6442871456,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":328884,"/size":256,"/vaddr":6442779828,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/rva":644192,"/size":0,"/vaddr":6443095136,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
-{"/rva":379840,"/size":160,"/vaddr":6442830784,"@id":"CredIsProtectedA"}
-{"/rva":197968,"/size":84,"/vaddr":6442648912,"@id":"LocalGetReferencedTokenTypesForCondition"}
-{"/rva":368872,"/size":204,"/vaddr":6442819816,"@id":"LsapFallBackIsAllowed"}
-{"/rva":339792,"/size":768,"/vaddr":6442790736,"@id":"OpenTraceFromRealTimeLoggerWithAllocationOptions"}
+{"/rva":379744,"/size":160,"/vaddr":6442830688,"@id":"CredIsProtectedA"}
+{"/rva":197872,"/size":84,"/vaddr":6442648816,"@id":"LocalGetReferencedTokenTypesForCondition"}
+{"/rva":368776,"/size":204,"/vaddr":6442819720,"@id":"LsapFallBackIsAllowed"}
+{"/rva":339696,"/size":768,"/vaddr":6442790640,"@id":"OpenTraceFromRealTimeLoggerWithAllocationOptions"}
 {"/rva":512920,"/size":0,"/vaddr":6442963864,"@id":"__imp_wcsrchr"}

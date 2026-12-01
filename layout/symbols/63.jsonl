@@ -1,10 +1,10 @@
 {"/rva":527216,"/size":0,"/vaddr":6442978160,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":335096,"/size":68,"/vaddr":6442786040,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
-{"/rva":182156,"/size":84,"/vaddr":6442633100,"@id":"?WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z"}
-{"/rva":389116,"/size":40,"/vaddr":6442840060,"@id":"?end@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA?AV?$_String_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@XZ"}
-{"/rva":371584,"/size":48,"/vaddr":6442822528,"@id":"LsapCreateLspPrivateDataBindingHandle"}
+{"/rva":335000,"/size":68,"/vaddr":6442785944,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
+{"/rva":182060,"/size":84,"/vaddr":6442633004,"@id":"?WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z"}
+{"/rva":389020,"/size":40,"/vaddr":6442839964,"@id":"?end@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA?AV?$_String_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@XZ"}
+{"/rva":371488,"/size":48,"/vaddr":6442822432,"@id":"LsapCreateLspPrivateDataBindingHandle"}
 {"/rva":606552,"/size":0,"/vaddr":6443057496,"@id":"__DELAY_IMPORT_DESCRIPTOR_userenv_dll"}
-{"/rva":452560,"/size":0,"/vaddr":6442903504,"@id":"__chkstk"}
+{"/rva":452464,"/size":0,"/vaddr":6442903408,"@id":"__chkstk"}
 {"/rva":664064,"/size":0,"/vaddr":6443115008,"@id":"__imp_BCryptEncrypt"}
 {"/rva":513728,"/size":0,"/vaddr":6442964672,"@id":"__imp_GetProcessTimes"}
 {"/rva":514040,"/size":0,"/vaddr":6442964984,"@id":"__imp_OpenSemaphoreW"}

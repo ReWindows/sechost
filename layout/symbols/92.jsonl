@@ -1,9 +1,9 @@
-{"/rva":411876,"/size":60,"/vaddr":6442862820,"@id":"??1?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
+{"/rva":411780,"/size":60,"/vaddr":6442862724,"@id":"??1?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
 {"/rva":644320,"/size":0,"/vaddr":6443095264,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":97708,"/size":388,"/vaddr":6442548652,"@id":"CacheDomainAndDnsDomainSids"}
+{"/rva":95196,"/size":388,"/vaddr":6442546140,"@id":"CacheDomainAndDnsDomainSids"}
 {"/rva":518512,"/size":0,"/vaddr":6442969456,"@id":"KernelRundownGuid"}
-{"/rva":156480,"/size":20,"/vaddr":6442607424,"@id":"NotifyServiceStatusChangeW"}
-{"/rva":173712,"/size":18,"/vaddr":6442624656,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
-{"/rva":171223,"/size":18,"/vaddr":6442622167,"@id":"__imp_load_RpcBindingFromStringBindingW"}
-{"/rva":171595,"/size":18,"/vaddr":6442622539,"@id":"__imp_load_RpcSmDestroyClientContext"}
+{"/rva":156384,"/size":20,"/vaddr":6442607328,"@id":"NotifyServiceStatusChangeW"}
+{"/rva":173616,"/size":18,"/vaddr":6442624560,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
+{"/rva":171127,"/size":18,"/vaddr":6442622071,"@id":"__imp_load_RpcBindingFromStringBindingW"}
+{"/rva":171499,"/size":18,"/vaddr":6442622443,"@id":"__imp_load_RpcSmDestroyClientContext"}
 {"/procedure_size":12,"/rva":9232,"/size":12,"/vaddr":6442460176,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

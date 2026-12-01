@@ -1,9 +1,9 @@
 {"/rva":28144,"/size":192,"/vaddr":6442479088,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":355228,"/size":404,"/vaddr":6442806172,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
-{"/rva":140428,"/size":164,"/vaddr":6442591372,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
-{"/rva":179328,"/size":168,"/vaddr":6442630272,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":394700,"/size":2328,"/vaddr":6442845644,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
-{"/rva":407244,"/size":56,"/vaddr":6442858188,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
-{"/rva":366960,"/size":172,"/vaddr":6442817904,"@id":"LsaStorePrivateData"}
-{"/rva":370332,"/size":264,"/vaddr":6442821276,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/rva":355132,"/size":404,"/vaddr":6442806076,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
+{"/rva":137916,"/size":164,"/vaddr":6442588860,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
+{"/rva":179232,"/size":168,"/vaddr":6442630176,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/rva":394604,"/size":2328,"/vaddr":6442845548,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/rva":407148,"/size":56,"/vaddr":6442858092,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":366864,"/size":172,"/vaddr":6442817808,"@id":"LsaStorePrivateData"}
+{"/rva":370236,"/size":264,"/vaddr":6442821180,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
 {"/procedure_size":12,"/rva":9264,"/size":12,"/vaddr":6442460208,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

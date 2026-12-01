@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":387456,"/size":56,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148832,"/size":336,"@id":"ControlServiceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453888,"/size":34,"@id":"CredWriteW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186848,"/size":156,"@id":"LsaLookupClientGrowTranslatedNamesList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454551,"/size":34,"@id":"LsaOpenPolicy$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318960,"/size":96,"@id":"RNotifyServiceStatusChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171945,"/size":18,"@id":"__imp_load_BCryptGenRandom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387360,"/size":56,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147968,"/size":336,"@id":"ControlServiceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453760,"/size":34,"@id":"CredWriteW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186752,"/size":156,"@id":"LsaLookupClientGrowTranslatedNamesList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454423,"/size":34,"@id":"LsaOpenPolicy$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318864,"/size":96,"@id":"RNotifyServiceStatusChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171849,"/size":18,"@id":"__imp_load_BCryptGenRandom"}

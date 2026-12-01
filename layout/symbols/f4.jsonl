@@ -1,10 +1,10 @@
 {"/rva":531104,"/size":0,"/vaddr":6442982048,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
 {"/rva":572232,"/size":0,"/vaddr":6443023176,"@id":"??_C@_1BC@EMKNCMLN@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs@"}
-{"/rva":125056,"/size":240,"/vaddr":6442576000,"@id":"?EtwpRemovePlaybackEngineBufferReference@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":123188,"/size":620,"/vaddr":6442574132,"@id":"?ScNotifyServiceStatusChangeLight@@YAKPEAUSC_HANDLE__@@KPEAU_SERVICE_NOTIFY_2W@@@Z"}
-{"/rva":182372,"/size":112,"/vaddr":6442633316,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
+{"/rva":122544,"/size":240,"/vaddr":6442573488,"@id":"?EtwpRemovePlaybackEngineBufferReference@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":120676,"/size":620,"/vaddr":6442571620,"@id":"?ScNotifyServiceStatusChangeLight@@YAKPEAUSC_HANDLE__@@KPEAU_SERVICE_NOTIFY_2W@@@Z"}
+{"/rva":182276,"/size":112,"/vaddr":6442633220,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
 {"/rva":514328,"/size":0,"/vaddr":6442965272,"@id":"__imp_IsValidSecurityDescriptor"}
 {"/rva":514936,"/size":0,"/vaddr":6442965880,"@id":"__imp_RtlFreeUnicodeString"}
-{"/rva":173586,"/size":18,"/vaddr":6442624530,"@id":"__imp_load_BCryptOpenAlgorithmProvider"}
-{"/procedure_size":25,"/rva":135840,"/size":25,"/vaddr":6442586784,"@id":"`dynamic initializer for 'EtwpGlobalBufferReferenceTable''"}
-{"/procedure_size":25,"/rva":320840,"/size":25,"/vaddr":6442771784,"@id":"tlx::make_undo<<lambda_858dbc7f64c9df410293e87b1de4fc0c> >"}
+{"/rva":173490,"/size":18,"/vaddr":6442624434,"@id":"__imp_load_BCryptOpenAlgorithmProvider"}
+{"/procedure_size":25,"/rva":133328,"/size":25,"/vaddr":6442584272,"@id":"`dynamic initializer for 'EtwpGlobalBufferReferenceTable''"}
+{"/procedure_size":25,"/rva":320744,"/size":25,"/vaddr":6442771688,"@id":"tlx::make_undo<<lambda_858dbc7f64c9df410293e87b1de4fc0c> >"}

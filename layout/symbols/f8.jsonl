@@ -1,12 +1,12 @@
-{"/rva":148536,"/size":0,"/vaddr":6442599480,"@id":"??$_Fill@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@std@@V12@@std@@YAXPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@0@0AEBV10@@Z"}
+{"/rva":147672,"/size":0,"/vaddr":6442598616,"@id":"??$_Fill@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@std@@V12@@std@@YAXPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@0@0AEBV10@@Z"}
 {"/rva":523840,"/size":0,"/vaddr":6442974784,"@id":"??_C@_1HE@EPADLGDB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":154672,"/size":304,"/vaddr":6442605616,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@K@Z"}
+{"/rva":154576,"/size":304,"/vaddr":6442605520,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@K@Z"}
 {"/rva":35168,"/size":320,"/vaddr":6442486112,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":409436,"/size":124,"/vaddr":6442860380,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
-{"/procedure_size":34,"/rva":455677,"/size":34,"/vaddr":6442906621,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/rva":185508,"/size":168,"/vaddr":6442636452,"@id":"LsaLookupClientFindCacheEntryBySid"}
-{"/rva":186544,"/size":112,"/vaddr":6442637488,"@id":"LsaLookupClientGenericTable2Compare"}
-{"/rva":339760,"/size":32,"/vaddr":6442790704,"@id":"OpenTraceFromRealTimeLogger"}
+{"/rva":409340,"/size":124,"/vaddr":6442860284,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
+{"/procedure_size":34,"/rva":455589,"/size":34,"/vaddr":6442906533,"@id":"LsaICLookupNamesWithCreds$filt$0"}
+{"/rva":185412,"/size":168,"/vaddr":6442636356,"@id":"LsaLookupClientFindCacheEntryBySid"}
+{"/rva":186448,"/size":112,"/vaddr":6442637392,"@id":"LsaLookupClientGenericTable2Compare"}
+{"/rva":339664,"/size":32,"/vaddr":6442790608,"@id":"OpenTraceFromRealTimeLogger"}
 {"/rva":513416,"/size":0,"/vaddr":6442964360,"@id":"__imp_LocalFree"}
 {"/rva":514080,"/size":0,"/vaddr":6442965024,"@id":"__imp_Sleep"}
-{"/procedure_size":21,"/rva":322220,"/size":21,"/vaddr":6442773164,"@id":"tlx::_UndoSolo<<lambda_8ab486f344800a74994338705ae940c3> >::~_UndoSolo<<lambda_8ab486f344800a74994338705ae940c3> >"}
+{"/procedure_size":21,"/rva":322124,"/size":21,"/vaddr":6442773068,"@id":"tlx::_UndoSolo<<lambda_8ab486f344800a74994338705ae940c3> >::~_UndoSolo<<lambda_8ab486f344800a74994338705ae940c3> >"}

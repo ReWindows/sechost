@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29928,"/size":2712,"@id":"?EtwpProcessLogHeader@@YAKPEAPEAU_TRACELOG_CONTEXT@@KE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358744,"/size":712,"@id":"?EtwpSetWmiGuidSecurity@@YAKPEAGPEAU_ACL@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426368,"/size":92,"@id":"?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316448,"/size":276,"@id":"?ScGetNotifyThread@@YAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455511,"/size":40,"@id":"CreateServiceEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378464,"/size":288,"@id":"CredReadDomainCredentialsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305680,"/size":160,"@id":"I_ScReparseServiceDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102144,"/size":160,"@id":"LsaLookupOpenLocalPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169676,"/size":28,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358648,"/size":712,"@id":"?EtwpSetWmiGuidSecurity@@YAKPEAGPEAU_ACL@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426272,"/size":92,"@id":"?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316352,"/size":276,"@id":"?ScGetNotifyThread@@YAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455423,"/size":40,"@id":"CreateServiceEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378368,"/size":288,"@id":"CredReadDomainCredentialsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305584,"/size":160,"@id":"I_ScReparseServiceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99632,"/size":160,"@id":"LsaLookupOpenLocalPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169580,"/size":28,"@id":"__report_rangecheckfailure"}
