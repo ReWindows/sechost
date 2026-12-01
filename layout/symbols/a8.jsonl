@@ -1,5 +1,5 @@
 {"/rva":100624,"/size":664,"/vaddr":6442551568,"@id":"ChangeServiceConfigA"}
 {"/rva":21144,"/size":48,"/vaddr":6442472088,"@id":"EtwpValidateBuffer"}
 {"/procedure_size":28,"/rva":105395,"/size":28,"/vaddr":6442556339,"@id":"LsaICLookupNames$filt$2"}
-{"/rva":328004,"/size":0,"/vaddr":6442778948,"@id":"__IMPORT_DESCRIPTOR_bcrypt"}
-{"/rva":258664,"/size":0,"/vaddr":6442709608,"@id":"__imp_EtwProcessPrivateLoggerRequest"}
+{"/rva":327140,"/size":0,"/vaddr":6442778084,"@id":"__IMPORT_DESCRIPTOR_bcrypt"}
+{"/rva":258104,"/size":0,"/vaddr":6442709048,"@id":"__imp_EtwProcessPrivateLoggerRequest"}

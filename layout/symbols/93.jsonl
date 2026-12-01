@@ -1,6 +1,6 @@
 {"/procedure_size":28,"/rva":196291,"/size":28,"/vaddr":6442647235,"@id":"CredGetTargetInfoW$filt$0"}
 {"/rva":196560,"/size":254,"/vaddr":6442647504,"@id":"CredReadA"}
 {"/rva":65728,"/size":32,"/vaddr":6442516672,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/rva":257800,"/size":0,"/vaddr":6442708744,"@id":"__imp_CreateThreadpoolWork"}
-{"/rva":258344,"/size":0,"/vaddr":6442709288,"@id":"__imp_RtlAddAccessAllowedAceEx"}
-{"/rva":258528,"/size":0,"/vaddr":6442709472,"@id":"__imp_RtlRunOnceExecuteOnce"}
+{"/rva":257240,"/size":0,"/vaddr":6442708184,"@id":"__imp_CreateThreadpoolWork"}
+{"/rva":257784,"/size":0,"/vaddr":6442708728,"@id":"__imp_RtlAddAccessAllowedAceEx"}
+{"/rva":257968,"/size":0,"/vaddr":6442708912,"@id":"__imp_RtlRunOnceExecuteOnce"}

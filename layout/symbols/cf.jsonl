@@ -1,6 +1,6 @@
 {"/rva":350392,"/size":0,"/vaddr":6442801336,"@id":"?g_fNotificationInitialized@@3HA"}
 {"/rva":27844,"/size":180,"/vaddr":6442478788,"@id":"CredpAllocStrFromStr"}
 {"/rva":62192,"/size":136,"/vaddr":6442513136,"@id":"StartServiceCtrlDispatcherW"}
-{"/rva":257168,"/size":0,"/vaddr":6442708112,"@id":"__imp_GetDiskFreeSpaceExW"}
-{"/rva":256848,"/size":0,"/vaddr":6442707792,"@id":"__imp_swprintf_s"}
-{"/rva":257272,"/size":0,"/vaddr":6442708216,"@id":"api-ms-win-core-heap-obsolete-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":256608,"/size":0,"/vaddr":6442707552,"@id":"__imp_GetDiskFreeSpaceExW"}
+{"/rva":256288,"/size":0,"/vaddr":6442707232,"@id":"__imp_swprintf_s"}
+{"/rva":256712,"/size":0,"/vaddr":6442707656,"@id":"api-ms-win-core-heap-obsolete-l1-1-0_NULL_THUNK_DATA"}

@@ -5,5 +5,5 @@
 {"/rva":203588,"/size":56,"/vaddr":6442654532,"@id":"LsapCrUnicodeToClearValue"}
 {"/procedure_size":28,"/rva":106131,"/size":28,"/vaddr":6442557075,"@id":"OpenServiceA$filt$0"}
 {"/rva":50704,"/size":1224,"/vaddr":6442501648,"@id":"StartTraceW"}
-{"/rva":257864,"/size":0,"/vaddr":6442708808,"@id":"__imp_GetTokenInformation"}
-{"/rva":256960,"/size":0,"/vaddr":6442707904,"@id":"__imp_qsort_s"}
+{"/rva":257304,"/size":0,"/vaddr":6442708248,"@id":"__imp_GetTokenInformation"}
+{"/rva":256400,"/size":0,"/vaddr":6442707344,"@id":"__imp_qsort_s"}
