@@ -1,5 +1,5 @@
-{"/rva":194016,"/size":106,"/vaddr":6442644960,"@id":"AuditSetPerUserPolicy"}
-{"/procedure_size":28,"/rva":199481,"/size":28,"/vaddr":6442650425,"@id":"CredWriteA$filt$0"}
+{"/rva":194000,"/size":106,"/vaddr":6442644944,"@id":"AuditSetPerUserPolicy"}
+{"/procedure_size":28,"/rva":199465,"/size":28,"/vaddr":6442650409,"@id":"CredWriteA$filt$0"}
 {"/rva":347952,"/size":0,"/vaddr":6442798896,"@id":"LsaLookupClientSidCacheEnabled"}
 {"/rva":45344,"/size":256,"/vaddr":6442496288,"@id":"SetServiceStatus"}
 {"/rva":325284,"/size":0,"/vaddr":6442776228,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}

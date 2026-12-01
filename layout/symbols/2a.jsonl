@@ -1,8 +1,8 @@
 {"/rva":5460,"/size":0,"/vaddr":6442456404,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
-{"/rva":161520,"/size":620,"/vaddr":6442612464,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
+{"/rva":161504,"/size":620,"/vaddr":6442612448,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
 {"/rva":347768,"/size":0,"/vaddr":6442798712,"@id":"AccountDomainSid"}
 {"/procedure_size":28,"/rva":78060,"/size":28,"/vaddr":6442529004,"@id":"CredProfileLoadedEx$filt$0"}
 {"/procedure_size":437,"/rva":33840,"/size":437,"/vaddr":6442484784,"@id":"EtwpStopLogger"}
 {"/rva":60760,"/size":200,"/vaddr":6442511704,"@id":"LsapCreateBindingHandleForLocal"}
 {"/rva":295728,"/size":0,"/vaddr":6442746672,"@id":"PowerGuid"}
-{"/procedure_size":28,"/rva":156330,"/size":28,"/vaddr":6442607274,"@id":"QueryServiceConfigA$filt$0"}
+{"/procedure_size":28,"/rva":156314,"/size":28,"/vaddr":6442607258,"@id":"QueryServiceConfigA$filt$0"}

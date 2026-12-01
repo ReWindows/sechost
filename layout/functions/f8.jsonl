@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67712,"/size":23,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184616,"/size":28,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116140,"/size":156,"@id":"LsaLookupClientFindCacheEntryBySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117728,"/size":96,"@id":"LsaLookupClientGenericTable2Compare"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184600,"/size":28,"@id":"LsaICLookupNamesWithCreds$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116124,"/size":156,"@id":"LsaLookupClientFindCacheEntryBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117712,"/size":96,"@id":"LsaLookupClientGenericTable2Compare"}

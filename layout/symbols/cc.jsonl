@@ -1,7 +1,7 @@
 {"/rva":296940,"/size":0,"/vaddr":6442747884,"@id":"??_C@_15JKLEPB@?$AAT?$AAS?$AA?$AA@"}
-{"/rva":194160,"/size":256,"/vaddr":6442645104,"@id":"AuditSetSecurity"}
+{"/rva":194144,"/size":256,"/vaddr":6442645088,"@id":"AuditSetSecurity"}
 {"/procedure_size":28,"/rva":77040,"/size":28,"/vaddr":6442527984,"@id":"GetServiceDisplayNameW$filt$0"}
 {"/rva":20000,"/size":224,"/vaddr":6442470944,"@id":"LocalGetAceCount"}
 {"/rva":297328,"/size":0,"/vaddr":6442748272,"@id":"NotEncodedAttributeChar"}
-{"/rva":146496,"/size":224,"/vaddr":6442597440,"@id":"SetLocalRpcServerInterfaceSecurity"}
+{"/rva":146480,"/size":224,"/vaddr":6442597424,"@id":"SetLocalRpcServerInterfaceSecurity"}
 {"/rva":255976,"/size":0,"/vaddr":6442706920,"@id":"__imp_UuidCreate"}

@@ -1,7 +1,7 @@
-{"/rva":175696,"/size":496,"/vaddr":6442626640,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAGPEAU_TRACE_LOGFILE_HEADER@@PEAK@Z"}
-{"/rva":180232,"/size":124,"/vaddr":6442631176,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":165676,"/size":52,"/vaddr":6442616620,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
-{"/procedure_size":28,"/rva":153579,"/size":28,"/vaddr":6442604523,"@id":"DeleteService$filt$0"}
+{"/rva":175680,"/size":496,"/vaddr":6442626624,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAGPEAU_TRACE_LOGFILE_HEADER@@PEAK@Z"}
+{"/rva":180216,"/size":124,"/vaddr":6442631160,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":165660,"/size":52,"/vaddr":6442616604,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
+{"/procedure_size":28,"/rva":153563,"/size":28,"/vaddr":6442604507,"@id":"DeleteService$filt$0"}
 {"/rva":21328,"/size":144,"/vaddr":6442472272,"@id":"LsaLookupGetDomainInfo"}
 {"/procedure_size":28,"/rva":77660,"/size":28,"/vaddr":6442528604,"@id":"OpenSCManagerW$filt$0"}
 {"/procedure_size":67,"/rva":50872,"/size":67,"/vaddr":6442501816,"@id":"StringCchCopyW"}

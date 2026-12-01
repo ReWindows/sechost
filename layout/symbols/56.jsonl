@@ -1,12 +1,12 @@
 {"/rva":299192,"/size":0,"/vaddr":6442750136,"@id":"??_C@_1O@CJFJGHLH@?$AAl?$AAs?$AAa?$AAr?$AAp?$AAc?$AA?$AA@"}
-{"/rva":175168,"/size":188,"/vaddr":6442626112,"@id":"?EtwpDeliverEventsLostEvent@@YAXPEAU_TRACELOG_CONTEXT@@_K@Z"}
+{"/rva":175152,"/size":188,"/vaddr":6442626096,"@id":"?EtwpDeliverEventsLostEvent@@YAXPEAU_TRACELOG_CONTEXT@@_K@Z"}
 {"/rva":70156,"/size":0,"/vaddr":6442521100,"@id":"?EtwpSetupLogFileStreams@@YAKPEAU_TRACE_STREAM_HEAP@@KPEAPEAU_TRACELOG_CONTEXT@@_J2@Z"}
 {"/rva":36512,"/size":0,"/vaddr":6442487456,"@id":"?ScDispatcherLoop@@YAXPEAPEAX@Z"}
 {"/rva":51276,"/size":140,"/vaddr":6442502220,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/procedure_size":135,"/rva":33072,"/size":135,"/vaddr":6442484016,"@id":"EtwpHeapPush"}
-{"/rva":119120,"/size":188,"/vaddr":6442570064,"@id":"LsaLookupClientIsWellKnownSid"}
-{"/rva":187772,"/size":319,"/vaddr":6442638716,"@id":"LsaRetrievePrivateData_Old"}
-{"/rva":190440,"/size":140,"/vaddr":6442641384,"@id":"LsapStorePrivateData2"}
+{"/rva":119104,"/size":188,"/vaddr":6442570048,"@id":"LsaLookupClientIsWellKnownSid"}
+{"/rva":187756,"/size":319,"/vaddr":6442638700,"@id":"LsaRetrievePrivateData_Old"}
+{"/rva":190424,"/size":140,"/vaddr":6442641368,"@id":"LsapStorePrivateData2"}
 {"/procedure_size":28,"/rva":77380,"/size":28,"/vaddr":6442528324,"@id":"QueryServiceStatusEx$filt$0"}
 {"/rva":325264,"/size":0,"/vaddr":6442776208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":75702,"/size":0,"/vaddr":6442526646,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}

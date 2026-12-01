@@ -1,6 +1,6 @@
 {"/rva":298640,"/size":0,"/vaddr":6442749584,"@id":"??_C@_03MMAOIPAN@?$AD?$AA?$AA?$AA@"}
-{"/rva":165112,"/size":288,"/vaddr":6442616056,"@id":"?_FindKey@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NV?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_GUID@@_KPEAPEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
-{"/rva":147984,"/size":632,"/vaddr":6442598928,"@id":"ChangeServiceConfigA"}
+{"/rva":165096,"/size":288,"/vaddr":6442616040,"@id":"?_FindKey@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NV?$_DlistConstIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_GUID@@_KPEAPEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
+{"/rva":147968,"/size":632,"/vaddr":6442598912,"@id":"ChangeServiceConfigA"}
 {"/procedure_size":40,"/rva":72376,"/size":40,"/vaddr":6442523320,"@id":"EtwpValidateBuffer"}
-{"/procedure_size":28,"/rva":184120,"/size":28,"/vaddr":6442635064,"@id":"LsaICLookupNames$filt$2"}
+{"/procedure_size":28,"/rva":184104,"/size":28,"/vaddr":6442635048,"@id":"LsaICLookupNames$filt$2"}
 {"/rva":257752,"/size":0,"/vaddr":6442708696,"@id":"__imp_EtwProcessPrivateLoggerRequest"}

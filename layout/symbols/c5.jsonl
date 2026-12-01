@@ -4,6 +4,6 @@
 {"/rva":51648,"/size":96,"/vaddr":6442502592,"@id":"?ScRemoveDispatchEntry@@YAKPEAUSC_HANDLE__@@PEAPEAX1@Z"}
 {"/rva":61744,"/size":80,"/vaddr":6442512688,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
 {"/procedure_size":458,"/rva":71916,"/size":458,"/vaddr":6442522860,"@id":"EtwpLookupNextBufferIndex"}
-{"/rva":113264,"/size":228,"/vaddr":6442564208,"@id":"GetIdentityProviderInfoByName"}
-{"/procedure_size":28,"/rva":181927,"/size":28,"/vaddr":6442632871,"@id":"LsaDelete$filt$0"}
+{"/rva":113248,"/size":228,"/vaddr":6442564192,"@id":"GetIdentityProviderInfoByName"}
+{"/procedure_size":28,"/rva":181911,"/size":28,"/vaddr":6442632855,"@id":"LsaDelete$filt$0"}
 {"/rva":255928,"/size":0,"/vaddr":6442706872,"@id":"__imp_RpcAsyncInitializeHandle"}

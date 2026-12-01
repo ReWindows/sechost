@@ -1,5 +1,5 @@
 {"/rva":295108,"/size":0,"/vaddr":6442746052,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD?$AA?$AA@"}
-{"/rva":198032,"/size":259,"/vaddr":6442648976,"@id":"CredReadByTokenHandle"}
+{"/rva":198016,"/size":259,"/vaddr":6442648960,"@id":"CredReadByTokenHandle"}
 {"/procedure_size":28,"/rva":78228,"/size":28,"/vaddr":6442529172,"@id":"LsaOpenPolicy$filt$0"}
 {"/rva":74672,"/size":32,"/vaddr":6442525616,"@id":"RegisterServiceCtrlHandlerW"}
 {"/rva":257120,"/size":0,"/vaddr":6442708064,"@id":"__imp_GetSecurityDescriptorSacl"}

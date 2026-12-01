@@ -1,6 +1,6 @@
 {"/rva":51140,"/size":0,"/vaddr":6442502084,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
-{"/rva":131084,"/size":392,"/vaddr":6442582028,"@id":"GetOperatorIndexByName"}
+{"/rva":131068,"/size":392,"/vaddr":6442582012,"@id":"GetOperatorIndexByName"}
 {"/rva":47872,"/size":72,"/vaddr":6442498816,"@id":"I_QueryTagInformation"}
 {"/rva":255120,"/size":0,"/vaddr":6442706064,"@id":"Operators"}
-{"/rva":157568,"/size":144,"/vaddr":6442608512,"@id":"QueryServiceDynamicInformation"}
+{"/rva":157552,"/size":144,"/vaddr":6442608496,"@id":"QueryServiceDynamicInformation"}
 {"/procedure_size":241,"/rva":34744,"/size":241,"/vaddr":6442485688,"@id":"ScReadServiceAliasFromRegistry"}
