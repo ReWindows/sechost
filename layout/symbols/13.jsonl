@@ -1,11 +1,11 @@
-{"/rva":391088,"/size":0,"/vaddr":6442842032,"@id":"??0?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":510484,"/size":0,"/vaddr":6442961428,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
-{"/rva":400960,"/size":0,"/vaddr":6442851904,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":408680,"/size":104,"/vaddr":6442859624,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/rva":431792,"/size":0,"/vaddr":6442882736,"@id":"EtwpGuidMap"}
-{"/rva":30608,"/size":320,"/vaddr":6442481552,"@id":"I_ScSendPnPMessage"}
-{"/rva":89040,"/size":100,"/vaddr":6442539984,"@id":"LsaLookupInitialize"}
-{"/rva":63280,"/size":320,"/vaddr":6442514224,"@id":"LsaQueryInformationPolicy"}
-{"/rva":576440,"/size":0,"/vaddr":6443027384,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
-{"/rva":481920,"/size":0,"/vaddr":6442932864,"@id":"__imp_VirtualFreeEx"}
-{"/procedure_size":33,"/rva":7980,"/size":33,"/vaddr":6442458924,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
+{"/rva":407524,"/size":0,"/vaddr":6442858468,"@id":"??0?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":527524,"/size":0,"/vaddr":6442978468,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
+{"/rva":417408,"/size":0,"/vaddr":6442868352,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":425128,"/size":104,"/vaddr":6442876072,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":448256,"/size":0,"/vaddr":6442899200,"@id":"EtwpGuidMap"}
+{"/rva":31072,"/size":320,"/vaddr":6442482016,"@id":"I_ScSendPnPMessage"}
+{"/rva":89504,"/size":100,"/vaddr":6442540448,"@id":"LsaLookupInitialize"}
+{"/rva":63744,"/size":320,"/vaddr":6442514688,"@id":"LsaQueryInformationPolicy"}
+{"/rva":594048,"/size":0,"/vaddr":6443044992,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":498392,"/size":0,"/vaddr":6442949336,"@id":"__imp_VirtualFreeEx"}
+{"/procedure_size":33,"/rva":8172,"/size":33,"/vaddr":6442459116,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}

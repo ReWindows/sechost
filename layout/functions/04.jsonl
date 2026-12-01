@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":348472,"/size":148,"@id":"??$?0PEAG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380612,"/size":192,"@id":"?AddOptionStateOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382248,"/size":56,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134846,"/size":34,"@id":"LsaLookupGetDomainInfo$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115096,"/size":568,"@id":"ScCreateStartEventSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135354,"/size":34,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369624,"/size":148,"@id":"??$?0PEAG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397048,"/size":192,"@id":"?AddOptionStateOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135972,"/size":152,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398684,"/size":56,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118080,"/size":84,"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151102,"/size":34,"@id":"LsaLookupGetDomainInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115592,"/size":568,"@id":"ScCreateStartEventSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151610,"/size":34,"@id":"__DllMainCRTStartup$filt$1"}

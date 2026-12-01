@@ -1,6 +1,8 @@
-{"/rva":493856,"/size":0,"/vaddr":6442944800,"@id":"??_C@_1CG@LALAFHAF@?$AAr?$AAo?$AAp?$AAg?$AAa?$AAd?$AAg?$AAe?$AAt?$AAd?$AAe?$AAt?$AAe?$AAc?$AAt@"}
-{"/rva":493376,"/size":0,"/vaddr":6442944320,"@id":"??_C@_1EO@NAILCNAM@?$AAa?$AAl?$AAl?$AAo?$AAw?$AAt?$AAh?$AAr?$AAe?$AAa?$AAd?$AAs?$AAo?$AAp?$AAt@"}
-{"/rva":393264,"/size":0,"/vaddr":6442844208,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":481072,"/size":0,"/vaddr":6442932016,"@id":"__imp_RpcRevertToSelfEx"}
-{"/rva":482984,"/size":0,"/vaddr":6442933928,"@id":"__imp_RtlGetOwnerSecurityDescriptor"}
-{"/rva":482584,"/size":0,"/vaddr":6442933528,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":510528,"/size":0,"/vaddr":6442961472,"@id":"??_C@_1CG@LALAFHAF@?$AAr?$AAo?$AAp?$AAg?$AAa?$AAd?$AAg?$AAe?$AAt?$AAd?$AAe?$AAt?$AAe?$AAc?$AAt@"}
+{"/rva":510048,"/size":0,"/vaddr":6442960992,"@id":"??_C@_1EO@NAILCNAM@?$AAa?$AAl?$AAl?$AAo?$AAw?$AAt?$AAh?$AAr?$AAe?$AAa?$AAd?$AAs?$AAo?$AAp?$AAt@"}
+{"/rva":409712,"/size":0,"/vaddr":6442860656,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":136768,"/size":128,"/vaddr":6442587712,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/rva":137616,"/size":80,"/vaddr":6442588560,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":497536,"/size":0,"/vaddr":6442948480,"@id":"__imp_RpcRevertToSelfEx"}
+{"/rva":499496,"/size":0,"/vaddr":6442950440,"@id":"__imp_RtlGetOwnerSecurityDescriptor"}
+{"/rva":499096,"/size":0,"/vaddr":6442950040,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

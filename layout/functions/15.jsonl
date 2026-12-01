@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":351712,"/size":480,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23432,"/size":164,"@id":"?ScOpenServiceChannelHandle@@YAKPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117072,"/size":144,"@id":"ChangeServiceConfig2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340816,"/size":189,"@id":"CredDeleteW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53760,"/size":540,"@id":"SecpReadIdpCacheEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330692,"/size":444,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23752,"/size":164,"@id":"?ScOpenServiceChannelHandle@@YAKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117568,"/size":144,"@id":"ChangeServiceConfig2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361968,"/size":189,"@id":"CredDeleteW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54224,"/size":540,"@id":"SecpReadIdpCacheEntry"}
