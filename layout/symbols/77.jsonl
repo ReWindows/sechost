@@ -1,11 +1,11 @@
 {"/rva":334504,"/size":112,"/vaddr":6442785448,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
-{"/rva":552624,"/size":0,"/vaddr":6443003568,"@id":"??_C@_15EOFANBEN@?$AAC?$AAC@"}
-{"/rva":579088,"/size":0,"/vaddr":6443030032,"@id":"??_C@_1IE@KJODPOGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo@"}
+{"/rva":553456,"/size":0,"/vaddr":6443004400,"@id":"??_C@_15EOFANBEN@?$AAC?$AAC@"}
+{"/rva":579856,"/size":0,"/vaddr":6443030800,"@id":"??_C@_1IE@KJODPOGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo@"}
 {"/rva":102144,"/size":188,"/vaddr":6442553088,"@id":"?Lookup@MitigationOptionNames@@SA?AW4OptionIds@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"}
-{"/rva":641000,"/size":0,"/vaddr":6443091944,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
+{"/rva":645096,"/size":0,"/vaddr":6443096040,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/procedure_size":612,"/rva":30200,"/size":612,"/vaddr":6442481144,"@id":"EtwpCheckForEnoughFreeSpace"}
 {"/rva":73936,"/size":592,"/vaddr":6442524880,"@id":"LsaICLookupSids"}
 {"/procedure_size":34,"/rva":110179,"/size":34,"/vaddr":6442561123,"@id":"LsaLookupManageSidNameMapping$filt$0"}
 {"/procedure_size":37,"/rva":84864,"/size":37,"/vaddr":6442535808,"@id":"PLSA_LOOKPR_SERVER_NAME_unbind_XFG"}
 {"/rva":99708,"/size":0,"/vaddr":6442550652,"@id":"_tlgDefineProvider_annotation__Tlgg_mitigationApiIsolationApiProviderProv"}
-{"/rva":604672,"/size":0,"/vaddr":6443055616,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}
+{"/rva":605440,"/size":0,"/vaddr":6443056384,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}

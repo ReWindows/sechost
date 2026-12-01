@@ -1,11 +1,11 @@
 {"/rva":399256,"/size":48,"/vaddr":6442850200,"@id":"??0IsolationConfig@@QEAA@XZ"}
-{"/rva":577144,"/size":0,"/vaddr":6443028088,"@id":"??_C@_1CE@ECOCEEEK@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAI?$AAt?$AAe?$AAr?$AAa?$AAt@"}
-{"/rva":559856,"/size":0,"/vaddr":6443010800,"@id":"??_C@_1DE@JIEACHPN@?$AAl?$AAo?$AAa?$AAd?$AAe?$AAr?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy@"}
+{"/rva":577912,"/size":0,"/vaddr":6443028856,"@id":"??_C@_1CE@ECOCEEEK@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAI?$AAt?$AAe?$AAr?$AAa?$AAt@"}
+{"/rva":560736,"/size":0,"/vaddr":6443011680,"@id":"??_C@_1DE@JIEACHPN@?$AAl?$AAo?$AAa?$AAd?$AAe?$AAr?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy@"}
 {"/rva":318896,"/size":416,"/vaddr":6442769840,"@id":"?ScRundownNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@K@Z"}
 {"/rva":334072,"/size":120,"/vaddr":6442785016,"@id":"?erase@?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@QEAA?AV?$_ArrayIt@PEBU_WMI_BUFFER_HEADER@@@2@V?$_ArrayConstIt@PEBU_WMI_BUFFER_HEADER@@@2@0@Z"}
-{"/rva":641256,"/size":0,"/vaddr":6443092200,"@id":"?g_wil_details_kernelbaseModuleHandle@@3PEAUHINSTANCE__@@EA"}
-{"/rva":641264,"/size":0,"/vaddr":6443092208,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
+{"/rva":645352,"/size":0,"/vaddr":6443096296,"@id":"?g_wil_details_kernelbaseModuleHandle@@3PEAUHINSTANCE__@@EA"}
+{"/rva":645360,"/size":0,"/vaddr":6443096304,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
 {"/procedure_size":289,"/rva":93020,"/size":289,"/vaddr":6442543964,"@id":"EtwpValidateFilterDescriptors"}
 {"/rva":311408,"/size":32,"/vaddr":6442762352,"@id":"I_ScIsSecurityProcess"}
-{"/rva":510488,"/size":0,"/vaddr":6442961432,"@id":"__imp_FreeLibrary"}
-{"/rva":511960,"/size":0,"/vaddr":6442962904,"@id":"__imp_RtlMakeSelfRelativeSD"}
+{"/rva":511048,"/size":0,"/vaddr":6442961992,"@id":"__imp_FreeLibrary"}
+{"/rva":512520,"/size":0,"/vaddr":6442963464,"@id":"__imp_RtlMakeSelfRelativeSD"}

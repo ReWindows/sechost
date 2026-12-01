@@ -1,6 +1,6 @@
-{"/rva":567320,"/size":0,"/vaddr":6443018264,"@id":"??_C@_0DG@MKBHFNPC@SYSTEM?2CurrentControlSet?2Servic@"}
-{"/rva":552648,"/size":0,"/vaddr":6443003592,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW@"}
-{"/rva":575400,"/size":0,"/vaddr":6443026344,"@id":"??_C@_1CI@IBJFBAMH@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs?$AA?2?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi@"}
+{"/rva":568088,"/size":0,"/vaddr":6443019032,"@id":"??_C@_0DG@MKBHFNPC@SYSTEM?2CurrentControlSet?2Servic@"}
+{"/rva":553480,"/size":0,"/vaddr":6443004424,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW@"}
+{"/rva":576168,"/size":0,"/vaddr":6443027112,"@id":"??_C@_1CI@IBJFBAMH@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs?$AA?2?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi@"}
 {"/rva":52908,"/size":168,"/vaddr":6442503852,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
 {"/rva":396068,"/size":432,"/vaddr":6442847012,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
 {"/rva":430784,"/size":16,"/vaddr":6442881728,"@id":"?RemoveAtEnd@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJXZ"}
@@ -11,4 +11,4 @@
 {"/procedure_size":30,"/rva":64172,"/size":30,"/vaddr":6442515116,"@id":"EtwpCalculateCurrentTime"}
 {"/procedure_size":25,"/rva":31848,"/size":25,"/vaddr":6442482792,"@id":"EtwpCheckFlagExtensions"}
 {"/procedure_size":281,"/rva":86672,"/size":281,"/vaddr":6442537616,"@id":"ScNotifyServiceStatusChangeCallback"}
-{"/rva":663952,"/size":0,"/vaddr":6443114896,"@id":"__imp_CoWaitForMultipleHandles"}
+{"/rva":668048,"/size":0,"/vaddr":6443118992,"@id":"__imp_CoWaitForMultipleHandles"}
