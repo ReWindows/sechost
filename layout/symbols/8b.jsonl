@@ -1,10 +1,11 @@
 {"/rva":372068,"/size":48,"/vaddr":6442823012,"@id":"??0IsolationConfig@@QEAA@XZ"}
-{"/rva":556880,"/size":0,"/vaddr":6443007824,"@id":"??_C@_0BH@DPNNDOEK@invalid?5stoul?5argument?$AA@"}
-{"/rva":557816,"/size":0,"/vaddr":6443008760,"@id":"??_C@_13IEJJBAMJ@?$AA2?$AA?$AA@"}
+{"/rva":557136,"/size":0,"/vaddr":6443008080,"@id":"??_C@_0BH@DPNNDOEK@invalid?5stoul?5argument?$AA@"}
+{"/rva":558072,"/size":0,"/vaddr":6443009016,"@id":"??_C@_13IEJJBAMJ@?$AA2?$AA?$AA@"}
 {"/rva":408516,"/size":308,"/vaddr":6442859460,"@id":"?CreateIsolatedProcessInternal@@YAJPEBG00PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":93496,"/size":196,"/vaddr":6442544440,"@id":"?Release@DeviceCapabilitySids@@SAXXZ"}
 {"/rva":327192,"/size":376,"/vaddr":6442778136,"@id":"?ScRundownNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@K@Z"}
 {"/rva":379848,"/size":172,"/vaddr":6442830792,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
 {"/rva":126608,"/size":16,"/vaddr":6442577552,"@id":"I_ScIsSecurityProcess"}
-{"/rva":493736,"/size":0,"/vaddr":6442944680,"@id":"__imp_FreeLibrary"}
-{"/rva":495144,"/size":0,"/vaddr":6442946088,"@id":"__imp_RtlMakeSelfRelativeSD"}
+{"/rva":493896,"/size":0,"/vaddr":6442944840,"@id":"__imp_FreeLibrary"}
+{"/rva":495304,"/size":0,"/vaddr":6442946248,"@id":"__imp_RtlMakeSelfRelativeSD"}
+{"/rva":624064,"/size":0,"/vaddr":6443075008,"@id":"g_WarbirdSecureFunctionsLock"}

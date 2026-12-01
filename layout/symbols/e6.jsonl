@@ -1,8 +1,9 @@
-{"/rva":543820,"/size":0,"/vaddr":6442994764,"@id":"??_C@_15FGCPPBFC@?$AAO?$AAI?$AA?$AA@"}
+{"/rva":544076,"/size":0,"/vaddr":6442995020,"@id":"??_C@_15FGCPPBFC@?$AAO?$AAI?$AA?$AA@"}
 {"/rva":138960,"/size":0,"/vaddr":6442589904,"@id":"?AddRef@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
+{"/rva":358768,"/size":0,"/vaddr":6442809712,"@id":"?GetDeviceCaps@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
 {"/rva":31968,"/size":52,"/vaddr":6442482912,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":71424,"/size":160,"/vaddr":6442522368,"@id":"ScCreateServiceSidFromString"}
-{"/rva":588360,"/size":0,"/vaddr":6443039304,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_0_dll"}
-{"/rva":494552,"/size":0,"/vaddr":6442945496,"@id":"__imp_IsValidSid"}
-{"/rva":493376,"/size":0,"/vaddr":6442944320,"@id":"__imp___dllonexit3"}
-{"/rva":588824,"/size":0,"/vaddr":6443039768,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":588616,"/size":0,"/vaddr":6443039560,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_error_l1_1_0_dll"}
+{"/rva":494712,"/size":0,"/vaddr":6442945656,"@id":"__imp_IsValidSid"}
+{"/rva":493536,"/size":0,"/vaddr":6442944480,"@id":"__imp___dllonexit3"}
+{"/rva":589080,"/size":0,"/vaddr":6443040024,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLN"}

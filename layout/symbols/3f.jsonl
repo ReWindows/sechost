@@ -1,9 +1,10 @@
 {"/rva":374148,"/size":648,"/vaddr":6442825092,"@id":"??4?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@QEAAAEAV01@AEBV01@@Z"}
 {"/rva":424976,"/size":96,"/vaddr":6442875920,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
 {"/rva":78220,"/size":0,"/vaddr":6442529164,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":358768,"/size":0,"/vaddr":6442809712,"@id":"?GetDC@WARBIRD_DELAY_LOAD@@YAPEAUHDC__@@PEAUHWND__@@@Z"}
 {"/rva":113436,"/size":112,"/vaddr":6442564380,"@id":"?ScNotifyNdr@@YAKXZ"}
 {"/rva":623152,"/size":0,"/vaddr":6443074096,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
 {"/rva":190092,"/size":176,"/vaddr":6442641036,"@id":"LsaLookupClientRtlSplitNames"}
-{"/rva":597216,"/size":0,"/vaddr":6443048160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":597472,"/size":0,"/vaddr":6443048416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":131420,"/size":18,"/vaddr":6442582364,"@id":"__imp_load_SystemFunction004"}
 {"/procedure_size":568,"/rva":90576,"/size":568,"/vaddr":6442541520,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > >::operator[]"}

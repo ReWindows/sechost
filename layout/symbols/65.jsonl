@@ -1,12 +1,12 @@
 {"/rva":404372,"/size":224,"/vaddr":6442855316,"@id":"??$_VectorGetMany@U?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IVector_impl@PEAUHSTRING__@@$00@123@IIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/rva":543764,"/size":0,"/vaddr":6442994708,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU?$AA?$AA@"}
-{"/rva":543552,"/size":0,"/vaddr":6442994496,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP?$AA?$AA@"}
-{"/rva":557200,"/size":0,"/vaddr":6443008144,"@id":"??_C@_19OEJGHIEG@?$AAn?$AAo?$AAn?$AAe?$AA?$AA@"}
+{"/rva":544020,"/size":0,"/vaddr":6442994964,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU?$AA?$AA@"}
+{"/rva":543808,"/size":0,"/vaddr":6442994752,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP?$AA?$AA@"}
+{"/rva":557456,"/size":0,"/vaddr":6443008400,"@id":"??_C@_19OEJGHIEG@?$AAn?$AAo?$AAn?$AAe?$AA?$AA@"}
 {"/rva":80048,"/size":0,"/vaddr":6442530992,"@id":"?ScLowerThreadPriorityAndResume@@YAKPEAXPEAU_INTERNAL_DISPATCH_ENTRY@@@Z"}
 {"/rva":117240,"/size":528,"/vaddr":6442568184,"@id":"CredpConvertOneCredential"}
-{"/rva":596936,"/size":0,"/vaddr":6443047880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
-{"/rva":494208,"/size":0,"/vaddr":6442945152,"@id":"__imp_DeleteCriticalSection"}
-{"/rva":494872,"/size":0,"/vaddr":6442945816,"@id":"__imp_RtlAddAuditAccessAceEx"}
-{"/rva":493848,"/size":0,"/vaddr":6442944792,"@id":"__imp_SetThreadPriority"}
-{"/rva":493240,"/size":0,"/vaddr":6442944184,"@id":"__imp_wcsncmp"}
+{"/rva":597192,"/size":0,"/vaddr":6443048136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
+{"/rva":494368,"/size":0,"/vaddr":6442945312,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":495032,"/size":0,"/vaddr":6442945976,"@id":"__imp_RtlAddAuditAccessAceEx"}
+{"/rva":494008,"/size":0,"/vaddr":6442944952,"@id":"__imp_SetThreadPriority"}
+{"/rva":493400,"/size":0,"/vaddr":6442944344,"@id":"__imp_wcsncmp"}
 {"/procedure_size":45,"/rva":364752,"/size":45,"/vaddr":6442815696,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}

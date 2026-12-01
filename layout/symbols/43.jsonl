@@ -1,6 +1,6 @@
-{"/rva":491864,"/size":0,"/vaddr":6442942808,"@id":"??_7?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@6BIWeakReferenceSource@@@"}
-{"/rva":520808,"/size":0,"/vaddr":6442971752,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
-{"/rva":506552,"/size":0,"/vaddr":6442957496,"@id":"??_C@_1DC@MADGODOG@?$AAd?$AAe?$AAv?$AAi?$AAc?$AAe?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAl?$AAo?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":492024,"/size":0,"/vaddr":6442942968,"@id":"??_7?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@6BIWeakReferenceSource@@@"}
+{"/rva":520968,"/size":0,"/vaddr":6442971912,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
+{"/rva":506712,"/size":0,"/vaddr":6442957656,"@id":"??_C@_1DC@MADGODOG@?$AAd?$AAe?$AAv?$AAi?$AAc?$AAe?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAl?$AAo?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":83136,"/size":128,"/vaddr":6442534080,"@id":"?EtwpFreeTraceContextWithLock@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":65220,"/size":0,"/vaddr":6442516164,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
 {"/rva":361688,"/size":248,"/vaddr":6442812632,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
@@ -13,6 +13,6 @@
 {"/rva":117904,"/size":312,"/vaddr":6442568848,"@id":"CredpConvertOneCredentialSize"}
 {"/rva":66528,"/size":32,"/vaddr":6442517472,"@id":"SVCCTL_HANDLEW_bind"}
 {"/procedure_size":501,"/rva":50168,"/size":501,"/vaddr":6442501112,"@id":"ScCopyTriggerInfo"}
-{"/rva":489048,"/size":0,"/vaddr":6442939992,"@id":"g_LsapBindingHandleSecurityQos"}
-{"/rva":588736,"/size":0,"/vaddr":6443039680,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":489208,"/size":0,"/vaddr":6442940152,"@id":"g_LsapBindingHandleSecurityQos"}
+{"/rva":588992,"/size":0,"/vaddr":6443039936,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":647448,"/size":0,"/vaddr":6443098392,"@id":"ext-ms-win-security-chambers-l1-1-0_NULL_THUNK_DATA_DLA"}

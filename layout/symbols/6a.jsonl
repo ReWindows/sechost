@@ -1,10 +1,10 @@
 {"/rva":373508,"/size":44,"/vaddr":6442824452,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/rva":546024,"/size":0,"/vaddr":6442996968,"@id":"??_C@_0M@CNNOBMIJ@sechost?4dll?$AA@"}
-{"/rva":521120,"/size":0,"/vaddr":6442972064,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN?$AA?$AA@"}
+{"/rva":546280,"/size":0,"/vaddr":6442997224,"@id":"??_C@_0M@CNNOBMIJ@sechost?4dll?$AA@"}
+{"/rva":521280,"/size":0,"/vaddr":6442972224,"@id":"??_C@_15HCAMBIPN@?$AA?$DO?$AA?$DN?$AA?$AA@"}
 {"/rva":416648,"/size":36,"/vaddr":6442867592,"@id":"?InternalRelease@?$ComPtr@V?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":326648,"/size":100,"/vaddr":6442777592,"@id":"?ScInitializeNotify@@YAKXZ"}
 {"/rva":383996,"/size":192,"/vaddr":6442834940,"@id":"?_Reserve@?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":130956,"/size":0,"/vaddr":6442581900,"@id":"IsEtwLogHeapRundownPresent"}
 {"/procedure_size":36,"/rva":309820,"/size":36,"/vaddr":6442760764,"@id":"RtlStringExHandleFillBehindNullW"}
-{"/rva":597456,"/size":0,"/vaddr":6443048400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
-{"/rva":493872,"/size":0,"/vaddr":6442944816,"@id":"__imp_GetCurrentThread"}
+{"/rva":597712,"/size":0,"/vaddr":6443048656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":494032,"/size":0,"/vaddr":6442944976,"@id":"__imp_GetCurrentThread"}

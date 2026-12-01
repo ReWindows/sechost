@@ -1,13 +1,13 @@
 {"/rva":38148,"/size":96,"/vaddr":6442489092,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/rva":557968,"/size":0,"/vaddr":6443008912,"@id":"??_C@_1GG@JOMFFCAI@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?4?$AAC?$AAo?$AAl?$AAl?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?4?$AAI@"}
+{"/rva":558224,"/size":0,"/vaddr":6443009168,"@id":"??_C@_1GG@JOMFFCAI@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?4?$AAC?$AAo?$AAl?$AAl?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?4?$AAI@"}
 {"/rva":624464,"/size":0,"/vaddr":6443075408,"@id":"?g_wil_details_internalGetFeatureEnabledState@@3P6A?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@ZEA"}
 {"/rva":112688,"/size":16,"/vaddr":6442563632,"@id":"?getParent@XmlNode@@UEAAPEAV1@XZ"}
 {"/procedure_size":28,"/rva":141208,"/size":28,"/vaddr":6442592152,"@id":"AuditQueryPerUserPolicy$filt$0"}
 {"/rva":130956,"/size":84,"/vaddr":6442581900,"@id":"IsEtwLogSysConfigRundownPresent"}
 {"/rva":110096,"/size":44,"/vaddr":6442561040,"@id":"LsaLookupSids"}
 {"/procedure_size":28,"/rva":140862,"/size":28,"/vaddr":6442591806,"@id":"LsaLookupUserAccountType$filt$0"}
-{"/rva":542880,"/size":0,"/vaddr":6442993824,"@id":"ProcessGuid"}
+{"/rva":543136,"/size":0,"/vaddr":6442994080,"@id":"ProcessGuid"}
 {"/rva":138528,"/size":36,"/vaddr":6442589472,"@id":"__GSHandlerCheck"}
-{"/rva":495672,"/size":0,"/vaddr":6442946616,"@id":"__imp_NtOpenThreadToken"}
-{"/rva":492976,"/size":0,"/vaddr":6442943920,"@id":"__imp_RpcBindingFree"}
+{"/rva":495832,"/size":0,"/vaddr":6442946776,"@id":"__imp_NtOpenThreadToken"}
+{"/rva":493136,"/size":0,"/vaddr":6442944080,"@id":"__imp_RpcBindingFree"}
 {"/rva":647376,"/size":0,"/vaddr":6443098320,"@id":"__imp_WindowsGetStringRawBuffer"}

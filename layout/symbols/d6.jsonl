@@ -1,14 +1,14 @@
 {"/rva":129244,"/size":0,"/vaddr":6442580188,"@id":"??2@YAPEAX_K@Z"}
-{"/rva":491360,"/size":0,"/vaddr":6442942304,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
-{"/rva":491416,"/size":0,"/vaddr":6442942360,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
-{"/rva":498604,"/size":0,"/vaddr":6442949548,"@id":"??_C@_15EGPOFAKI@?$AAF?$AAL?$AA?$AA@"}
-{"/rva":505144,"/size":0,"/vaddr":6442956088,"@id":"??_C@_1DE@JIEACHPN@?$AAl?$AAo?$AAa?$AAd?$AAe?$AAr?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AAc?$AAo?$AAn?$AAt?$AAi?$AAn?$AAu?$AAi?$AAt?$AAy?$AA?$AA@"}
+{"/rva":491520,"/size":0,"/vaddr":6442942464,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
+{"/rva":491576,"/size":0,"/vaddr":6442942520,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
+{"/rva":498764,"/size":0,"/vaddr":6442949708,"@id":"??_C@_15EGPOFAKI@?$AAF?$AAL?$AA?$AA@"}
+{"/rva":505304,"/size":0,"/vaddr":6442956248,"@id":"??_C@_1DE@JIEACHPN@?$AAl?$AAo?$AAa?$AAd?$AAe?$AAr?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AAc?$AAo?$AAn?$AAt?$AAi?$AAn?$AAu?$AAi?$AAt?$AAy?$AA?$AA@"}
 {"/rva":407632,"/size":16,"/vaddr":6442858576,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/procedure_size":254,"/rva":107168,"/size":254,"/vaddr":6442558112,"@id":"EtwpGetLastBufferWithMarker"}
 {"/rva":132684,"/size":220,"/vaddr":6442583628,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
 {"/procedure_size":28,"/rva":141790,"/size":28,"/vaddr":6442592734,"@id":"LspReadPrivateData$filt$0"}
-{"/rva":542720,"/size":0,"/vaddr":6442993664,"@id":"WnfGuid"}
-{"/rva":494536,"/size":0,"/vaddr":6442945480,"@id":"__imp_EqualSid"}
-{"/rva":507232,"/size":0,"/vaddr":6442958176,"@id":"__sz_CRYPTBASE_dll"}
+{"/rva":542976,"/size":0,"/vaddr":6442993920,"@id":"WnfGuid"}
+{"/rva":494696,"/size":0,"/vaddr":6442945640,"@id":"__imp_EqualSid"}
+{"/rva":507392,"/size":0,"/vaddr":6442958336,"@id":"__sz_CRYPTBASE_dll"}
 {"/procedure_size":140,"/rva":92668,"/size":140,"/vaddr":6442543612,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> >,0> >::_Init"}
 {"/rva":310668,"/size":372,"/vaddr":6442761612,"@id":"wil_details_RecordUsageInPropertyCache"}

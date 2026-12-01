@@ -2,8 +2,8 @@
 {"/rva":385552,"/size":88,"/vaddr":6442836496,"@id":"?erase@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@@Z"}
 {"/rva":137336,"/size":992,"/vaddr":6442588280,"@id":"LsapEncryptUnicodeStringAes"}
 {"/rva":619504,"/size":0,"/vaddr":6443070448,"@id":"SidLookupDomOrRootDomRelative"}
-{"/rva":494232,"/size":0,"/vaddr":6442945176,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":494512,"/size":0,"/vaddr":6442945456,"@id":"__imp_GetSecurityDescriptorDacl"}
-{"/rva":495536,"/size":0,"/vaddr":6442946480,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
+{"/rva":494392,"/size":0,"/vaddr":6442945336,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":494672,"/size":0,"/vaddr":6442945616,"@id":"__imp_GetSecurityDescriptorDacl"}
+{"/rva":495696,"/size":0,"/vaddr":6442946640,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
 {"/rva":623136,"/size":0,"/vaddr":6443074080,"@id":"g_fNoSupportForIdp"}
 {"/procedure_size":213,"/rva":42988,"/size":213,"/vaddr":6442493932,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize"}

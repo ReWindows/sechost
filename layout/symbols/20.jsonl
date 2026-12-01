@@ -6,6 +6,6 @@
 {"/rva":119888,"/size":312,"/vaddr":6442570832,"@id":"CredProtectEx"}
 {"/rva":14688,"/size":2272,"/vaddr":6442465632,"@id":"LocalConvertSDToStringSD_Rev1"}
 {"/rva":321600,"/size":83,"/vaddr":6442772544,"@id":"StartServiceA"}
-{"/rva":495824,"/size":0,"/vaddr":6442946768,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}
+{"/rva":495984,"/size":0,"/vaddr":6442946928,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}
 {"/rva":619113,"/size":0,"/vaddr":6443070057,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
-{"/rva":588760,"/size":0,"/vaddr":6443039704,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":589016,"/size":0,"/vaddr":6443039960,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLN"}

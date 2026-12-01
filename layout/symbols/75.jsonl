@@ -1,10 +1,10 @@
-{"/rva":546160,"/size":0,"/vaddr":6442997104,"@id":"??_C@_1BC@KNLDMOEJ@?$AAS?$AA?9?$AA1?$AA?9?$AA3?$AA?9?$AA0?$AA?$AA?$AA?$AA@"}
+{"/rva":546416,"/size":0,"/vaddr":6442997360,"@id":"??_C@_1BC@KNLDMOEJ@?$AAS?$AA?9?$AA1?$AA?9?$AA3?$AA?9?$AA0?$AA?$AA?$AA?$AA@"}
 {"/rva":406960,"/size":112,"/vaddr":6442857904,"@id":"??_G?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
 {"/rva":338544,"/size":216,"/vaddr":6442789488,"@id":"?EtwpAddSystemExtendedItems@@YAXKPEAU_EVENT_RECORD@@PEAXPEAK@Z"}
 {"/rva":416568,"/size":0,"/vaddr":6442867512,"@id":"?InternalRelease@?$ComPtr@UIUnknown@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":398976,"/size":860,"/vaddr":6442849920,"@id":"?ParseIsolationConfigProducesElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
 {"/rva":5680,"/size":720,"/vaddr":6442456624,"@id":"BuildSecurityDescriptorForSharingAccessInternal"}
 {"/procedure_size":38,"/rva":416684,"/size":38,"/vaddr":6442867628,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>::InternalRelease"}
-{"/rva":542832,"/size":0,"/vaddr":6442993776,"@id":"TcpIpGuid"}
-{"/rva":495640,"/size":0,"/vaddr":6442946584,"@id":"__imp_RtlEqualUnicodeString"}
-{"/rva":493160,"/size":0,"/vaddr":6442944104,"@id":"__imp_wcscat_s"}
+{"/rva":543088,"/size":0,"/vaddr":6442994032,"@id":"TcpIpGuid"}
+{"/rva":495800,"/size":0,"/vaddr":6442946744,"@id":"__imp_RtlEqualUnicodeString"}
+{"/rva":493320,"/size":0,"/vaddr":6442944264,"@id":"__imp_wcscat_s"}

@@ -1,8 +1,9 @@
 {"/rva":404744,"/size":28,"/vaddr":6442855688,"@id":"??0?$ReentrancyGuard@$0A@@detail@XWinRT@@QEAA@ZZ"}
-{"/rva":506688,"/size":0,"/vaddr":6442957632,"@id":"??_C@_1FG@KEPGOKAG@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAt?$AAy?$AAS?$AAt?$AAo?$AAr?$AAe@"}
+{"/rva":506848,"/size":0,"/vaddr":6442957792,"@id":"??_C@_1FG@KEPGOKAG@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAt?$AAy?$AAS?$AAt?$AAo?$AAr?$AAe@"}
 {"/rva":434240,"/size":0,"/vaddr":6442885184,"@id":"??_EXmlText@@UEAAPEAXI@Z"}
 {"/rva":41076,"/size":44,"/vaddr":6442492020,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
 {"/rva":4708,"/size":0,"/vaddr":6442455652,"@id":"?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":112592,"/size":0,"/vaddr":6442563536,"@id":"?GdiGradientFill@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@PEAU_TRIVERTEX@@KPEAXKK@Z"}
 {"/rva":378520,"/size":120,"/vaddr":6442829464,"@id":"?_Buy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAA_N_K@Z"}
 {"/procedure_size":28,"/rva":352540,"/size":28,"/vaddr":6442803484,"@id":"CredEnumerateA$filt$0"}
 {"/procedure_size":28,"/rva":354238,"/size":28,"/vaddr":6442805182,"@id":"CredReadA$filt$0"}
@@ -11,5 +12,5 @@
 {"/rva":86672,"/size":116,"/vaddr":6442537616,"@id":"MitigationPolicyInitialize"}
 {"/rva":126576,"/size":32,"/vaddr":6442577520,"@id":"StopTraceW"}
 {"/rva":336448,"/size":1504,"/vaddr":6442787392,"@id":"TraceSetInformation"}
-{"/rva":494312,"/size":0,"/vaddr":6442945256,"@id":"__imp_ReleaseSRWLockExclusive"}
-{"/rva":494792,"/size":0,"/vaddr":6442945736,"@id":"bcrypt_NULL_THUNK_DATA"}
+{"/rva":494472,"/size":0,"/vaddr":6442945416,"@id":"__imp_ReleaseSRWLockExclusive"}
+{"/rva":494952,"/size":0,"/vaddr":6442945896,"@id":"bcrypt_NULL_THUNK_DATA"}

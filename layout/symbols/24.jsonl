@@ -5,5 +5,5 @@
 {"/procedure_size":34,"/rva":317590,"/size":34,"/vaddr":6442768534,"@id":"CreateServiceEx$filt$3"}
 {"/procedure_size":28,"/rva":319332,"/size":28,"/vaddr":6442770276,"@id":"I_ScReparseServiceDatabase$filt$0"}
 {"/rva":423084,"/size":644,"/vaddr":6442874028,"@id":"RpcpBindRpc"}
-{"/rva":495024,"/size":0,"/vaddr":6442945968,"@id":"__imp_RtlLengthSecurityDescriptor"}
+{"/rva":495184,"/size":0,"/vaddr":6442946128,"@id":"__imp_RtlLengthSecurityDescriptor"}
 {"/rva":311040,"/size":256,"/vaddr":6442761984,"@id":"wil_details_SetPropertyCacheOpportunityCallback"}

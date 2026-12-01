@@ -1,6 +1,7 @@
 {"/rva":409152,"/size":212,"/vaddr":6442860096,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":339404,"/size":340,"/vaddr":6442790348,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
 {"/rva":59928,"/size":0,"/vaddr":6442510872,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
+{"/rva":358768,"/size":0,"/vaddr":6442809712,"@id":"?GetUserObjectInformationW@WARBIRD_DELAY_LOAD@@YAHPEAXH0KPEAK@Z"}
 {"/rva":624248,"/size":0,"/vaddr":6443075192,"@id":"?LpacServicesManagementCapabilityGroupSidBuffer@@3PAEA"}
 {"/rva":624672,"/size":0,"/vaddr":6443075616,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@ZEA"}
 {"/rva":198960,"/size":56,"/vaddr":6442649904,"@id":"GetDigitFromChar2"}
@@ -9,7 +10,7 @@
 {"/rva":114608,"/size":172,"/vaddr":6442565552,"@id":"OpenServiceA"}
 {"/rva":348448,"/size":64,"/vaddr":6442799392,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
 {"/rva":197648,"/size":208,"/vaddr":6442648592,"@id":"SddlpAnsiStringToUnicodeString"}
-{"/rva":561120,"/size":0,"/vaddr":6443012064,"@id":"_GUID_00000003_0000_0000_c000_000000000046"}
-{"/rva":494480,"/size":0,"/vaddr":6442945424,"@id":"__imp_EventUnregister"}
+{"/rva":561376,"/size":0,"/vaddr":6443012320,"@id":"_GUID_00000003_0000_0000_c000_000000000046"}
+{"/rva":494640,"/size":0,"/vaddr":6442945584,"@id":"__imp_EventUnregister"}
 {"/rva":647384,"/size":0,"/vaddr":6443098328,"@id":"__imp_WindowsDeleteString"}
-{"/rva":493576,"/size":0,"/vaddr":6442944520,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":493736,"/size":0,"/vaddr":6442944680,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

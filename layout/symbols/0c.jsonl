@@ -1,6 +1,6 @@
-{"/rva":520660,"/size":0,"/vaddr":6442971604,"@id":"??_C@_13BFLGCPEB@?$AAP?$AA?$AA@"}
-{"/rva":505624,"/size":0,"/vaddr":6442956568,"@id":"??_C@_17KOANDCPN@?$AAa?$AAc?$AAg?$AA?$AA@"}
-{"/rva":556576,"/size":0,"/vaddr":6443007520,"@id":"??_C@_1BA@BCPHNIGF@?$AAC?$AAo?$AAm?$AAm?$AAe?$AAn?$AAt?$AA?$AA@"}
+{"/rva":520820,"/size":0,"/vaddr":6442971764,"@id":"??_C@_13BFLGCPEB@?$AAP?$AA?$AA@"}
+{"/rva":505784,"/size":0,"/vaddr":6442956728,"@id":"??_C@_17KOANDCPN@?$AAa?$AAc?$AAg?$AA?$AA@"}
+{"/rva":556832,"/size":0,"/vaddr":6443007776,"@id":"??_C@_1BA@BCPHNIGF@?$AAC?$AAo?$AAm?$AAm?$AAe?$AAn?$AAt?$AA?$AA@"}
 {"/rva":113548,"/size":140,"/vaddr":6442564492,"@id":"??_GEnabledStateManager@details@wil@@QEAAPEAXI@Z"}
 {"/rva":60720,"/size":0,"/vaddr":6442511664,"@id":"?EtwpGetNextBuffer@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":416552,"/size":16,"/vaddr":6442867496,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@IEAAKXZ"}
@@ -10,6 +10,6 @@
 {"/rva":346656,"/size":124,"/vaddr":6442797600,"@id":"LsaSetSecret"}
 {"/rva":335616,"/size":781,"/vaddr":6442786560,"@id":"TraceQueryInformation"}
 {"/rva":647424,"/size":0,"/vaddr":6443098368,"@id":"__imp_EtwLogSysConfigRundown"}
-{"/rva":493232,"/size":0,"/vaddr":6442944176,"@id":"__imp_strnlen"}
+{"/rva":493392,"/size":0,"/vaddr":6442944336,"@id":"__imp_strnlen"}
 {"/rva":622680,"/size":0,"/vaddr":6443073624,"@id":"svcctl_handle"}
 {"/procedure_size":220,"/rva":37740,"/size":220,"/vaddr":6442488684,"@id":"wil::details_abi::RawUsageIndex::LowerBound"}

@@ -7,8 +7,8 @@
 {"/rva":96152,"/size":504,"/vaddr":6442547096,"@id":"SecpLoadIdpCache"}
 {"/rva":100112,"/size":96,"/vaddr":6442551056,"@id":"_TlgEnableCallback"}
 {"/rva":622616,"/size":0,"/vaddr":6443073560,"@id":"__hmod__api_ms_win_core_winrt_l1_1_0_dll"}
-{"/rva":494752,"/size":0,"/vaddr":6442945696,"@id":"__imp_BCryptDecrypt"}
-{"/rva":495384,"/size":0,"/vaddr":6442946328,"@id":"__imp_EtwEnumerateProcessRegGuids"}
-{"/rva":493888,"/size":0,"/vaddr":6442944832,"@id":"__imp_OpenThreadToken"}
+{"/rva":494912,"/size":0,"/vaddr":6442945856,"@id":"__imp_BCryptDecrypt"}
+{"/rva":495544,"/size":0,"/vaddr":6442946488,"@id":"__imp_EtwEnumerateProcessRegGuids"}
+{"/rva":494048,"/size":0,"/vaddr":6442944992,"@id":"__imp_OpenThreadToken"}
 {"/procedure_size":28,"/rva":140527,"/size":28,"/vaddr":6442591471,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
 {"/rva":647240,"/size":0,"/vaddr":6443098184,"@id":"USERENV_NULL_THUNK_DATA_DLA"}

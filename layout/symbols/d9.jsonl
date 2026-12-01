@@ -1,7 +1,7 @@
 {"/rva":404772,"/size":196,"/vaddr":6442855716,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":557576,"/size":0,"/vaddr":6443008520,"@id":"??_C@_1BC@JHOACGDH@?$AAp?$AAr?$AAo?$AAd?$AAu?$AAc?$AAe?$AAs?$AA?$AA@"}
-{"/rva":498496,"/size":0,"/vaddr":6442949440,"@id":"??_C@_1CC@MOINOGFA@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAW?$AAn?$AAf?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
-{"/rva":547008,"/size":0,"/vaddr":6442997952,"@id":"??_C@_1CK@IFMCBIOB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAP?$AAr?$AAi?$AAv?$AAa?$AAt?$AAe?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
+{"/rva":557832,"/size":0,"/vaddr":6443008776,"@id":"??_C@_1BC@JHOACGDH@?$AAp?$AAr?$AAo?$AAd?$AAu?$AAc?$AAe?$AAs?$AA?$AA@"}
+{"/rva":498656,"/size":0,"/vaddr":6442949600,"@id":"??_C@_1CC@MOINOGFA@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAW?$AAn?$AAf?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
+{"/rva":547264,"/size":0,"/vaddr":6442998208,"@id":"??_C@_1CK@IFMCBIOB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAP?$AAr?$AAi?$AAv?$AAa?$AAt?$AAe?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
 {"/rva":104176,"/size":48,"/vaddr":6442555120,"@id":"??_G?$_Func_impl@U?$_Callable_obj@V<lambda_2f784ef15c303f2c8d3bec493a729414>@@$0A@@wistd@@V?$function_allocator@V?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@@details@2@_NPEAX_KPEAX_KIU_Nil@2@U52@@wistd@@UEAAPEAXI@Z"}
 {"/rva":81012,"/size":44,"/vaddr":6442531956,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
 {"/rva":139312,"/size":16,"/vaddr":6442590256,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
@@ -11,6 +11,6 @@
 {"/procedure_size":123,"/rva":63952,"/size":123,"/vaddr":6442514896,"@id":"EtwpGetCurrentBuffer"}
 {"/procedure_size":28,"/rva":321683,"/size":28,"/vaddr":6442772627,"@id":"StartServiceA$filt$0"}
 {"/procedure_size":34,"/rva":142096,"/size":34,"/vaddr":6442593040,"@id":"__DllMainCRTStartup$filt$3"}
-{"/rva":494608,"/size":0,"/vaddr":6442945552,"@id":"__imp_AddAccessDeniedAce"}
+{"/rva":494768,"/size":0,"/vaddr":6442945712,"@id":"__imp_AddAccessDeniedAce"}
 {"/rva":130051,"/size":139,"/vaddr":6442580995,"@id":"__imp_load_CoTaskMemAlloc"}
-{"/rva":493280,"/size":0,"/vaddr":6442944224,"@id":"__imp_memcmp"}
+{"/rva":493440,"/size":0,"/vaddr":6442944384,"@id":"__imp_memcmp"}
