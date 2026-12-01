@@ -1,4 +1,4 @@
-{"/rva":509408,"/size":0,"/vaddr":6442960352,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@@"}
+{"/rva":509552,"/size":0,"/vaddr":6442960496,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@@"}
 {"/rva":417600,"/size":80,"/vaddr":6442868544,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":426960,"/size":0,"/vaddr":6442877904,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
 {"/rva":337972,"/size":300,"/vaddr":6442788916,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
@@ -7,4 +7,4 @@
 {"/rva":192176,"/size":84,"/vaddr":6442643120,"@id":"LocalGetReferencedTokenTypesForCondition"}
 {"/rva":354564,"/size":196,"/vaddr":6442805508,"@id":"LsapFallBackIsAllowed"}
 {"/rva":325632,"/size":496,"/vaddr":6442776576,"@id":"OpenTraceFromRealTimeLoggerWithAllocationOptions"}
-{"/rva":510480,"/size":0,"/vaddr":6442961424,"@id":"__imp_wcsrchr"}
+{"/rva":510624,"/size":0,"/vaddr":6442961568,"@id":"__imp_wcsrchr"}

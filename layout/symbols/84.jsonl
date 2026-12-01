@@ -5,5 +5,5 @@
 {"/rva":171328,"/size":88,"/vaddr":6442622272,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
 {"/procedure_size":34,"/rva":307798,"/size":34,"/vaddr":6442758742,"@id":"GetSharedServiceRegistryStateKey$filt$0"}
 {"/procedure_size":34,"/rva":109677,"/size":34,"/vaddr":6442560621,"@id":"LsaQueryInformationPolicy$filt$0"}
-{"/rva":512368,"/size":0,"/vaddr":6442963312,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
+{"/rva":512512,"/size":0,"/vaddr":6442963456,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
 {"/procedure_size":44,"/rva":4672,"/size":44,"/vaddr":6442455616,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

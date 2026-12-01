@@ -1,5 +1,5 @@
-{"/rva":526336,"/size":0,"/vaddr":6442977280,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
-{"/rva":565688,"/size":0,"/vaddr":6443016632,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
+{"/rva":526480,"/size":0,"/vaddr":6442977424,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
+{"/rva":565944,"/size":0,"/vaddr":6443016888,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
 {"/rva":56960,"/size":560,"/vaddr":6442507904,"@id":"?EtwpHeapResortFromTop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
 {"/rva":346552,"/size":68,"/vaddr":6442797496,"@id":"?EtwpHeapRundown@@YAJKW4_HEAP_RUNDOWN_CLASS@@@Z"}
 {"/rva":31536,"/size":0,"/vaddr":6442482480,"@id":"?EtwpValidateLogFileMode@@YAKPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
@@ -13,5 +13,5 @@
 {"/rva":21184,"/size":344,"/vaddr":6442472128,"@id":"FContainCallBackAce"}
 {"/rva":331504,"/size":36,"/vaddr":6442782448,"@id":"TraceLoggingUnregister_EventUnregister"}
 {"/rva":668008,"/size":0,"/vaddr":6443118952,"@id":"__imp_AppContainerDeriveSidFromMoniker"}
-{"/rva":512512,"/size":0,"/vaddr":6442963456,"@id":"__imp_RtlCheckTokenCapability"}
+{"/rva":512656,"/size":0,"/vaddr":6442963600,"@id":"__imp_RtlCheckTokenCapability"}
 {"/rva":97181,"/size":18,"/vaddr":6442548125,"@id":"__imp_load_I_RpcMapWin32Status"}

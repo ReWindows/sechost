@@ -1,5 +1,5 @@
-{"/rva":522656,"/size":0,"/vaddr":6442973600,"@id":"??_C@_1CG@MNIOEOCG@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAI@"}
-{"/rva":561120,"/size":0,"/vaddr":6443012064,"@id":"??_C@_1CI@BGMIMNEG@?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi@"}
+{"/rva":522800,"/size":0,"/vaddr":6442973744,"@id":"??_C@_1CG@MNIOEOCG@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAI@"}
+{"/rva":561344,"/size":0,"/vaddr":6443012288,"@id":"??_C@_1CI@BGMIMNEG@?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi@"}
 {"/rva":632624,"/size":0,"/vaddr":6443083568,"@id":"?EtwpTraceHandleList@@3U_LIST_ENTRY@@A"}
 {"/rva":426864,"/size":48,"/vaddr":6442877808,"@id":"?GetRuntimeClassName@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUHSTRING__@@@Z"}
 {"/rva":107664,"/size":0,"/vaddr":6442558608,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
@@ -9,6 +9,6 @@
 {"/rva":19440,"/size":1108,"/vaddr":6442470384,"@id":"LocalpConvertStringSidToSid"}
 {"/rva":174296,"/size":104,"/vaddr":6442625240,"@id":"LsaLookupClientFreeTranslatedSids"}
 {"/rva":175036,"/size":72,"/vaddr":6442625980,"@id":"LsaLookupClientInitializeReferencedDomains"}
-{"/rva":510976,"/size":0,"/vaddr":6442961920,"@id":"__imp_LocalAlloc"}
+{"/rva":511120,"/size":0,"/vaddr":6442962064,"@id":"__imp_LocalAlloc"}
 {"/rva":667752,"/size":0,"/vaddr":6443118696,"@id":"__imp_RpcServerRegisterIf3"}
-{"/rva":510608,"/size":0,"/vaddr":6442961552,"@id":"__imp__wcstoi64"}
+{"/rva":510752,"/size":0,"/vaddr":6442961696,"@id":"__imp__wcstoi64"}
