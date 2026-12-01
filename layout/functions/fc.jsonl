@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":341672,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32672,"/size":476,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405580,"/size":424,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448720,"/size":256,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439864,"/size":140,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374432,"/size":244,"@id":"AuditpQueryGlobalSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120096,"/size":350,"@id":"ScNotifyServiceStatusChangeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320060,"/size":21,"@id":"tlx::_UndoSolo<<lambda_acd745dc19a08738c4406d32341d981f> >::~_UndoSolo<<lambda_acd745dc19a08738c4406d32341d981f> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321108,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59040,"/size":476,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406476,"/size":424,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449616,"/size":256,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440760,"/size":140,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375328,"/size":244,"@id":"AuditpQueryGlobalSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122064,"/size":350,"@id":"ScNotifyServiceStatusChangeCallback"}

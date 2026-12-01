@@ -1,14 +1,15 @@
-{"/rva":576536,"/size":0,"/vaddr":6443027480,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
-{"/rva":533608,"/size":0,"/vaddr":6442984552,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":24688,"/size":444,"/vaddr":6442475632,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":176604,"/size":96,"/vaddr":6442627548,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/rva":386908,"/size":0,"/vaddr":6442837852,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
-{"/rva":648944,"/size":0,"/vaddr":6443099888,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
-{"/rva":190072,"/size":172,"/vaddr":6442641016,"@id":"GtbpGetSubTreeOfElement"}
-{"/procedure_size":34,"/rva":456107,"/size":34,"/vaddr":6442907051,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/rva":576568,"/size":0,"/vaddr":6443027512,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
+{"/rva":533624,"/size":0,"/vaddr":6442984568,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":58376,"/size":444,"/vaddr":6442509320,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":176396,"/size":96,"/vaddr":6442627340,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
+{"/rva":387804,"/size":0,"/vaddr":6442838748,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
+{"/rva":649288,"/size":0,"/vaddr":6443100232,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
+{"/rva":189864,"/size":172,"/vaddr":6442640808,"@id":"GtbpGetSubTreeOfElement"}
+{"/procedure_size":34,"/rva":457004,"/size":34,"/vaddr":6442907948,"@id":"LsaEnumerateAccountRights$filt$0"}
 {"/rva":516816,"/size":0,"/vaddr":6442967760,"@id":"__imp_GetSidSubAuthorityCount"}
-{"/rva":516448,"/size":0,"/vaddr":6442967392,"@id":"__imp_ReleaseSemaphore"}
+{"/rva":516472,"/size":0,"/vaddr":6442967416,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":517896,"/size":0,"/vaddr":6442968840,"@id":"__imp_RtlAllocateAndInitializeSid"}
-{"/rva":170301,"/size":18,"/vaddr":6442621245,"@id":"__imp_load_RpcBindingSetOption"}
-{"/rva":646225,"/size":0,"/vaddr":6443097169,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
-{"/rva":611632,"/size":0,"/vaddr":6443062576,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}
+{"/rva":170093,"/size":18,"/vaddr":6442621037,"@id":"__imp_load_RpcBindingSetOption"}
+{"/rva":646600,"/size":0,"/vaddr":6443097544,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
+{"/procedure_size":21,"/rva":320864,"/size":21,"/vaddr":6442771808,"@id":"tlx::_UndoSolo<<lambda_bce4c172d12c2d8c6ac6cd75bf2736e2> >::~_UndoSolo<<lambda_bce4c172d12c2d8c6ac6cd75bf2736e2> >"}
+{"/rva":611680,"/size":0,"/vaddr":6443062624,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}

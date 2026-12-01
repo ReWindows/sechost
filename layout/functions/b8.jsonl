@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":130604,"/size":52,"@id":"??0?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47348,"/size":88,"@id":"?EtwpIsPathExpandableW@@YAEPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176700,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388820,"/size":92,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84972,"/size":700,"@id":"GetAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169802,"/size":12,"@id":"GetProcessHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140816,"/size":944,"@id":"I_ScRegisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329680,"/size":21,"@id":"tlx::_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >::~_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130780,"/size":52,"@id":"??0?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80164,"/size":88,"@id":"?EtwpIsPathExpandableW@@YAEPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176492,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389716,"/size":92,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56476,"/size":700,"@id":"GetAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169594,"/size":12,"@id":"GetProcessHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140608,"/size":944,"@id":"I_ScRegisterDeviceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344940,"/size":21,"@id":"tlx::_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >::~_UndoSolo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >"}

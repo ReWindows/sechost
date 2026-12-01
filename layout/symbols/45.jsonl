@@ -1,8 +1,8 @@
-{"/rva":319044,"/size":60,"/vaddr":6442769988,"@id":"??$_tlgWriteActivityAutoStop@$0BA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"}
-{"/rva":54848,"/size":480,"/vaddr":6442505792,"@id":"?ScClientBindToLocalMachineUsingAlpc@@YAKPEAPEAX@Z"}
-{"/rva":308188,"/size":468,"/vaddr":6442759132,"@id":"?ScCreateDispatchTableA@@YAKPEBU_SERVICE_TABLE_ENTRYA@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
-{"/rva":132160,"/size":1528,"/vaddr":6442583104,"@id":"?ScNotifyServiceStatusChange@@YAKPEAUSC_HANDLE__@@HKPEAU_SERVICE_NOTIFY_2W@@@Z"}
-{"/rva":408088,"/size":112,"/vaddr":6442859032,"@id":"?erase@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@Z"}
-{"/rva":648128,"/size":0,"/vaddr":6443099072,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":169814,"/size":12,"/vaddr":6442620758,"@id":"GetCurrentThreadId"}
-{"/rva":649120,"/size":0,"/vaddr":6443100064,"@id":"g_wil_details_pfnFeatureLoggingHook"}
+{"/rva":319408,"/size":60,"/vaddr":6442770352,"@id":"??$_tlgWriteActivityAutoStop@$0BA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"}
+{"/rva":87664,"/size":480,"/vaddr":6442538608,"@id":"?ScClientBindToLocalMachineUsingAlpc@@YAKPEAPEAX@Z"}
+{"/rva":307980,"/size":468,"/vaddr":6442758924,"@id":"?ScCreateDispatchTableA@@YAKPEBU_SERVICE_TABLE_ENTRYA@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
+{"/rva":132336,"/size":1528,"/vaddr":6442583280,"@id":"?ScNotifyServiceStatusChange@@YAKPEAUSC_HANDLE__@@HKPEAU_SERVICE_NOTIFY_2W@@@Z"}
+{"/rva":408984,"/size":112,"/vaddr":6442859928,"@id":"?erase@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@Z"}
+{"/rva":648512,"/size":0,"/vaddr":6443099456,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":169606,"/size":12,"/vaddr":6442620550,"@id":"GetCurrentThreadId"}
+{"/rva":649464,"/size":0,"/vaddr":6443100408,"@id":"g_wil_details_pfnFeatureLoggingHook"}

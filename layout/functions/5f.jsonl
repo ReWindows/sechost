@@ -1,7 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5316,"/size":200,"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346180,"/size":256,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379504,"/size":160,"@id":"CredIsProtectedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196848,"/size":84,"@id":"LocalGetReferencedTokenTypesForCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368536,"/size":204,"@id":"LsapFallBackIsAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326096,"/size":752,"@id":"OpenTraceFromRealTimeLoggerWithAllocationOptions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158020,"/size":21,"@id":"tlx::_UndoSolo<<lambda_1c10e71ab1c33edb87105192d50d5937> >::~_UndoSolo<<lambda_1c10e71ab1c33edb87105192d50d5937> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327572,"/size":256,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380400,"/size":160,"@id":"CredIsProtectedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196640,"/size":84,"@id":"LocalGetReferencedTokenTypesForCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369432,"/size":204,"@id":"LsapFallBackIsAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338992,"/size":768,"@id":"OpenTraceFromRealTimeLoggerWithAllocationOptions"}

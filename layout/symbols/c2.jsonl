@@ -1,11 +1,13 @@
+{"/procedure_size":123,"/rva":321512,"/size":123,"/vaddr":6442772456,"@id":"<lambda_7d0c0d9654657427bf73b5117c843595>::operator()"}
+{"/procedure_size":12,"/rva":320312,"/size":12,"/vaddr":6442771256,"@id":"<lambda_c490ef011bee6ce31dd4b70b28274571>::<lambda_c490ef011bee6ce31dd4b70b28274571>"}
 {"/rva":465704,"/size":0,"/vaddr":6442916648,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6BIAsyncActionCompletedHandler@23@@"}
-{"/rva":321896,"/size":144,"/vaddr":6442772840,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
-{"/rva":391812,"/size":2552,"/vaddr":6442842756,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
-{"/rva":164300,"/size":288,"/vaddr":6442615244,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
-{"/procedure_size":34,"/rva":456107,"/size":34,"/vaddr":6442907051,"@id":"QueryLocalUserServiceName$filt$0"}
-{"/rva":122700,"/size":436,"/vaddr":6442573644,"@id":"SecpReferenceIdpCache"}
-{"/rva":583232,"/size":0,"/vaddr":6443034176,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
+{"/rva":324536,"/size":144,"/vaddr":6442775480,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
+{"/rva":392708,"/size":2552,"/vaddr":6442843652,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/rva":164172,"/size":288,"/vaddr":6442615116,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
+{"/procedure_size":34,"/rva":457004,"/size":34,"/vaddr":6442907948,"@id":"QueryLocalUserServiceName$filt$0"}
+{"/rva":124668,"/size":436,"/vaddr":6442575612,"@id":"SecpReferenceIdpCache"}
+{"/rva":583264,"/size":0,"/vaddr":6443034208,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
 {"/rva":668152,"/size":0,"/vaddr":6443119096,"@id":"__imp_BCryptGenRandom"}
-{"/rva":168088,"/size":40,"/vaddr":6442619032,"@id":"__raise_securityfailure"}
-{"/procedure_size":89,"/rva":150800,"/size":89,"/vaddr":6442601744,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
-{"/rva":648784,"/size":0,"/vaddr":6443099728,"@id":"gbDomainSidCached"}
+{"/rva":167880,"/size":40,"/vaddr":6442618824,"@id":"__raise_securityfailure"}
+{"/procedure_size":89,"/rva":150624,"/size":89,"/vaddr":6442601568,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
+{"/rva":649168,"/size":0,"/vaddr":6443100112,"@id":"gbDomainSidCached"}

@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":321896,"/size":144,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391812,"/size":2552,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164300,"/size":288,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122700,"/size":436,"@id":"SecpReferenceIdpCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168088,"/size":40,"@id":"__raise_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150800,"/size":89,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321512,"/size":123,"@id":"<lambda_7d0c0d9654657427bf73b5117c843595>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324536,"/size":144,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392708,"/size":2552,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164172,"/size":288,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124668,"/size":436,"@id":"SecpReferenceIdpCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167880,"/size":40,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150624,"/size":89,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
