@@ -2,8 +2,8 @@
 {"/rva":286188,"/size":0,"/vaddr":6442737132,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD?$AA?$AA@"}
 {"/rva":53640,"/size":0,"/vaddr":6442504584,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
 {"/rva":4656,"/size":192,"/vaddr":6442455600,"@id":"CredpConvertCredential"}
-{"/rva":98800,"/size":80,"/vaddr":6442549744,"@id":"CredpDecodeCredential"}
-{"/rva":64188,"/size":536,"/vaddr":6442515132,"@id":"EtwpAddTraceStream"}
+{"/rva":98816,"/size":80,"/vaddr":6442549760,"@id":"CredpDecodeCredential"}
+{"/rva":64200,"/size":536,"/vaddr":6442515144,"@id":"EtwpAddTraceStream"}
 {"/rva":9300,"/size":44,"/vaddr":6442460244,"@id":"LocalConvertStringSidToSid"}
 {"/rva":29060,"/size":140,"/vaddr":6442480004,"@id":"RtlStringCbCatW"}
 {"/rva":247032,"/size":0,"/vaddr":6442697976,"@id":"__imp_RpcServerInqCallAttributesA"}

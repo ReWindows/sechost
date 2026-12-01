@@ -1,6 +1,6 @@
 {"/rva":205760,"/size":0,"/vaddr":6442656704,"@id":"ControlLookup"}
 {"/rva":49968,"/size":612,"/vaddr":6442500912,"@id":"EnumServicesStatusExW"}
-{"/rva":139672,"/size":592,"/vaddr":6442590616,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
+{"/rva":139688,"/size":592,"/vaddr":6442590632,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
 {"/rva":247520,"/size":0,"/vaddr":6442698464,"@id":"__imp_IsDebuggerPresent"}
 {"/rva":249208,"/size":0,"/vaddr":6442700152,"@id":"__imp_NtQueueApcThread"}
 {"/rva":249216,"/size":0,"/vaddr":6442700160,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}

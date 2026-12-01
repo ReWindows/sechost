@@ -1,6 +1,6 @@
-{"/procedure_size":28,"/rva":190714,"/size":28,"/vaddr":6442641658,"@id":"AuditSetPerUserPolicy$filt$0"}
-{"/rva":179376,"/size":228,"/vaddr":6442630320,"@id":"EtwpDecompressStreamBuffer"}
+{"/procedure_size":28,"/rva":190730,"/size":28,"/vaddr":6442641674,"@id":"AuditSetPerUserPolicy$filt$0"}
+{"/rva":179392,"/size":228,"/vaddr":6442630336,"@id":"EtwpDecompressStreamBuffer"}
 {"/rva":23788,"/size":332,"/vaddr":6442474732,"@id":"SddlAddMandatoryAce"}
 {"/rva":247096,"/size":0,"/vaddr":6442698040,"@id":"__imp_RpcStringFreeW"}
-{"/rva":103760,"/size":32,"/vaddr":6442554704,"@id":"__imp_load_SystemFunction040"}
+{"/rva":103776,"/size":32,"/vaddr":6442554720,"@id":"__imp_load_SystemFunction040"}
 {"/rva":248448,"/size":0,"/vaddr":6442699392,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

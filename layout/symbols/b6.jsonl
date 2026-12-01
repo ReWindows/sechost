@@ -1,7 +1,7 @@
 {"/rva":285184,"/size":0,"/vaddr":6442736128,"@id":"DbgPrintGuid"}
-{"/rva":185980,"/size":495,"/vaddr":6442636924,"@id":"LsaQuerySecret_Old"}
+{"/rva":185996,"/size":495,"/vaddr":6442636940,"@id":"LsaQuerySecret_Old"}
 {"/procedure_size":186,"/rva":41200,"/size":186,"/vaddr":6442492144,"@id":"ScConvertToUnicode"}
 {"/rva":249008,"/size":0,"/vaddr":6442699952,"@id":"__imp_RtlDecompressBufferEx"}
 {"/rva":247328,"/size":0,"/vaddr":6442698272,"@id":"__imp_wcsncpy_s"}
 {"/rva":257000,"/size":0,"/vaddr":6442707944,"@id":"__real@0000000000000000"}
-{"/procedure_size":28,"/rva":106694,"/size":28,"/vaddr":6442557638,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":106710,"/size":28,"/vaddr":6442557654,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}
