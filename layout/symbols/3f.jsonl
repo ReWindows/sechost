@@ -1,11 +1,11 @@
-{"/rva":509248,"/size":0,"/vaddr":6442960192,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
-{"/rva":513296,"/size":0,"/vaddr":6442964240,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
-{"/rva":500600,"/size":0,"/vaddr":6442951544,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
-{"/rva":384496,"/size":96,"/vaddr":6442835440,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
-{"/rva":80688,"/size":0,"/vaddr":6442531632,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":100008,"/size":120,"/vaddr":6442550952,"@id":"?ScNotifyNdr@@YAKXZ"}
-{"/rva":573992,"/size":0,"/vaddr":6443024936,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
-{"/rva":166772,"/size":176,"/vaddr":6442617716,"@id":"LsaLookupClientRtlSplitNames"}
-{"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
-{"/rva":115468,"/size":18,"/vaddr":6442566412,"@id":"__imp_load_SystemFunction004"}
-{"/procedure_size":562,"/rva":46432,"/size":562,"/vaddr":6442497376,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > >::operator[]"}
+{"/rva":512928,"/size":0,"/vaddr":6442963872,"@id":"??_C@_1CC@FNKACBPM@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt@"}
+{"/rva":516976,"/size":0,"/vaddr":6442967920,"@id":"??_C@_1EE@IGICPKPC@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAe?$AAq?$AAu?$AAa?$AAl?$AAs@"}
+{"/rva":504280,"/size":0,"/vaddr":6442955224,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt@"}
+{"/rva":384784,"/size":96,"/vaddr":6442835728,"@id":"??_GXmlInputBuffer@@UEAAPEAXI@Z"}
+{"/rva":80832,"/size":0,"/vaddr":6442531776,"@id":"?EtwpStartLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":100152,"/size":120,"/vaddr":6442551096,"@id":"?ScNotifyNdr@@YAKXZ"}
+{"/rva":578088,"/size":0,"/vaddr":6443029032,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
+{"/rva":167060,"/size":176,"/vaddr":6442618004,"@id":"LsaLookupClientRtlSplitNames"}
+{"/rva":550736,"/size":0,"/vaddr":6443001680,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":115612,"/size":18,"/vaddr":6442566556,"@id":"__imp_load_SystemFunction004"}
+{"/procedure_size":562,"/rva":38240,"/size":562,"/vaddr":6442489184,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > >::operator[]"}

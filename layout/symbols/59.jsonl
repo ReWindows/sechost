@@ -1,7 +1,7 @@
-{"/rva":41676,"/size":156,"/vaddr":6442492620,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KU?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAAEA_K$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
-{"/rva":93316,"/size":0,"/vaddr":6442544260,"@id":"?EtwpCopyFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAU_WMI_LOGGER_INFORMATION@@K@Z"}
-{"/procedure_size":28,"/rva":118746,"/size":28,"/vaddr":6442569690,"@id":"ControlService$filt$0"}
-{"/rva":563152,"/size":0,"/vaddr":6443014096,"@id":"SddlSidLookupCritical_DEBUG"}
-{"/rva":57904,"/size":240,"/vaddr":6442508848,"@id":"SubscribeServiceChangeNotifications"}
-{"/rva":547224,"/size":0,"/vaddr":6442998168,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
-{"/rva":447672,"/size":0,"/vaddr":6442898616,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":33484,"/size":156,"/vaddr":6442484428,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KU?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAAEA_K$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
+{"/rva":93460,"/size":0,"/vaddr":6442544404,"@id":"?EtwpCopyFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAU_WMI_LOGGER_INFORMATION@@K@Z"}
+{"/procedure_size":28,"/rva":119014,"/size":28,"/vaddr":6442569958,"@id":"ControlService$filt$0"}
+{"/rva":567248,"/size":0,"/vaddr":6443018192,"@id":"SddlSidLookupCritical_DEBUG"}
+{"/rva":58048,"/size":240,"/vaddr":6442508992,"@id":"SubscribeServiceChangeNotifications"}
+{"/rva":550936,"/size":0,"/vaddr":6443001880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":450120,"/size":0,"/vaddr":6442901064,"@id":"__imp_ApiSetQueryApiSetPresence"}
