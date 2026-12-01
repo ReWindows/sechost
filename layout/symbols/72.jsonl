@@ -7,9 +7,9 @@
 {"/rva":322860,"/size":292,"/vaddr":6442773804,"@id":"?_FindInsertPos@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AU_InsertPosResult@12@AEBU_GUID@@@Z"}
 {"/rva":449696,"/size":32,"/vaddr":6442900640,"@id":"?reportError@XmlParserState@@QEAAXPEBG@Z"}
 {"/rva":644672,"/size":0,"/vaddr":6443095616,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
-{"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"CcGuid"}
+{"/rva":537616,"/size":0,"/vaddr":6442988560,"@id":"CcGuid"}
 {"/rva":78480,"/size":0,"/vaddr":6442529424,"@id":"MIDL_user_allocate"}
-{"/rva":581248,"/size":0,"/vaddr":6443032192,"@id":"_GUID_fbf440e1_9d10_4201_b01e_c83275296f2e"}
-{"/rva":511768,"/size":0,"/vaddr":6442962712,"@id":"__imp_EncodePointer"}
+{"/rva":581504,"/size":0,"/vaddr":6443032448,"@id":"_GUID_fbf440e1_9d10_4201_b01e_c83275296f2e"}
+{"/rva":511912,"/size":0,"/vaddr":6442962856,"@id":"__imp_EncodePointer"}
 {"/rva":97553,"/size":18,"/vaddr":6442548497,"@id":"__imp_load_RpcAsyncCancelCall"}
-{"/rva":510656,"/size":0,"/vaddr":6442961600,"@id":"__imp_wcstoul"}
+{"/rva":510800,"/size":0,"/vaddr":6442961744,"@id":"__imp_wcstoul"}

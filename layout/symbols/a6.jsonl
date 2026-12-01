@@ -1,6 +1,6 @@
 {"/rva":416556,"/size":72,"/vaddr":6442867500,"@id":"??1?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAA@XZ"}
-{"/rva":508168,"/size":0,"/vaddr":6442959112,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B@"}
-{"/rva":567840,"/size":0,"/vaddr":6443018784,"@id":"??_C@_1BE@BICDJNGE@?$AA?2?$AAW?$AAm?$AAi?$AAG?$AAu?$AAi?$AAd?$AA?2@"}
+{"/rva":508312,"/size":0,"/vaddr":6442959256,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B@"}
+{"/rva":568096,"/size":0,"/vaddr":6443019040,"@id":"??_C@_1BE@BICDJNGE@?$AA?2?$AAW?$AAm?$AAi?$AAG?$AAu?$AAi?$AAd?$AA?2@"}
 {"/rva":94040,"/size":0,"/vaddr":6442544984,"@id":"?EtwpAllocateConsumerMemory@@YAPEAXPEAX0_KKK0@Z"}
 {"/rva":425552,"/size":320,"/vaddr":6442876496,"@id":"?GetMany@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@PEAI@Z"}
 {"/rva":440088,"/size":120,"/vaddr":6442891032,"@id":"?ScConvertUnicodeToAnsi@@YAHPEAD_KPEBG@Z"}
@@ -11,4 +11,4 @@
 {"/rva":172348,"/size":232,"/vaddr":6442623292,"@id":"LsaLookupClientFillDomainInfoFromCacheEntry"}
 {"/rva":174560,"/size":160,"/vaddr":6442625504,"@id":"LsaLookupClientGrowReferencedDomainList"}
 {"/procedure_size":255,"/rva":43612,"/size":255,"/vaddr":6442494556,"@id":"ScAdjustServiceMainThreadPriority"}
-{"/rva":511576,"/size":0,"/vaddr":6442962520,"@id":"__imp_EnterCriticalSection"}
+{"/rva":511720,"/size":0,"/vaddr":6442962664,"@id":"__imp_EnterCriticalSection"}

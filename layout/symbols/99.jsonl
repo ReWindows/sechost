@@ -2,14 +2,14 @@
 {"/rva":412640,"/size":476,"/vaddr":6442863584,"@id":"??$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
 {"/rva":28344,"/size":196,"/vaddr":6442479288,"@id":"??$insert@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@1@@Z"}
 {"/rva":94848,"/size":136,"/vaddr":6442545792,"@id":"??1PredefinedIsolationManifests@@QEAA@XZ"}
-{"/rva":508640,"/size":0,"/vaddr":6442959584,"@id":"??_7FtmBase@WRL@Microsoft@@6B@"}
-{"/rva":566360,"/size":0,"/vaddr":6443017304,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu@"}
+{"/rva":508784,"/size":0,"/vaddr":6442959728,"@id":"??_7FtmBase@WRL@Microsoft@@6B@"}
+{"/rva":566616,"/size":0,"/vaddr":6443017560,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu@"}
 {"/rva":426640,"/size":128,"/vaddr":6442877584,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
 {"/rva":27744,"/size":76,"/vaddr":6442478688,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@PEAX@2@PEAU32@0@Z"}
 {"/rva":357136,"/size":97,"/vaddr":6442808080,"@id":"AuditEnumeratePerUserPolicy"}
 {"/rva":306464,"/size":387,"/vaddr":6442757408,"@id":"EnumDependentServicesW"}
 {"/procedure_size":1988,"/rva":70016,"/size":1988,"/vaddr":6442520960,"@id":"EtwpMapEventToEventRecord"}
-{"/rva":567808,"/size":0,"/vaddr":6443018752,"@id":"RTLostEventsGuid"}
+{"/rva":568064,"/size":0,"/vaddr":6443019008,"@id":"RTLostEventsGuid"}
 {"/rva":668144,"/size":0,"/vaddr":6443119088,"@id":"__imp_WindowsCreateString"}
 {"/rva":98904,"/size":152,"/vaddr":6442549848,"@id":"__imp_load_AppContainerDeriveSidFromMoniker"}
 {"/rva":97042,"/size":139,"/vaddr":6442547986,"@id":"__imp_load_RpcSsDestroyClientContext"}

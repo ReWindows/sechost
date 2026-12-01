@@ -1,8 +1,8 @@
 {"/rva":406652,"/size":76,"/vaddr":6442857596,"@id":"??0Capability@@QEAA@AEBV0@@Z"}
-{"/rva":553424,"/size":0,"/vaddr":6443004368,"@id":"??_C@_15BKGLPCGJ@?$AAN?$AAR@"}
-{"/rva":516788,"/size":0,"/vaddr":6442967732,"@id":"??_C@_15FNLNBKLP@?$AAE?$AAK@"}
-{"/rva":522728,"/size":0,"/vaddr":6442973672,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":560368,"/size":0,"/vaddr":6443011312,"@id":"??_C@_1EC@KPJLGJGF@?$AAo?$AAn?$AAl?$AAy?$AAa?$AAl?$AAl?$AAo?$AAw?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":553576,"/size":0,"/vaddr":6443004520,"@id":"??_C@_15BKGLPCGJ@?$AAN?$AAR@"}
+{"/rva":516932,"/size":0,"/vaddr":6442967876,"@id":"??_C@_15FNLNBKLP@?$AAE?$AAK@"}
+{"/rva":522872,"/size":0,"/vaddr":6442973816,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":560592,"/size":0,"/vaddr":6443011536,"@id":"??_C@_1EC@KPJLGJGF@?$AAo?$AAn?$AAl?$AAy?$AAa?$AAl?$AAl?$AAo?$AAw?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":339136,"/size":160,"/vaddr":6442790080,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":404744,"/size":168,"/vaddr":6442855688,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
 {"/rva":405992,"/size":0,"/vaddr":6442856936,"@id":"?clear@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAXXZ"}
@@ -13,10 +13,10 @@
 {"/rva":195856,"/size":64,"/vaddr":6442646800,"@id":"LocalGetStringForCondition"}
 {"/procedure_size":34,"/rva":108935,"/size":34,"/vaddr":6442559879,"@id":"OpenServiceW$filt$0"}
 {"/procedure_size":251,"/rva":88192,"/size":251,"/vaddr":6442539136,"@id":"ResolveCfgmgr32Imports"}
-{"/rva":616136,"/size":0,"/vaddr":6443067080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":615836,"/size":0,"/vaddr":6443066780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":616392,"/size":0,"/vaddr":6443067336,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":616092,"/size":0,"/vaddr":6443067036,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":667784,"/size":0,"/vaddr":6443118728,"@id":"__imp_RpcBindingFromStringBindingW"}
-{"/rva":512200,"/size":0,"/vaddr":6442963144,"@id":"__imp_RtlAddAuditAccessObjectAce"}
+{"/rva":512344,"/size":0,"/vaddr":6442963288,"@id":"__imp_RtlAddAuditAccessObjectAce"}
 {"/rva":98500,"/size":18,"/vaddr":6442549444,"@id":"__imp_load_DeleteAppContainerProfile"}
 {"/rva":459264,"/size":0,"/vaddr":6442910208,"@id":"g_LsapBindingHandleSecurity"}
-{"/rva":607336,"/size":0,"/vaddr":6443058280,"@id":"USERENV_NULL_THUNK_DATA_DLB"}
+{"/rva":607592,"/size":0,"/vaddr":6443058536,"@id":"USERENV_NULL_THUNK_DATA_DLB"}
