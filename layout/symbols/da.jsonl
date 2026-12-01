@@ -1,10 +1,10 @@
 {"/rva":472464,"/size":0,"/vaddr":6442923408,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
 {"/rva":538120,"/size":0,"/vaddr":6442989064,"@id":"??_C@_1BI@LJJABGOB@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAR?$AAo?$AAo?$AAt@"}
-{"/rva":401920,"/size":16,"/vaddr":6442852864,"@id":"?Release@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
+{"/rva":401968,"/size":16,"/vaddr":6442852912,"@id":"?Release@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
 {"/rva":29668,"/size":0,"/vaddr":6442480612,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/rva":109344,"/size":16,"/vaddr":6442560288,"@id":"?getContents@XmlTagPair@@UEAAPEAVXmlNodeSet@@XZ"}
-{"/procedure_size":40,"/rva":301688,"/size":40,"/vaddr":6442752632,"@id":"CreateServiceA$filt$2"}
-{"/rva":58284,"/size":292,"/vaddr":6442509228,"@id":"LsapIsLocalServerName"}
+{"/rva":109392,"/size":16,"/vaddr":6442560336,"@id":"?getContents@XmlTagPair@@UEAAPEAVXmlNodeSet@@XZ"}
+{"/procedure_size":40,"/rva":301736,"/size":40,"/vaddr":6442752680,"@id":"CreateServiceA$filt$2"}
+{"/rva":58332,"/size":292,"/vaddr":6442509276,"@id":"LsapIsLocalServerName"}
 {"/rva":577136,"/size":0,"/vaddr":6443028080,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
 {"/rva":577676,"/size":0,"/vaddr":6443028620,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":475136,"/size":0,"/vaddr":6442926080,"@id":"__imp_GetModuleFileNameA"}
