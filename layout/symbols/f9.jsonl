@@ -7,5 +7,5 @@
 {"/rva":594528,"/size":0,"/vaddr":6443045472,"@id":"HotPatchSpareGlobal15"}
 {"/rva":533616,"/size":0,"/vaddr":6442984560,"@id":"_GUID_00000038_0000_0000_c000_000000000046"}
 {"/rva":468440,"/size":0,"/vaddr":6442919384,"@id":"__imp_RtlAddAccessAllowedAce"}
-{"/rva":120635,"/size":18,"/vaddr":6442571579,"@id":"__imp_load_EtwLogHeapRundown"}
+{"/rva":120651,"/size":18,"/vaddr":6442571595,"@id":"__imp_load_EtwLogHeapRundown"}
 {"/rva":594000,"/size":0,"/vaddr":6443044944,"@id":"partOfExe"}
