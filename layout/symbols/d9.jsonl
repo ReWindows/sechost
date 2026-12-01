@@ -4,5 +4,5 @@
 {"/rva":39480,"/size":0,"/vaddr":6442490424,"@id":"?ScClientBindToServer@@YAKPEAGPEAPEAX@Z"}
 {"/rva":61024,"/size":240,"/vaddr":6442511968,"@id":"CapabilityCheck"}
 {"/procedure_size":126,"/rva":69476,"/size":126,"/vaddr":6442520420,"@id":"EtwpGetCurrentBuffer"}
-{"/procedure_size":28,"/rva":156835,"/size":28,"/vaddr":6442607779,"@id":"StartServiceA$filt$0"}
+{"/procedure_size":28,"/rva":156819,"/size":28,"/vaddr":6442607763,"@id":"StartServiceA$filt$0"}
 {"/rva":257176,"/size":0,"/vaddr":6442708120,"@id":"__imp_AddAccessDeniedAce"}

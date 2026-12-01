@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2857070735U || rva >= image_size) return nullptr;
+if (live_timestamp != 3390543054U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "78698ce874191a298b1ca5fa4b96bf7e9d52bc408ce2080ea3531954159f04e7"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "8198a73682ba00568edafd2091e4afac6f33c361ccbadc5bd23154b362911ca8"; }
 
 // RVA 0x13D8; ?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ScQueryServiceConfigEx(void* p0, std::uint32_t p1, void* p2, std::uint32_t p3, void* p4) {
@@ -575,332 +575,332 @@ inline void global_operator_delete_2(void* p0) {
     target(p0);
 }
 
-// RVA 0x23E70; ?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z; PE export.
+// RVA 0x23E60; ?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z; PE export.
 [[nodiscard]] inline std::int32_t global_I_ScSetServiceBitsA(void* p0, std::uint32_t p1, std::int32_t p2, std::int32_t p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::int32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23E70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23E60U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x23E90; ?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z; PE export.
+// RVA 0x23E80; ?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z; PE export.
 [[nodiscard]] inline std::int32_t global_I_ScSetServiceBitsW(void* p0, std::uint32_t p1, std::int32_t p2, std::int32_t p3, void* p4) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::int32_t, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23E90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x23E80U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x264C0; ?ScCompareServiceTags@@YAHPEAXPEBX1@Z; PDB internal.
+// RVA 0x264B0; ?ScCompareServiceTags@@YAHPEAXPEBX1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ScCompareServiceTags(void* p0, const void* p1, const void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x264C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x264B0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x264E4; ?ScCreateDispatchTableA@@YAKPEBU_SERVICE_TABLE_ENTRYA@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z; PDB internal.
+// RVA 0x264D4; ?ScCreateDispatchTableA@@YAKPEBU_SERVICE_TABLE_ENTRYA@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScCreateDispatchTableA(const void* p0, void* p1) {
     using Fn = std::uint32_t (*)(const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x264E4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x264D4U)));
     return target(p0, p1);
 }
 
-// RVA 0x2667C; ?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z; PDB internal.
+// RVA 0x2666C; ?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScGetServiceTagsReferencingModule(void* p0, void* p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2667CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2666CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x26BFC; ?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z; PDB internal.
+// RVA 0x26BEC; ?ScClientBindToServerUsingTCP@@YAKPEAGPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScClientBindToServerUsingTCP(void* p0, void* p1) {
     using Fn = std::uint32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26BFCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26BECU)));
     return target(p0, p1);
 }
 
-// RVA 0x26EBC; ?ScInsertServerName@@YAXPEAXH@Z; PDB internal.
+// RVA 0x26EAC; ?ScInsertServerName@@YAXPEAXH@Z; PDB internal.
 inline void global_ScInsertServerName(void* p0, std::int32_t p1) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26EBCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x26EACU)));
     target(p0, p1);
 }
 
-// RVA 0x2702C; ?ScLookupServerName@@YAHPEBG@Z; PDB internal.
+// RVA 0x2701C; ?ScLookupServerName@@YAHPEBG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ScLookupServerName(const void* p0) {
     using Fn = std::int32_t (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2702CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2701CU)));
     return target(p0);
 }
 
-// RVA 0x271A8; ?ScAddCreatedDeletedServiceNames@@YAXPEAU_SCC_NOTIFY_BLOCK@@PEAPEAGK@Z; PDB internal.
+// RVA 0x27198; ?ScAddCreatedDeletedServiceNames@@YAXPEAU_SCC_NOTIFY_BLOCK@@PEAPEAGK@Z; PDB internal.
 inline void global_ScAddCreatedDeletedServiceNames(void* p0, void* p1, std::uint32_t p2) {
     using Fn = void (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x271A8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27198U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x272F8; ?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z; PDB internal.
+// RVA 0x272E8; ?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ScAddRemoveCallbackPendingBlock(void* p0, void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x272F8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x272E8U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x273E0; ?ScApcNotifyCallback@@YAXPEAX00@Z; PDB internal.
+// RVA 0x273D0; ?ScApcNotifyCallback@@YAXPEAX00@Z; PDB internal.
 inline void global_ScApcNotifyCallback(void* p0, void* p1, void* p2) {
     using Fn = void (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x273E0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x273D0U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x27470; ?ScCleanupNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@@Z; PDB internal.
+// RVA 0x27460; ?ScCleanupNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@@Z; PDB internal.
 inline void global_ScCleanupNotifyList(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27470U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27460U)));
     target(p0);
 }
 
-// RVA 0x27504; ?ScCommonNotifyCallback@@YAXPEAU_SCC_NOTIFY_BLOCK@@@Z; PDB internal.
+// RVA 0x274F4; ?ScCommonNotifyCallback@@YAXPEAU_SCC_NOTIFY_BLOCK@@@Z; PDB internal.
 inline void global_ScCommonNotifyCallback(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27504U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x274F4U)));
     target(p0);
 }
 
-// RVA 0x276F0; ?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z; PDB internal.
+// RVA 0x276E0; ?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScGetNotifyList(void* p0, void* p1, std::int32_t p2, void* p3, void* p4) {
     using Fn = std::uint32_t (*)(void*, void*, std::int32_t, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x276F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x276E0U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x2795C; ?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z; PDB internal.
+// RVA 0x2794C; ?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScGetNotifyResults(void* p0, void* p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2795CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2794CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x27AD0; ?ScGetNotifyThread@@YAKPEAX@Z; PDB internal.
+// RVA 0x27AC0; ?ScGetNotifyThread@@YAKPEAX@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScGetNotifyThread(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27AD0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27AC0U)));
     return target(p0);
 }
 
-// RVA 0x27BF0; ?ScInitializeNotify@@YAKXZ; PDB internal.
+// RVA 0x27BE0; ?ScInitializeNotify@@YAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScInitializeNotify() {
     using Fn = std::uint32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27BF0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27BE0U)));
     return target();
 }
 
-// RVA 0x27C50; ?ScNotifyThreadCallback@@YAXPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@PEAU_SCC_SERVER_NOTIFY_LIST@@@Z; PDB internal.
+// RVA 0x27C40; ?ScNotifyThreadCallback@@YAXPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@PEAU_SCC_SERVER_NOTIFY_LIST@@@Z; PDB internal.
 inline void global_ScNotifyThreadCallback(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27C50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27C40U)));
     target(p0, p1);
 }
 
-// RVA 0x27E0C; ?ScRundownNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@K@Z; PDB internal.
+// RVA 0x27DFC; ?ScRundownNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@K@Z; PDB internal.
 inline void global_ScRundownNotifyList(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27E0CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27DFCU)));
     target(p0, p1);
 }
 
-// RVA 0x2811C; ?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z; PDB internal.
+// RVA 0x2810C; ?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z; PDB internal.
 inline void global_EtwpCopyLogHeader(void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = void (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2811CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2810CU)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x281D8; ?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z; PDB internal.
+// RVA 0x281C8; ?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z; PDB internal.
 inline void global_EtwpDoEventCallbacks(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x281D8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x281C8U)));
     target(p0, p1);
 }
 
-// RVA 0x28478; ?EtwpGetCallbackRoutine@@YAPEAU_EVENT_TRACE_CALLBACK@@PEAU_GUID@@@Z; PDB internal.
+// RVA 0x28468; ?EtwpGetCallbackRoutine@@YAPEAU_EVENT_TRACE_CALLBACK@@PEAU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* global_EtwpGetCallbackRoutine(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28478U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28468U)));
     return target(p0);
 }
 
-// RVA 0x2872C; ?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ; PDB internal.
+// RVA 0x2871C; ?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ; PDB internal.
 inline void HashTable_struct__GUID__struct_utl__pair_struct__GUID_const__struct__GUID___str_486ea0db29f02bd8(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2872CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2871CU)));
     target(self);
 }
 
-// RVA 0x287F4; ?_Rehash@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NE@Z; PDB internal.
+// RVA 0x287E4; ?_Rehash@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NE@Z; PDB internal.
 [[nodiscard]] inline bool HashTable_struct__GUID__struct_utl__pair_struct__GUID_const__struct__GUID___str_8e95d39c8dc869c2(void* self, std::uint8_t p0) {
     using Fn = bool (*)(void*, std::uint8_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x287F4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x287E4U)));
     return target(self, p0);
 }
 
-// RVA 0x28C8C; ?EtwpQueryAllTraces@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAKK@Z; PDB internal.
+// RVA 0x28C7C; ?EtwpQueryAllTraces@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAKK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpQueryAllTraces(void* p0, std::uint32_t p1, void* p2, std::uint32_t p3) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28C8CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28C7CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x28DA4; ?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z; PDB internal.
+// RVA 0x28D94; ?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpValidateFilterDescriptors(std::uint8_t p0, std::uint32_t p1, std::uint32_t p2, void* p3) {
     using Fn = std::uint32_t (*)(std::uint8_t, std::uint32_t, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28DA4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x28D94U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x2AA90; ?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
+// RVA 0x2AA80; ?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
 inline void global_EtwpCleanupRealTimeState(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AA90U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AA80U)));
     target(p0);
 }
 
-// RVA 0x2ABCC; ?EtwpDeliverDebugInfoEvents@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z; PDB internal.
+// RVA 0x2ABBC; ?EtwpDeliverDebugInfoEvents@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z; PDB internal.
 inline void global_EtwpDeliverDebugInfoEvents(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2ABCCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2ABBCU)));
     target(p0, p1);
 }
 
-// RVA 0x2ACFC; ?EtwpGenerateHeaderEventForRealtime@@YAKKPEAU_TRACE_LOGFILE_HEADER@@PEAPEAU_SYSTEM_TRACE_HEADER@@PEAK@Z; PDB internal.
+// RVA 0x2ACEC; ?EtwpGenerateHeaderEventForRealtime@@YAKKPEAU_TRACE_LOGFILE_HEADER@@PEAPEAU_SYSTEM_TRACE_HEADER@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpGenerateHeaderEventForRealtime(std::uint32_t p0, void* p1, void* p2, void* p3) {
     using Fn = std::uint32_t (*)(std::uint32_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2ACFCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2ACECU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x2AE50; ?EtwpGenerateLogHeaderForRealtime@@YAKPEAGPEAU_TRACE_LOGFILE_HEADER@@PEAK@Z; PDB internal.
+// RVA 0x2AE40; ?EtwpGenerateLogHeaderForRealtime@@YAKPEAGPEAU_TRACE_LOGFILE_HEADER@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpGenerateLogHeaderForRealtime(void* p0, void* p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AE50U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2AE40U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x2B040; ?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z; PDB internal.
+// RVA 0x2B030; ?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_EtwpGetTimeZoneInformation(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B040U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B030U)));
     return target(p0);
 }
 
-// RVA 0x2B2E8; ?EtwpQueryMaximumProcessors@@YAKXZ; PDB internal.
+// RVA 0x2B2D8; ?EtwpQueryMaximumProcessors@@YAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpQueryMaximumProcessors() {
     using Fn = std::uint32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B2E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B2D8U)));
     return target();
 }
 
-// RVA 0x2B328; ?EtwpRealTimeDisconnect@@YAXPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
+// RVA 0x2B318; ?EtwpRealTimeDisconnect@@YAXPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
 inline void global_EtwpRealTimeDisconnect(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B328U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B318U)));
     target(p0);
 }
 
-// RVA 0x2B368; ?EtwpSetupRealTimeContext@@YAKPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
+// RVA 0x2B358; ?EtwpSetupRealTimeContext@@YAKPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpSetupRealTimeContext(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B368U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B358U)));
     return target(p0);
 }
 
-// RVA 0x2B688; ?EtwpAddSystemExtendedItems@@YAXKPEAU_EVENT_RECORD@@PEAXPEAK@Z; PDB internal.
+// RVA 0x2B678; ?EtwpAddSystemExtendedItems@@YAXKPEAU_EVENT_RECORD@@PEAXPEAK@Z; PDB internal.
 inline void global_EtwpAddSystemExtendedItems(std::uint32_t p0, void* p1, void* p2, void* p3) {
     using Fn = void (*)(std::uint32_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B688U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B678U)));
     target(p0, p1, p2, p3);
 }
 
-// RVA 0x2B758; ?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
+// RVA 0x2B748; ?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
 inline void global_EtwpCleanupCompression(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B758U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B748U)));
     target(p0);
 }
 
-// RVA 0x2B79C; ?EtwpDecompressStreamBuffer@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z; PDB internal.
+// RVA 0x2B78C; ?EtwpDecompressStreamBuffer@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z; PDB internal.
 [[nodiscard]] inline std::uint8_t global_EtwpDecompressStreamBuffer(void* p0) {
     using Fn = std::uint8_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B79CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B78CU)));
     return target(p0);
 }
 
-// RVA 0x2B890; ?EtwpInitializeCompression@@YAKPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
+// RVA 0x2B880; ?EtwpInitializeCompression@@YAKPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpInitializeCompression(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B890U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B880U)));
     return target(p0);
 }
 
-// RVA 0x2B8FC; ?EtwpUpdateLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z; PDB internal.
+// RVA 0x2B8EC; ?EtwpUpdateLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpUpdateLogger(void* p0, std::uint32_t p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B8FCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B8ECU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x2B95C; ?EtwpChangePrivs@@YAKEPEAK@Z; PDB internal.
+// RVA 0x2B94C; ?EtwpChangePrivs@@YAKEPEAK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpChangePrivs(std::uint8_t p0, void* p1) {
     using Fn = std::uint32_t (*)(std::uint8_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B95CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2B94CU)));
     return target(p0, p1);
 }
 
-// RVA 0x2BAAC; ?EtwpGuidToString@@YAPEAGPEAGKPEBU_GUID@@@Z; PDB internal.
+// RVA 0x2BA9C; ?EtwpGuidToString@@YAPEAGPEAGKPEBU_GUID@@@Z; PDB internal.
 [[nodiscard]] inline void* global_EtwpGuidToString(void* p0, std::uint32_t p1, const void* p2) {
     using Fn = void* (*)(void*, std::uint32_t, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BAACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BA9CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x2BB58; ?EtwpSetOrAddAce@@YAKPEAU_GUID@@KPEAXKE@Z; PDB internal.
+// RVA 0x2BB48; ?EtwpSetOrAddAce@@YAKPEAU_GUID@@KPEAXKE@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpSetOrAddAce(void* p0, std::uint32_t p1, void* p2, std::uint32_t p3, std::uint8_t p4) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t, void*, std::uint32_t, std::uint8_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BB58U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BB48U)));
     return target(p0, p1, p2, p3, p4);
 }
 
-// RVA 0x2BDAC; ?EtwpSetWmiGuidSecurity@@YAKPEAGPEAU_ACL@@K@Z; PDB internal.
+// RVA 0x2BD9C; ?EtwpSetWmiGuidSecurity@@YAKPEAGPEAU_ACL@@K@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpSetWmiGuidSecurity(void* p0, void* p1, std::uint32_t p2) {
     using Fn = std::uint32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BDACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2BD9CU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x2C11C; ?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z; PDB internal.
+// RVA 0x2C10C; ?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_EtwpSysConfigRundown(std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C11CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C10CU)));
     return target(p0, p1);
 }
 
-// RVA 0x2C164; ?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
+// RVA 0x2C154; ?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_EtwpBuildEventTableCompressedBufferingMode(void* p0) {
     using Fn = std::uint32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C164U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x2C154U)));
     return target(p0);
 }
 
-// RVA 0x32824; ?ScMapRpcError@@YAKKK@Z; PDB internal.
+// RVA 0x32814; ?ScMapRpcError@@YAKKK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_ScMapRpcError(std::uint32_t p0, std::uint32_t p1) {
     using Fn = std::uint32_t (*)(std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32824U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32814U)));
     return target(p0, p1);
 }
 
-// RVA 0x32DC4; ?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z; PDB internal.
+// RVA 0x32DB4; ?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ScConvertToUnicode(void* p0, const void* p1) {
     using Fn = std::int32_t (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32DC4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x32DB4U)));
     return target(p0, p1);
 }
 

@@ -1,6 +1,6 @@
 {"/rva":44128,"/size":0,"/vaddr":6442495072,"@id":"?ScInitOnceSQMServiceList@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/rva":165728,"/size":148,"/vaddr":6442616672,"@id":"?_InsertNode@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@PEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@0_K@Z"}
-{"/rva":163728,"/size":16,"/vaddr":6442614672,"@id":"NotifyServiceStatusChangeA"}
-{"/rva":146720,"/size":112,"/vaddr":6442597664,"@id":"SetLocalRpcServerProtseqSecurity"}
+{"/rva":165712,"/size":148,"/vaddr":6442616656,"@id":"?_InsertNode@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@PEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@0_K@Z"}
+{"/rva":163712,"/size":16,"/vaddr":6442614656,"@id":"NotifyServiceStatusChangeA"}
+{"/rva":146704,"/size":112,"/vaddr":6442597648,"@id":"SetLocalRpcServerProtseqSecurity"}
 {"/rva":256664,"/size":0,"/vaddr":6442707608,"@id":"__imp_CreateThread"}
 {"/procedure_size":28,"/rva":77152,"/size":28,"/vaddr":6442528096,"@id":"`ScSendResponseReceiveControls'::`1'::filt$0"}

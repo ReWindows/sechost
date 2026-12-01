@@ -1,6 +1,6 @@
-{"/rva":147088,"/size":0,"/vaddr":6442598032,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
-{"/procedure_size":28,"/rva":198291,"/size":28,"/vaddr":6442649235,"@id":"CredReadByTokenHandle$filt$0"}
+{"/rva":147072,"/size":0,"/vaddr":6442598016,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
+{"/procedure_size":28,"/rva":198275,"/size":28,"/vaddr":6442649219,"@id":"CredReadByTokenHandle$filt$0"}
 {"/rva":54784,"/size":160,"/vaddr":6442505728,"@id":"CredWriteW"}
-{"/rva":136584,"/size":3448,"/vaddr":6442587528,"@id":"LocalGetRelativeAttributeForString"}
-{"/rva":115640,"/size":40,"/vaddr":6442566584,"@id":"LsaLookupClientAllocateMemory"}
+{"/rva":136568,"/size":3448,"/vaddr":6442587512,"@id":"LocalGetRelativeAttributeForString"}
+{"/rva":115624,"/size":40,"/vaddr":6442566568,"@id":"LsaLookupClientAllocateMemory"}
 {"/rva":257208,"/size":0,"/vaddr":6442708152,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
