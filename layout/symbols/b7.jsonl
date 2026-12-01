@@ -1,6 +1,6 @@
-{"/rva":301744,"/size":0,"/vaddr":6442752688,"@id":"??_C@_0ED@LMBGCJEI@SYSTEM?2CurrentControlSet?2Service@"}
+{"/rva":300880,"/size":0,"/vaddr":6442751824,"@id":"??_C@_0ED@LMBGCJEI@SYSTEM?2CurrentControlSet?2Service@"}
 {"/rva":341552,"/size":0,"/vaddr":6442792496,"@id":"?g_SccPendingCallbackListHead@@3U_SCC_PENDING_CALLBACK_LIST_HEAD@@A"}
 {"/rva":179920,"/size":152,"/vaddr":6442630864,"@id":"EtwpInitializeCompression"}
-{"/rva":257856,"/size":0,"/vaddr":6442708800,"@id":"__imp_AllocateAndInitializeSid"}
-{"/rva":258312,"/size":0,"/vaddr":6442709256,"@id":"__imp_RtlGetGroupSecurityDescriptor"}
-{"/rva":258616,"/size":0,"/vaddr":6442709560,"@id":"__imp__vsnwprintf"}
+{"/rva":257296,"/size":0,"/vaddr":6442708240,"@id":"__imp_AllocateAndInitializeSid"}
+{"/rva":257752,"/size":0,"/vaddr":6442708696,"@id":"__imp_RtlGetGroupSecurityDescriptor"}
+{"/rva":258056,"/size":0,"/vaddr":6442709000,"@id":"__imp__vsnwprintf"}

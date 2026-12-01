@@ -3,6 +3,6 @@
 {"/rva":184656,"/size":229,"/vaddr":6442635600,"@id":"LsaSetInformationPolicy"}
 {"/rva":205532,"/size":944,"/vaddr":6442656476,"@id":"LsapDecryptUnicodeStringAes"}
 {"/rva":190744,"/size":80,"/vaddr":6442641688,"@id":"LspUpdatePrivateData"}
-{"/rva":297696,"/size":0,"/vaddr":6442748640,"@id":"SplitIoGuid"}
-{"/rva":257104,"/size":0,"/vaddr":6442708048,"@id":"__imp_DelayLoadFailureHook"}
-{"/rva":257144,"/size":0,"/vaddr":6442708088,"@id":"__imp_GetFullPathNameW"}
+{"/rva":296832,"/size":0,"/vaddr":6442747776,"@id":"SplitIoGuid"}
+{"/rva":256544,"/size":0,"/vaddr":6442707488,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":256584,"/size":0,"/vaddr":6442707528,"@id":"__imp_GetFullPathNameW"}

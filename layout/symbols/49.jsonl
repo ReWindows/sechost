@@ -1,8 +1,8 @@
-{"/rva":298856,"/size":0,"/vaddr":6442749800,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR?$AA?$AA@"}
+{"/rva":297992,"/size":0,"/vaddr":6442748936,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR?$AA?$AA@"}
 {"/rva":350424,"/size":0,"/vaddr":6442801368,"@id":"?g_SccClientProcessGuid@@3U_GUID@@A"}
 {"/rva":63488,"/size":128,"/vaddr":6442514432,"@id":"PLSA_LOOKPR_SERVER_NAME_bind"}
-{"/rva":256464,"/size":0,"/vaddr":6442707408,"@id":"WellKnownSidStringPrefixes"}
-{"/rva":259112,"/size":0,"/vaddr":6442710056,"@id":"__guard_fids_table"}
-{"/rva":257904,"/size":0,"/vaddr":6442708848,"@id":"__imp_AddAccessAllowedAce"}
-{"/rva":257536,"/size":0,"/vaddr":6442708480,"@id":"__imp_RegOpenKeyExW"}
-{"/rva":258976,"/size":0,"/vaddr":6442709920,"@id":"__imp_RtlSetSaclSecurityDescriptor"}
+{"/rva":255904,"/size":0,"/vaddr":6442706848,"@id":"WellKnownSidStringPrefixes"}
+{"/rva":258552,"/size":0,"/vaddr":6442709496,"@id":"__guard_fids_table"}
+{"/rva":257344,"/size":0,"/vaddr":6442708288,"@id":"__imp_AddAccessAllowedAce"}
+{"/rva":256976,"/size":0,"/vaddr":6442707920,"@id":"__imp_RegOpenKeyExW"}
+{"/rva":258416,"/size":0,"/vaddr":6442709360,"@id":"__imp_RtlSetSaclSecurityDescriptor"}
