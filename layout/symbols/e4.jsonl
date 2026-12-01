@@ -1,5 +1,5 @@
-{"/rva":543788,"/size":0,"/vaddr":6442994732,"@id":"??_C@_15GBPBABGA@?$AAO?$AAL?$AA?$AA@"}
-{"/rva":543756,"/size":0,"/vaddr":6442994700,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD?$AA?$AA@"}
+{"/rva":542924,"/size":0,"/vaddr":6442993868,"@id":"??_C@_15GBPBABGA@?$AAO?$AAL?$AA?$AA@"}
+{"/rva":542892,"/size":0,"/vaddr":6442993836,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD?$AA?$AA@"}
 {"/rva":139104,"/size":16,"/vaddr":6442590048,"@id":"?QueryInterface@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":419188,"/size":140,"/vaddr":6442870132,"@id":"?ResizeStorage@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJI@Z"}
 {"/rva":47576,"/size":0,"/vaddr":6442498520,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
@@ -10,8 +10,8 @@
 {"/procedure_size":406,"/rva":53712,"/size":406,"/vaddr":6442504656,"@id":"EtwpAddTraceStream"}
 {"/rva":10364,"/size":52,"/vaddr":6442461308,"@id":"LocalConvertStringSidToSid"}
 {"/rva":9920,"/size":128,"/vaddr":6442460864,"@id":"RtlStringCbCatW"}
-{"/rva":492848,"/size":0,"/vaddr":6442943792,"@id":"__imp_RpcServerInqCallAttributesA"}
-{"/rva":493384,"/size":0,"/vaddr":6442944328,"@id":"__imp__onexit"}
+{"/rva":492288,"/size":0,"/vaddr":6442943232,"@id":"__imp_RpcServerInqCallAttributesA"}
+{"/rva":492824,"/size":0,"/vaddr":6442943768,"@id":"__imp__onexit"}
 {"/rva":130594,"/size":18,"/vaddr":6442581538,"@id":"__imp_load_RoActivateInstance"}
-{"/rva":493456,"/size":0,"/vaddr":6442944400,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":493672,"/size":0,"/vaddr":6442944616,"@id":"api-ms-win-core-io-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":492896,"/size":0,"/vaddr":6442943840,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":493112,"/size":0,"/vaddr":6442944056,"@id":"api-ms-win-core-io-l1-1-0_NULL_THUNK_DATA"}

@@ -2,6 +2,6 @@
 {"/rva":623360,"/size":0,"/vaddr":6443074304,"@id":"?s_singleton@MitigationOptionNames@@0PEAV1@EA"}
 {"/rva":29424,"/size":668,"/vaddr":6442480368,"@id":"LookupAccountNameInternal"}
 {"/rva":126512,"/size":64,"/vaddr":6442577456,"@id":"__delayLoadHelper2"}
-{"/rva":494736,"/size":0,"/vaddr":6442945680,"@id":"__imp_BCryptFinishHash"}
-{"/rva":495744,"/size":0,"/vaddr":6442946688,"@id":"__imp_RtlLengthSid"}
-{"/rva":507440,"/size":0,"/vaddr":6442958384,"@id":"__sz_api_ms_win_security_base_private_l1_1_1_dll"}
+{"/rva":494176,"/size":0,"/vaddr":6442945120,"@id":"__imp_BCryptFinishHash"}
+{"/rva":495184,"/size":0,"/vaddr":6442946128,"@id":"__imp_RtlLengthSid"}
+{"/rva":506880,"/size":0,"/vaddr":6442957824,"@id":"__sz_api_ms_win_security_base_private_l1_1_1_dll"}

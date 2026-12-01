@@ -1,11 +1,11 @@
-{"/rva":548176,"/size":0,"/vaddr":6442999120,"@id":"??_C@_0ED@LMBGCJEI@SYSTEM?2CurrentControlSet?2Service@"}
+{"/rva":547312,"/size":0,"/vaddr":6442998256,"@id":"??_C@_0ED@LMBGCJEI@SYSTEM?2CurrentControlSet?2Service@"}
 {"/rva":434112,"/size":0,"/vaddr":6442885056,"@id":"??_EXmlTagPair@@UEAAPEAXI@Z"}
 {"/rva":416568,"/size":0,"/vaddr":6442867512,"@id":"?InternalRelease@?$ComPtr@UIComponentStatics2@Private@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":612512,"/size":0,"/vaddr":6443063456,"@id":"?g_SccPendingCallbackListHead@@3U_SCC_PENDING_CALLBACK_LIST_HEAD@@A"}
 {"/rva":624528,"/size":0,"/vaddr":6443075472,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@ZEA"}
 {"/rva":622520,"/size":0,"/vaddr":6443073464,"@id":"__dllonexit_data"}
-{"/rva":494648,"/size":0,"/vaddr":6442945592,"@id":"__imp_AllocateAndInitializeSid"}
-{"/rva":493464,"/size":0,"/vaddr":6442944408,"@id":"__imp_RaiseException"}
-{"/rva":494920,"/size":0,"/vaddr":6442945864,"@id":"__imp_RtlGetGroupSecurityDescriptor"}
-{"/rva":493896,"/size":0,"/vaddr":6442944840,"@id":"__imp_UpdateProcThreadAttribute"}
-{"/rva":495584,"/size":0,"/vaddr":6442946528,"@id":"__imp__vsnwprintf"}
+{"/rva":494088,"/size":0,"/vaddr":6442945032,"@id":"__imp_AllocateAndInitializeSid"}
+{"/rva":492904,"/size":0,"/vaddr":6442943848,"@id":"__imp_RaiseException"}
+{"/rva":494360,"/size":0,"/vaddr":6442945304,"@id":"__imp_RtlGetGroupSecurityDescriptor"}
+{"/rva":493336,"/size":0,"/vaddr":6442944280,"@id":"__imp_UpdateProcThreadAttribute"}
+{"/rva":495024,"/size":0,"/vaddr":6442945968,"@id":"__imp__vsnwprintf"}

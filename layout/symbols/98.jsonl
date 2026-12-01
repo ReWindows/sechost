@@ -1,16 +1,16 @@
 {"/rva":371588,"/size":152,"/vaddr":6442822532,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
-{"/rva":546344,"/size":0,"/vaddr":6442997288,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu?$AA?$AA@"}
+{"/rva":545480,"/size":0,"/vaddr":6442996424,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu?$AA?$AA@"}
 {"/rva":341488,"/size":592,"/vaddr":6442792432,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":338760,"/size":72,"/vaddr":6442789704,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":104224,"/size":0,"/vaddr":6442555168,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
 {"/procedure_size":38,"/rva":78116,"/size":38,"/vaddr":6442529060,"@id":"EtwpPacketToGuid"}
 {"/rva":9600,"/size":12,"/vaddr":6442460544,"@id":"FreeTransientObjectSecurityDescriptor"}
-{"/rva":542480,"/size":0,"/vaddr":6442993424,"@id":"HypervisorTraceGuid"}
+{"/rva":541616,"/size":0,"/vaddr":6442992560,"@id":"HypervisorTraceGuid"}
 {"/rva":423780,"/size":124,"/vaddr":6442874724,"@id":"ScAddWStrToWStrArray"}
 {"/procedure_size":499,"/rva":65320,"/size":499,"/vaddr":6442516264,"@id":"ScNotifyServiceStatusChangeLight"}
 {"/procedure_size":102,"/rva":400956,"/size":102,"/vaddr":6442851900,"@id":"XWinRT::detail::AtomicUpdates::AtomicUpdate<<lambda_d4a14a0d795716239906b7981b9014f6>,<lambda_c3aa61c5c2a0becae2b05c1e1ce9ead9> >"}
-{"/rva":597496,"/size":0,"/vaddr":6443048440,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
-{"/rva":493136,"/size":0,"/vaddr":6442944080,"@id":"__imp__errno"}
+{"/rva":596632,"/size":0,"/vaddr":6443047576,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":492576,"/size":0,"/vaddr":6442943520,"@id":"__imp__errno"}
 {"/procedure_size":217,"/rva":87660,"/size":217,"/vaddr":6442538604,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::assign"}
 {"/procedure_size":304,"/rva":36896,"/size":304,"/vaddr":6442487840,"@id":"wil::details_abi::RawUsageIndex::Iterate"}
-{"/rva":589592,"/size":0,"/vaddr":6443040536,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":588728,"/size":0,"/vaddr":6443039672,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}

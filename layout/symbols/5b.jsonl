@@ -1,5 +1,5 @@
 {"/rva":370584,"/size":196,"/vaddr":6442821528,"@id":"??$_Transform@PEBGV?$back_insert_iterator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@P6AGG@Z@std@@YA?AV?$back_insert_iterator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@0@PEBG0V10@P6AGG@Z@Z"}
-{"/rva":557720,"/size":0,"/vaddr":6443008664,"@id":"??_C@_1BA@MLACOCJD@?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?$AA@"}
+{"/rva":556856,"/size":0,"/vaddr":6443007800,"@id":"??_C@_1BA@MLACOCJD@?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?$AA@"}
 {"/rva":74220,"/size":0,"/vaddr":6442525164,"@id":"?EtwpStopLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
 {"/rva":419424,"/size":80,"/vaddr":6442870368,"@id":"?RunningInAppContainer@@YA_NXZ"}
 {"/rva":134420,"/size":56,"/vaddr":6442585364,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
@@ -7,4 +7,4 @@
 {"/rva":382664,"/size":276,"/vaddr":6442833608,"@id":"?_Reallocate@?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@IEAAX_K@Z"}
 {"/rva":38652,"/size":56,"/vaddr":6442489596,"@id":"?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ"}
 {"/procedure_size":38,"/rva":416684,"/size":38,"/vaddr":6442867628,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate>::InternalRelease"}
-{"/rva":494960,"/size":0,"/vaddr":6442945904,"@id":"__imp_RtlAddAccessDeniedObjectAce"}
+{"/rva":494400,"/size":0,"/vaddr":6442945344,"@id":"__imp_RtlAddAccessDeniedObjectAce"}

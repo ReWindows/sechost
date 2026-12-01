@@ -1,5 +1,5 @@
 {"/rva":375396,"/size":144,"/vaddr":6442826340,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
-{"/rva":556544,"/size":0,"/vaddr":6443007488,"@id":"??_C@_19BEJCEDLN@?$AAA?$AAt?$AAt?$AAr?$AA?$AA@"}
+{"/rva":555680,"/size":0,"/vaddr":6443006624,"@id":"??_C@_19BEJCEDLN@?$AAA?$AAt?$AAt?$AAr?$AA?$AA@"}
 {"/rva":387156,"/size":32,"/vaddr":6442838100,"@id":"?CppAbort@@YAXPEBD@Z"}
 {"/rva":53232,"/size":0,"/vaddr":6442504176,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
 {"/rva":421956,"/size":156,"/vaddr":6442872900,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
@@ -10,4 +10,4 @@
 {"/rva":444160,"/size":0,"/vaddr":6442895104,"@id":"Operators"}
 {"/rva":322016,"/size":144,"/vaddr":6442772960,"@id":"QueryServiceDynamicInformation"}
 {"/procedure_size":309,"/rva":72664,"/size":309,"/vaddr":6442523608,"@id":"ScReadServiceAliasFromRegistry"}
-{"/rva":494688,"/size":0,"/vaddr":6442945632,"@id":"__imp_BCryptGenerateSymmetricKey"}
+{"/rva":494128,"/size":0,"/vaddr":6442945072,"@id":"__imp_BCryptGenerateSymmetricKey"}

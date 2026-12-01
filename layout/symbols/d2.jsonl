@@ -3,13 +3,13 @@
 {"/rva":61780,"/size":96,"/vaddr":6442512724,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":112656,"/size":0,"/vaddr":6442563600,"@id":"?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"}
 {"/rva":311752,"/size":328,"/vaddr":6442762696,"@id":"IsTokenUserGrantedCapability"}
-{"/rva":542736,"/size":0,"/vaddr":6442993680,"@id":"LbrGuid"}
+{"/rva":541872,"/size":0,"/vaddr":6442992816,"@id":"LbrGuid"}
 {"/rva":93944,"/size":44,"/vaddr":6442544888,"@id":"LsaLookupClientFreeMemory"}
 {"/procedure_size":60,"/rva":107680,"/size":60,"/vaddr":6442558624,"@id":"ScServiceChangeNotificationCallback"}
 {"/rva":647272,"/size":0,"/vaddr":6443098216,"@id":"__imp_CoGetApartmentType"}
 {"/rva":647232,"/size":0,"/vaddr":6443098176,"@id":"__imp_DeriveAppContainerSidFromAppContainerName"}
-{"/rva":493016,"/size":0,"/vaddr":6442943960,"@id":"__imp_I_RpcExceptionFilter"}
+{"/rva":492456,"/size":0,"/vaddr":6442943400,"@id":"__imp_I_RpcExceptionFilter"}
 {"/rva":129610,"/size":0,"/vaddr":6442580554,"@id":"__tailMerge_cryptbase_dll"}
 {"/procedure_size":25,"/rva":416736,"/size":25,"/vaddr":6442867680,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::Invoke"}
-{"/rva":542928,"/size":0,"/vaddr":6442993872,"@id":"g_LsapLocalSystemSid"}
-{"/rva":493560,"/size":0,"/vaddr":6442944504,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":542064,"/size":0,"/vaddr":6442993008,"@id":"g_LsapLocalSystemSid"}
+{"/rva":493000,"/size":0,"/vaddr":6442943944,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

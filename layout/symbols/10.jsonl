@@ -1,5 +1,5 @@
 {"/procedure_size":30,"/rva":359088,"/size":30,"/vaddr":6442810032,"@id":"<lambda_74900582371bb26b135d7f7a3ba0da76>::<lambda_invoker_cdecl>"}
-{"/rva":505980,"/size":0,"/vaddr":6442956924,"@id":"??_C@_15NCEILIAF@?$AAn?$AAx?$AA?$AA@"}
+{"/rva":505420,"/size":0,"/vaddr":6442956364,"@id":"??_C@_15NCEILIAF@?$AAn?$AAx?$AA?$AA@"}
 {"/rva":42084,"/size":0,"/vaddr":6442493028,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
 {"/rva":37968,"/size":0,"/vaddr":6442488912,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
 {"/rva":34256,"/size":0,"/vaddr":6442485200,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
@@ -13,8 +13,8 @@
 {"/rva":319376,"/size":745,"/vaddr":6442770320,"@id":"QueryLocalUserServiceName"}
 {"/procedure_size":159,"/rva":402036,"/size":159,"/vaddr":6442852980,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_fd597066dd6cb9637b3c933fd0cb151d>,<lambda_1e83f2921c3f0da112e7c53d86c8c8fe> >"}
 {"/rva":128648,"/size":232,"/vaddr":6442579592,"@id":"_CRT_INIT"}
-{"/rva":561168,"/size":0,"/vaddr":6443012112,"@id":"_GUID_9a8f222b_12c6_42b8_9c51_a390e368e0d6"}
+{"/rva":560304,"/size":0,"/vaddr":6443011248,"@id":"_GUID_9a8f222b_12c6_42b8_9c51_a390e368e0d6"}
 {"/procedure_size":16,"/rva":142167,"/size":16,"/vaddr":6442593111,"@id":"__DllMainCRTStartup$fin$5"}
-{"/rva":495184,"/size":0,"/vaddr":6442946128,"@id":"__imp_DbgPrintEx"}
-{"/rva":561320,"/size":0,"/vaddr":6443012264,"@id":"__pfnDliFailureHook2"}
-{"/rva":493424,"/size":0,"/vaddr":6442944368,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":494624,"/size":0,"/vaddr":6442945568,"@id":"__imp_DbgPrintEx"}
+{"/rva":560456,"/size":0,"/vaddr":6443011400,"@id":"__pfnDliFailureHook2"}
+{"/rva":492864,"/size":0,"/vaddr":6442943808,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
