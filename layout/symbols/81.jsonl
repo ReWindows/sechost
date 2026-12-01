@@ -3,5 +3,5 @@
 {"/procedure_size":34,"/rva":126312,"/size":34,"/vaddr":6442577256,"@id":"GetServiceDirectory$filt$0"}
 {"/procedure_size":236,"/rva":29452,"/size":236,"/vaddr":6442480396,"@id":"HandleDeviceHandleEvents"}
 {"/rva":113664,"/size":192,"/vaddr":6442564608,"@id":"I_ScSendTSMessage"}
-{"/rva":467008,"/size":0,"/vaddr":6442917952,"@id":"__imp_CreateFileW"}
+{"/rva":467264,"/size":0,"/vaddr":6442918208,"@id":"__imp_CreateFileW"}
 {"/rva":118879,"/size":13,"/vaddr":6442569823,"@id":"_initterm"}

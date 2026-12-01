@@ -1,6 +1,6 @@
-{"/rva":477832,"/size":0,"/vaddr":6442928776,"@id":"??_C@_13HADIAKP@?$AAS@"}
-{"/rva":529584,"/size":0,"/vaddr":6442980528,"@id":"??_C@_1BA@NMADCPAH@?$AAv?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl@"}
-{"/rva":478176,"/size":0,"/vaddr":6442929120,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3@"}
+{"/rva":478088,"/size":0,"/vaddr":6442929032,"@id":"??_C@_13HADIAKP@?$AAS@"}
+{"/rva":529888,"/size":0,"/vaddr":6442980832,"@id":"??_C@_1BA@NMADCPAH@?$AAv?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl@"}
+{"/rva":478432,"/size":0,"/vaddr":6442929376,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3@"}
 {"/rva":124704,"/size":0,"/vaddr":6442575648,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
 {"/rva":124784,"/size":0,"/vaddr":6442575728,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":329216,"/size":160,"/vaddr":6442780160,"@id":"AuditQuerySecurity"}
@@ -9,6 +9,6 @@
 {"/rva":119034,"/size":12,"/vaddr":6442569978,"@id":"RtlVirtualUnwind"}
 {"/rva":117024,"/size":64,"/vaddr":6442567968,"@id":"ScWStrArraySize"}
 {"/procedure_size":128,"/rva":26824,"/size":128,"/vaddr":6442477768,"@id":"StringCbCopyW"}
-{"/rva":558864,"/size":0,"/vaddr":6443009808,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
-{"/rva":468448,"/size":0,"/vaddr":6442919392,"@id":"__imp_RtlAddMandatoryAce"}
+{"/rva":559168,"/size":0,"/vaddr":6443010112,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
+{"/rva":468704,"/size":0,"/vaddr":6442919648,"@id":"__imp_RtlAddMandatoryAce"}
 {"/procedure_size":34,"/rva":300951,"/size":34,"/vaddr":6442751895,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

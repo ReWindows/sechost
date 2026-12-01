@@ -1,6 +1,6 @@
 {"/rva":380720,"/size":392,"/vaddr":6442831664,"@id":"??$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
 {"/rva":121084,"/size":0,"/vaddr":6442572028,"@id":"??$invoke@P6AHPEAX@ZAEAPEAX@wistd@@YAH$$QEAP6AHPEAX@ZAEAPEAX@Z"}
-{"/rva":535604,"/size":0,"/vaddr":6442986548,"@id":"??_C@_15KLOFGELG@?$AA?$DP?$AA?$DO@"}
+{"/rva":535908,"/size":0,"/vaddr":6442986852,"@id":"??_C@_15KLOFGELG@?$AA?$DP?$AA?$DO@"}
 {"/rva":383936,"/size":0,"/vaddr":6442834880,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":97820,"/size":168,"/vaddr":6442548764,"@id":"?Release@MitigationOptionNames@@SAXXZ"}
 {"/rva":339036,"/size":0,"/vaddr":6442789980,"@id":"?Reset@?$SP@EV?$SP_MEM@E@@@@QEAAXXZ"}
@@ -12,5 +12,5 @@
 {"/procedure_size":404,"/rva":44776,"/size":404,"/vaddr":6442495720,"@id":"EtwpCopyLogfileInfo"}
 {"/procedure_size":34,"/rva":324986,"/size":34,"/vaddr":6442775930,"@id":"LsaQuerySecret_Old$filt$1"}
 {"/rva":56172,"/size":324,"/vaddr":6442507116,"@id":"_GetUserSid"}
-{"/rva":468936,"/size":0,"/vaddr":6442919880,"@id":"__imp_LdrResSearchResource"}
-{"/rva":466760,"/size":0,"/vaddr":6442917704,"@id":"__imp__wcsnicmp"}
+{"/rva":469192,"/size":0,"/vaddr":6442920136,"@id":"__imp_LdrResSearchResource"}
+{"/rva":467016,"/size":0,"/vaddr":6442917960,"@id":"__imp__wcsnicmp"}

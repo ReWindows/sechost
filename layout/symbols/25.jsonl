@@ -1,6 +1,6 @@
-{"/rva":516752,"/size":0,"/vaddr":6442967696,"@id":"??_C@_15FDFFOBPF@?$AAD?$AAC@"}
-{"/rva":535632,"/size":0,"/vaddr":6442986576,"@id":"??_C@_15MFNECGOC@?$AA?$DM?$AA?1@"}
-{"/rva":529344,"/size":0,"/vaddr":6442980288,"@id":"??_C@_17CDLNIICD@?$AAs?$AAi?$AAd@"}
+{"/rva":517056,"/size":0,"/vaddr":6442968000,"@id":"??_C@_15FDFFOBPF@?$AAD?$AAC@"}
+{"/rva":535936,"/size":0,"/vaddr":6442986880,"@id":"??_C@_15MFNECGOC@?$AA?$DM?$AA?1@"}
+{"/rva":529648,"/size":0,"/vaddr":6442980592,"@id":"??_C@_17CDLNIICD@?$AAs?$AAi?$AAd@"}
 {"/rva":411712,"/size":0,"/vaddr":6442862656,"@id":"??_EXmlDocument@@UEAAPEAXI@Z"}
 {"/rva":105696,"/size":16,"/vaddr":6442556640,"@id":"?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":594836,"/size":0,"/vaddr":6443045780,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
@@ -8,4 +8,4 @@
 {"/procedure_size":414,"/rva":304868,"/size":414,"/vaddr":6442755812,"@id":"EtwpDoEventRecordCallbacks"}
 {"/rva":296240,"/size":112,"/vaddr":6442747184,"@id":"RegisterServiceCtrlHandlerA"}
 {"/rva":54480,"/size":40,"/vaddr":6442505424,"@id":"ReleaseIdentityProviderEnumContext"}
-{"/rva":467280,"/size":0,"/vaddr":6442918224,"@id":"__imp_TerminateThread"}
+{"/rva":467536,"/size":0,"/vaddr":6442918480,"@id":"__imp_TerminateThread"}
