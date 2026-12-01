@@ -5,6 +5,6 @@
 {"/rva":315016,"/size":204,"/vaddr":6442765960,"@id":"RCreateServiceW"}
 {"/procedure_size":76,"/rva":129696,"/size":76,"/vaddr":6442580640,"@id":"StringCopyWorkerW"}
 {"/rva":174557,"/size":25,"/vaddr":6442625501,"@id":"__dllonexit3"}
-{"/rva":631720,"/size":0,"/vaddr":6443082664,"@id":"__hmod__CRYPTBASE_dll"}
-{"/rva":502464,"/size":0,"/vaddr":6442953408,"@id":"__imp_ReleaseMutex"}
-{"/rva":502648,"/size":0,"/vaddr":6442953592,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":635816,"/size":0,"/vaddr":6443086760,"@id":"__hmod__CRYPTBASE_dll"}
+{"/rva":503568,"/size":0,"/vaddr":6442954512,"@id":"__imp_ReleaseMutex"}
+{"/rva":503752,"/size":0,"/vaddr":6442954696,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

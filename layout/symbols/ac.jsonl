@@ -1,7 +1,7 @@
 {"/rva":375680,"/size":0,"/vaddr":6442826624,"@id":"??$GetPtrAs@G@?$SP@EV?$SP_MEM@E@@@@QEBAPEAGXZ"}
 {"/rva":409084,"/size":36,"/vaddr":6442860028,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_PROC_THREAD_ATTRIBUTE_LIST@@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":514312,"/size":0,"/vaddr":6442965256,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
-{"/rva":507312,"/size":0,"/vaddr":6442958256,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
+{"/rva":515416,"/size":0,"/vaddr":6442966360,"@id":"??_C@_0DN@DPGBNOGJ@minio?2security?2isolation?2lib?2is@"}
+{"/rva":508416,"/size":0,"/vaddr":6442959360,"@id":"??_C@_15IAIMKILD@?$AA?$CB?$AA?$DN@"}
 {"/rva":13440,"/size":972,"/vaddr":6442464384,"@id":"?EtwpHeapResortFromTop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
 {"/rva":349144,"/size":68,"/vaddr":6442800088,"@id":"?EtwpHeapRundown@@YAJKW4_HEAP_RUNDOWN_CLASS@@@Z"}
 {"/rva":80464,"/size":244,"/vaddr":6442531408,"@id":"?EtwpValidateLogFileMode@@YAKPEAU_EVENT_TRACE_PROPERTIES@@K@Z"}
@@ -11,7 +11,7 @@
 {"/rva":149104,"/size":240,"/vaddr":6442600048,"@id":"CredIsProtectedW"}
 {"/rva":359932,"/size":60,"/vaddr":6442810876,"@id":"CredrReadDomainCredentials"}
 {"/rva":58832,"/size":420,"/vaddr":6442509776,"@id":"FContainCallBackAce"}
-{"/rva":651624,"/size":0,"/vaddr":6443102568,"@id":"__imp_AppContainerDeriveSidFromMoniker"}
-{"/rva":503376,"/size":0,"/vaddr":6442954320,"@id":"__imp_RtlCheckTokenCapability"}
+{"/rva":655720,"/size":0,"/vaddr":6443106664,"@id":"__imp_AppContainerDeriveSidFromMoniker"}
+{"/rva":504480,"/size":0,"/vaddr":6442955424,"@id":"__imp_RtlCheckTokenCapability"}
 {"/rva":174913,"/size":18,"/vaddr":6442625857,"@id":"__imp_load_I_RpcMapWin32Status"}
 {"/rva":441776,"/size":48,"/vaddr":6442892720,"@id":"_guard_dispatch_icall"}

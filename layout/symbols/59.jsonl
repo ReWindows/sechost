@@ -4,7 +4,7 @@
 {"/rva":132628,"/size":216,"/vaddr":6442583572,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KU?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAAEA_K$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
 {"/rva":81116,"/size":244,"/vaddr":6442532060,"@id":"?EtwpCopyFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAU_WMI_LOGGER_INFORMATION@@K@Z"}
 {"/procedure_size":34,"/rva":443554,"/size":34,"/vaddr":6442894498,"@id":"ControlService$filt$0"}
-{"/rva":620272,"/size":0,"/vaddr":6443071216,"@id":"SddlSidLookupCritical_DEBUG"}
+{"/rva":624368,"/size":0,"/vaddr":6443075312,"@id":"SddlSidLookupCritical_DEBUG"}
 {"/rva":127536,"/size":320,"/vaddr":6442578480,"@id":"SubscribeServiceChangeNotifications"}
-{"/rva":606920,"/size":0,"/vaddr":6443057864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
-{"/rva":501272,"/size":0,"/vaddr":6442952216,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":608712,"/size":0,"/vaddr":6443059656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":502376,"/size":0,"/vaddr":6442953320,"@id":"__imp_ApiSetQueryApiSetPresence"}

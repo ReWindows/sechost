@@ -1,6 +1,6 @@
-{"/rva":526328,"/size":0,"/vaddr":6442977272,"@id":"??_C@_0BP@CNALPNAB@Circular?5Kernel?5Context?5Logger@"}
-{"/rva":507216,"/size":0,"/vaddr":6442958160,"@id":"??_C@_1BC@BELPDGGJ@?$AA?$EA?$AAD?$AAE?$AAV?$AAI?$AAC?$AAE?$AA?4@"}
-{"/rva":515104,"/size":0,"/vaddr":6442966048,"@id":"??_C@_1EI@KBKAPKGG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu@"}
+{"/rva":527432,"/size":0,"/vaddr":6442978376,"@id":"??_C@_0BP@CNALPNAB@Circular?5Kernel?5Context?5Logger@"}
+{"/rva":508320,"/size":0,"/vaddr":6442959264,"@id":"??_C@_1BC@BELPDGGJ@?$AA?$EA?$AAD?$AAE?$AAV?$AAI?$AAC?$AAE?$AA?4@"}
+{"/rva":516208,"/size":0,"/vaddr":6442967152,"@id":"??_C@_1EI@KBKAPKGG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu@"}
 {"/rva":35916,"/size":68,"/vaddr":6442486860,"@id":"?EtwpValidateBuffer@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":414224,"/size":692,"/vaddr":6442865168,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_STARTUPINFOEXW@@@Z"}
 {"/rva":38624,"/size":224,"/vaddr":6442489568,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
@@ -8,7 +8,7 @@
 {"/rva":135992,"/size":108,"/vaddr":6442586936,"@id":"LsapVerifyReturnedNames"}
 {"/rva":138576,"/size":112,"/vaddr":6442589520,"@id":"QueryServiceStatus"}
 {"/rva":315220,"/size":204,"/vaddr":6442766164,"@id":"RCreateServiceWOW64W"}
-{"/rva":594936,"/size":0,"/vaddr":6443045880,"@id":"__DELAY_IMPORT_DESCRIPTOR_rpcrt4_dll"}
-{"/rva":503888,"/size":0,"/vaddr":6442954832,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
-{"/rva":633312,"/size":0,"/vaddr":6443084256,"@id":"gDomainSidLookup"}
-{"/rva":632772,"/size":0,"/vaddr":6443083716,"@id":"gbDnsDomainSidCached"}
+{"/rva":596728,"/size":0,"/vaddr":6443047672,"@id":"__DELAY_IMPORT_DESCRIPTOR_rpcrt4_dll"}
+{"/rva":504992,"/size":0,"/vaddr":6442955936,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
+{"/rva":637408,"/size":0,"/vaddr":6443088352,"@id":"gDomainSidLookup"}
+{"/rva":636868,"/size":0,"/vaddr":6443087812,"@id":"gbDnsDomainSidCached"}

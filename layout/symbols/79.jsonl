@@ -1,5 +1,5 @@
 {"/rva":406160,"/size":168,"/vaddr":6442857104,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
-{"/rva":516048,"/size":0,"/vaddr":6442966992,"@id":"??_C@_1CA@HAFKJHDB@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr@"}
+{"/rva":517152,"/size":0,"/vaddr":6442968096,"@id":"??_C@_1CA@HAFKJHDB@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr@"}
 {"/rva":180852,"/size":0,"/vaddr":6442631796,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":415344,"/size":0,"/vaddr":6442866288,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
 {"/rva":326064,"/size":108,"/vaddr":6442777008,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
@@ -7,5 +7,5 @@
 {"/rva":77872,"/size":2052,"/vaddr":6442528816,"@id":"ControlTraceA"}
 {"/rva":367984,"/size":224,"/vaddr":6442818928,"@id":"CredWriteDomainCredentialsA"}
 {"/rva":354788,"/size":300,"/vaddr":6442805732,"@id":"LsaRetrievePrivateDataAes"}
-{"/rva":651520,"/size":0,"/vaddr":6443102464,"@id":"__imp_I_RpcMapWin32Status"}
-{"/rva":503360,"/size":0,"/vaddr":6442954304,"@id":"__imp_RtlCheckTokenMembershipEx"}
+{"/rva":655616,"/size":0,"/vaddr":6443106560,"@id":"__imp_I_RpcMapWin32Status"}
+{"/rva":504464,"/size":0,"/vaddr":6442955408,"@id":"__imp_RtlCheckTokenMembershipEx"}
