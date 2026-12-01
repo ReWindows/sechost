@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":392616,"/size":90,"@id":"<lambda_003cee29089a4cc48f3dc5efe772f063>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404880,"/size":48,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26824,"/size":128,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127180,"/size":40,"@id":"Feature_2746195256__private_IsEnabledDeviceUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113776,"/size":208,"@id":"GetIdentityProviderInfoByGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132873,"/size":34,"@id":"I_ScQueryServiceConfig$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329926,"/size":34,"@id":"LsaAddAccountRights$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183072,"/size":32,"@id":"LsaLookupClientGenericTable2Free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409052,"/size":90,"@id":"<lambda_003cee29089a4cc48f3dc5efe772f063>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421328,"/size":48,"@id":"?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27144,"/size":128,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143432,"/size":40,"@id":"Feature_2746195256__private_IsEnabledDeviceUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114272,"/size":208,"@id":"GetIdentityProviderInfoByGUID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149129,"/size":34,"@id":"I_ScQueryServiceConfig$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351078,"/size":34,"@id":"LsaAddAccountRights$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199504,"/size":32,"@id":"LsaLookupClientGenericTable2Free"}

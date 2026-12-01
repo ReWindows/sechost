@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":106016,"/size":192,"@id":"GetServiceDisplayNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205004,"/size":456,"@id":"SddlpGetRootDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119390,"/size":12,"@id":"SetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392080,"/size":107,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::FTMEventDelegate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118384,"/size":80,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106512,"/size":192,"@id":"GetServiceDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221436,"/size":456,"@id":"SddlpGetRootDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120202,"/size":12,"@id":"SetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408516,"/size":107,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::FTMEventDelegate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139460,"/size":116,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":420928,"/size":112,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132160,"/size":16,"@id":"?GetRuntimeClassName@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408976,"/size":76,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424752,"/size":144,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338380,"/size":34,"@id":"AuditLookupSubCategoryNameW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121356,"/size":32,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437376,"/size":112,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148416,"/size":16,"@id":"?GetRuntimeClassName@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425424,"/size":76,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131008,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136556,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441200,"/size":144,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359532,"/size":34,"@id":"AuditLookupSubCategoryNameW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122172,"/size":32,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138892,"/size":148,"@id":"wil_details_NtUpdateWnfStateData"}
