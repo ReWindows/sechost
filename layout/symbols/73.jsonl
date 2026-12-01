@@ -1,8 +1,8 @@
-{"/rva":294544,"/size":0,"/vaddr":6442745488,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
+{"/rva":298640,"/size":0,"/vaddr":6442749584,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
 {"/rva":12224,"/size":288,"/vaddr":6442463168,"@id":"ControlServiceExW"}
-{"/procedure_size":28,"/rva":109362,"/size":28,"/vaddr":6442560306,"@id":"CredWriteW$filt$0"}
-{"/rva":185624,"/size":536,"/vaddr":6442636568,"@id":"EtwpLogLogicalDiskInfo"}
-{"/rva":77564,"/size":812,"/vaddr":6442528508,"@id":"EtwpSetupRealTimeContext"}
-{"/rva":147840,"/size":152,"/vaddr":6442598784,"@id":"LsaLookupClientGrowTranslatedNamesList"}
-{"/rva":213840,"/size":0,"/vaddr":6442664784,"@id":"__imp_VirtualAllocEx"}
-{"/rva":214368,"/size":0,"/vaddr":6442665312,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
+{"/procedure_size":28,"/rva":109378,"/size":28,"/vaddr":6442560322,"@id":"CredWriteW$filt$0"}
+{"/rva":185640,"/size":536,"/vaddr":6442636584,"@id":"EtwpLogLogicalDiskInfo"}
+{"/rva":77580,"/size":812,"/vaddr":6442528524,"@id":"EtwpSetupRealTimeContext"}
+{"/rva":148012,"/size":152,"/vaddr":6442598956,"@id":"LsaLookupClientGrowTranslatedNamesList"}
+{"/rva":217936,"/size":0,"/vaddr":6442668880,"@id":"__imp_VirtualAllocEx"}
+{"/rva":218464,"/size":0,"/vaddr":6442669408,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
