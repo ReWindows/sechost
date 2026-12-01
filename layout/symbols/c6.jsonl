@@ -5,9 +5,9 @@
 {"/rva":382176,"/size":236,"/vaddr":6442833120,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
 {"/rva":623912,"/size":0,"/vaddr":6443074856,"@id":"?g_pszAppName@@3REBGEB"}
 {"/rva":386232,"/size":0,"/vaddr":6442837176,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@$0A@@std@@@std@@QEBA?AV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
-{"/rva":506648,"/size":0,"/vaddr":6442957592,"@id":"EventTraceGuid"}
+{"/rva":507208,"/size":0,"/vaddr":6442958152,"@id":"EventTraceGuid"}
 {"/rva":113248,"/size":188,"/vaddr":6442564192,"@id":"GetServiceKeyNameW"}
 {"/rva":47168,"/size":160,"/vaddr":6442498112,"@id":"OpenServiceW"}
 {"/rva":622608,"/size":0,"/vaddr":6443073552,"@id":"__hmod__api_ms_win_core_winrt_error_l1_1_0_dll"}
-{"/rva":492240,"/size":0,"/vaddr":6442943184,"@id":"__imp_RpcSmDestroyClientContext"}
+{"/rva":492800,"/size":0,"/vaddr":6442943744,"@id":"__imp_RpcSmDestroyClientContext"}
 {"/procedure_size":36,"/rva":38428,"/size":36,"/vaddr":6442489372,"@id":"wil::details_abi::UsageIndexProperty::GetSize"}

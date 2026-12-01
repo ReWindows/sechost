@@ -5,7 +5,7 @@
 {"/rva":11120,"/size":1520,"/vaddr":6442462064,"@id":"LocalGetConditionForString"}
 {"/procedure_size":28,"/rva":141824,"/size":28,"/vaddr":6442592768,"@id":"SetServiceObjectSecurity$filt$0"}
 {"/rva":367456,"/size":64,"/vaddr":6442818400,"@id":"_TlgCreateWsz"}
-{"/rva":493160,"/size":0,"/vaddr":6442944104,"@id":"__imp_GetModuleFileNameW"}
-{"/rva":493704,"/size":0,"/vaddr":6442944648,"@id":"__imp_OpenEventW"}
-{"/rva":492512,"/size":0,"/vaddr":6442943456,"@id":"__imp_iswctype"}
+{"/rva":493720,"/size":0,"/vaddr":6442944664,"@id":"__imp_GetModuleFileNameW"}
+{"/rva":494264,"/size":0,"/vaddr":6442945208,"@id":"__imp_OpenEventW"}
+{"/rva":493072,"/size":0,"/vaddr":6442944016,"@id":"__imp_iswctype"}
 {"/procedure_size":174,"/rva":37968,"/size":174,"/vaddr":6442488912,"@id":"wil::details_abi::UsageIndexProperty::Read"}

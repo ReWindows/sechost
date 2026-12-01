@@ -4,4 +4,4 @@
 {"/rva":385980,"/size":252,"/vaddr":6442836924,"@id":"?insert@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0G@Z"}
 {"/procedure_size":34,"/rva":318692,"/size":34,"/vaddr":6442769636,"@id":"CreateServiceW$filt$1"}
 {"/rva":123108,"/size":484,"/vaddr":6442574052,"@id":"CredpDecodeSecretEx"}
-{"/rva":494144,"/size":0,"/vaddr":6442945088,"@id":"__imp_BCryptSetProperty"}
+{"/rva":494704,"/size":0,"/vaddr":6442945648,"@id":"__imp_BCryptSetProperty"}

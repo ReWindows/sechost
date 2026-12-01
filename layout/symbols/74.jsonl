@@ -1,11 +1,11 @@
 {"/rva":371300,"/size":188,"/vaddr":6442822244,"@id":"??$insert@U?$pair@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@1@@Z"}
-{"/rva":498052,"/size":0,"/vaddr":6442948996,"@id":"??_C@_15MAIAEKJF@?$AAZ?$AAA?$AA?$AA@"}
-{"/rva":498280,"/size":0,"/vaddr":6442949224,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0?$AA?$AA@"}
-{"/rva":558256,"/size":0,"/vaddr":6443009200,"@id":"??_C@_1GE@KCENLNLD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAD?$AAe?$AAr?$AAi?$AAv?$AAe?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAS?$AAi?$AAd?$AAF?$AAr?$AAo?$AAm?$AAA@"}
+{"/rva":498612,"/size":0,"/vaddr":6442949556,"@id":"??_C@_15MAIAEKJF@?$AAZ?$AAA?$AA?$AA@"}
+{"/rva":498840,"/size":0,"/vaddr":6442949784,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0?$AA?$AA@"}
+{"/rva":559120,"/size":0,"/vaddr":6443010064,"@id":"??_C@_1GE@KCENLNLD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAD?$AAe?$AAr?$AAi?$AAv?$AAe?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAS?$AAi?$AAd?$AAF?$AAr?$AAo?$AAm?$AAA@"}
 {"/rva":406752,"/size":48,"/vaddr":6442857696,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIWeakReference@@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":139248,"/size":16,"/vaddr":6442590192,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":40432,"/size":0,"/vaddr":6442491376,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
 {"/rva":125120,"/size":240,"/vaddr":6442576064,"@id":"SetServiceObjectSecurity"}
 {"/procedure_size":126,"/rva":313092,"/size":126,"/vaddr":6442764036,"@id":"StringEndsWith"}
 {"/procedure_size":34,"/rva":142062,"/size":34,"/vaddr":6442593006,"@id":"__DllMainCRTStartup$filt$2"}
-{"/rva":493408,"/size":0,"/vaddr":6442944352,"@id":"__imp_TlsGetValue"}
+{"/rva":493968,"/size":0,"/vaddr":6442944912,"@id":"__imp_TlsGetValue"}

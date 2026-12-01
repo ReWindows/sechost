@@ -1,6 +1,6 @@
-{"/rva":490584,"/size":0,"/vaddr":6442941528,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B@"}
-{"/rva":545380,"/size":0,"/vaddr":6442996324,"@id":"??_C@_15CFPBOLCN@?$AAT?$AAU?$AA?$AA@"}
-{"/rva":504080,"/size":0,"/vaddr":6442955024,"@id":"??_C@_1CI@NPLAPMKC@?$AAi?$AAm?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi?$AAl?$AAt?$AAe?$AAr?$AA?$AA@"}
+{"/rva":491144,"/size":0,"/vaddr":6442942088,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B@"}
+{"/rva":546244,"/size":0,"/vaddr":6442997188,"@id":"??_C@_15CFPBOLCN@?$AAT?$AAU?$AA?$AA@"}
+{"/rva":504640,"/size":0,"/vaddr":6442955584,"@id":"??_C@_1CI@NPLAPMKC@?$AAi?$AAm?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi?$AAl?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":413472,"/size":304,"/vaddr":6442864416,"@id":"?GetMany@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@PEAI@Z"}
 {"/rva":115952,"/size":112,"/vaddr":6442566896,"@id":"?ScConvertUnicodeToAnsi@@YAHPEAD_KPEBG@Z"}
 {"/rva":438384,"/size":144,"/vaddr":6442889328,"@id":"?syncParent@XmlText@@UEAAPEAVXmlNode@@PEAV2@@Z"}
@@ -9,4 +9,4 @@
 {"/rva":186484,"/size":212,"/vaddr":6442637428,"@id":"LsaLookupClientFillDomainInfoFromCacheEntry"}
 {"/rva":188592,"/size":0,"/vaddr":6442639536,"@id":"LsaLookupClientGrowReferencedDomainList"}
 {"/procedure_size":229,"/rva":104224,"/size":229,"/vaddr":6442555168,"@id":"ScAdjustServiceMainThreadPriority"}
-{"/rva":493688,"/size":0,"/vaddr":6442944632,"@id":"__imp_EnterCriticalSection"}
+{"/rva":494248,"/size":0,"/vaddr":6442945192,"@id":"__imp_EnterCriticalSection"}

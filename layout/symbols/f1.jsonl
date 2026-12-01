@@ -6,7 +6,7 @@
 {"/rva":129466,"/size":12,"/vaddr":6442580410,"@id":"RtlVirtualUnwind"}
 {"/rva":127404,"/size":68,"/vaddr":6442578348,"@id":"ScWStrArraySize"}
 {"/procedure_size":70,"/rva":41000,"/size":70,"/vaddr":6442491944,"@id":"StringCbCopyW"}
-{"/rva":587400,"/size":0,"/vaddr":6443038344,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
-{"/rva":494488,"/size":0,"/vaddr":6442945432,"@id":"__imp_RtlAddMandatoryAce"}
-{"/rva":493224,"/size":0,"/vaddr":6442944168,"@id":"__imp_UnmapViewOfFile"}
+{"/rva":588264,"/size":0,"/vaddr":6443039208,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
+{"/rva":495048,"/size":0,"/vaddr":6442945992,"@id":"__imp_RtlAddMandatoryAce"}
+{"/rva":493784,"/size":0,"/vaddr":6442944728,"@id":"__imp_UnmapViewOfFile"}
 {"/procedure_size":28,"/rva":325309,"/size":28,"/vaddr":6442776253,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

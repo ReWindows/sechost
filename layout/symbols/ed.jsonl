@@ -6,6 +6,6 @@
 {"/rva":356608,"/size":48,"/vaddr":6442807552,"@id":"CredEncryptAndMarshalBinaryBlob"}
 {"/rva":32192,"/size":32,"/vaddr":6442483136,"@id":"GetEmbeddedImageMitigationPolicy"}
 {"/rva":624728,"/size":0,"/vaddr":6443075672,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUvgdUxlmgiloUwzbglmzUlyquivUznwGEUgizxvkOlyq@etwcontroller"}
-{"/rva":494656,"/size":0,"/vaddr":6442945600,"@id":"__imp_NtQueryInformationThread"}
+{"/rva":495216,"/size":0,"/vaddr":6442946160,"@id":"__imp_NtQueryInformationThread"}
 {"/procedure_size":133,"/rva":34256,"/size":133,"/vaddr":6442485200,"@id":"wil::details::WilApiImpl_RecordFeatureUsage"}
-{"/rva":588808,"/size":0,"/vaddr":6443039752,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":589672,"/size":0,"/vaddr":6443040616,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLB"}

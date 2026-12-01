@@ -6,6 +6,6 @@
 {"/rva":118304,"/size":260,"/vaddr":6442569248,"@id":"LsaRetrievePrivateData"}
 {"/procedure_size":105,"/rva":45308,"/size":105,"/vaddr":6442496252,"@id":"NotifyEventSubscriber"}
 {"/procedure_size":117,"/rva":10048,"/size":117,"/vaddr":6442460992,"@id":"RtlStringCopyWorkerW"}
-{"/rva":494184,"/size":0,"/vaddr":6442945128,"@id":"__imp_BCryptOpenAlgorithmProvider"}
-{"/rva":493824,"/size":0,"/vaddr":6442944768,"@id":"__imp_CloseThreadpoolWork"}
-{"/rva":588760,"/size":0,"/vaddr":6443039704,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":494744,"/size":0,"/vaddr":6442945688,"@id":"__imp_BCryptOpenAlgorithmProvider"}
+{"/rva":494384,"/size":0,"/vaddr":6442945328,"@id":"__imp_CloseThreadpoolWork"}
+{"/rva":589624,"/size":0,"/vaddr":6443040568,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
