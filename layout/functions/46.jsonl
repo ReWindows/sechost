@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10432,"/size":480,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179592,"/size":40,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447639,"/size":34,"@id":"I_ScSendPnPMessage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426212,"/size":940,"@id":"ScCreateAndSetSD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10736,"/size":480,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327184,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_173703484@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179688,"/size":40,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332540,"/size":220,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_173703484@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452423,"/size":34,"@id":"I_ScSendPnPMessage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430996,"/size":940,"@id":"ScCreateAndSetSD"}

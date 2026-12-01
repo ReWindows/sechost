@@ -1,11 +1,12 @@
-{"/rva":533816,"/size":0,"/vaddr":6442984760,"@id":"??_C@_0CH@BDHKENLK@onecore?2internal?2sdk?2inc?2wil?2St@"}
-{"/rva":520148,"/size":0,"/vaddr":6442971092,"@id":"??_C@_13BFLGCPEB@?$AAP@"}
-{"/rva":527192,"/size":0,"/vaddr":6442978136,"@id":"??_C@_1DG@BFBFBGBA@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAW?$AAa?$AAi?$AAt?$AAa@"}
-{"/rva":40508,"/size":100,"/vaddr":6442491452,"@id":"?EtwpCacheMaxLogger@@YAXXZ"}
-{"/rva":176852,"/size":712,"/vaddr":6442627796,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
-{"/rva":105664,"/size":1732,"/vaddr":6442556608,"@id":"?ScConvertOffsets64@@YAHW4SC_API_NUMBER@@PEAUSC_HANDLE__@@KKPEAEKPEAK33PEAX3@Z"}
-{"/rva":180648,"/size":256,"/vaddr":6442631592,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
-{"/rva":637776,"/size":0,"/vaddr":6443088720,"@id":"?nEncryptionKey@?1??WarbirdUmGetEncryptionKey@@9@4_KA"}
-{"/rva":112224,"/size":328,"/vaddr":6442563168,"@id":"CredEnumerateW"}
-{"/procedure_size":34,"/rva":449907,"/size":34,"/vaddr":6442900851,"@id":"LsaStorePrivateDataAes$filt$0"}
-{"/rva":294536,"/size":448,"/vaddr":6442745480,"@id":"RtlStringCbPrintfExW"}
+{"/rva":537808,"/size":0,"/vaddr":6442988752,"@id":"??_C@_0CH@BDHKENLK@onecore?2internal?2sdk?2inc?2wil?2St@"}
+{"/rva":524308,"/size":0,"/vaddr":6442975252,"@id":"??_C@_13BFLGCPEB@?$AAP@"}
+{"/rva":531352,"/size":0,"/vaddr":6442982296,"@id":"??_C@_1DG@BFBFBGBA@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAW?$AAa?$AAi?$AAt?$AAa@"}
+{"/rva":40812,"/size":100,"/vaddr":6442491756,"@id":"?EtwpCacheMaxLogger@@YAXXZ"}
+{"/rva":176948,"/size":712,"/vaddr":6442627892,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/rva":105984,"/size":1732,"/vaddr":6442556928,"@id":"?ScConvertOffsets64@@YAHW4SC_API_NUMBER@@PEAUSC_HANDLE__@@KKPEAEKPEAK33PEAX3@Z"}
+{"/rva":180744,"/size":256,"/vaddr":6442631688,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
+{"/rva":642144,"/size":0,"/vaddr":6443093088,"@id":"?nEncryptionKey@?1??WarbirdUmGetEncryptionKey@@9@4_KA"}
+{"/rva":112544,"/size":328,"/vaddr":6442563488,"@id":"CredEnumerateW"}
+{"/procedure_size":34,"/rva":454691,"/size":34,"/vaddr":6442905635,"@id":"LsaStorePrivateDataAes$filt$0"}
+{"/rva":294632,"/size":448,"/vaddr":6442745576,"@id":"RtlStringCbPrintfExW"}
+{"/procedure_size":21,"/rva":322164,"/size":21,"/vaddr":6442773108,"@id":"tlx::_UndoSolo<<lambda_858dbc7f64c9df410293e87b1de4fc0c> >::~_UndoSolo<<lambda_858dbc7f64c9df410293e87b1de4fc0c> >"}

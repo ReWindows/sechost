@@ -1,5 +1,6 @@
-{"/rva":461648,"/size":0,"/vaddr":6442912592,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
-{"/rva":401140,"/size":96,"/vaddr":6442852084,"@id":"?SetMitigationOption@IsolationContainer@@CA_NEW4_PS_MITIGATION_OPTION@@_NPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
-{"/rva":54224,"/size":160,"/vaddr":6442505168,"@id":"CloseServiceHandle"}
-{"/rva":310608,"/size":320,"/vaddr":6442761552,"@id":"StartServiceCtrlDispatcherA"}
-{"/rva":511320,"/size":0,"/vaddr":6442962264,"@id":"__imp_RtlCopyUnicodeString"}
+{"/rva":465744,"/size":0,"/vaddr":6442916688,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
+{"/rva":405924,"/size":96,"/vaddr":6442856868,"@id":"?SetMitigationOption@IsolationContainer@@CA_NEW4_PS_MITIGATION_OPTION@@_NPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
+{"/rva":54528,"/size":160,"/vaddr":6442505472,"@id":"CloseServiceHandle"}
+{"/rva":310704,"/size":320,"/vaddr":6442761648,"@id":"StartServiceCtrlDispatcherA"}
+{"/rva":515416,"/size":0,"/vaddr":6442966360,"@id":"__imp_RtlCopyUnicodeString"}
+{"/procedure_size":25,"/rva":320840,"/size":25,"/vaddr":6442771784,"@id":"tlx::make_undo<<lambda_903a9adcb7e610c59b7eaa5624012d83> >"}

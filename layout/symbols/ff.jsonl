@@ -1,12 +1,11 @@
-{"/rva":533448,"/size":0,"/vaddr":6442984392,"@id":"??_C@_0N@NAGBDEPH@?$CFSystemRoot?$CF@"}
-{"/rva":520672,"/size":0,"/vaddr":6442971616,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":569968,"/size":0,"/vaddr":6443020912,"@id":"??_C@_1CM@FDHOEIGK@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAr?$AAe?$AAm?$AAo?$AAt?$AAe?$AAi?$AAm?$AAa?$AAg@"}
-{"/rva":443952,"/size":96,"/vaddr":6442894896,"@id":"?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"}
-{"/rva":445120,"/size":112,"/vaddr":6442896064,"@id":"?shallowCopy@XmlText@@UEAAPEAVXmlNode@@XZ"}
-{"/procedure_size":34,"/rva":449907,"/size":34,"/vaddr":6442900851,"@id":"AuditpSetGlobalSacl$filt$0"}
-{"/rva":186100,"/size":148,"/vaddr":6442637044,"@id":"LsaLookupClientFreeReferencedDomains"}
-{"/rva":144856,"/size":152,"/vaddr":6442595800,"@id":"LsapFreePrivateHandle"}
-{"/rva":193540,"/size":224,"/vaddr":6442644484,"@id":"RtlLookupElementGenericTable2"}
-{"/rva":511152,"/size":0,"/vaddr":6442962096,"@id":"__imp_RtlQueryPerformanceFrequency"}
-{"/procedure_size":45,"/rva":447456,"/size":45,"/vaddr":6442898400,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$0"}
-{"/procedure_size":21,"/rva":161320,"/size":21,"/vaddr":6442612264,"@id":"tlx::_UndoSolo<<lambda_9f4f99076a1953907600e230b3075a98> >::~_UndoSolo<<lambda_9f4f99076a1953907600e230b3075a98> >"}
+{"/rva":537992,"/size":0,"/vaddr":6442988936,"@id":"??_C@_0N@NAGBDEPH@?$CFSystemRoot?$CF@"}
+{"/rva":524832,"/size":0,"/vaddr":6442975776,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":574192,"/size":0,"/vaddr":6443025136,"@id":"??_C@_1CM@FDHOEIGK@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAr?$AAe?$AAm?$AAo?$AAt?$AAe?$AAi?$AAm?$AAa?$AAg@"}
+{"/rva":448736,"/size":96,"/vaddr":6442899680,"@id":"?output@XmlDocument@@UEAAHP6AHPEBG@Z@Z"}
+{"/rva":449904,"/size":112,"/vaddr":6442900848,"@id":"?shallowCopy@XmlText@@UEAAPEAVXmlNode@@XZ"}
+{"/procedure_size":34,"/rva":454691,"/size":34,"/vaddr":6442905635,"@id":"AuditpSetGlobalSacl$filt$0"}
+{"/rva":186196,"/size":148,"/vaddr":6442637140,"@id":"LsaLookupClientFreeReferencedDomains"}
+{"/rva":145032,"/size":152,"/vaddr":6442595976,"@id":"LsapFreePrivateHandle"}
+{"/rva":193636,"/size":224,"/vaddr":6442644580,"@id":"RtlLookupElementGenericTable2"}
+{"/rva":515248,"/size":0,"/vaddr":6442966192,"@id":"__imp_RtlQueryPerformanceFrequency"}
+{"/procedure_size":45,"/rva":452240,"/size":45,"/vaddr":6442903184,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$0"}
