@@ -1,9 +1,9 @@
 {"/rva":481456,"/size":0,"/vaddr":6442932400,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":535360,"/size":0,"/vaddr":6442986304,"@id":"??_C@_1HE@MCCBBPIO@?$AAI?$AAN?$AAT?$AAE?$AAR?$AAN?$AAA?$AAL?$AA?3?$AA?5?$AAa?$AAt?$AAt?$AAe?$AAm@"}
-{"/rva":383904,"/size":0,"/vaddr":6442834848,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":338956,"/size":48,"/vaddr":6442789900,"@id":"?Reset@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXXZ"}
-{"/rva":113568,"/size":0,"/vaddr":6442564512,"@id":"I_ScBroadcastServiceControlMessage"}
-{"/procedure_size":168,"/rva":24032,"/size":168,"/vaddr":6442474976,"@id":"RegisterServiceCtrlHandlerHelp"}
-{"/rva":401272,"/size":52,"/vaddr":6442852216,"@id":"ScAStrArraySize"}
+{"/rva":383936,"/size":0,"/vaddr":6442834880,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":338988,"/size":48,"/vaddr":6442789932,"@id":"?Reset@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXXZ"}
+{"/rva":113664,"/size":0,"/vaddr":6442564608,"@id":"I_ScBroadcastServiceControlMessage"}
+{"/procedure_size":168,"/rva":24128,"/size":168,"/vaddr":6442475072,"@id":"RegisterServiceCtrlHandlerHelp"}
+{"/rva":401304,"/size":52,"/vaddr":6442852248,"@id":"ScAStrArraySize"}
 {"/rva":467360,"/size":0,"/vaddr":6442918304,"@id":"__imp_OpenProcessToken"}
 {"/rva":594456,"/size":0,"/vaddr":6443045400,"@id":"g_IdpCacheLock"}

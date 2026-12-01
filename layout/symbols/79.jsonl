@@ -1,10 +1,9 @@
-{"/rva":376956,"/size":168,"/vaddr":6442827900,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
+{"/rva":376988,"/size":168,"/vaddr":6442827932,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
 {"/rva":477400,"/size":0,"/vaddr":6442928344,"@id":"??_C@_1CA@HAFKJHDB@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr@"}
-{"/rva":338856,"/size":0,"/vaddr":6442789800,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/rva":105456,"/size":0,"/vaddr":6442556400,"@id":"?OffsetRect@WARBIRD_DELAY_LOAD@@YAHPEAUtagRECT@@HH@Z"}
-{"/rva":409640,"/size":424,"/vaddr":6442860584,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/rva":309104,"/size":1648,"/vaddr":6442760048,"@id":"ControlTraceA"}
-{"/rva":335904,"/size":252,"/vaddr":6442786848,"@id":"CredWriteDomainCredentialsA"}
+{"/rva":338888,"/size":0,"/vaddr":6442789832,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":409672,"/size":424,"/vaddr":6442860616,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/rva":309136,"/size":1648,"/vaddr":6442760080,"@id":"ControlTraceA"}
+{"/rva":335936,"/size":252,"/vaddr":6442786880,"@id":"CredWriteDomainCredentialsA"}
 {"/rva":594568,"/size":0,"/vaddr":6443045512,"@id":"HotPatchSpareGlobal5"}
 {"/rva":466512,"/size":0,"/vaddr":6442917456,"@id":"__imp_I_RpcMapWin32Status"}
 {"/rva":468520,"/size":0,"/vaddr":6442919464,"@id":"__imp_RtlCheckTokenMembershipEx"}
