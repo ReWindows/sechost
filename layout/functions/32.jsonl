@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":124256,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346496,"/size":140,"@id":"?IsPredefinedManifest@PredefinedIsolationManifests@@SA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124544,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346848,"/size":140,"@id":"?IsPredefinedManifest@PredefinedIsolationManifests@@SA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56928,"/size":218,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125657,"/size":34,"@id":"CloseServiceHandle$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330480,"/size":368,"@id":"CredBackupCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294511,"/size":34,"@id":"QueryServiceConfigA$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125945,"/size":34,"@id":"CloseServiceHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330832,"/size":368,"@id":"CredBackupCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294863,"/size":34,"@id":"QueryServiceConfigA$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31904,"/size":384,"@id":"QueryUserServiceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118722,"/size":12,"@id":"RtlCaptureContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184120,"/size":580,"@id":"SddlAddAccessFilterAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118898,"/size":12,"@id":"RtlCaptureContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184472,"/size":580,"@id":"SddlAddAccessFilterAce"}

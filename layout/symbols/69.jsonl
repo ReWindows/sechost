@@ -1,7 +1,6 @@
-{"/rva":513080,"/size":0,"/vaddr":6442964024,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
+{"/rva":516760,"/size":0,"/vaddr":6442967704,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
 {"/rva":16976,"/size":772,"/vaddr":6442467920,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":338448,"/size":0,"/vaddr":6442789392,"@id":"?SetTextColor@WARBIRD_DELAY_LOAD@@YAKPEAUHDC__@@K@Z"}
-{"/rva":374320,"/size":344,"/vaddr":6442825264,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
-{"/procedure_size":40,"/rva":291355,"/size":40,"/vaddr":6442742299,"@id":"CreateServiceW$filt$1"}
-{"/rva":112360,"/size":808,"/vaddr":6442563304,"@id":"CredpDecodeSecretEx"}
-{"/procedure_size":199,"/rva":89656,"/size":199,"/vaddr":6442540600,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Reallocate"}
+{"/rva":374672,"/size":344,"/vaddr":6442825616,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/procedure_size":40,"/rva":291707,"/size":40,"/vaddr":6442742651,"@id":"CreateServiceW$filt$1"}
+{"/rva":112536,"/size":808,"/vaddr":6442563480,"@id":"CredpDecodeSecretEx"}
+{"/procedure_size":199,"/rva":89832,"/size":199,"/vaddr":6442540776,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > > > >::_Reallocate"}
