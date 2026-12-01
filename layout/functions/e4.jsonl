@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":86080,"/size":329,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85488,"/size":329,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11168,"/size":192,"@id":"CredpConvertCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101632,"/size":68,"@id":"CredpDecodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54664,"/size":536,"@id":"EtwpAddTraceStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18444,"/size":44,"@id":"LocalConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37524,"/size":128,"@id":"RtlStringCbCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101872,"/size":68,"@id":"CredpDecodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54072,"/size":536,"@id":"EtwpAddTraceStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17852,"/size":44,"@id":"LocalConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36932,"/size":128,"@id":"RtlStringCbCatW"}

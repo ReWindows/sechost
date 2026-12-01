@@ -1,7 +1,7 @@
-{"/rva":290296,"/size":0,"/vaddr":6442741240,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/procedure_size":115,"/rva":85956,"/size":115,"/vaddr":6442536900,"@id":"ScProcessServiceHandleClose"}
-{"/rva":106792,"/size":168,"/vaddr":6442557736,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":296936,"/size":0,"/vaddr":6442747880,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
+{"/procedure_size":115,"/rva":85364,"/size":115,"/vaddr":6442536308,"@id":"ScProcessServiceHandleClose"}
+{"/rva":107032,"/size":168,"/vaddr":6442557976,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":209144,"/size":0,"/vaddr":6442660088,"@id":"__imp_RpcBindingCreateW"}
 {"/rva":210528,"/size":0,"/vaddr":6442661472,"@id":"__imp_RtlEqualSid"}
-{"/rva":106576,"/size":22,"/vaddr":6442557520,"@id":"_guard_check_icall_nop"}
-{"/rva":341940,"/size":0,"/vaddr":6442792884,"@id":"gbLsaLookupSucceeded"}
+{"/rva":106816,"/size":22,"/vaddr":6442557760,"@id":"_guard_check_icall_nop"}
+{"/rva":346036,"/size":0,"/vaddr":6442796980,"@id":"gbLsaLookupSucceeded"}

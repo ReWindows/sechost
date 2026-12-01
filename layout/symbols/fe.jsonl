@@ -1,7 +1,7 @@
-{"/rva":92052,"/size":0,"/vaddr":6442542996,"@id":"?ScMapRpcError@@YAKKK@Z"}
+{"/rva":91460,"/size":0,"/vaddr":6442542404,"@id":"?ScMapRpcError@@YAKKK@Z"}
 {"/rva":10304,"/size":416,"/vaddr":6442461248,"@id":"AuditComputeEffectivePolicyBySid"}
-{"/procedure_size":28,"/rva":200916,"/size":28,"/vaddr":6442651860,"@id":"CredGetSessionTypes$filt$0"}
-{"/rva":93952,"/size":48,"/vaddr":6442544896,"@id":"CredIsMarshaledCredentialW"}
+{"/procedure_size":28,"/rva":201220,"/size":28,"/vaddr":6442652164,"@id":"CredGetSessionTypes$filt$0"}
+{"/rva":93360,"/size":48,"/vaddr":6442544304,"@id":"CredIsMarshaledCredentialW"}
 {"/rva":211408,"/size":0,"/vaddr":6442662352,"@id":"__imp_RtlCompareUnicodeString"}
 {"/rva":210568,"/size":0,"/vaddr":6442661512,"@id":"__imp_RtlDllShutdownInProgress"}
 {"/rva":211376,"/size":0,"/vaddr":6442662320,"@id":"__imp_RtlGetSaclSecurityDescriptor"}
