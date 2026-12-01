@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":391152,"/size":48,"@id":"?GetRuntimeClassName@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121792,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330912,"/size":34,"@id":"CredBackupCredentials$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101348,"/size":140,"@id":"GetCurrentProcessAppUserSID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80784,"/size":1120,"@id":"LocalpConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175560,"/size":88,"@id":"LsaLookupClientFreeTranslatedSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176124,"/size":72,"@id":"LsaLookupClientInitializeReferencedDomains"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391024,"/size":48,"@id":"?GetRuntimeClassName@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123920,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330784,"/size":34,"@id":"CredBackupCredentials$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103476,"/size":140,"@id":"GetCurrentProcessAppUserSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82912,"/size":1120,"@id":"LocalpConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175432,"/size":88,"@id":"LsaLookupClientFreeTranslatedSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175996,"/size":72,"@id":"LsaLookupClientInitializeReferencedDomains"}

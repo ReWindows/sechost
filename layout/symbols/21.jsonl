@@ -1,10 +1,10 @@
-{"/rva":374120,"/size":264,"/vaddr":6442825064,"@id":"?IsAllAppPackagesSid@Capability@@QEBA_NXZ"}
-{"/rva":340048,"/size":152,"/vaddr":6442790992,"@id":"?LoadPredefinedIsolationManifest@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
-{"/rva":393824,"/size":0,"/vaddr":6442844768,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":363624,"/size":0,"/vaddr":6442814568,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
-{"/rva":102944,"/size":16,"/vaddr":6442553888,"@id":"?getType@XmlAttr@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/rva":373992,"/size":264,"/vaddr":6442824936,"@id":"?IsAllAppPackagesSid@Capability@@QEBA_NXZ"}
+{"/rva":339920,"/size":152,"/vaddr":6442790864,"@id":"?LoadPredefinedIsolationManifest@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
+{"/rva":393696,"/size":0,"/vaddr":6442844640,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":363496,"/size":0,"/vaddr":6442814440,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
+{"/rva":105072,"/size":16,"/vaddr":6442556016,"@id":"?getType@XmlAttr@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":590688,"/size":0,"/vaddr":6443041632,"@id":"?s_singleton@DeviceCapabilitySids@@0PEAV1@EA"}
-{"/rva":335952,"/size":247,"/vaddr":6442786896,"@id":"CredWriteDomainCredentialsW"}
+{"/rva":335824,"/size":247,"/vaddr":6442786768,"@id":"CredWriteDomainCredentialsW"}
 {"/rva":511312,"/size":0,"/vaddr":6442962256,"@id":"ImageLoadGuid"}
 {"/rva":464600,"/size":0,"/vaddr":6442915544,"@id":"__imp_CloseHandle"}
 {"/rva":465576,"/size":0,"/vaddr":6442916520,"@id":"__imp_GetSidSubAuthority"}
