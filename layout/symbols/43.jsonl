@@ -1,0 +1,14 @@
+{"/rva":4516,"/size":92,"/vaddr":6442455460,"@id":"??$Write@U?$_tlgWrapperByRef@$0BA@@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByRef@$0BA@@@@Z"}
+{"/rva":506976,"/size":0,"/vaddr":6442957920,"@id":"??_C@_13NIHIEAGH@?$AAG@"}
+{"/rva":25436,"/size":196,"/vaddr":6442476380,"@id":"?EtwpFreeTraceContextWithLock@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":35984,"/size":80,"/vaddr":6442486928,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
+{"/rva":182500,"/size":260,"/vaddr":6442633444,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/rva":27892,"/size":44,"/vaddr":6442478836,"@id":"?_Uninit@?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@AEAAXXZ"}
+{"/rva":396980,"/size":100,"/vaddr":6442847924,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":444880,"/size":34,"/vaddr":6442895824,"@id":"AuditQuerySecurity$filt$0"}
+{"/rva":52528,"/size":320,"/vaddr":6442503472,"@id":"ConvertSidToStringSidW"}
+{"/procedure_size":34,"/rva":443320,"/size":34,"/vaddr":6442894264,"@id":"CredEnumerateW$filt$0"}
+{"/rva":118496,"/size":448,"/vaddr":6442569440,"@id":"CredpConvertOneCredentialSize"}
+{"/rva":310320,"/size":48,"/vaddr":6442761264,"@id":"SVCCTL_HANDLEW_bind"}
+{"/rva":452032,"/size":0,"/vaddr":6442902976,"@id":"g_LsapBindingHandleSecurityQos"}
+{"/rva":651864,"/size":0,"/vaddr":6443102808,"@id":"ext-ms-win-security-chambers-l1-1-0_NULL_THUNK_DATA_DLA"}
