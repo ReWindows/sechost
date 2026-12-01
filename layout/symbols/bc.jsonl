@@ -1,6 +1,6 @@
 {"/rva":406416,"/size":152,"/vaddr":6442857360,"@id":"??$insert@U?$pair@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@1@@Z"}
-{"/rva":523408,"/size":0,"/vaddr":6442974352,"@id":"??_C@_08PHCNGLJD@ReturnNt@"}
-{"/rva":523752,"/size":0,"/vaddr":6442974696,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"??_C@_08PHCNGLJD@ReturnNt@"}
+{"/rva":524856,"/size":0,"/vaddr":6442975800,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":49832,"/size":128,"/vaddr":6442500776,"@id":"?EtwpQueryLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
 {"/rva":167040,"/size":232,"/vaddr":6442617984,"@id":"?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z"}
 {"/rva":382192,"/size":12,"/vaddr":6442833136,"@id":"?getValue@XmlNode@@UEAAPEBGXZ"}
@@ -11,8 +11,8 @@
 {"/rva":384368,"/size":80,"/vaddr":6442835312,"@id":"FreeContainer"}
 {"/rva":173112,"/size":84,"/vaddr":6442624056,"@id":"IsGetCapabilitySidsExPresent"}
 {"/procedure_size":184,"/rva":183220,"/size":184,"/vaddr":6442634164,"@id":"QueryRegValueHelper"}
-{"/rva":603328,"/size":0,"/vaddr":6443054272,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_string_l1_1_0_dll"}
-{"/rva":511544,"/size":0,"/vaddr":6442962488,"@id":"__imp_RtlFreeHeap"}
-{"/rva":659480,"/size":0,"/vaddr":6443110424,"@id":"__imp_SystemFunction028"}
-{"/rva":509152,"/size":0,"/vaddr":6442960096,"@id":"_load_config_used"}
+{"/rva":604992,"/size":0,"/vaddr":6443055936,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_string_l1_1_0_dll"}
+{"/rva":512648,"/size":0,"/vaddr":6442963592,"@id":"__imp_RtlFreeHeap"}
+{"/rva":663576,"/size":0,"/vaddr":6443114520,"@id":"__imp_SystemFunction028"}
+{"/rva":510256,"/size":0,"/vaddr":6442961200,"@id":"_load_config_used"}
 {"/procedure_size":21,"/rva":330524,"/size":21,"/vaddr":6442781468,"@id":"tlx::_UndoSolo<<lambda_2b29f7573f494d7ec67cb75ee897d296> >::~_UndoSolo<<lambda_2b29f7573f494d7ec67cb75ee897d296> >"}

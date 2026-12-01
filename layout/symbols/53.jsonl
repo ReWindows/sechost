@@ -1,5 +1,5 @@
-{"/rva":570040,"/size":0,"/vaddr":6443020984,"@id":"??_C@_19BEJCEDLN@?$AAA?$AAt?$AAt?$AAr@"}
-{"/rva":520776,"/size":0,"/vaddr":6442971720,"@id":"??_C@_1BA@DDPCKNJI@?$AA?$EA?$AAT?$AAO?$AAK?$AAE?$AAN?$AA?4@"}
+{"/rva":571816,"/size":0,"/vaddr":6443022760,"@id":"??_C@_19BEJCEDLN@?$AAA?$AAt?$AAt?$AAr@"}
+{"/rva":521880,"/size":0,"/vaddr":6442972824,"@id":"??_C@_1BA@DDPCKNJI@?$AA?$EA?$AAT?$AAO?$AAK?$AAE?$AAN?$AA?4@"}
 {"/rva":433520,"/size":0,"/vaddr":6442884464,"@id":"??_EXmlParserState@@MEAAPEAXI@Z"}
 {"/rva":384780,"/size":0,"/vaddr":6442835724,"@id":"?InternalRelease@?$ComPtr@UIAsyncAction@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":422272,"/size":0,"/vaddr":6442873216,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
@@ -11,6 +11,6 @@
 {"/rva":118320,"/size":1552,"/vaddr":6442569264,"@id":"GetPrintableOperandValue"}
 {"/rva":156880,"/size":112,"/vaddr":6442607824,"@id":"GetServiceRegistryStateKey"}
 {"/procedure_size":34,"/rva":448560,"/size":34,"/vaddr":6442899504,"@id":"LsaLookupOpenLocalPolicy$filt$0"}
-{"/rva":614764,"/size":0,"/vaddr":6443065708,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
-{"/rva":511552,"/size":0,"/vaddr":6442962496,"@id":"__imp_NtQueryValueKey"}
-{"/rva":659776,"/size":0,"/vaddr":6443110720,"@id":"RPCRT4_NULL_THUNK_DATA_DLA"}
+{"/rva":616428,"/size":0,"/vaddr":6443067372,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":512656,"/size":0,"/vaddr":6442963600,"@id":"__imp_NtQueryValueKey"}
+{"/rva":663872,"/size":0,"/vaddr":6443114816,"@id":"RPCRT4_NULL_THUNK_DATA_DLA"}
