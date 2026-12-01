@@ -4,4 +4,4 @@
 {"/rva":180684,"/size":648,"/vaddr":6442631628,"@id":"LsaLookupClientUpdateCacheUsingNames"}
 {"/rva":404872,"/size":56,"/vaddr":6442855816,"@id":"LsapCrFreeMemoryValue"}
 {"/rva":470632,"/size":0,"/vaddr":6442921576,"@id":"__imp_RtlCaptureContext"}
-{"/procedure_size":89,"/rva":50800,"/size":89,"/vaddr":6442501744,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Tidy"}
+{"/procedure_size":89,"/rva":51120,"/size":89,"/vaddr":6442502064,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Tidy"}

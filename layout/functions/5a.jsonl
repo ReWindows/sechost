@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386904,"/size":40,"@id":"?AddOne@HStringReference@Wrappers@WRL@Microsoft@@CAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415600,"/size":144,"@id":"?output@XmlAttr@@UEAAHP6AHPEBG@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331600,"/size":112,"@id":"AuditSetGlobalSaclW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112024,"/size":288,"@id":"CredpUnmarshalandDecodeStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113792,"/size":112,"@id":"I_ScRpcBindW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112344,"/size":288,"@id":"CredpUnmarshalandDecodeStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114112,"/size":112,"@id":"I_ScRpcBindW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178336,"/size":16,"@id":"LsaLookupClientGenericTable2Allocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404928,"/size":80,"@id":"LsapCrUnicodeToClearValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126742,"/size":34,"@id":"OpenServiceA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41584,"/size":1236,"@id":"StartTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127174,"/size":34,"@id":"OpenServiceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41904,"/size":1236,"@id":"StartTraceW"}

@@ -4,7 +4,7 @@
 {"/rva":299816,"/size":492,"/vaddr":6442750760,"@id":"?ScClientCanonicalizeServerName@@YAKPEBGPEAPEAG@Z"}
 {"/rva":26588,"/size":0,"/vaddr":6442477532,"@id":"?ScMonitorHandler@@YAX_KKKPEAG@Z"}
 {"/rva":412400,"/size":316,"/vaddr":6442863344,"@id":"?postBuffer@XmlInputBuffer@@QEAAHPEBGK@Z"}
-{"/rva":103484,"/size":296,"/vaddr":6442554428,"@id":"CreatePerUserSecurityDescriptor"}
+{"/rva":103804,"/size":296,"/vaddr":6442554748,"@id":"CreatePerUserSecurityDescriptor"}
 {"/rva":294128,"/size":91,"/vaddr":6442745072,"@id":"GetServiceProcessToken"}
 {"/rva":594544,"/size":0,"/vaddr":6443045488,"@id":"HotPatchSpareGlobal6"}
 {"/rva":470600,"/size":0,"/vaddr":6442921544,"@id":"__imp_RtlDeriveCapabilitySidsFromName"}

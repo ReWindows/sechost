@@ -8,7 +8,7 @@
 {"/rva":415564,"/size":36,"/vaddr":6442866508,"@id":"?iteratorNext@XmlNodeSet@@QEAAPEAVXmlNode@@PEAPEAX@Z"}
 {"/procedure_size":219,"/rva":381872,"/size":219,"/vaddr":6442832816,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Foundation::IAsyncAction>'::`2'::FTMEventDelegate>"}
 {"/rva":310032,"/size":300,"/vaddr":6442760976,"@id":"SetTraceCallback"}
-{"/rva":119862,"/size":18,"/vaddr":6442570806,"@id":"__imp_load_RoOriginateError"}
+{"/rva":120182,"/size":18,"/vaddr":6442571126,"@id":"__imp_load_RoOriginateError"}
 {"/procedure_size":34,"/rva":287922,"/size":34,"/vaddr":6442738866,"@id":"`OpenSCManagerLegacy'::`1'::filt$0"}
-{"/procedure_size":216,"/rva":96272,"/size":216,"/vaddr":6442547216,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Copy"}
+{"/procedure_size":216,"/rva":96592,"/size":216,"/vaddr":6442547536,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Copy"}
 {"/rva":468584,"/size":0,"/vaddr":6442919528,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

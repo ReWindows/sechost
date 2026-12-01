@@ -5,9 +5,9 @@
 {"/rva":374668,"/size":128,"/vaddr":6442825612,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
 {"/rva":516208,"/size":0,"/vaddr":6442967152,"@id":"CritSecGuid"}
 {"/rva":325904,"/size":222,"/vaddr":6442776848,"@id":"LsaCreateSecret"}
-{"/rva":87904,"/size":112,"/vaddr":6442538848,"@id":"LsaLookupClose"}
+{"/rva":88224,"/size":112,"/vaddr":6442539168,"@id":"LsaLookupClose"}
 {"/procedure_size":34,"/rva":328179,"/size":34,"/vaddr":6442779123,"@id":"LsaSetSecret_Old$filt$1"}
-{"/rva":44752,"/size":440,"/vaddr":6442495696,"@id":"OpenTraceW"}
+{"/rva":45072,"/size":440,"/vaddr":6442496016,"@id":"OpenTraceW"}
 {"/rva":469256,"/size":0,"/vaddr":6442920200,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":468736,"/size":0,"/vaddr":6442919680,"@id":"__imp_GetProcessHeap"}
 {"/rva":467920,"/size":0,"/vaddr":6442918864,"@id":"__imp_NdrClientCall2"}

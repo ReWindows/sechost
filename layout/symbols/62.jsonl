@@ -3,9 +3,9 @@
 {"/rva":318676,"/size":364,"/vaddr":6442769620,"@id":"?EtwpGenerateHeaderEventForRealtime@@YAKKPEAU_TRACE_LOGFILE_HEADER@@PEAPEAU_SYSTEM_TRACE_HEADER@@PEAK@Z"}
 {"/rva":377508,"/size":56,"/vaddr":6442828452,"@id":"?FailFast_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
 {"/rva":401900,"/size":76,"/vaddr":6442852844,"@id":"?LogCreateIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/rva":58480,"/size":384,"/vaddr":6442509424,"@id":"ChangeServiceConfigW"}
-{"/rva":63636,"/size":116,"/vaddr":6442514580,"@id":"LsapCreatePrivateHandleFromString"}
+{"/rva":58800,"/size":384,"/vaddr":6442509744,"@id":"ChangeServiceConfigW"}
+{"/rva":63956,"/size":116,"/vaddr":6442514900,"@id":"LsapCreatePrivateHandleFromString"}
 {"/rva":21632,"/size":112,"/vaddr":6442472576,"@id":"StartServiceW"}
-{"/rva":568836,"/size":0,"/vaddr":6443019780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":568820,"/size":0,"/vaddr":6443019764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":468808,"/size":0,"/vaddr":6442919752,"@id":"__imp_GetModuleHandleExW"}
-{"/rva":120429,"/size":139,"/vaddr":6442571373,"@id":"__imp_load_GetCapabilitySidsEx"}
+{"/rva":120749,"/size":139,"/vaddr":6442571693,"@id":"__imp_load_GetCapabilitySidsEx"}

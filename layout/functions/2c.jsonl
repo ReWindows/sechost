@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":372476,"/size":148,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39796,"/size":137,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40116,"/size":137,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402068,"/size":92,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120884,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65312,"/size":464,"@id":"GetOperatorIndexByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121204,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65632,"/size":464,"@id":"GetOperatorIndexByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":92,"@id":"I_QueryTagInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298288,"/size":160,"@id":"QueryServiceDynamicInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54176,"/size":176,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54496,"/size":176,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}

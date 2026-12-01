@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":390244,"/size":68,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362348,"/size":2480,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29568,"/size":172,"@id":"I_ScQueryServiceConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125585,"/size":34,"@id":"I_ScQueryServiceTagInfo$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124279,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126017,"/size":34,"@id":"I_ScQueryServiceTagInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124699,"/size":12,"@id":"memset"}

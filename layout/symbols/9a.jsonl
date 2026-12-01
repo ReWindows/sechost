@@ -5,9 +5,9 @@
 {"/rva":378024,"/size":240,"/vaddr":6442828968,"@id":"?LogFormatError@TelemetryHelper@IsolationPolicy@@CAXW4ParseOperation@2@PEBG111W4_XML_TYPE@@@Z"}
 {"/rva":297988,"/size":300,"/vaddr":6442748932,"@id":"?ScGetServiceTagsReferencingModule@@YAKPEAGPEAKPEAPEAK@Z"}
 {"/rva":185696,"/size":320,"/vaddr":6442636640,"@id":"ConvertStringSDToSDDomainA"}
-{"/rva":111612,"/size":116,"/vaddr":6442562556,"@id":"CredpUnmarshalChar"}
+{"/rva":111932,"/size":116,"/vaddr":6442562876,"@id":"CredpUnmarshalChar"}
 {"/rva":189080,"/size":92,"/vaddr":6442640024,"@id":"GetBinaryOperandLen"}
 {"/rva":594504,"/size":0,"/vaddr":6443045448,"@id":"HotPatchSpareGlobal1"}
 {"/rva":516448,"/size":0,"/vaddr":6442967392,"@id":"JobGuid"}
-{"/procedure_size":34,"/rva":127638,"/size":34,"/vaddr":6442578582,"@id":"LsaLookupClose$filt$1"}
+{"/procedure_size":34,"/rva":128070,"/size":34,"/vaddr":6442579014,"@id":"LsaLookupClose$filt$1"}
 {"/rva":593912,"/size":0,"/vaddr":6443044856,"@id":"__hmod__USERENV_dll"}

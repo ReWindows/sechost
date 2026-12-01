@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35140,"/size":265,"@id":"?ScWaitForStart@@YAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289574,"/size":34,"@id":"ControlServiceExA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313072,"/size":592,"@id":"EventAccessQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59232,"/size":32,"@id":"I_RegisterSvchostNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124291,"/size":13,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59552,"/size":32,"@id":"I_RegisterSvchostNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124711,"/size":13,"@id":"wcscmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174768,"/size":760,"@id":"wil_details_StagingConfig_Load"}

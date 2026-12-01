@@ -1,12 +1,12 @@
 {"/rva":21588,"/size":44,"/vaddr":6442472532,"@id":"?EtwpHeapPop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
 {"/rva":7892,"/size":0,"/vaddr":6442458836,"@id":"?_ClearList@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
-{"/rva":89608,"/size":0,"/vaddr":6442540552,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
+{"/rva":89928,"/size":0,"/vaddr":6442540872,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
 {"/rva":516400,"/size":0,"/vaddr":6442967344,"@id":"DbgPrintGuid"}
 {"/rva":326608,"/size":520,"/vaddr":6442777552,"@id":"LsaQuerySecret_Old"}
-{"/procedure_size":205,"/rva":106036,"/size":205,"/vaddr":6442556980,"@id":"ScConvertToUnicode"}
-{"/rva":568696,"/size":0,"/vaddr":6443019640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/procedure_size":205,"/rva":106356,"/size":205,"/vaddr":6442557300,"@id":"ScConvertToUnicode"}
+{"/rva":568680,"/size":0,"/vaddr":6443019624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":470528,"/size":0,"/vaddr":6442921472,"@id":"__imp_RtlDecompressBufferEx"}
 {"/rva":468296,"/size":0,"/vaddr":6442919240,"@id":"__imp_wcsncpy_s"}
 {"/rva":487072,"/size":0,"/vaddr":6442938016,"@id":"__real@0000000000000000"}
-{"/rva":119681,"/size":0,"/vaddr":6442570625,"@id":"__tailMerge_api_ms_win_core_winrt_l1_1_0_dll"}
-{"/procedure_size":34,"/rva":127918,"/size":34,"/vaddr":6442578862,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}
+{"/rva":120001,"/size":0,"/vaddr":6442570945,"@id":"__tailMerge_api_ms_win_core_winrt_l1_1_0_dll"}
+{"/procedure_size":34,"/rva":128350,"/size":34,"/vaddr":6442579294,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}

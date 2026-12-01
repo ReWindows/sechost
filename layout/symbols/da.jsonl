@@ -1,10 +1,10 @@
 {"/rva":530752,"/size":0,"/vaddr":6442981696,"@id":"??_C@_1BI@LJJABGOB@?$AAM?$AAi?$AAs?$AAs?$AAi?$AAn?$AAg?$AAR?$AAo?$AAo?$AAt@"}
 {"/rva":397696,"/size":16,"/vaddr":6442848640,"@id":"?Release@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAKXZ"}
-{"/rva":40136,"/size":0,"/vaddr":6442491080,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/rva":105280,"/size":0,"/vaddr":6442556224,"@id":"?getContents@XmlTagPair@@UEAAPEAVXmlNodeSet@@XZ"}
+{"/rva":40456,"/size":0,"/vaddr":6442491400,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/rva":105600,"/size":0,"/vaddr":6442556544,"@id":"?getContents@XmlTagPair@@UEAAPEAVXmlNodeSet@@XZ"}
 {"/procedure_size":40,"/rva":291448,"/size":40,"/vaddr":6442742392,"@id":"CreateServiceA$filt$2"}
-{"/rva":64084,"/size":280,"/vaddr":6442515028,"@id":"LsapIsLocalServerName"}
-{"/rva":568316,"/size":0,"/vaddr":6443019260,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":568876,"/size":0,"/vaddr":6443019820,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":64404,"/size":280,"/vaddr":6442515348,"@id":"LsapIsLocalServerName"}
+{"/rva":568300,"/size":0,"/vaddr":6443019244,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":568860,"/size":0,"/vaddr":6443019804,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":468824,"/size":0,"/vaddr":6442919768,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":468888,"/size":0,"/vaddr":6442919832,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

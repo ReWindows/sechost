@@ -7,5 +7,5 @@
 {"/rva":343132,"/size":136,"/vaddr":6442794076,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
 {"/rva":400400,"/size":112,"/vaddr":6442851344,"@id":"?get_Size@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAI@Z"}
 {"/rva":516544,"/size":0,"/vaddr":6442967488,"@id":"DiskIoGuid"}
-{"/procedure_size":137,"/rva":39796,"/size":137,"/vaddr":6442490740,"@id":"EtwpValidateTraceProperties"}
+{"/procedure_size":137,"/rva":40116,"/size":137,"/vaddr":6442491060,"@id":"EtwpValidateTraceProperties"}
 {"/rva":618632,"/size":0,"/vaddr":6443069576,"@id":"__imp_RoTransformError"}

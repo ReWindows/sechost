@@ -8,10 +8,10 @@
 {"/rva":374988,"/size":56,"/vaddr":6442825932,"@id":"?_Incsize@?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAAX_K@Z"}
 {"/rva":172396,"/size":104,"/vaddr":6442623340,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/procedure_size":14,"/rva":16936,"/size":14,"/vaddr":6442467880,"@id":"EtwpIsQpcDeltaEvent"}
-{"/procedure_size":34,"/rva":126582,"/size":34,"/vaddr":6442577526,"@id":"GetServiceRegistryStateKey$filt$0"}
+{"/procedure_size":34,"/rva":127014,"/size":34,"/vaddr":6442577958,"@id":"GetServiceRegistryStateKey$filt$0"}
 {"/procedure_size":633,"/rva":22492,"/size":633,"/vaddr":6442473436,"@id":"ScCheckServiceSids"}
 {"/rva":478696,"/size":0,"/vaddr":6442929640,"@id":"SystemTraceControlGuid"}
 {"/rva":618552,"/size":0,"/vaddr":6443069496,"@id":"__imp_DeleteAppContainerProfile"}
 {"/rva":470000,"/size":0,"/vaddr":6442920944,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
 {"/rva":470672,"/size":0,"/vaddr":6442921616,"@id":"__imp_RtlGUIDFromString"}
-{"/rva":124624,"/size":80,"/vaddr":6442575568,"@id":"_alloca_probe"}
+{"/rva":125056,"/size":80,"/vaddr":6442576000,"@id":"_alloca_probe"}

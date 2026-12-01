@@ -5,15 +5,15 @@
 {"/rva":521856,"/size":0,"/vaddr":6442972800,"@id":"??_C@_1EK@PENFFGPM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
 {"/rva":534640,"/size":0,"/vaddr":6442985584,"@id":"??_C@_1EO@HDEACDNC@?$AAm?$AAu?$AAl?$AAt?$AAi?$AAp?$AAl?$AAe?$AA?5?$AAa?$AAt?$AAt?$AAr?$AAi?$AAb@"}
 {"/rva":18764,"/size":100,"/vaddr":6442469708,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":105264,"/size":0,"/vaddr":6442556208,"@id":"?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"}
+{"/rva":105584,"/size":0,"/vaddr":6442556528,"@id":"?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"}
 {"/rva":285976,"/size":392,"/vaddr":6442736920,"@id":"IsTokenUserGrantedCapability"}
 {"/rva":516368,"/size":0,"/vaddr":6442967312,"@id":"LbrGuid"}
-{"/rva":97744,"/size":44,"/vaddr":6442548688,"@id":"LsaLookupClientFreeMemory"}
-{"/procedure_size":61,"/rva":58080,"/size":61,"/vaddr":6442509024,"@id":"ScServiceChangeNotificationCallback"}
+{"/rva":98064,"/size":44,"/vaddr":6442549008,"@id":"LsaLookupClientFreeMemory"}
+{"/procedure_size":61,"/rva":58400,"/size":61,"/vaddr":6442509344,"@id":"ScServiceChangeNotificationCallback"}
 {"/rva":618592,"/size":0,"/vaddr":6443069536,"@id":"__imp_CoGetApartmentType"}
 {"/rva":618544,"/size":0,"/vaddr":6443069488,"@id":"__imp_DeriveAppContainerSidFromAppContainerName"}
 {"/rva":468152,"/size":0,"/vaddr":6442919096,"@id":"__imp_I_RpcExceptionFilter"}
-{"/rva":118842,"/size":0,"/vaddr":6442569786,"@id":"__tailMerge_cryptbase_dll"}
+{"/rva":119162,"/size":0,"/vaddr":6442570106,"@id":"__tailMerge_cryptbase_dll"}
 {"/procedure_size":96,"/rva":386512,"/size":96,"/vaddr":6442837456,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
 {"/procedure_size":32,"/rva":395920,"/size":32,"/vaddr":6442846864,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::Invoke"}
 {"/rva":516560,"/size":0,"/vaddr":6442967504,"@id":"g_LsapLocalSystemSid"}

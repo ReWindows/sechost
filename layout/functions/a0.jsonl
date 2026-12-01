@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5376,"/size":279,"@id":"?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334213,"/size":34,"@id":"CredEnumerateA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336087,"/size":34,"@id":"CredReadA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51472,"/size":200,"@id":"EnumerateIdentityProviders"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67932,"/size":36,"@id":"GetOperatorIndexByToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89816,"/size":120,"@id":"MitigationPolicyInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113760,"/size":32,"@id":"StopTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51792,"/size":200,"@id":"EnumerateIdentityProviders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68252,"/size":36,"@id":"GetOperatorIndexByToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90136,"/size":120,"@id":"MitigationPolicyInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114080,"/size":32,"@id":"StopTraceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316496,"/size":1800,"@id":"TraceSetInformation"}

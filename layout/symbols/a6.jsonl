@@ -7,5 +7,5 @@
 {"/procedure_size":52,"/rva":16876,"/size":52,"/vaddr":6442467820,"@id":"EtwpUpdateBufferEntryQpcDelta"}
 {"/rva":176292,"/size":232,"/vaddr":6442627236,"@id":"LsaLookupClientFillDomainInfoFromCacheEntry"}
 {"/rva":178496,"/size":0,"/vaddr":6442629440,"@id":"LsaLookupClientGrowReferencedDomainList"}
-{"/procedure_size":255,"/rva":40520,"/size":255,"/vaddr":6442491464,"@id":"ScAdjustServiceMainThreadPriority"}
+{"/procedure_size":255,"/rva":40840,"/size":255,"/vaddr":6442491784,"@id":"ScAdjustServiceMainThreadPriority"}
 {"/rva":469360,"/size":0,"/vaddr":6442920304,"@id":"__imp_EnterCriticalSection"}

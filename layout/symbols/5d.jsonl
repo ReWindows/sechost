@@ -4,10 +4,10 @@
 {"/rva":7376,"/size":0,"/vaddr":6442458320,"@id":"??_G_TRACELOG_CONTEXT@@QEAAPEAXI@Z"}
 {"/rva":304796,"/size":492,"/vaddr":6442755740,"@id":"?ScNotifyThreadCallback@@YAXPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@PEAU_SCC_SERVER_NOTIFY_LIST@@@Z"}
 {"/rva":594616,"/size":0,"/vaddr":6443045560,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
-{"/rva":105280,"/size":16,"/vaddr":6442556224,"@id":"?getValue@XmlAttr@@UEAAPEBGXZ"}
+{"/rva":105600,"/size":16,"/vaddr":6442556544,"@id":"?getValue@XmlAttr@@UEAAPEBGXZ"}
 {"/rva":408964,"/size":1072,"/vaddr":6442859908,"@id":"?parsePassive@XmlProcInst@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/procedure_size":398,"/rva":52908,"/size":398,"/vaddr":6442503852,"@id":"EnumIdProviderHelper"}
-{"/rva":107628,"/size":280,"/vaddr":6442558572,"@id":"LspReadPrivateData"}
-{"/procedure_size":34,"/rva":126336,"/size":34,"/vaddr":6442577280,"@id":"ProcessTrace$fin$0"}
+{"/procedure_size":398,"/rva":53228,"/size":398,"/vaddr":6442504172,"@id":"EnumIdProviderHelper"}
+{"/rva":107948,"/size":280,"/vaddr":6442558892,"@id":"LspReadPrivateData"}
+{"/procedure_size":34,"/rva":126768,"/size":34,"/vaddr":6442577712,"@id":"ProcessTrace$fin$0"}
 {"/rva":487008,"/size":0,"/vaddr":6442937952,"@id":"__real@416312d000000000"}
 {"/rva":482832,"/size":0,"/vaddr":6442933776,"@id":"__sz_ext_ms_win_eventing_rundown_l1_1_0_dll"}

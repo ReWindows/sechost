@@ -2,7 +2,7 @@
 {"/rva":342512,"/size":152,"/vaddr":6442793456,"@id":"?LoadPredefinedIsolationManifest@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
 {"/rva":396432,"/size":0,"/vaddr":6442847376,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":366088,"/size":0,"/vaddr":6442817032,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
-{"/rva":105312,"/size":16,"/vaddr":6442556256,"@id":"?getType@XmlAttr@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/rva":105632,"/size":16,"/vaddr":6442556576,"@id":"?getType@XmlAttr@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":594792,"/size":0,"/vaddr":6443045736,"@id":"?s_singleton@DeviceCapabilitySids@@0PEAV1@EA"}
 {"/rva":338416,"/size":247,"/vaddr":6442789360,"@id":"CredWriteDomainCredentialsW"}
 {"/rva":516256,"/size":0,"/vaddr":6442967200,"@id":"ImageLoadGuid"}

@@ -4,4 +4,4 @@
 {"/rva":189296,"/size":140,"/vaddr":6442640240,"@id":"GetFlags"}
 {"/rva":469024,"/size":0,"/vaddr":6442919968,"@id":"__imp_GetCurrentProcess"}
 {"/rva":468984,"/size":0,"/vaddr":6442919928,"@id":"__imp_GetThreadPriority"}
-{"/rva":122172,"/size":144,"/vaddr":6442573116,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/rva":122492,"/size":144,"/vaddr":6442573436,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

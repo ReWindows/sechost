@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":105408,"/size":192,"@id":"GetServiceDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105728,"/size":192,"@id":"GetServiceDisplayNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200396,"/size":456,"@id":"SddlpGetRootDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118734,"/size":12,"@id":"SetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119054,"/size":12,"@id":"SetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384928,"/size":107,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::FTMEventDelegate"}

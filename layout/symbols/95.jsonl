@@ -2,11 +2,11 @@
 {"/rva":361328,"/size":204,"/vaddr":6442812272,"@id":"??A?$unordered_map@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@U?$hash@_K@2@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAAEAV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@1@AEB_K@Z"}
 {"/rva":517240,"/size":0,"/vaddr":6442968184,"@id":"??_C@_15KGPFOBLH@?$AAC?$AAR@"}
 {"/rva":386240,"/size":0,"/vaddr":6442837184,"@id":"??_E?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
-{"/rva":124704,"/size":0,"/vaddr":6442575648,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":116560,"/size":0,"/vaddr":6442567504,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
+{"/rva":125136,"/size":0,"/vaddr":6442576080,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":116880,"/size":0,"/vaddr":6442567824,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
 {"/rva":399952,"/size":56,"/vaddr":6442850896,"@id":"?_EraseAll@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAXPEAPEAPEAUHSTRING__@@PEAI@Z"}
 {"/procedure_size":34,"/rva":336422,"/size":34,"/vaddr":6442787366,"@id":"CredReadByTokenHandle$filt$0"}
-{"/rva":59504,"/size":176,"/vaddr":6442510448,"@id":"CredWriteW"}
+{"/rva":59824,"/size":176,"/vaddr":6442510768,"@id":"CredWriteW"}
 {"/rva":192612,"/size":3628,"/vaddr":6442643556,"@id":"LocalGetRelativeAttributeForString"}
 {"/rva":176072,"/size":56,"/vaddr":6442627016,"@id":"LsaLookupClientAllocateMemory"}
 {"/procedure_size":32,"/rva":395920,"/size":32,"/vaddr":6442846864,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::Invoke"}

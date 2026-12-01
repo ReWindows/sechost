@@ -6,8 +6,8 @@
 {"/rva":342920,"/size":80,"/vaddr":6442793864,"@id":"?UnicodeStringToWstring@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBU_UNICODE_STRING@@@Z"}
 {"/rva":415744,"/size":112,"/vaddr":6442866688,"@id":"?output@XmlComment@@UEAAHP6AHPEBG@Z@Z"}
 {"/procedure_size":34,"/rva":332624,"/size":34,"/vaddr":6442783568,"@id":"AuditpQueryGlobalSacl$filt$0"}
-{"/rva":55168,"/size":352,"/vaddr":6442506112,"@id":"LsaLookupTranslateSids"}
+{"/rva":55488,"/size":352,"/vaddr":6442506432,"@id":"LsaLookupTranslateSids"}
 {"/rva":470776,"/size":0,"/vaddr":6442921720,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":593928,"/size":0,"/vaddr":6443044872,"@id":"__hmod__api_ms_win_core_com_l1_1_0_dll"}
 {"/rva":469464,"/size":0,"/vaddr":6442920408,"@id":"__imp_SubmitThreadpoolWork"}
-{"/rva":119313,"/size":0,"/vaddr":6442570257,"@id":"__tailMerge_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":119633,"/size":0,"/vaddr":6442570577,"@id":"__tailMerge_api_ms_win_core_com_l1_1_0_dll"}

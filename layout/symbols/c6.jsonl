@@ -5,9 +5,9 @@
 {"/rva":595560,"/size":0,"/vaddr":6443046504,"@id":"?g_pszAppName@@3REBGEB"}
 {"/rva":378508,"/size":0,"/vaddr":6442829452,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@$0A@@std@@@std@@QEBA?AV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
 {"/rva":482432,"/size":0,"/vaddr":6442933376,"@id":"EventTraceGuid"}
-{"/rva":105600,"/size":200,"/vaddr":6442556544,"@id":"GetServiceKeyNameW"}
+{"/rva":105920,"/size":200,"/vaddr":6442556864,"@id":"GetServiceKeyNameW"}
 {"/rva":594472,"/size":0,"/vaddr":6443045416,"@id":"HotPatchSpareGlobal2"}
 {"/rva":33504,"/size":128,"/vaddr":6442484448,"@id":"OpenServiceW"}
 {"/rva":593936,"/size":0,"/vaddr":6443044880,"@id":"__hmod__api_ms_win_core_winrt_error_l1_1_0_dll"}
 {"/rva":467936,"/size":0,"/vaddr":6442918880,"@id":"__imp_RpcSmDestroyClientContext"}
-{"/procedure_size":5,"/rva":128208,"/size":5,"/vaddr":6442579152,"@id":"`dynamic atexit destructor for 'PredefinedIsolationManifests::m_singleton''"}
+{"/procedure_size":5,"/rva":128640,"/size":5,"/vaddr":6442579584,"@id":"`dynamic atexit destructor for 'PredefinedIsolationManifests::m_singleton''"}

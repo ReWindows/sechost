@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378680,"/size":164,"@id":"??ADeviceCapabilitySids@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386400,"/size":112,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302052,"/size":252,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126862,"/size":34,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127294,"/size":34,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291504,"/size":1099,"@id":"CreateServiceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172928,"/size":384,"@id":"LookupAccountNameLocalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297104,"/size":172,"@id":"QueryServiceObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117008,"/size":36,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121004,"/size":256,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117328,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121324,"/size":256,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
