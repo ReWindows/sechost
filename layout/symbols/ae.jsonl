@@ -1,9 +1,9 @@
 {"/rva":402336,"/size":0,"/vaddr":6442853280,"@id":"??_7XmlAttr@@6B@"}
 {"/rva":461616,"/size":0,"/vaddr":6442912560,"@id":"??_C@_1EI@BJBMJNAD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu@"}
-{"/rva":329912,"/size":228,"/vaddr":6442780856,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
-{"/rva":329704,"/size":116,"/vaddr":6442780648,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@@Z"}
-{"/procedure_size":28,"/rva":118300,"/size":28,"/vaddr":6442569244,"@id":"LsaLookupClose$filt$0"}
-{"/rva":101656,"/size":340,"/vaddr":6442552600,"@id":"LsapRetrievePrivateData2"}
+{"/rva":329944,"/size":228,"/vaddr":6442780888,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
+{"/rva":329736,"/size":116,"/vaddr":6442780680,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@@Z"}
+{"/procedure_size":28,"/rva":118316,"/size":28,"/vaddr":6442569260,"@id":"LsaLookupClose$filt$0"}
+{"/rva":101672,"/size":340,"/vaddr":6442552616,"@id":"LsapRetrievePrivateData2"}
 {"/rva":4304,"/size":20,"/vaddr":6442455248,"@id":"QueryAllTracesW"}
-{"/procedure_size":28,"/rva":119172,"/size":28,"/vaddr":6442570116,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":119188,"/size":28,"/vaddr":6442570132,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
 {"/rva":538456,"/size":0,"/vaddr":6442989400,"@id":"USERENV_NULL_THUNK_DATA_DLN"}
