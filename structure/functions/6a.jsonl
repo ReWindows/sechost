@@ -1,2 +1,5 @@
-{"@id":"sub_00006470","symbol_ids":["sub_00006470"]}
-{"@id":"sub_0002D830","symbol_ids":["sub_0002D830"]}
+{"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z","symbol_ids":["??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"]}
+{"@id":"?ScInitializeNotify@@YAKXZ","symbol_ids":["?ScInitializeNotify@@YAKXZ"]}
+{"@id":"IsEtwLogHeapRundownPresent","symbol_ids":["IsEtwLogHeapRundownPresent","IsEtwLogSysConfigRundownPresent"]}
+{"@id":"RtlStringExHandleFillBehindNullW","symbol_ids":["RtlStringExHandleFillBehindNullW"]}
+{"@id":"WaitForSingleObject","symbol_ids":["WaitForSingleObject"]}

@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362944,"/size":86,"@id":"AuditSetPerUserPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138688,"/size":396,"@id":"SetServiceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146172,"/size":134,"@id":"sub_00023AFC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191552,"/size":5,"@id":"sub_0002EC40"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201944,"/size":76,"@id":"sub_000314D8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319024,"/size":21,"@id":"sub_0004DE30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169164,"/size":100,"@id":"??$ReportFailure_HrMsg@$02@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184808,"/size":176,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362960,"/size":96,"@id":"AuditSetPerUserPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138688,"/size":404,"@id":"SetServiceStatus"}

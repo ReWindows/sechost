@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":81744,"/size":51,"@id":"sub_00013F50"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105604,"/size":994,"@id":"sub_00019C84"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185108,"/size":132,"@id":"sub_0002D314"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394944,"/size":82,"@id":"sub_000606C0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343188,"/size":168,"@id":"?EtwpAllocateConsumerMemory@@YAPEAXPEAX0_KKK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421844,"/size":140,"@id":"?ScConvertUnicodeToAnsi@@YAHPEAD_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440960,"/size":144,"@id":"?syncParent@XmlText@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190116,"/size":232,"@id":"LsaLookupClientFillDomainInfoFromCacheEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191712,"/size":160,"@id":"LsaLookupClientGrowReferencedDomainList"}

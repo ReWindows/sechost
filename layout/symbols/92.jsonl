@@ -1,6 +1,9 @@
-{"/rva":143104,"/size":13,"/vaddr":6442594048,"@id":"NotifyServiceStatusChangeW"}
-{"/procedure_size":31,"/rva":179504,"/size":31,"/vaddr":6442630448,"@id":"sub_0002BD30"}
-{"/procedure_size":75,"/rva":184180,"/size":75,"/vaddr":6442635124,"@id":"sub_0002CF74"}
-{"/procedure_size":260,"/rva":327640,"/size":260,"/vaddr":6442778584,"@id":"sub_0004FFD8"}
-{"/procedure_size":121,"/rva":402856,"/size":121,"/vaddr":6442853800,"@id":"sub_000625A8"}
-{"/procedure_size":100,"/rva":419188,"/size":100,"/vaddr":6442870132,"@id":"sub_00066574"}
+{"/rva":400560,"/size":68,"/vaddr":6442851504,"@id":"??1?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
+{"/rva":636128,"/size":0,"/vaddr":6443087072,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":104984,"/size":408,"/vaddr":6442555928,"@id":"CacheDomainAndDnsDomainSids"}
+{"/rva":514880,"/size":0,"/vaddr":6442965824,"@id":"KernelRundownGuid"}
+{"/rva":143104,"/size":20,"/vaddr":6442594048,"@id":"NotifyServiceStatusChangeW"}
+{"/rva":177456,"/size":18,"/vaddr":6442628400,"@id":"__imp_load_BCryptGenerateSymmetricKey"}
+{"/rva":174967,"/size":18,"/vaddr":6442625911,"@id":"__imp_load_RpcBindingFromStringBindingW"}
+{"/rva":175339,"/size":18,"/vaddr":6442626283,"@id":"__imp_load_RpcSmDestroyClientContext"}
+{"/procedure_size":12,"/rva":9040,"/size":12,"/vaddr":6442459984,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

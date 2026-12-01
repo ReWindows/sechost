@@ -1,4 +1,12 @@
-{"/procedure_size":597,"/rva":28560,"/size":597,"/vaddr":6442479504,"@id":"sub_00006F90"}
-{"/procedure_size":247,"/rva":140480,"/size":247,"/vaddr":6442591424,"@id":"sub_000224C0"}
-{"/rva":196740,"/size":242,"/vaddr":6442647684,"@id":"sub_00030084"}
-{"/procedure_size":39,"/rva":375700,"/size":39,"/vaddr":6442826644,"@id":"sub_0005BB94"}
+{"/rva":316536,"/size":168,"/vaddr":6442767480,"@id":"??$_FindFirst@U_FindFirstFind@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@PEBUETW_BUFFER_HEADER@@@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEBA?AU_FindFirstFind@01@AEBQEBUETW_BUFFER_HEADER@@@Z"}
+{"/rva":174376,"/size":0,"/vaddr":6442625320,"@id":"??3@YAXPEAXAEBUnothrow_t@std@@@Z"}
+{"/rva":564000,"/size":0,"/vaddr":6443014944,"@id":"??_C@_1DE@EKDDBIOC@?$AAt?$AAe?$AAr?$AAm?$AAi?$AAn?$AAa?$AAt?$AAe?$AAo?$AAn?$AAh?$AAe?$AAa?$AAp@"}
+{"/rva":568688,"/size":0,"/vaddr":6443019632,"@id":"??_C@_1FE@FJGAABBH@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAd?$AAe?$AAd?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAi@"}
+{"/rva":174376,"/size":44,"/vaddr":6442625320,"@id":"??_V@YAXPEAX@Z"}
+{"/rva":196232,"/size":508,"/vaddr":6442647176,"@id":"GtbpInsertIntoSubTree"}
+{"/rva":635896,"/size":0,"/vaddr":6443086840,"@id":"__hmod__ext_ms_win_security_chambers_l1_1_0_dll"}
+{"/rva":502912,"/size":0,"/vaddr":6442953856,"@id":"__imp_HeapFree"}
+{"/rva":504808,"/size":0,"/vaddr":6442955752,"@id":"__imp_NtFreeVirtualMemory"}
+{"/rva":502400,"/size":0,"/vaddr":6442953344,"@id":"__imp__vsnwprintf_s"}
+{"/rva":177438,"/size":18,"/vaddr":6442628382,"@id":"__imp_load_BCryptCreateHash"}
+{"/rva":502384,"/size":0,"/vaddr":6442953328,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

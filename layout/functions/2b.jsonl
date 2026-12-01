@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61376,"/size":2345,"@id":"LocalGetConditionForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319240,"/size":30,"@id":"sub_0004DF08"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355532,"/size":435,"@id":"sub_00056CCC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444792,"/size":34,"@id":"sub_0006C978"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385692,"/size":1024,"@id":"?ParseIsolationConfigIsolationElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152492,"/size":116,"@id":"?_Tidy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187852,"/size":100,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61376,"/size":2352,"@id":"LocalGetConditionForString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360116,"/size":116,"@id":"LsarLookupNames2"}

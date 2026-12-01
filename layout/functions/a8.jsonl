@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295952,"/size":714,"@id":"ChangeServiceConfigA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4812,"/size":106,"@id":"sub_000012CC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293100,"/size":384,"@id":"sub_000478EC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445438,"/size":34,"@id":"sub_0006CBFE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168356,"/size":192,"@id":"??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390812,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6APEAXPEAX@Z$1?FreeSid@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397768,"/size":60,"@id":"?_Destroy@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAXPEAVIsolationContainer@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403000,"/size":64,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEBA_KAEBW4OptionIds@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295952,"/size":720,"@id":"ChangeServiceConfigA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443704,"/size":34,"@id":"LsaICLookupNames$filt$2"}

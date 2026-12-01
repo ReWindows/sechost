@@ -1,6 +1,10 @@
-{"/procedure_size":227,"/rva":158672,"/size":227,"/vaddr":6442609616,"@id":"GetIdentityProviderInfoByName"}
-{"/procedure_size":400,"/rva":342528,"/size":400,"/vaddr":6442793472,"@id":"TraceConfigureLastBranchRecord"}
-{"/procedure_size":2126,"/rva":46176,"/size":2126,"/vaddr":6442497120,"@id":"sub_0000B460"}
-{"/procedure_size":366,"/rva":310372,"/size":366,"/vaddr":6442761316,"@id":"sub_0004BC64"}
-{"/procedure_size":74,"/rva":427168,"/size":74,"/vaddr":6442878112,"@id":"sub_000684A0"}
-{"/procedure_size":48,"/rva":436480,"/size":48,"/vaddr":6442887424,"@id":"sub_0006A900"}
+{"/rva":508448,"/size":0,"/vaddr":6442959392,"@id":"??_C@_13FLOCNAAB@?$AA?$CG@"}
+{"/rva":520332,"/size":0,"/vaddr":6442971276,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD@"}
+{"/rva":165216,"/size":112,"/vaddr":6442616160,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
+{"/rva":434368,"/size":120,"/vaddr":6442885312,"@id":"?popMode@XmlParserState@@QEAAXXZ"}
+{"/rva":158672,"/size":236,"/vaddr":6442609616,"@id":"GetIdentityProviderInfoByName"}
+{"/procedure_size":34,"/rva":444888,"/size":34,"/vaddr":6442895832,"@id":"LsaDelete$filt$0"}
+{"/rva":342544,"/size":408,"/vaddr":6442793488,"@id":"TraceConfigureLastBranchRecord"}
+{"/rva":655512,"/size":0,"/vaddr":6443106456,"@id":"__imp_RpcAsyncInitializeHandle"}
+{"/rva":503680,"/size":0,"/vaddr":6442954624,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
+{"/rva":342952,"/size":0,"/vaddr":6442793896,"@id":"_tlgDefineProvider_annotation__Tlgg_hEtwUmDiagnosticProviderProv"}

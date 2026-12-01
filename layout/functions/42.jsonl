@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":350064,"/size":187,"@id":"LsaEnumerateAccountsWithUserRight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7500,"/size":410,"@id":"sub_00001D4C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118068,"/size":44,"@id":"sub_0001CD34"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169056,"/size":45,"@id":"sub_00029460"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313820,"/size":486,"@id":"sub_0004C9DC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363684,"/size":312,"@id":"sub_00058CA4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413056,"/size":817,"@id":"sub_00064D80"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319788,"/size":103,"@id":"<lambda_2e7fb4f197e87187578723c2e158430c>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146492,"/size":60,"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313384,"/size":88,"@id":"?ScIsCallbackPending@@YAHPEAUSC_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428332,"/size":68,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207912,"/size":65536,"@id":"CreateSystemCapabilitySecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350080,"/size":208,"@id":"LsaEnumerateAccountsWithUserRight"}

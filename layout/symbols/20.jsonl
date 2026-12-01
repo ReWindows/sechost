@@ -1,4 +1,13 @@
-{"/procedure_size":380,"/rva":369728,"/size":380,"/vaddr":6442820672,"@id":"CredProtectEx"}
-{"/procedure_size":105,"/rva":305680,"/size":105,"/vaddr":6442756624,"@id":"StartServiceA"}
-{"/rva":147328,"/size":12,"/vaddr":6442598272,"@id":"sub_00023F80"}
-{"/procedure_size":112,"/rva":313264,"/size":112,"/vaddr":6442764208,"@id":"sub_0004C7B0"}
+{"/rva":453808,"/size":0,"/vaddr":6442904752,"@id":"??_7ObjBase@@6B@"}
+{"/rva":521928,"/size":0,"/vaddr":6442972872,"@id":"??_C@_1CM@NBLAMHLC@?$AAS?$AAC?$AAM?$AAA?$AAp?$AAi?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo@"}
+{"/rva":624664,"/size":0,"/vaddr":6443075608,"@id":"?EtwpEventCallbackList@@3U_LIST_ENTRY@@A"}
+{"/rva":309184,"/size":136,"/vaddr":6442760128,"@id":"?ScClientInitLegacyBindTlsSlot@@YAKXZ"}
+{"/rva":527280,"/size":0,"/vaddr":6442978224,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_6@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":428564,"/size":128,"/vaddr":6442879508,"@id":"?eatWhitespace@XmlInputBuffer@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":444848,"/size":34,"/vaddr":6442895792,"@id":"AuditQuerySystemPolicy$filt$0"}
+{"/rva":369744,"/size":400,"/vaddr":6442820688,"@id":"CredProtectEx"}
+{"/rva":43744,"/size":2432,"/vaddr":6442494688,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/rva":305680,"/size":112,"/vaddr":6442756624,"@id":"StartServiceA"}
+{"/rva":504272,"/size":0,"/vaddr":6442955216,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}
+{"/rva":634306,"/size":0,"/vaddr":6443085250,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
+{"/rva":597632,"/size":0,"/vaddr":6443048576,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLN"}

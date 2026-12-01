@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":156064,"/size":165,"@id":"I_ScUnregisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191212,"/size":155,"@id":"sub_0002EAEC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406112,"/size":159,"@id":"sub_00063260"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443112,"/size":34,"@id":"sub_0006C2E8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29164,"/size":36,"@id":"??0_TRACE_STREAM_CONTEXT@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412440,"/size":564,"@id":"?CreateRacProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180640,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321356,"/size":204,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415392,"/size":96,"@id":"?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437984,"/size":16,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156064,"/size":172,"@id":"I_ScUnregisterDeviceNotification"}

@@ -1,9 +1,14 @@
-{"/procedure_size":152,"/rva":105392,"/size":152,"/vaddr":6442556336,"@id":"LsaLookupGetDomainInfo"}
-{"/procedure_size":663,"/rva":34404,"/size":663,"/vaddr":6442485348,"@id":"sub_00008664"}
-{"/rva":174630,"/size":6,"/vaddr":6442625574,"@id":"sub_0002AA26"}
-{"/procedure_size":278,"/rva":180352,"/size":278,"/vaddr":6442631296,"@id":"sub_0002C080"}
-{"/procedure_size":166,"/rva":405640,"/size":166,"/vaddr":6442856584,"@id":"sub_00063088"}
-{"/procedure_size":67,"/rva":409224,"/size":67,"/vaddr":6442860168,"@id":"sub_00063E88"}
-{"/procedure_size":90,"/rva":416844,"/size":90,"/vaddr":6442867788,"@id":"sub_00065C4C"}
-{"/procedure_size":555,"/rva":424020,"/size":555,"/vaddr":6442874964,"@id":"sub_00067854"}
-{"/rva":441299,"/size":6,"/vaddr":6442892243,"@id":"sub_0006BBD3"}
+{"/rva":527120,"/size":0,"/vaddr":6442978064,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
+{"/rva":508128,"/size":0,"/vaddr":6442959072,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
+{"/rva":514400,"/size":0,"/vaddr":6442965344,"@id":"??_C@_1EC@GGFNFADD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAS?$AAv?$AAc?$AAc?$AAt?$AAr?$AAl?$AAS@"}
+{"/rva":348988,"/size":124,"/vaddr":6442799932,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":330772,"/size":68,"/vaddr":6442781716,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
+{"/procedure_size":34,"/rva":444888,"/size":34,"/vaddr":6442895832,"@id":"DeleteService$filt$0"}
+{"/rva":105392,"/size":160,"/vaddr":6442556336,"@id":"LsaLookupGetDomainInfo"}
+{"/procedure_size":34,"/rva":442512,"/size":34,"/vaddr":6442893456,"@id":"OpenSCManagerW$filt$0"}
+{"/rva":636384,"/size":0,"/vaddr":6443087328,"@id":"WellKnownSidPrefixes"}
+{"/rva":174000,"/size":68,"/vaddr":6442624944,"@id":"_DllMainCRTStartup"}
+{"/rva":608568,"/size":0,"/vaddr":6443059512,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":503760,"/size":0,"/vaddr":6442954704,"@id":"__imp_IsWow64Process2"}
+{"/rva":129568,"/size":128,"/vaddr":6442580512,"@id":"_tlgEnableCallback"}
+{"/procedure_size":16,"/rva":170160,"/size":16,"/vaddr":6442621104,"@id":"tlx::make_undo<<lambda_0fcfb4aa159c527b624b1639b168d5c5> >"}

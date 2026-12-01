@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301776,"/size":204,"@id":"I_ScBroadcastServiceControlMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100800,"/size":2382,"@id":"sub_000189C0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343340,"/size":355,"@id":"sub_00053D2C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157700,"/size":64,"@id":"?IsBufferFromBufferCacheSpace@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375952,"/size":52,"@id":"?Reset@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301776,"/size":224,"@id":"I_ScBroadcastServiceControlMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419312,"/size":52,"@id":"ScAStrArraySize"}

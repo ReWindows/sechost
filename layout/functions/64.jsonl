@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200768,"/size":311,"@id":"EncodeAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128064,"/size":97,"@id":"GetDefaultIdentityProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35984,"/size":15,"@id":"sub_00008C90"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134252,"/size":441,"@id":"sub_00020C6C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427860,"/size":62,"@id":"sub_00068754"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436832,"/size":252,"@id":"sub_0006AA60"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444770,"/size":16,"@id":"sub_0006C962"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140316,"/size":48,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185024,"/size":20,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327908,"/size":208,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436816,"/size":16,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200768,"/size":320,"@id":"EncodeAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128064,"/size":112,"@id":"GetDefaultIdentityProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424036,"/size":564,"@id":"LsapCrGenerateHMACWithSHA512"}

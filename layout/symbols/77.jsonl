@@ -1,6 +1,9 @@
-{"/procedure_size":1279,"/rva":134704,"/size":1279,"/vaddr":6442585648,"@id":"LsaICLookupSids"}
-{"/procedure_size":157,"/rva":6980,"/size":157,"/vaddr":6442457924,"@id":"sub_00001B44"}
-{"/procedure_size":390,"/rva":192100,"/size":390,"/vaddr":6442643044,"@id":"sub_0002EE64"}
-{"/procedure_size":139,"/rva":358812,"/size":139,"/vaddr":6442809756,"@id":"sub_0005799C"}
-{"/procedure_size":34,"/rva":442320,"/size":34,"/vaddr":6442893264,"@id":"sub_0006BFD0"}
-{"/procedure_size":34,"/rva":443032,"/size":34,"/vaddr":6442893976,"@id":"sub_0006C298"}
+{"/rva":520136,"/size":0,"/vaddr":6442971080,"@id":"??_C@_15EOFANBEN@?$AAC?$AAC@"}
+{"/rva":568320,"/size":0,"/vaddr":6443019264,"@id":"??_C@_1IE@KJODPOGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAP?$AAr?$AAo@"}
+{"/rva":405656,"/size":172,"/vaddr":6442856600,"@id":"?Lookup@MitigationOptionNames@@SA?AW4OptionIds@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"}
+{"/rva":636048,"/size":0,"/vaddr":6443086992,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
+{"/rva":134704,"/size":1288,"/vaddr":6442585648,"@id":"LsaICLookupSids"}
+{"/procedure_size":34,"/rva":444372,"/size":34,"/vaddr":6442895316,"@id":"LsaLookupManageSidNameMapping$filt$0"}
+{"/procedure_size":26,"/rva":444478,"/size":26,"/vaddr":6442895422,"@id":"TraceSetInformation$fin$2"}
+{"/rva":342952,"/size":0,"/vaddr":6442793896,"@id":"_tlgDefineProvider_annotation__Tlgg_mitigationApiIsolationApiProviderProv"}
+{"/rva":597584,"/size":0,"/vaddr":6443048528,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}

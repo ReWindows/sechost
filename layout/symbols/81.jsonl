@@ -1,6 +1,8 @@
-{"/rva":301776,"/size":148,"/vaddr":6442752720,"@id":"I_ScSendTSMessage"}
-{"/procedure_size":191,"/rva":4316,"/size":191,"/vaddr":6442455260,"@id":"sub_000010DC"}
-{"/rva":9040,"/size":12,"/vaddr":6442459984,"@id":"sub_00002350"}
-{"/procedure_size":400,"/rva":152736,"/size":400,"/vaddr":6442603680,"@id":"sub_000254A0"}
-{"/procedure_size":216,"/rva":307552,"/size":216,"/vaddr":6442758496,"@id":"sub_0004B160"}
-{"/procedure_size":157,"/rva":439312,"/size":157,"/vaddr":6442890256,"@id":"sub_0006B410"}
+{"/procedure_size":103,"/rva":338644,"/size":103,"/vaddr":6442789588,"@id":"<lambda_9bb885746611bb81ccf2c05b263e9549>::operator()"}
+{"/rva":375668,"/size":48,"/vaddr":6442826612,"@id":"??4?$SP@EV?$SP_HLOCAL@E@@@@QEAAAEAV0@V?$CTypeWrapper@PEAE@@@Z"}
+{"/rva":376940,"/size":236,"/vaddr":6442827884,"@id":"?GetContainerInfo@@YAJPEBVIsolationContainer@@PEAU_ISOLATION_CONTAINER@@_K@Z"}
+{"/procedure_size":34,"/rva":444808,"/size":34,"/vaddr":6442895752,"@id":"GetServiceDirectory$filt$0"}
+{"/procedure_size":520,"/rva":95488,"/size":520,"/vaddr":6442546432,"@id":"HandleDeviceHandleEvents"}
+{"/rva":301776,"/size":224,"/vaddr":6442752720,"@id":"I_ScSendTSMessage"}
+{"/rva":502864,"/size":0,"/vaddr":6442953808,"@id":"__imp_CreateFileW"}
+{"/rva":174463,"/size":25,"/vaddr":6442625407,"@id":"_initterm"}

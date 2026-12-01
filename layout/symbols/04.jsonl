@@ -1,5 +1,11 @@
-{"/procedure_size":115,"/rva":146368,"/size":115,"/vaddr":6442597312,"@id":"sub_00023BC0"}
-{"/procedure_size":262,"/rva":325196,"/size":262,"/vaddr":6442776140,"@id":"sub_0004F64C"}
-{"/procedure_size":163,"/rva":373944,"/size":163,"/vaddr":6442824888,"@id":"sub_0005B4B8"}
-{"/procedure_size":59,"/rva":409328,"/size":59,"/vaddr":6442860272,"@id":"sub_00063EF0"}
-{"/procedure_size":48,"/rva":436352,"/size":48,"/vaddr":6442887296,"@id":"sub_0006A880"}
+{"/rva":376116,"/size":104,"/vaddr":6442827060,"@id":"??$?0PEAG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0PEAPEAX@Z"}
+{"/rva":177924,"/size":80,"/vaddr":6442628868,"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
+{"/rva":516352,"/size":0,"/vaddr":6442967296,"@id":"??_C@_08IAOKKAJK@FailFast@"}
+{"/rva":571936,"/size":0,"/vaddr":6443022880,"@id":"??_C@_1FE@EBNAHJCA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAi?$AAn@"}
+{"/rva":415312,"/size":40,"/vaddr":6442866256,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
+{"/rva":328584,"/size":152,"/vaddr":6442779528,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/rva":403172,"/size":56,"/vaddr":6442854116,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
+{"/procedure_size":34,"/rva":442666,"/size":34,"/vaddr":6442893610,"@id":"LsaLookupGetDomainInfo$filt$0"}
+{"/rva":421248,"/size":596,"/vaddr":6442872192,"@id":"ScCreateStartEventSD"}
+{"/procedure_size":18,"/rva":444714,"/size":18,"/vaddr":6442895658,"@id":"__DllMainCRTStartup$filt$1"}
+{"/rva":504576,"/size":0,"/vaddr":6442955520,"@id":"__imp_RtlReleaseSRWLockShared"}

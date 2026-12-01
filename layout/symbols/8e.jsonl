@@ -1,5 +1,10 @@
-{"/procedure_size":324,"/rva":378080,"/size":324,"/vaddr":6442829024,"@id":"GetEmbeddedContainerIsolationPolicy"}
-{"/procedure_size":248,"/rva":80028,"/size":248,"/vaddr":6442530972,"@id":"sub_0001389C"}
-{"/procedure_size":48,"/rva":427520,"/size":48,"/vaddr":6442878464,"@id":"sub_00068600"}
-{"/procedure_size":145,"/rva":435312,"/size":145,"/vaddr":6442886256,"@id":"sub_0006A470"}
-{"/procedure_size":34,"/rva":442416,"/size":34,"/vaddr":6442893360,"@id":"sub_0006C030"}
+{"/rva":342964,"/size":40,"/vaddr":6442793908,"@id":"??1?$unique_lock@Vmutex@utl@@@utl@@QEAA@XZ"}
+{"/rva":452392,"/size":0,"/vaddr":6442903336,"@id":"??_7?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
+{"/rva":453664,"/size":0,"/vaddr":6442904608,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
+{"/rva":515024,"/size":0,"/vaddr":6442965968,"@id":"??_C@_1IO@MAOKFONG@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":321560,"/size":368,"/vaddr":6442772504,"@id":"?EtwpCopyLogfileInfoFromOptions@@YAKPEAU_TRACELOG_CONTEXT@@PEBUETW_OPEN_TRACE_OPTIONS@@PEBG2@Z"}
+{"/rva":401932,"/size":76,"/vaddr":6442852876,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":378096,"/size":332,"/vaddr":6442829040,"@id":"GetEmbeddedContainerIsolationPolicy"}
+{"/rva":608468,"/size":0,"/vaddr":6443059412,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":177420,"/size":18,"/vaddr":6442628364,"@id":"__imp_load_BCryptSetProperty"}
+{"/rva":175105,"/size":18,"/vaddr":6442626049,"@id":"__imp_load_RpcBindingBind"}

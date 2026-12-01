@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362528,"/size":173,"@id":"AuditQuerySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139092,"/size":371,"@id":"sub_00021F54"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169524,"/size":31,"@id":"sub_00029634"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175093,"/size":6,"@id":"sub_0002ABF5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319312,"/size":30,"@id":"sub_0004DF50"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320032,"/size":103,"@id":"sub_0004E220"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416800,"/size":38,"@id":"sub_00065C20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362544,"/size":192,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48320,"/size":960,"@id":"InitializeSidLookupTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174618,"/size":12,"@id":"RtlVirtualUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419480,"/size":64,"@id":"ScWStrArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318912,"/size":21,"@id":"tlx::_UndoSolo<<lambda_0fcfb4aa159c527b624b1639b168d5c5> >::~_UndoSolo<<lambda_0fcfb4aa159c527b624b1639b168d5c5> >"}

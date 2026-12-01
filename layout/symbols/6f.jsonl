@@ -1,8 +1,6 @@
-{"/procedure_size":165,"/rva":335488,"/size":165,"/vaddr":6442786432,"@id":"ProcessTraceBufferIncrementReference"}
-{"/procedure_size":4372,"/rva":71200,"/size":4372,"/vaddr":6442522144,"@id":"sub_00011620"}
-{"/procedure_size":119,"/rva":175562,"/size":119,"/vaddr":6442626506,"@id":"sub_0002ADCA"}
-{"/procedure_size":192,"/rva":325464,"/size":192,"/vaddr":6442776408,"@id":"sub_0004F758"}
-{"/rva":329816,"/size":40,"/vaddr":6442780760,"@id":"sub_00050858"}
-{"/procedure_size":84,"/rva":346620,"/size":84,"/vaddr":6442797564,"@id":"sub_000549FC"}
-{"/procedure_size":509,"/rva":430084,"/size":509,"/vaddr":6442881028,"@id":"sub_00069004"}
-{"/procedure_size":77,"/rva":441856,"/size":77,"/vaddr":6442892800,"@id":"sub_0006BE00"}
+{"/rva":564288,"/size":0,"/vaddr":6443015232,"@id":"??_C@_17LMOFKEDD@?$AAc?$AAf?$AAg@"}
+{"/rva":520648,"/size":0,"/vaddr":6442971592,"@id":"??_C@_1BE@KAFBMKIO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":168832,"/size":28,"/vaddr":6442619776,"@id":"?_Xbad_alloc@std@@YAXXZ"}
+{"/procedure_size":34,"/rva":444848,"/size":34,"/vaddr":6442895792,"@id":"CredFindBestCredentialA$filt$0"}
+{"/rva":335408,"/size":176,"/vaddr":6442786352,"@id":"ProcessTraceBufferIncrementReference"}
+{"/rva":504072,"/size":0,"/vaddr":6442955016,"@id":"__imp_NtClose"}

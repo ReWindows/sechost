@@ -1,5 +1,7 @@
-{"/procedure_size":101,"/rva":116848,"/size":101,"/vaddr":6442567792,"@id":"CredProfileLoadedEx"}
-{"/procedure_size":18,"/rva":27300,"/size":18,"/vaddr":6442478244,"@id":"sub_00006AA4"}
-{"/rva":141632,"/size":15,"/vaddr":6442592576,"@id":"sub_00022940"}
-{"/procedure_size":78,"/rva":403508,"/size":78,"/vaddr":6442854452,"@id":"sub_00062834"}
-{"/procedure_size":48,"/rva":409536,"/size":48,"/vaddr":6442860480,"@id":"sub_00063FC0"}
+{"/rva":146368,"/size":124,"/vaddr":6442597312,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/rva":516968,"/size":0,"/vaddr":6442967912,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}
+{"/rva":174332,"/size":44,"/vaddr":6442625276,"@id":"??_U@YAPEAX_KAEBUnothrow_t@std@@@Z"}
+{"/rva":418628,"/size":96,"/vaddr":6442869572,"@id":"?LogDeleteIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/rva":116848,"/size":112,"/vaddr":6442567792,"@id":"CredProfileLoadedEx"}
+{"/rva":158280,"/size":72,"/vaddr":6442609224,"@id":"CredrRead"}
+{"/rva":125180,"/size":108,"/vaddr":6442576124,"@id":"WinSvcInitialize"}

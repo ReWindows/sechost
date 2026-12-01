@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27324,"/size":27,"@id":"sub_00006ABC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116112,"/size":529,"@id":"sub_0001C590"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154272,"/size":108,"@id":"sub_00025AA0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376204,"/size":48,"@id":"sub_0005BD8C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439904,"/size":125,"@id":"sub_0006B660"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443956,"/size":34,"@id":"sub_0006C634"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319492,"/size":52,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397580,"/size":188,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332000,"/size":40,"@id":"?hex_to_u4@tlx@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359840,"/size":60,"@id":"CredrGetTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193352,"/size":400,"@id":"LsaLookupClientUpdateCacheNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175075,"/size":18,"@id":"__imp_load_RpcBindingCreateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8688,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

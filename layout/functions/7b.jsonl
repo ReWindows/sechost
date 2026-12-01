@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66000,"/size":61,"@id":"FreeOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294880,"/size":142,"@id":"I_ScSetServiceBitsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347616,"/size":630,"@id":"sub_00054DE0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376644,"/size":271,"@id":"sub_0005BF44"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385676,"/size":1016,"@id":"sub_0005E28C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397144,"/size":166,"@id":"sub_00060F58"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395736,"/size":56,"@id":"?_Destroy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAXPEAVCapability@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329832,"/size":292,"@id":"?_FindInsertPos@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA?AU_InsertPosResult@12@AEBQEBUETW_BUFFER_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332144,"/size":200,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443168,"/size":34,"@id":"CredProfileUnloaded$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66000,"/size":80,"@id":"FreeOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201944,"/size":84,"@id":"IsEncodedAttributeChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359264,"/size":72,"@id":"LspSecureFreeSecretValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146320,"/size":48,"@id":"PLSAPR_SERVER_NAME_unbind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319052,"/size":21,"@id":"tlx::_UndoSolo<<lambda_c953649d6fa2cca9cb066051056732ab> >::~_UndoSolo<<lambda_c953649d6fa2cca9cb066051056732ab> >"}

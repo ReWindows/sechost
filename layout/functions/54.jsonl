@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":295280,"/size":443,"@id":"ChangeServiceConfig2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169108,"/size":50,"@id":"sub_00029494"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174594,"/size":6,"@id":"sub_0002AA02"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184984,"/size":22,"@id":"sub_0002D298"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292652,"/size":185,"@id":"sub_0004772C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311340,"/size":536,"@id":"sub_0004C02C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356720,"/size":182,"@id":"sub_00057170"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401916,"/size":67,"@id":"sub_000621FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312564,"/size":412,"@id":"?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397160,"/size":172,"@id":"?reserve@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295280,"/size":464,"@id":"ChangeServiceConfig2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":171,"@id":"EtwpDoEventTraceCallbacks"}

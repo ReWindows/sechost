@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":303216,"/size":1129,"@id":"QueryServiceConfig2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34376,"/size":19,"@id":"sub_00008648"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94816,"/size":664,"@id":"sub_00017260"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152492,"/size":103,"@id":"sub_000253AC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406936,"/size":332,"@id":"??$MakeAndInitialize@VFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@V1?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJ012@Z@$$V@Details@WRL@Microsoft@@YAJPEAPEAVFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404536,"/size":64,"@id":"??1Capability@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185248,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310992,"/size":172,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328900,"/size":148,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437504,"/size":32,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38848,"/size":272,"@id":"LocalGetStringForSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303216,"/size":1136,"@id":"QueryServiceConfig2A"}

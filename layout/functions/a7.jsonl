@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":366512,"/size":309,"@id":"CredReadByTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307200,"/size":11,"@id":"RegisterServiceCtrlHandlerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170776,"/size":152,"@id":"sub_00029B18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294672,"/size":139,"@id":"sub_00047F10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319080,"/size":21,"@id":"sub_0004DE68"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321560,"/size":361,"@id":"sub_0004E818"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324348,"/size":248,"@id":"sub_0004F2FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152296,"/size":164,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416860,"/size":100,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366528,"/size":320,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443898,"/size":34,"@id":"LsaOpenPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307200,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442432,"/size":34,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}

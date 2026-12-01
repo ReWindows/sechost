@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369728,"/size":380,"@id":"CredProtectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305680,"/size":105,"@id":"StartServiceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147328,"/size":12,"@id":"sub_00023F80"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313264,"/size":112,"@id":"sub_0004C7B0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309184,"/size":136,"@id":"?ScClientInitLegacyBindTlsSlot@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428564,"/size":128,"@id":"?eatWhitespace@XmlInputBuffer@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369744,"/size":400,"@id":"CredProtectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43744,"/size":2432,"@id":"LocalConvertSDToStringSD_Rev1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305680,"/size":112,"@id":"StartServiceA"}

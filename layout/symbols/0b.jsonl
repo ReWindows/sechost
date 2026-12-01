@@ -1,5 +1,13 @@
-{"/procedure_size":193,"/rva":127856,"/size":193,"/vaddr":6442578800,"@id":"I_ScQueryServiceConfig"}
-{"/procedure_size":375,"/rva":173040,"/size":375,"/vaddr":6442623984,"@id":"sub_0002A3F0"}
-{"/procedure_size":148,"/rva":189960,"/size":148,"/vaddr":6442640904,"@id":"sub_0002E608"}
-{"/procedure_size":117,"/rva":321928,"/size":117,"/vaddr":6442772872,"@id":"sub_0004E988"}
-{"/procedure_size":136,"/rva":438112,"/size":136,"/vaddr":6442889056,"@id":"sub_0006AF60"}
+{"/rva":317264,"/size":312,"/vaddr":6442768208,"@id":"??$_TryEmplace@AEBU_GUID@@AEBU1@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA?AU?$pair@V?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@utl@@_N@1@AEBU_GUID@@0@Z"}
+{"/rva":520120,"/size":0,"/vaddr":6442971064,"@id":"??_C@_15MEHGPIAC@?$AAR?$AAP@"}
+{"/rva":413004,"/size":68,"/vaddr":6442863948,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/rva":392208,"/size":2328,"/vaddr":6442843152,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
+{"/rva":139912,"/size":168,"/vaddr":6442590856,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/rva":127856,"/size":208,"/vaddr":6442578800,"@id":"I_ScQueryServiceConfig"}
+{"/procedure_size":34,"/rva":442336,"/size":34,"/vaddr":6442893280,"@id":"I_ScQueryServiceTagInfo$filt$0"}
+{"/rva":637536,"/size":0,"/vaddr":6443088480,"@id":"LsaLookupClientSidCacheTable"}
+{"/rva":426916,"/size":108,"/vaddr":6442877860,"@id":"LsapFreeAesCipherValue"}
+{"/rva":608508,"/size":0,"/vaddr":6443059452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":503776,"/size":0,"/vaddr":6442954720,"@id":"__imp_EventActivityIdControl"}
+{"/procedure_size":12,"/rva":9072,"/size":12,"/vaddr":6442460016,"@id":"`dynamic initializer for 'EtwpGlobalBufferReferenceLock''"}
+{"/rva":441351,"/size":12,"/vaddr":6442892295,"@id":"memset"}
