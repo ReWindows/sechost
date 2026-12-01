@@ -3,5 +3,5 @@
 {"/rva":112912,"/size":208,"/vaddr":6442563856,"@id":"GetOperandValue"}
 {"/procedure_size":34,"/rva":331224,"/size":34,"/vaddr":6442782168,"@id":"LsaQuerySecret_Old$filt$0"}
 {"/procedure_size":37,"/rva":104720,"/size":37,"/vaddr":6442555664,"@id":"SVCCTL_HANDLEA_unbind_XFG"}
-{"/rva":577436,"/size":0,"/vaddr":6443028380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":577452,"/size":0,"/vaddr":6443028396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":626968,"/size":0,"/vaddr":6443077912,"@id":"__imp_RpcSsGetContextBinding"}

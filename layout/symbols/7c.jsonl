@@ -10,6 +10,6 @@
 {"/rva":307328,"/size":172,"/vaddr":6442758272,"@id":"QueryServiceObjectSecurity"}
 {"/procedure_size":37,"/rva":104720,"/size":37,"/vaddr":6442555664,"@id":"SVCCTL_HANDLEW_unbind_XFG"}
 {"/rva":475088,"/size":0,"/vaddr":6442926032,"@id":"__imp_GetOverlappedResult"}
-{"/rva":542392,"/size":0,"/vaddr":6442993336,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":542408,"/size":0,"/vaddr":6442993352,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":120496,"/size":36,"/vaddr":6442571440,"@id":"__security_check_cookie"}
 {"/rva":489520,"/size":0,"/vaddr":6442940464,"@id":"__sz_RPCRT4_dll"}

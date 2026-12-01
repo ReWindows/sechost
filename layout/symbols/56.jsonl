@@ -12,7 +12,7 @@
 {"/rva":189208,"/size":20,"/vaddr":6442640152,"@id":"LsapApiReturnResult"}
 {"/rva":333340,"/size":148,"/vaddr":6442784284,"@id":"LsapStorePrivateData2"}
 {"/procedure_size":34,"/rva":127306,"/size":34,"/vaddr":6442578250,"@id":"QueryServiceStatusEx$filt$0"}
-{"/rva":577476,"/size":0,"/vaddr":6443028420,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":577492,"/size":0,"/vaddr":6443028436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":475288,"/size":0,"/vaddr":6442926232,"@id":"__imp_CreateProcessW"}
 {"/rva":122913,"/size":18,"/vaddr":6442573857,"@id":"__imp_load_UuidIsNil"}
 {"/rva":124476,"/size":0,"/vaddr":6442575420,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}

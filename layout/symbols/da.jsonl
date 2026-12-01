@@ -5,7 +5,7 @@
 {"/rva":109392,"/size":16,"/vaddr":6442560336,"@id":"?getContents@XmlTagPair@@UEAAPEAVXmlNodeSet@@XZ"}
 {"/procedure_size":40,"/rva":301736,"/size":40,"/vaddr":6442752680,"@id":"CreateServiceA$filt$2"}
 {"/rva":58332,"/size":292,"/vaddr":6442509276,"@id":"LsapIsLocalServerName"}
-{"/rva":577136,"/size":0,"/vaddr":6443028080,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":577676,"/size":0,"/vaddr":6443028620,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":577152,"/size":0,"/vaddr":6443028096,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":577692,"/size":0,"/vaddr":6443028636,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":475136,"/size":0,"/vaddr":6442926080,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":475192,"/size":0,"/vaddr":6442926136,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

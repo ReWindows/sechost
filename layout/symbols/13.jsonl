@@ -5,6 +5,6 @@
 {"/rva":21392,"/size":320,"/vaddr":6442472336,"@id":"I_ScSendPnPMessage"}
 {"/rva":84532,"/size":144,"/vaddr":6442535476,"@id":"LsaLookupInitialize"}
 {"/rva":60944,"/size":288,"/vaddr":6442511888,"@id":"LsaQueryInformationPolicy"}
-{"/rva":566920,"/size":0,"/vaddr":6443017864,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":566928,"/size":0,"/vaddr":6443017872,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":475208,"/size":0,"/vaddr":6442926152,"@id":"__imp_VirtualFreeEx"}
 {"/procedure_size":33,"/rva":46456,"/size":33,"/vaddr":6442497400,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
