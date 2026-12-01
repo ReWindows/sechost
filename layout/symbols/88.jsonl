@@ -1,8 +1,8 @@
 {"/rva":286164,"/size":0,"/vaddr":6442737108,"@id":"??_C@_15JDJLNJLN@?$AAO?$AAA?$AA?$AA@"}
 {"/rva":329032,"/size":0,"/vaddr":6442779976,"@id":"EtwpEventCallbackList"}
-{"/rva":52204,"/size":148,"/vaddr":6442503148,"@id":"EtwpFreeTraceHandle"}
-{"/rva":86272,"/size":0,"/vaddr":6442537216,"@id":"I_ScBroadcastServiceControlMessage"}
-{"/procedure_size":203,"/rva":64724,"/size":203,"/vaddr":6442515668,"@id":"RegisterServiceCtrlHandlerHelp"}
-{"/rva":99732,"/size":60,"/vaddr":6442550676,"@id":"ScAStrArraySize"}
+{"/rva":52940,"/size":148,"/vaddr":6442503884,"@id":"EtwpFreeTraceHandle"}
+{"/rva":86304,"/size":0,"/vaddr":6442537248,"@id":"I_ScBroadcastServiceControlMessage"}
+{"/procedure_size":203,"/rva":64132,"/size":203,"/vaddr":6442515076,"@id":"RegisterServiceCtrlHandlerHelp"}
+{"/rva":99764,"/size":60,"/vaddr":6442550708,"@id":"ScAStrArraySize"}
 {"/rva":247896,"/size":0,"/vaddr":6442698840,"@id":"__imp_OpenProcessToken"}
 {"/rva":336048,"/size":0,"/vaddr":6442786992,"@id":"g_IdpCacheLock"}

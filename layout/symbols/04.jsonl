@@ -1,7 +1,7 @@
-{"/rva":251264,"/size":0,"/vaddr":6442702208,"@id":"??_C@_0BL@BPJLCNBF@CM_Unregister_Notification?$AA@"}
+{"/rva":251280,"/size":0,"/vaddr":6442702224,"@id":"??_C@_0BL@BPJLCNBF@CM_Unregister_Notification?$AA@"}
 {"/rva":265284,"/size":0,"/vaddr":6442716228,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI?$AA?$AA@"}
-{"/rva":251368,"/size":0,"/vaddr":6442702312,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?$AA@"}
-{"/procedure_size":28,"/rva":103752,"/size":28,"/vaddr":6442554696,"@id":"LsaLookupGetDomainInfo$filt$0"}
-{"/rva":200828,"/size":432,"/vaddr":6442651772,"@id":"ScCreateStartEventSD"}
-{"/procedure_size":125,"/rva":61604,"/size":125,"/vaddr":6442512548,"@id":"ScGetClientProcessIdentifier"}
+{"/rva":251384,"/size":0,"/vaddr":6442702328,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?$AA@"}
+{"/procedure_size":28,"/rva":103784,"/size":28,"/vaddr":6442554728,"@id":"LsaLookupGetDomainInfo$filt$0"}
+{"/rva":200844,"/size":432,"/vaddr":6442651788,"@id":"ScCreateStartEventSD"}
+{"/procedure_size":125,"/rva":61012,"/size":125,"/vaddr":6442511956,"@id":"ScGetClientProcessIdentifier"}
 {"/rva":249232,"/size":0,"/vaddr":6442700176,"@id":"__imp_RtlReleaseSRWLockShared"}

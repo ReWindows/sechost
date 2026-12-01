@@ -1,9 +1,9 @@
 {"/rva":286816,"/size":0,"/vaddr":6442737760,"@id":"??_C@_1BM@PDCOAMPN@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA_?$AAa?$AAn?$AAy?$AA?$AA@"}
-{"/procedure_size":28,"/rva":191101,"/size":28,"/vaddr":6442642045,"@id":"AuditQuerySecurity$filt$0"}
-{"/rva":58848,"/size":336,"/vaddr":6442509792,"@id":"ConvertSidToStringSidW"}
-{"/procedure_size":28,"/rva":103520,"/size":28,"/vaddr":6442554464,"@id":"CredEnumerateW$filt$0"}
+{"/procedure_size":28,"/rva":191117,"/size":28,"/vaddr":6442642061,"@id":"AuditQuerySecurity$filt$0"}
+{"/rva":58256,"/size":336,"/vaddr":6442509200,"@id":"ConvertSidToStringSidW"}
+{"/procedure_size":28,"/rva":103552,"/size":28,"/vaddr":6442554496,"@id":"CredEnumerateW$filt$0"}
 {"/rva":8896,"/size":304,"/vaddr":6442459840,"@id":"CredpConvertOneCredentialSize"}
-{"/rva":61808,"/size":32,"/vaddr":6442512752,"@id":"SVCCTL_HANDLEW_bind"}
-{"/procedure_size":513,"/rva":73200,"/size":513,"/vaddr":6442524144,"@id":"ScCopyTriggerInfo"}
+{"/rva":61216,"/size":32,"/vaddr":6442512160,"@id":"SVCCTL_HANDLEW_bind"}
+{"/procedure_size":513,"/rva":72608,"/size":513,"/vaddr":6442523552,"@id":"ScCopyTriggerInfo"}
 {"/rva":244648,"/size":0,"/vaddr":6442695592,"@id":"g_LsapBindingHandleSecurityQos"}
 {"/rva":352336,"/size":0,"/vaddr":6442803280,"@id":"ext-ms-win-security-chambers-l1-1-0_NULL_THUNK_DATA_DLA"}
