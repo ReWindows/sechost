@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99616,"/size":16,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119980,"/size":28,"@id":"ChangeServiceConfig2W$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162900,"/size":88,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119492,"/size":28,"@id":"QueryServiceConfigW$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113502,"/size":12,"@id":"RtlLookupFunctionEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40204,"/size":376,"@id":"SDllBaseInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120240,"/size":26,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99760,"/size":16,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120252,"/size":28,"@id":"ChangeServiceConfig2W$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163192,"/size":88,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119760,"/size":28,"@id":"QueryServiceConfigW$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113646,"/size":12,"@id":"RtlLookupFunctionEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32012,"/size":376,"@id":"SDllBaseInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120512,"/size":26,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
