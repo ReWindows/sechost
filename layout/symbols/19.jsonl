@@ -3,6 +3,5 @@
 {"/rva":89984,"/size":464,"/vaddr":6442540928,"@id":"CredpEncodeSecretEx"}
 {"/rva":21288,"/size":108,"/vaddr":6442472232,"@id":"EtwpFreeBuffer"}
 {"/rva":341200,"/size":0,"/vaddr":6442792144,"@id":"SddlSidLookupCritical"}
-{"/rva":149508,"/size":32,"/vaddr":6442600452,"@id":"SddlpUuidToString"}
-{"/rva":104192,"/size":32,"/vaddr":6442555136,"@id":"__imp_load_SystemFunction005"}
-{"/rva":350396,"/size":0,"/vaddr":6442801340,"@id":"g_Feature_1189531965_48817935_cachedstate"}
+{"/rva":149492,"/size":32,"/vaddr":6442600436,"@id":"SddlpUuidToString"}
+{"/rva":104176,"/size":32,"/vaddr":6442555120,"@id":"__imp_load_SystemFunction005"}

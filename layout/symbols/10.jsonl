@@ -1,7 +1,7 @@
-{"/procedure_size":28,"/rva":192460,"/size":28,"/vaddr":6442643404,"@id":"AuditEnumerateSubCategories$filt$0"}
+{"/procedure_size":28,"/rva":191900,"/size":28,"/vaddr":6442642844,"@id":"AuditEnumerateSubCategories$filt$0"}
 {"/rva":47252,"/size":36,"/vaddr":6442498196,"@id":"BaseSetLastNTError"}
-{"/rva":196896,"/size":75,"/vaddr":6442647840,"@id":"CredProfileLoaded"}
-{"/rva":197712,"/size":283,"/vaddr":6442648656,"@id":"CredReadDomainCredentialsA"}
+{"/rva":196336,"/size":75,"/vaddr":6442647280,"@id":"CredProfileLoaded"}
+{"/rva":197152,"/size":283,"/vaddr":6442648096,"@id":"CredReadDomainCredentialsA"}
 {"/procedure_size":39,"/rva":58064,"/size":39,"/vaddr":6442509008,"@id":"DeferredUnregisterCallback"}
 {"/rva":79280,"/size":88,"/vaddr":6442530224,"@id":"LsaLookupClientDeleteSidCache"}
 {"/rva":60416,"/size":704,"/vaddr":6442511360,"@id":"QueryLocalUserServiceName"}

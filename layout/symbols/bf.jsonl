@@ -2,5 +2,5 @@
 {"/rva":341440,"/size":0,"/vaddr":6442792384,"@id":"?g_SccNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
 {"/rva":83840,"/size":144,"/vaddr":6442534784,"@id":"I_ScUnregisterDeviceNotification"}
 {"/procedure_size":385,"/rva":67728,"/size":385,"/vaddr":6442518672,"@id":"ScSendResponseReceiveControls"}
-{"/procedure_size":28,"/rva":171554,"/size":28,"/vaddr":6442622498,"@id":"`ScGetNotifyThread'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":171538,"/size":28,"/vaddr":6442622482,"@id":"`ScGetNotifyThread'::`1'::filt$0"}
 {"/rva":257216,"/size":0,"/vaddr":6442708160,"@id":"api-ms-win-core-sysinfo-l1-2-1_NULL_THUNK_DATA"}

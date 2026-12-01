@@ -2,7 +2,7 @@
 {"/rva":259692,"/size":0,"/vaddr":6442710636,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":301132,"/size":0,"/vaddr":6442752076,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2?$AA?$AA@"}
 {"/rva":265528,"/size":0,"/vaddr":6442716472,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT?$AA?$AA@"}
-{"/procedure_size":28,"/rva":105915,"/size":28,"/vaddr":6442556859,"@id":"LsaLookupClose$filt$0"}
-{"/rva":90992,"/size":348,"/vaddr":6442541936,"@id":"LsapRetrievePrivateData2"}
+{"/procedure_size":28,"/rva":105899,"/size":28,"/vaddr":6442556843,"@id":"LsaLookupClose$filt$0"}
+{"/rva":90976,"/size":348,"/vaddr":6442541920,"@id":"LsapRetrievePrivateData2"}
 {"/rva":84784,"/size":32,"/vaddr":6442535728,"@id":"QueryAllTracesW"}
-{"/procedure_size":28,"/rva":106903,"/size":28,"/vaddr":6442557847,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":106887,"/size":28,"/vaddr":6442557831,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}

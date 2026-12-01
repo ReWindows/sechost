@@ -3,6 +3,6 @@
 {"/rva":63072,"/size":0,"/vaddr":6442514016,"@id":"?ScClientBindToServer@@YAKPEAGPEAPEAX@Z"}
 {"/rva":82352,"/size":208,"/vaddr":6442533296,"@id":"CapabilityCheck"}
 {"/rva":18572,"/size":164,"/vaddr":6442469516,"@id":"EtwpGetCurrentBuffer"}
-{"/procedure_size":28,"/rva":107140,"/size":28,"/vaddr":6442558084,"@id":"StartServiceA$filt$0"}
+{"/procedure_size":28,"/rva":107124,"/size":28,"/vaddr":6442558068,"@id":"StartServiceA$filt$0"}
 {"/rva":257376,"/size":0,"/vaddr":6442708320,"@id":"__imp_AddAccessDeniedAce"}
 {"/rva":256472,"/size":0,"/vaddr":6442707416,"@id":"__imp_memcmp"}
