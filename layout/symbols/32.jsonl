@@ -1,7 +1,7 @@
-{"/rva":523568,"/size":0,"/vaddr":6442974512,"@id":"??_C@_13LBAGMAIH@?$AA?6@"}
-{"/rva":572672,"/size":0,"/vaddr":6443023616,"@id":"??_C@_1DI@IMODMOEB@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAo?$AAn?$AAv?$AAe?$AAr?$AAt?$AAS?$AAi@"}
+{"/rva":522992,"/size":0,"/vaddr":6442973936,"@id":"??_C@_13LBAGMAIH@?$AA?6@"}
+{"/rva":571776,"/size":0,"/vaddr":6443022720,"@id":"??_C@_1DI@IMODMOEB@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAo?$AAn?$AAv?$AAe?$AAr?$AAt?$AAS?$AAi@"}
 {"/rva":149424,"/size":232,"/vaddr":6442600368,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
-{"/rva":534472,"/size":0,"/vaddr":6442985416,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_3@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":533896,"/size":0,"/vaddr":6442984840,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_3@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/procedure_size":34,"/rva":448048,"/size":34,"/vaddr":6442898992,"@id":"CloseServiceHandle$filt$0"}
 {"/rva":370464,"/size":384,"/vaddr":6442821408,"@id":"CredBackupCredentials"}
 {"/rva":304848,"/size":128,"/vaddr":6442755792,"@id":"GetSharedServiceDirectory"}
@@ -10,5 +10,5 @@
 {"/rva":170658,"/size":12,"/vaddr":6442621602,"@id":"RtlCaptureContext"}
 {"/rva":194496,"/size":624,"/vaddr":6442645440,"@id":"SddlAddAccessFilterAce"}
 {"/rva":640816,"/size":0,"/vaddr":6443091760,"@id":"WorldSid"}
-{"/rva":511032,"/size":0,"/vaddr":6442961976,"@id":"__imp_RtlValidSid"}
-{"/rva":522656,"/size":0,"/vaddr":6442973600,"@id":"__sz_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":510456,"/size":0,"/vaddr":6442961400,"@id":"__imp_RtlValidSid"}
+{"/rva":522080,"/size":0,"/vaddr":6442973024,"@id":"__sz_api_ms_win_core_com_l1_1_0_dll"}

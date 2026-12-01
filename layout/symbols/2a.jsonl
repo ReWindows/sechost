@@ -1,6 +1,6 @@
 {"/rva":173680,"/size":124,"/vaddr":6442624624,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/rva":527308,"/size":0,"/vaddr":6442978252,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO@"}
-{"/rva":520484,"/size":0,"/vaddr":6442971428,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD@"}
+{"/rva":526732,"/size":0,"/vaddr":6442977676,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO@"}
+{"/rva":519908,"/size":0,"/vaddr":6442970852,"@id":"??_C@_15LKJGBLKM@?$AAX?$AAD@"}
 {"/rva":382256,"/size":12,"/vaddr":6442833200,"@id":"?MulDiv@WARBIRD_DELAY_LOAD@@YAHHHH@Z"}
 {"/rva":297488,"/size":528,"/vaddr":6442748432,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
 {"/rva":315164,"/size":676,"/vaddr":6442766108,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
@@ -8,6 +8,6 @@
 {"/rva":640072,"/size":0,"/vaddr":6443091016,"@id":"AccountDomainSid"}
 {"/procedure_size":34,"/rva":448936,"/size":34,"/vaddr":6442899880,"@id":"CredProfileLoadedEx$filt$0"}
 {"/rva":136608,"/size":208,"/vaddr":6442587552,"@id":"LsapCreateBindingHandleForLocal"}
-{"/rva":520984,"/size":0,"/vaddr":6442971928,"@id":"PowerGuid"}
+{"/rva":520408,"/size":0,"/vaddr":6442971352,"@id":"PowerGuid"}
 {"/procedure_size":34,"/rva":450845,"/size":34,"/vaddr":6442901789,"@id":"QueryServiceConfigA$filt$0"}
 {"/rva":170832,"/size":0,"/vaddr":6442621776,"@id":"__tailMerge_rpcrt4_dll"}

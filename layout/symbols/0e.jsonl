@@ -1,12 +1,12 @@
-{"/rva":569240,"/size":0,"/vaddr":6443020184,"@id":"??_C@_1BE@LEFFEHKC@?$AAi?$AAs?$AAo?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":568344,"/size":0,"/vaddr":6443019288,"@id":"??_C@_1BE@LEFFEHKC@?$AAi?$AAs?$AAo?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":149024,"/size":400,"/vaddr":6442599968,"@id":"?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z"}
 {"/rva":628960,"/size":0,"/vaddr":6443079904,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
 {"/rva":170730,"/size":12,"/vaddr":6442621674,"@id":"GetLastError"}
 {"/rva":366544,"/size":88,"/vaddr":6442817488,"@id":"LsarQueryAuditPolicy"}
 {"/rva":318660,"/size":108,"/vaddr":6442769604,"@id":"REnumServicesStatusW"}
 {"/rva":134544,"/size":64,"/vaddr":6442585488,"@id":"UnsubscribeServiceChangeNotifications"}
-{"/rva":576224,"/size":0,"/vaddr":6443027168,"@id":"_GUID_08c77958_89bf_5cf8_a9cd_c72147b9b3a9"}
+{"/rva":575328,"/size":0,"/vaddr":6443026272,"@id":"_GUID_08c77958_89bf_5cf8_a9cd_c72147b9b3a9"}
 {"/rva":659920,"/size":0,"/vaddr":6443110864,"@id":"__imp_BCryptDestroyHash"}
-{"/rva":509856,"/size":0,"/vaddr":6442960800,"@id":"__imp_HeapAlloc"}
-{"/rva":509880,"/size":0,"/vaddr":6442960824,"@id":"__imp_LocalReAlloc"}
-{"/rva":510520,"/size":0,"/vaddr":6442961464,"@id":"__imp_WaitForSingleObjectEx"}
+{"/rva":509280,"/size":0,"/vaddr":6442960224,"@id":"__imp_HeapAlloc"}
+{"/rva":509304,"/size":0,"/vaddr":6442960248,"@id":"__imp_LocalReAlloc"}
+{"/rva":509944,"/size":0,"/vaddr":6442960888,"@id":"__imp_WaitForSingleObjectEx"}

@@ -1,12 +1,12 @@
 {"/rva":461424,"/size":0,"/vaddr":6442912368,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
-{"/rva":528576,"/size":0,"/vaddr":6442979520,"@id":"??_C@_0BL@BPJLCNBF@CM_Unregister_Notification@"}
-{"/rva":579096,"/size":0,"/vaddr":6443030040,"@id":"??_C@_15JFMNHBHN@?$AA?$DM?$AA?$DP@"}
-{"/rva":577136,"/size":0,"/vaddr":6443028080,"@id":"??_C@_1FE@KBEDFGID@?$AAd?$AAo?$AAu?$AAb?$AAl?$AAe?$AA?9?$AAd?$AAa?$AAs?$AAh?$AA?5?$AA?$CI?$AA?$CC?$AA?9@"}
+{"/rva":528000,"/size":0,"/vaddr":6442978944,"@id":"??_C@_0BL@BPJLCNBF@CM_Unregister_Notification@"}
+{"/rva":578200,"/size":0,"/vaddr":6443029144,"@id":"??_C@_15JFMNHBHN@?$AA?$DM?$AA?$DP@"}
+{"/rva":576240,"/size":0,"/vaddr":6443027184,"@id":"??_C@_1FE@KBEDFGID@?$AAd?$AAo?$AAu?$AAb?$AAl?$AAe?$AA?9?$AAd?$AAa?$AAs?$AAh?$AA?5?$AA?$CI?$AA?$CC?$AA?9@"}
 {"/rva":179928,"/size":40,"/vaddr":6442630872,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/rva":410412,"/size":0,"/vaddr":6442861356,"@id":"?erase@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":34,"/rva":448896,"/size":34,"/vaddr":6442899840,"@id":"CredReadW$filt$0"}
 {"/rva":106288,"/size":224,"/vaddr":6442557232,"@id":"IsolationApiInitialize"}
-{"/rva":511696,"/size":0,"/vaddr":6442962640,"@id":"__imp_NtQuerySystemInformation"}
+{"/rva":511120,"/size":0,"/vaddr":6442962064,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":171457,"/size":18,"/vaddr":6442622401,"@id":"__imp_load_NdrAsyncClientCall"}
-{"/rva":509568,"/size":0,"/vaddr":6442960512,"@id":"__imp_wcschr"}
+{"/rva":508992,"/size":0,"/vaddr":6442959936,"@id":"__imp_wcschr"}
 {"/rva":447139,"/size":12,"/vaddr":6442898083,"@id":"memcmp"}

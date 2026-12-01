@@ -3,7 +3,7 @@
 {"/rva":402300,"/size":0,"/vaddr":6442853244,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
 {"/rva":443856,"/size":16,"/vaddr":6442894800,"@id":"?getType@XmlAttr@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":374608,"/size":224,"/vaddr":6442825552,"@id":"CredWriteDomainCredentialsW"}
-{"/rva":521016,"/size":0,"/vaddr":6442971960,"@id":"ImageLoadGuid"}
-{"/rva":509832,"/size":0,"/vaddr":6442960776,"@id":"__imp_CloseHandle"}
-{"/rva":510800,"/size":0,"/vaddr":6442961744,"@id":"__imp_GetSidSubAuthority"}
-{"/rva":509768,"/size":0,"/vaddr":6442960712,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":520440,"/size":0,"/vaddr":6442971384,"@id":"ImageLoadGuid"}
+{"/rva":509256,"/size":0,"/vaddr":6442960200,"@id":"__imp_CloseHandle"}
+{"/rva":510224,"/size":0,"/vaddr":6442961168,"@id":"__imp_GetSidSubAuthority"}
+{"/rva":509192,"/size":0,"/vaddr":6442960136,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
