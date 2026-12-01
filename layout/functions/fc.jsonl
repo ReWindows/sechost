@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53260,"/size":168,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402548,"/size":432,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437264,"/size":16,"@id":"?RemoveAtEnd@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439024,"/size":384,"@id":"?SetAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457856,"/size":336,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448288,"/size":140,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366392,"/size":232,"@id":"AuditpQueryGlobalSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88256,"/size":281,"@id":"ScNotifyServiceStatusChangeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53228,"/size":168,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401044,"/size":432,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435760,"/size":16,"@id":"?RemoveAtEnd@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437520,"/size":384,"@id":"?SetAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456352,"/size":336,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446784,"/size":140,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364888,"/size":232,"@id":"AuditpQueryGlobalSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88224,"/size":281,"@id":"ScNotifyServiceStatusChangeCallback"}

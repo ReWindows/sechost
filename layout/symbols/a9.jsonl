@@ -1,10 +1,9 @@
-{"/rva":69992,"/size":0,"/vaddr":6442520936,"@id":"?EtwpQueryRealTimeTraceProperties@@YAKPEAGPEAU_REALTIME_TRACE_PROPERTIES@@PEAK2@Z"}
-{"/rva":405528,"/size":96,"/vaddr":6442856472,"@id":"?_Tidy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAXXZ"}
-{"/rva":462400,"/size":52,"/vaddr":6442913344,"@id":"?release@ObjBase@@UEAAXXZ"}
-{"/procedure_size":34,"/rva":366193,"/size":34,"/vaddr":6442817137,"@id":"AuditSetSecurity$filt$0"}
-{"/rva":191824,"/size":140,"/vaddr":6442642768,"@id":"GetFlags"}
+{"/rva":69960,"/size":0,"/vaddr":6442520904,"@id":"?EtwpQueryRealTimeTraceProperties@@YAKPEAGPEAU_REALTIME_TRACE_PROPERTIES@@PEAK2@Z"}
+{"/rva":404024,"/size":96,"/vaddr":6442854968,"@id":"?_Tidy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAXXZ"}
+{"/rva":460896,"/size":52,"/vaddr":6442911840,"@id":"?release@ObjBase@@UEAAXXZ"}
+{"/procedure_size":34,"/rva":364689,"/size":34,"/vaddr":6442815633,"@id":"AuditSetSecurity$filt$0"}
+{"/rva":190528,"/size":140,"/vaddr":6442641472,"@id":"GetFlags"}
 {"/rva":515448,"/size":0,"/vaddr":6442966392,"@id":"__imp_GetCurrentProcess"}
 {"/rva":515408,"/size":0,"/vaddr":6442966352,"@id":"__imp_GetThreadPriority"}
 {"/rva":515936,"/size":0,"/vaddr":6442966880,"@id":"__imp_SetThreadpoolTimer"}
 {"/rva":514752,"/size":0,"/vaddr":6442965696,"@id":"__imp_strncmp"}
-{"/rva":107124,"/size":132,"/vaddr":6442558068,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

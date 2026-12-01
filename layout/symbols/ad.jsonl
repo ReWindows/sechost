@@ -1,8 +1,8 @@
-{"/rva":557928,"/size":0,"/vaddr":6443008872,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
-{"/rva":557984,"/size":0,"/vaddr":6443008928,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
-{"/rva":447696,"/size":0,"/vaddr":6442898640,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
-{"/procedure_size":40,"/rva":310139,"/size":40,"/vaddr":6442761083,"@id":"CreateServiceEx$filt$2"}
-{"/procedure_size":34,"/rva":311987,"/size":34,"/vaddr":6442762931,"@id":"EnumDependentServicesW$filt$0"}
-{"/rva":446688,"/size":56,"/vaddr":6442897632,"@id":"LsapCrClearValueToUnicode"}
-{"/rva":29068,"/size":48,"/vaddr":6442480012,"@id":"RtlStringCbCopyW"}
-{"/procedure_size":63,"/rva":28408,"/size":63,"/vaddr":6442479352,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::_Hashval"}
+{"/rva":557912,"/size":0,"/vaddr":6443008856,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
+{"/rva":557968,"/size":0,"/vaddr":6443008912,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
+{"/rva":446192,"/size":0,"/vaddr":6442897136,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
+{"/procedure_size":40,"/rva":308843,"/size":40,"/vaddr":6442759787,"@id":"CreateServiceEx$filt$2"}
+{"/procedure_size":34,"/rva":310691,"/size":34,"/vaddr":6442761635,"@id":"EnumDependentServicesW$filt$0"}
+{"/rva":445184,"/size":56,"/vaddr":6442896128,"@id":"LsapCrClearValueToUnicode"}
+{"/rva":29036,"/size":48,"/vaddr":6442479980,"@id":"RtlStringCbCopyW"}
+{"/procedure_size":63,"/rva":28376,"/size":63,"/vaddr":6442479320,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::_Hashval"}

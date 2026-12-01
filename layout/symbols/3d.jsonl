@@ -1,8 +1,8 @@
 {"/rva":512280,"/size":0,"/vaddr":6442963224,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
-{"/rva":85636,"/size":88,"/vaddr":6442536580,"@id":"?EtwpIsPathExpandableA@@YAEPEBD@Z"}
-{"/rva":170164,"/size":108,"/vaddr":6442621108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/rva":86696,"/size":0,"/vaddr":6442537640,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
-{"/rva":114464,"/size":15,"/vaddr":6442565408,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
-{"/procedure_size":403,"/rva":50392,"/size":403,"/vaddr":6442501336,"@id":"EtwpBuildEventTable"}
-{"/rva":320432,"/size":40,"/vaddr":6442771376,"@id":"SVCCTL_HANDLEA_bind"}
-{"/rva":649504,"/size":0,"/vaddr":6443100448,"@id":"g_wil_details_RecordSRUMFeatureUsage"}
+{"/rva":85604,"/size":88,"/vaddr":6442536548,"@id":"?EtwpIsPathExpandableA@@YAEPEBD@Z"}
+{"/rva":168868,"/size":108,"/vaddr":6442619812,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":86664,"/size":0,"/vaddr":6442537608,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
+{"/rva":113168,"/size":15,"/vaddr":6442564112,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
+{"/procedure_size":403,"/rva":50360,"/size":403,"/vaddr":6442501304,"@id":"EtwpBuildEventTable"}
+{"/rva":319136,"/size":40,"/vaddr":6442770080,"@id":"SVCCTL_HANDLEA_bind"}
+{"/rva":649488,"/size":0,"/vaddr":6443100432,"@id":"g_wil_details_RecordSRUMFeatureUsage"}
