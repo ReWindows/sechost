@@ -3,7 +3,7 @@
 {"/rva":356048,"/size":0,"/vaddr":6442806992,"@id":"EtwpTraceHandleList"}
 {"/rva":35376,"/size":132,"/vaddr":6442486320,"@id":"LsaLookupOpenLocalPolicy"}
 {"/rva":6528,"/size":0,"/vaddr":6442457472,"@id":"MIDL_user_free"}
-{"/rva":304976,"/size":0,"/vaddr":6442755920,"@id":"ThreadPoolGuid"}
+{"/rva":304896,"/size":0,"/vaddr":6442755840,"@id":"ThreadPoolGuid"}
 {"/rva":219080,"/size":0,"/vaddr":6442670024,"@id":"__imp_RtlAddAccessDeniedAceEx"}
 {"/rva":218536,"/size":0,"/vaddr":6442669480,"@id":"__imp_SetSecurityDescriptorSacl"}
 {"/rva":105936,"/size":24,"/vaddr":6442556880,"@id":"__report_rangecheckfailure"}

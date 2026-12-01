@@ -1,7 +1,7 @@
-{"/rva":308976,"/size":0,"/vaddr":6442759920,"@id":"??_C@_0BP@CNALPNAB@Circular?5Kernel?5Context?5Logger?$AA@"}
-{"/rva":240492,"/size":0,"/vaddr":6442691436,"@id":"??_C@_13MOEPKPHB@?$AA?$DO?$AA?$AA@"}
+{"/rva":308896,"/size":0,"/vaddr":6442759840,"@id":"??_C@_0BP@CNALPNAB@Circular?5Kernel?5Context?5Logger?$AA@"}
+{"/rva":240412,"/size":0,"/vaddr":6442691356,"@id":"??_C@_13MOEPKPHB@?$AA?$DO?$AA?$AA@"}
 {"/rva":222176,"/size":0,"/vaddr":6442673120,"@id":"??_C@_1BK@EFFENDMO@?$AAc?$AAf?$AAg?$AAm?$AAg?$AAr?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":309264,"/size":0,"/vaddr":6442760208,"@id":"??_C@_1GC@MIJCAPDC@?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA2?$AAx?$AA?$CF?$AA0?$AA2?$AAx?$AA?9?$AA?$CF?$AA0?$AA2?$AAx?$AA?$CF?$AA0?$AA2?$AAx@"}
+{"/rva":309184,"/size":0,"/vaddr":6442760128,"@id":"??_C@_1GC@MIJCAPDC@?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA2?$AAx?$AA?$CF?$AA0?$AA2?$AAx?$AA?9?$AA?$CF?$AA0?$AA2?$AAx?$AA?$CF?$AA0?$AA2?$AAx@"}
 {"/rva":203536,"/size":243,"/vaddr":6442654480,"@id":"CredGetTargetInfoW"}
 {"/rva":207984,"/size":36,"/vaddr":6442658928,"@id":"CredpEncodeSecret"}
 {"/rva":221528,"/size":0,"/vaddr":6442672472,"@id":"HeapSummaryGuid"}
@@ -9,5 +9,5 @@
 {"/procedure_size":329,"/rva":85888,"/size":329,"/vaddr":6442536832,"@id":"ScCloseNotifyServiceStatusChangeLight"}
 {"/rva":7636,"/size":300,"/vaddr":6442458580,"@id":"ScEncryptPassword"}
 {"/rva":30976,"/size":272,"/vaddr":6442481920,"@id":"SddlFilterSacl"}
-{"/rva":336572,"/size":0,"/vaddr":6442787516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
+{"/rva":336396,"/size":0,"/vaddr":6442787340,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
 {"/rva":217232,"/size":0,"/vaddr":6442668176,"@id":"__imp_RpcImpersonateClient"}

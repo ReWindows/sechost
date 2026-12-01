@@ -3,7 +3,7 @@
 {"/rva":65576,"/size":28,"/vaddr":6442516520,"@id":"ETL_VER_LESS_THAN_1_3"}
 {"/rva":90388,"/size":524,"/vaddr":6442541332,"@id":"I_ScQueryServiceTagInfo"}
 {"/rva":145540,"/size":412,"/vaddr":6442596484,"@id":"LsaLookupClientInsertCacheEntry"}
-{"/rva":358601,"/size":0,"/vaddr":6442809545,"@id":"LsaLookupClientSidCacheInitialized"}
+{"/rva":358593,"/size":0,"/vaddr":6442809537,"@id":"LsaLookupClientSidCacheInitialized"}
 {"/rva":177696,"/size":16,"/vaddr":6442628640,"@id":"QueryAllTracesA"}
 {"/rva":98952,"/size":508,"/vaddr":6442549896,"@id":"SecpLoadIdpCache"}
 {"/rva":218704,"/size":0,"/vaddr":6442669648,"@id":"__imp_BCryptDecrypt"}
