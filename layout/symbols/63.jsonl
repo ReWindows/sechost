@@ -1,6 +1,7 @@
-{"/rva":187880,"/size":336,"/vaddr":6442638824,"@id":"EtwpLogMachineId"}
-{"/rva":16400,"/size":140,"/vaddr":6442467344,"@id":"GetConditionToken"}
-{"/rva":68732,"/size":52,"/vaddr":6442519676,"@id":"LsapCreateLspPrivateDataBindingHandle"}
-{"/rva":107280,"/size":0,"/vaddr":6442558224,"@id":"__chkstk"}
-{"/rva":209808,"/size":0,"/vaddr":6442660752,"@id":"__imp_GetProcessTimes"}
-{"/rva":318528,"/size":0,"/vaddr":6442769472,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}
+{"/rva":188152,"/size":336,"/vaddr":6442639096,"@id":"EtwpLogMachineId"}
+{"/rva":16592,"/size":140,"/vaddr":6442467536,"@id":"GetConditionToken"}
+{"/rva":68988,"/size":52,"/vaddr":6442519932,"@id":"LsapCreateLspPrivateDataBindingHandle"}
+{"/rva":107552,"/size":0,"/vaddr":6442558496,"@id":"__chkstk"}
+{"/rva":218648,"/size":0,"/vaddr":6442669592,"@id":"__imp_BCryptEncrypt"}
+{"/rva":218032,"/size":0,"/vaddr":6442668976,"@id":"__imp_GetProcessTimes"}
+{"/rva":330032,"/size":0,"/vaddr":6442780976,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}

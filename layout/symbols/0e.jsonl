@@ -1,5 +1,6 @@
-{"/rva":296312,"/size":0,"/vaddr":6442747256,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX?$AA?$AA@"}
-{"/rva":102112,"/size":48,"/vaddr":6442553056,"@id":"UnsubscribeServiceChangeNotifications"}
-{"/rva":209592,"/size":0,"/vaddr":6442660536,"@id":"__imp_HeapAlloc"}
-{"/rva":209624,"/size":0,"/vaddr":6442660568,"@id":"__imp_LocalReAlloc"}
-{"/rva":210144,"/size":0,"/vaddr":6442661088,"@id":"__imp_WaitForSingleObjectEx"}
+{"/rva":307256,"/size":0,"/vaddr":6442758200,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX?$AA?$AA@"}
+{"/rva":102368,"/size":48,"/vaddr":6442553312,"@id":"UnsubscribeServiceChangeNotifications"}
+{"/rva":218664,"/size":0,"/vaddr":6442669608,"@id":"__imp_BCryptDestroyHash"}
+{"/rva":217816,"/size":0,"/vaddr":6442668760,"@id":"__imp_HeapAlloc"}
+{"/rva":217832,"/size":0,"/vaddr":6442668776,"@id":"__imp_LocalReAlloc"}
+{"/rva":218344,"/size":0,"/vaddr":6442669288,"@id":"__imp_WaitForSingleObjectEx"}

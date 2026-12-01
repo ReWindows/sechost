@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":153580,"/size":56,"@id":"GetDigitFromChar2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103904,"/size":176,"@id":"LsaEnumerateAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71376,"/size":176,"@id":"OpenServiceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196480,"/size":64,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153852,"/size":56,"@id":"GetDigitFromChar2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104160,"/size":176,"@id":"LsaEnumerateAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197496,"/size":164,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71632,"/size":176,"@id":"OpenServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198912,"/size":64,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}

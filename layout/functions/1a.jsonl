@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29152,"/size":416,"@id":"ConvertStringSidToSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167232,"/size":75,"@id":"DeleteService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69464,"/size":136,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29344,"/size":416,"@id":"ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167504,"/size":75,"@id":"DeleteService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69720,"/size":136,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212696,"/size":212,"@id":"LsapCrPrepareDataForHMACSignature"}

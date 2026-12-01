@@ -1,8 +1,8 @@
-{"/rva":297184,"/size":0,"/vaddr":6442748128,"@id":"??_C@_1CO@JBEJANPM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
-{"/rva":7312,"/size":0,"/vaddr":6442458256,"@id":"AuditFree"}
-{"/rva":17896,"/size":264,"/vaddr":6442468840,"@id":"LocalGetSidForString"}
-{"/rva":191792,"/size":105,"/vaddr":6442642736,"@id":"LsaAddAccountRights"}
-{"/rva":210304,"/size":0,"/vaddr":6442661248,"@id":"__imp_InitializeSecurityDescriptor"}
-{"/rva":209520,"/size":0,"/vaddr":6442660464,"@id":"__imp_ReadFile"}
-{"/rva":210816,"/size":0,"/vaddr":6442661760,"@id":"__imp_RtlCreateSecurityDescriptor"}
-{"/rva":210472,"/size":0,"/vaddr":6442661416,"@id":"__imp_RtlUnsubscribeWnfNotificationWaitForCompletion"}
+{"/rva":308256,"/size":0,"/vaddr":6442759200,"@id":"??_C@_1CO@JBEJANPM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
+{"/rva":6528,"/size":0,"/vaddr":6442457472,"@id":"AuditFree"}
+{"/rva":18088,"/size":264,"/vaddr":6442469032,"@id":"LocalGetSidForString"}
+{"/rva":192064,"/size":105,"/vaddr":6442643008,"@id":"LsaAddAccountRights"}
+{"/rva":218544,"/size":0,"/vaddr":6442669488,"@id":"__imp_InitializeSecurityDescriptor"}
+{"/rva":217736,"/size":0,"/vaddr":6442668680,"@id":"__imp_ReadFile"}
+{"/rva":218920,"/size":0,"/vaddr":6442669864,"@id":"__imp_RtlCreateSecurityDescriptor"}
+{"/rva":219280,"/size":0,"/vaddr":6442670224,"@id":"__imp_RtlUnsubscribeWnfNotificationWaitForCompletion"}

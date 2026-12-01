@@ -1,6 +1,7 @@
-{"/procedure_size":79,"/rva":108690,"/size":79,"/vaddr":6442559634,"@id":"EtwpDoBufferCallback$filt$0"}
-{"/rva":65928,"/size":308,"/vaddr":6442516872,"@id":"EtwpGetLastBufferWithMarker"}
-{"/procedure_size":28,"/rva":108809,"/size":28,"/vaddr":6442559753,"@id":"LspReadPrivateData$filt$0"}
-{"/rva":294256,"/size":0,"/vaddr":6442745200,"@id":"WnfGuid"}
-{"/rva":210272,"/size":0,"/vaddr":6442661216,"@id":"__imp_EqualSid"}
-{"/rva":219456,"/size":0,"/vaddr":6442670400,"@id":"__sz_CRYPTBASE_dll"}
+{"/procedure_size":79,"/rva":108898,"/size":79,"/vaddr":6442559842,"@id":"EtwpDoBufferCallback$filt$0"}
+{"/rva":66120,"/size":308,"/vaddr":6442517064,"@id":"EtwpGetLastBufferWithMarker"}
+{"/rva":197660,"/size":228,"/vaddr":6442648604,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
+{"/procedure_size":28,"/rva":109017,"/size":28,"/vaddr":6442559961,"@id":"LspReadPrivateData$filt$0"}
+{"/rva":305200,"/size":0,"/vaddr":6442756144,"@id":"WnfGuid"}
+{"/rva":218488,"/size":0,"/vaddr":6442669432,"@id":"__imp_EqualSid"}
+{"/rva":227776,"/size":0,"/vaddr":6442678720,"@id":"__sz_CRYPTBASE_dll"}

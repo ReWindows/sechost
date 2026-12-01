@@ -1,7 +1,7 @@
-{"/procedure_size":28,"/rva":198230,"/size":28,"/vaddr":6442649174,"@id":"AuditQueryPerUserPolicy$filt$0"}
-{"/rva":11840,"/size":44,"/vaddr":6442462784,"@id":"LsaLookupSids"}
-{"/procedure_size":28,"/rva":108476,"/size":28,"/vaddr":6442559420,"@id":"LsaLookupUserAccountType$filt$0"}
-{"/rva":294416,"/size":0,"/vaddr":6442745360,"@id":"ProcessGuid"}
-{"/rva":106936,"/size":36,"/vaddr":6442557880,"@id":"__GSHandlerCheck"}
-{"/rva":211424,"/size":0,"/vaddr":6442662368,"@id":"__imp_NtOpenThreadToken"}
-{"/rva":209000,"/size":0,"/vaddr":6442659944,"@id":"__imp_RpcBindingFree"}
+{"/procedure_size":28,"/rva":200662,"/size":28,"/vaddr":6442651606,"@id":"AuditQueryPerUserPolicy$filt$0"}
+{"/rva":12032,"/size":44,"/vaddr":6442462976,"@id":"LsaLookupSids"}
+{"/procedure_size":28,"/rva":108684,"/size":28,"/vaddr":6442559628,"@id":"LsaLookupUserAccountType$filt$0"}
+{"/rva":305360,"/size":0,"/vaddr":6442756304,"@id":"ProcessGuid"}
+{"/rva":107204,"/size":36,"/vaddr":6442558148,"@id":"__GSHandlerCheck"}
+{"/rva":219736,"/size":0,"/vaddr":6442670680,"@id":"__imp_NtOpenThreadToken"}
+{"/rva":217200,"/size":0,"/vaddr":6442668144,"@id":"__imp_RpcBindingFree"}
