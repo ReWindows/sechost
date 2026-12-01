@@ -1,11 +1,11 @@
 {"/rva":511996,"/size":0,"/vaddr":6442962940,"@id":"??_C@_13COJANIEC@?$AA0@"}
 {"/rva":455044,"/size":0,"/vaddr":6442905988,"@id":"??_C@_15DCAAPKNL@?$AAE?$AAA@"}
 {"/rva":501864,"/size":0,"/vaddr":6442952808,"@id":"??_C@_1BE@INNGHBJP@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA6?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":117312,"/size":16,"/vaddr":6442568256,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
-{"/rva":99760,"/size":0,"/vaddr":6442550704,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
-{"/procedure_size":28,"/rva":120252,"/size":28,"/vaddr":6442571196,"@id":"ChangeServiceConfig2W$filt$0"}
-{"/rva":163192,"/size":88,"/vaddr":6442614136,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
-{"/procedure_size":28,"/rva":119760,"/size":28,"/vaddr":6442570704,"@id":"QueryServiceConfigW$filt$1"}
-{"/rva":113646,"/size":12,"/vaddr":6442564590,"@id":"RtlLookupFunctionEntry"}
+{"/rva":117328,"/size":16,"/vaddr":6442568272,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
+{"/rva":99776,"/size":0,"/vaddr":6442550720,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
+{"/procedure_size":28,"/rva":120268,"/size":28,"/vaddr":6442571212,"@id":"ChangeServiceConfig2W$filt$0"}
+{"/rva":163208,"/size":88,"/vaddr":6442614152,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
+{"/procedure_size":28,"/rva":119776,"/size":28,"/vaddr":6442570720,"@id":"QueryServiceConfigW$filt$1"}
+{"/rva":113662,"/size":12,"/vaddr":6442564606,"@id":"RtlLookupFunctionEntry"}
 {"/rva":32012,"/size":376,"/vaddr":6442482956,"@id":"SDllBaseInitialize"}
-{"/procedure_size":26,"/rva":120512,"/size":26,"/vaddr":6442571456,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/procedure_size":26,"/rva":120528,"/size":26,"/vaddr":6442571472,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

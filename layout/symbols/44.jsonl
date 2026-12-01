@@ -1,11 +1,13 @@
 {"/rva":502304,"/size":0,"/vaddr":6442953248,"@id":"??_C@_1CG@KNKKKOAB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAE?$AAv?$AAe?$AAn?$AAt@"}
 {"/rva":513424,"/size":0,"/vaddr":6442964368,"@id":"??_C@_1GG@JOMFFCAI@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAF?$AAo?$AAu?$AAn?$AAd?$AAa?$AAt@"}
-{"/rva":366352,"/size":80,"/vaddr":6442817296,"@id":"??_G?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
+{"/rva":366384,"/size":80,"/vaddr":6442817328,"@id":"??_G?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
 {"/rva":43536,"/size":0,"/vaddr":6442494480,"@id":"?EtwpCheckForEnoughFreeSpace@@YAKPEBGKKKK@Z"}
 {"/rva":81540,"/size":220,"/vaddr":6442532484,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":81760,"/size":0,"/vaddr":6442532704,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
-{"/rva":159848,"/size":684,"/vaddr":6442610792,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
-{"/rva":99776,"/size":0,"/vaddr":6442550720,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
+{"/rva":159864,"/size":684,"/vaddr":6442610808,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/rva":99792,"/size":0,"/vaddr":6442550736,"@id":"?SetBkMode@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
+{"/rva":565248,"/size":0,"/vaddr":6443016192,"@id":"?g_FuncAddress@WARBIRD@@3PAPEAXA"}
+{"/rva":99792,"/size":0,"/vaddr":6442550736,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
 {"/rva":452064,"/size":0,"/vaddr":6442903008,"@id":"__imp_NtOpenKey"}
 {"/rva":452152,"/size":0,"/vaddr":6442903096,"@id":"__imp_NtSetInformationThread"}
 {"/rva":463600,"/size":0,"/vaddr":6442914544,"@id":"__sz_USERENV_dll"}

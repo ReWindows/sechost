@@ -1,10 +1,10 @@
 {"/rva":513040,"/size":0,"/vaddr":6442963984,"@id":"??_C@_1BC@LIIOFJIB@?$AAD?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt@"}
-{"/rva":305308,"/size":76,"/vaddr":6442756252,"@id":"?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z"}
-{"/rva":373568,"/size":48,"/vaddr":6442824512,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":117456,"/size":16,"/vaddr":6442568400,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/rva":305332,"/size":76,"/vaddr":6442756276,"@id":"?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z"}
+{"/rva":373600,"/size":48,"/vaddr":6442824544,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":117472,"/size":16,"/vaddr":6442568416,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
 {"/rva":576016,"/size":0,"/vaddr":6443026960,"@id":"?g_ScTlsIndex@@3KA"}
 {"/rva":463552,"/size":0,"/vaddr":6442914496,"@id":"HeapGuid"}
 {"/rva":29344,"/size":48,"/vaddr":6442480288,"@id":"LookupAccountNameLocalW"}
-{"/rva":311420,"/size":168,"/vaddr":6442762364,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
+{"/rva":311452,"/size":168,"/vaddr":6442762396,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
 {"/rva":452336,"/size":0,"/vaddr":6442903280,"@id":"__imp_EtwDeliverDataBlock"}
 {"/procedure_size":198,"/rva":33164,"/size":198,"/vaddr":6442484108,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > > > > >::_Reallocate"}
