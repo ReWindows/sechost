@@ -1,8 +1,8 @@
 {"/rva":227256,"/size":0,"/vaddr":6442678200,"@id":"??_C@_1M@OHDLHOBP@?$AA?$AH?$AA?$AI?$AA?$AM?$AA?6?$AA?$AN?$AA?$AA@"}
-{"/rva":29344,"/size":416,"/vaddr":6442480288,"@id":"ConvertStringSidToSidW"}
-{"/rva":167504,"/size":75,"/vaddr":6442618448,"@id":"DeleteService"}
-{"/rva":69720,"/size":136,"/vaddr":6442520664,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
-{"/rva":212696,"/size":212,"/vaddr":6442663640,"@id":"LsapCrPrepareDataForHMACSignature"}
+{"/rva":29424,"/size":416,"/vaddr":6442480368,"@id":"ConvertStringSidToSidW"}
+{"/rva":167584,"/size":75,"/vaddr":6442618528,"@id":"DeleteService"}
+{"/rva":69800,"/size":136,"/vaddr":6442520744,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/rva":212808,"/size":212,"/vaddr":6442663752,"@id":"LsapCrPrepareDataForHMACSignature"}
 {"/rva":218168,"/size":0,"/vaddr":6442669112,"@id":"__imp_RegDeleteValueW"}
 {"/rva":218000,"/size":0,"/vaddr":6442668944,"@id":"__imp_TlsAlloc"}
 {"/rva":217624,"/size":0,"/vaddr":6442668568,"@id":"api-ms-win-core-crt-l1-1-0_NULL_THUNK_DATA"}

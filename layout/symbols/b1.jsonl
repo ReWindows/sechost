@@ -1,6 +1,6 @@
-{"/rva":200096,"/size":289,"/vaddr":6442651040,"@id":"AuditLookupSubCategoryNameW"}
-{"/rva":100480,"/size":304,"/vaddr":6442551424,"@id":"EnumerateTraceGuidsEx"}
-{"/procedure_size":28,"/rva":109915,"/size":28,"/vaddr":6442560859,"@id":"OpenSCManagerA$filt$1"}
-{"/procedure_size":126,"/rva":103936,"/size":126,"/vaddr":6442554880,"@id":"RtlStringVPrintfWorkerW"}
+{"/rva":200208,"/size":289,"/vaddr":6442651152,"@id":"AuditLookupSubCategoryNameW"}
+{"/rva":100560,"/size":304,"/vaddr":6442551504,"@id":"EnumerateTraceGuidsEx"}
+{"/procedure_size":28,"/rva":109995,"/size":28,"/vaddr":6442560939,"@id":"OpenSCManagerA$filt$1"}
+{"/procedure_size":126,"/rva":104016,"/size":126,"/vaddr":6442554960,"@id":"RtlStringVPrintfWorkerW"}
 {"/rva":218904,"/size":0,"/vaddr":6442669848,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
 {"/rva":372744,"/size":0,"/vaddr":6442823688,"@id":"__imp_SystemFunction005"}
