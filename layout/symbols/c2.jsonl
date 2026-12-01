@@ -1,14 +1,14 @@
-{"/rva":162200,"/size":36,"/vaddr":6442613144,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
+{"/rva":162280,"/size":36,"/vaddr":6442613224,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
 {"/rva":507752,"/size":0,"/vaddr":6442958696,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6BIAsyncActionCompletedHandler@23@@"}
-{"/rva":418432,"/size":32,"/vaddr":6442869376,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":418464,"/size":32,"/vaddr":6442869408,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":69880,"/size":136,"/vaddr":6442520824,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
-{"/rva":107392,"/size":0,"/vaddr":6442558336,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/rva":381908,"/size":2752,"/vaddr":6442832852,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/rva":107472,"/size":0,"/vaddr":6442558416,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/rva":381940,"/size":2752,"/vaddr":6442832884,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
 {"/rva":26832,"/size":0,"/vaddr":6442477776,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
-{"/procedure_size":34,"/rva":108143,"/size":34,"/vaddr":6442559087,"@id":"QueryLocalUserServiceName$filt$0"}
+{"/procedure_size":34,"/rva":108223,"/size":34,"/vaddr":6442559167,"@id":"QueryLocalUserServiceName$filt$0"}
 {"/rva":78812,"/size":412,"/vaddr":6442529756,"@id":"SecpReferenceIdpCache"}
 {"/rva":580304,"/size":0,"/vaddr":6443031248,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
 {"/rva":511560,"/size":0,"/vaddr":6442962504,"@id":"__imp_BCryptGenRandom"}
 {"/rva":95172,"/size":44,"/vaddr":6442546116,"@id":"__raise_securityfailure"}
-{"/procedure_size":12,"/rva":110528,"/size":12,"/vaddr":6442561472,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
+{"/procedure_size":12,"/rva":110608,"/size":12,"/vaddr":6442561552,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
 {"/rva":640144,"/size":0,"/vaddr":6443091088,"@id":"gbDomainSidCached"}

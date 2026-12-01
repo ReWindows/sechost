@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":64816,"/size":338,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64172,"/size":30,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430528,"/size":112,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399964,"/size":124,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348619,"/size":34,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172624,"/size":172,"@id":"LsaLookupClientFindCacheEntryBySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174336,"/size":112,"@id":"LsaLookupClientGenericTable2Compare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325504,"/size":48,"@id":"OpenTraceFromRealTimeLogger"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430560,"/size":112,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399996,"/size":124,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348651,"/size":34,"@id":"LsaICLookupNamesWithCreds$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172704,"/size":172,"@id":"LsaLookupClientFindCacheEntryBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174416,"/size":112,"@id":"LsaLookupClientGenericTable2Compare"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325584,"/size":48,"@id":"OpenTraceFromRealTimeLogger"}

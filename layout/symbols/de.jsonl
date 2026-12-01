@@ -2,9 +2,9 @@
 {"/rva":565428,"/size":0,"/vaddr":6443016372,"@id":"??_C@_15OIDPIEAL@?$AAT?$AAB@"}
 {"/rva":522184,"/size":0,"/vaddr":6442973128,"@id":"??_C@_1BE@GLAMIBKP@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAe?$AAd@"}
 {"/rva":526456,"/size":0,"/vaddr":6442977400,"@id":"??_C@_1BK@GPNIFMAA@?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAL?$AAe?$AAn?$AAg?$AAt?$AAh@"}
-{"/rva":167696,"/size":80,"/vaddr":6442618640,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/rva":432952,"/size":80,"/vaddr":6442883896,"@id":"?Write@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireWrite@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
-{"/procedure_size":34,"/rva":359325,"/size":34,"/vaddr":6442810269,"@id":"AuditSetPerUserPolicy$filt$0"}
+{"/rva":167776,"/size":80,"/vaddr":6442618720,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/rva":432984,"/size":80,"/vaddr":6442883928,"@id":"?Write@SerializingLockPolicy@XWinRT@@SA?AV?$LockHolder@VComLock@XWinRT@@UAcquireWrite@detail@2@@detail@2@AEAVComLock@2@PEAJ@Z"}
+{"/procedure_size":34,"/rva":359357,"/size":34,"/vaddr":6442810301,"@id":"AuditSetPerUserPolicy$filt$0"}
 {"/rva":21528,"/size":372,"/vaddr":6442472472,"@id":"SddlAddMandatoryAce"}
 {"/rva":615248,"/size":0,"/vaddr":6443066192,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
 {"/rva":663944,"/size":0,"/vaddr":6443114888,"@id":"__imp_CoCreateFreeThreadedMarshaler"}

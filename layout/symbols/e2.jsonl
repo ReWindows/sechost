@@ -1,9 +1,8 @@
 {"/rva":459696,"/size":0,"/vaddr":6442910640,"@id":"??_7XmlComment@@6B@"}
 {"/rva":560136,"/size":0,"/vaddr":6443011080,"@id":"??_C@_1CG@BJBKDPAD@?$AAr?$AAo?$AAp?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AAd?$AAe?$AAt?$AAe?$AAc?$AAt@"}
-{"/rva":635792,"/size":0,"/vaddr":6443086736,"@id":"?EncryptionCipher@?1??WarbirdUmGetEncryptionCipher@@9@4PAEA"}
-{"/rva":332992,"/size":820,"/vaddr":6442783936,"@id":"?EtwpProcessBufferStreamTrace@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
-{"/rva":379320,"/size":0,"/vaddr":6442830264,"@id":"?InternalRelease@?$ComPtr@UIMarshal@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":107808,"/size":32,"/vaddr":6442558752,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":333072,"/size":820,"/vaddr":6442784016,"@id":"?EtwpProcessBufferStreamTrace@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
+{"/rva":379352,"/size":0,"/vaddr":6442830296,"@id":"?InternalRelease@?$ComPtr@UIMarshal@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":107888,"/size":32,"/vaddr":6442558832,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":640984,"/size":0,"/vaddr":6443091928,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
-{"/procedure_size":34,"/rva":359840,"/size":34,"/vaddr":6442810784,"@id":"AuditSetSystemPolicy$filt$0"}
+{"/procedure_size":34,"/rva":359872,"/size":34,"/vaddr":6442810816,"@id":"AuditSetSystemPolicy$filt$0"}
 {"/rva":511576,"/size":0,"/vaddr":6442962520,"@id":"__imp_RtlEqualPrefixSid"}
