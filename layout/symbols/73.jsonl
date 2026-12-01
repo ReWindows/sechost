@@ -1,6 +1,6 @@
-{"/rva":296544,"/size":0,"/vaddr":6442747488,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
-{"/rva":40864,"/size":288,"/vaddr":6442491808,"@id":"ControlServiceExW"}
-{"/procedure_size":28,"/rva":106005,"/size":28,"/vaddr":6442556949,"@id":"CredWriteW$filt$0"}
+{"/rva":296560,"/size":0,"/vaddr":6442747504,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
+{"/rva":40896,"/size":288,"/vaddr":6442491840,"@id":"ControlServiceExW"}
+{"/procedure_size":28,"/rva":106037,"/size":28,"/vaddr":6442556981,"@id":"CredWriteW$filt$0"}
 {"/procedure_size":756,"/rva":7260,"/size":756,"/vaddr":6442458204,"@id":"EtwpSetupRealTimeContext"}
-{"/rva":144128,"/size":148,"/vaddr":6442595072,"@id":"LsaLookupClientGrowTranslatedNamesList"}
-{"/rva":256384,"/size":0,"/vaddr":6442707328,"@id":"__imp_VirtualAllocEx"}
+{"/rva":144144,"/size":148,"/vaddr":6442595088,"@id":"LsaLookupClientGrowTranslatedNamesList"}
+{"/rva":256400,"/size":0,"/vaddr":6442707344,"@id":"__imp_VirtualAllocEx"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200032,"/size":141,"@id":"AuditQuerySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59120,"/size":864,"@id":"InitializeSidLookupTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101590,"/size":6,"@id":"RtlVirtualUnwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100020,"/size":56,"@id":"ScWStrArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176124,"/size":28,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200048,"/size":141,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59152,"/size":864,"@id":"InitializeSidLookupTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101622,"/size":6,"@id":"RtlVirtualUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100052,"/size":56,"@id":"ScWStrArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176140,"/size":28,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

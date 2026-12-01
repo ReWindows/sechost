@@ -1,6 +1,6 @@
-{"/rva":264628,"/size":0,"/vaddr":6442715572,"@id":"??_C@_15CMNDMIPI@?$AAR?$AAA?$AA?$AA@"}
-{"/procedure_size":151,"/rva":43688,"/size":151,"/vaddr":6442494632,"@id":"EtwpCopyInfoToProperties"}
-{"/procedure_size":28,"/rva":192764,"/size":28,"/vaddr":6442643708,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
-{"/rva":258048,"/size":0,"/vaddr":6442708992,"@id":"__guard_check_icall_fptr"}
-{"/rva":255800,"/size":0,"/vaddr":6442706744,"@id":"__imp_RpcBindingSetAuthInfoW"}
-{"/rva":257392,"/size":0,"/vaddr":6442708336,"@id":"__imp_RtlLengthRequiredSid"}
+{"/rva":264644,"/size":0,"/vaddr":6442715588,"@id":"??_C@_15CMNDMIPI@?$AAR?$AAA?$AA?$AA@"}
+{"/procedure_size":151,"/rva":43720,"/size":151,"/vaddr":6442494664,"@id":"EtwpCopyInfoToProperties"}
+{"/procedure_size":28,"/rva":192780,"/size":28,"/vaddr":6442643724,"@id":"LsaEnumerateAccountsWithUserRight$filt$0"}
+{"/rva":258064,"/size":0,"/vaddr":6442709008,"@id":"__guard_check_icall_fptr"}
+{"/rva":255816,"/size":0,"/vaddr":6442706760,"@id":"__imp_RpcBindingSetAuthInfoW"}
+{"/rva":257408,"/size":0,"/vaddr":6442708352,"@id":"__imp_RtlLengthRequiredSid"}

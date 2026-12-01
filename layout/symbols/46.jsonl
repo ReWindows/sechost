@@ -1,5 +1,5 @@
 {"/rva":10976,"/size":0,"/vaddr":6442461920,"@id":"?EtwpPacketToGuid@@YAPEBU_GUID@@PEAU_WMI_TRACE_PACKET@@@Z"}
 {"/rva":12456,"/size":0,"/vaddr":6442463400,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
 {"/rva":348152,"/size":0,"/vaddr":6442799096,"@id":"AnyPackageSid"}
-{"/procedure_size":28,"/rva":104437,"/size":28,"/vaddr":6442555381,"@id":"I_ScSendPnPMessage$filt$0"}
-{"/rva":209016,"/size":808,"/vaddr":6442659960,"@id":"ScCreateAndSetSD"}
+{"/procedure_size":28,"/rva":104469,"/size":28,"/vaddr":6442555413,"@id":"I_ScSendPnPMessage$filt$0"}
+{"/rva":209032,"/size":808,"/vaddr":6442659976,"@id":"ScCreateAndSetSD"}
