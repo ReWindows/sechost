@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":422640,"/size":64,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380852,"/size":48,"@id":"?Reset@?$SH@PEAXVSH_HANDLE@@@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410332,"/size":84,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457076,"/size":80,"@id":"?deleteList@XmlListNode@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182344,"/size":596,"@id":"GtbpDeleteFromSubTree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74672,"/size":144,"@id":"LsaClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424912,"/size":64,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100692,"/size":176,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_645848380@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383124,"/size":48,"@id":"?Reset@?$SH@PEAXVSH_HANDLE@@@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412604,"/size":84,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459348,"/size":80,"@id":"?deleteList@XmlListNode@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184104,"/size":596,"@id":"GtbpDeleteFromSubTree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74816,"/size":144,"@id":"LsaClose"}

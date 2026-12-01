@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165348,"/size":124,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423024,"/size":96,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434976,"/size":160,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310944,"/size":192,"@id":"GetServiceKeyNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":128,"@id":"OpenServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328928,"/size":304,"@id":"OpenTraceFromFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114272,"/size":12,"@id":"`dynamic atexit destructor for 'PredefinedIsolationManifests::m_singleton''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167100,"/size":124,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425296,"/size":96,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437248,"/size":160,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312704,"/size":192,"@id":"GetServiceKeyNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38944,"/size":128,"@id":"OpenServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341776,"/size":304,"@id":"OpenTraceFromFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116080,"/size":12,"@id":"`dynamic atexit destructor for 'PredefinedIsolationManifests::m_singleton''"}

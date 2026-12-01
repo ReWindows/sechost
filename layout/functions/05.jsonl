@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":455616,"/size":64,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111040,"/size":32,"@id":"?GetRuntimeClassName@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440132,"/size":164,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342392,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459488,"/size":156,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363052,"/size":34,"@id":"AuditLookupSubCategoryNameW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100092,"/size":32,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100684,"/size":160,"@id":"wil_details_NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457888,"/size":64,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112848,"/size":32,"@id":"?GetRuntimeClassName@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442404,"/size":164,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332428,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461760,"/size":156,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365324,"/size":34,"@id":"AuditLookupSubCategoryNameW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100220,"/size":36,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103512,"/size":160,"@id":"wil_details_NtUpdateWnfStateData"}

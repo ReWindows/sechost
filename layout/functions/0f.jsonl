@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":455108,"/size":76,"@id":"??1XmlDocument@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50120,"/size":50,"@id":"?EtwpUpdateBufferEntryQpcDelta@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429744,"/size":128,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380288,"/size":48,"@id":"?GetSysColor@WARBIRD_DELAY_LOAD@@YAKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347264,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457192,"/size":40,"@id":"?iteratorReset@XmlNodeSet@@QEAAPEAVXmlNode@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100080,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358504,"/size":128,"@id":"LsapCrClientGetSessionKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86232,"/size":316,"@id":"ScCheckProtocol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457380,"/size":76,"@id":"??1XmlDocument@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50184,"/size":50,"@id":"?EtwpUpdateBufferEntryQpcDelta@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432016,"/size":128,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337456,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459464,"/size":40,"@id":"?iteratorReset@XmlNodeSet@@QEAAPEAVXmlNode@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100208,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360776,"/size":128,"@id":"LsapCrClientGetSessionKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86360,"/size":316,"@id":"ScCheckProtocol"}

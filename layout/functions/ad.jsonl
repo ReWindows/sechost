@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":445904,"/size":48,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308651,"/size":40,"@id":"CreateServiceEx$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310499,"/size":34,"@id":"EnumDependentServicesW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444896,"/size":56,"@id":"LsapCrClearValueToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29004,"/size":48,"@id":"RtlStringCbCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448176,"/size":48,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101720,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_645848380@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310411,"/size":40,"@id":"CreateServiceEx$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312259,"/size":34,"@id":"EnumDependentServicesW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447168,"/size":56,"@id":"LsapCrClearValueToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29068,"/size":48,"@id":"RtlStringCbCopyW"}
