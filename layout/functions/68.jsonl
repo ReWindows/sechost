@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":49412,"/size":588,"@id":"GetNormalizedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184080,"/size":514,"@id":"LsaICLookupSidsWithCreds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79172,"/size":108,"@id":"LsaLookupClientInitializeSidCacheLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203828,"/size":612,"@id":"LsapCrDecryptDataWithAES"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203644,"/size":612,"@id":"LsapCrDecryptDataWithAES"}

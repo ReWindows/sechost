@@ -3,6 +3,6 @@
 {"/rva":138448,"/size":320,"/vaddr":6442589392,"@id":"LookupAccountNameLocalA"}
 {"/rva":166400,"/size":153,"/vaddr":6442617344,"@id":"QueryServiceObjectSecurity"}
 {"/rva":256728,"/size":0,"/vaddr":6442707672,"@id":"__imp_GetOverlappedResult"}
-{"/rva":301408,"/size":0,"/vaddr":6442752352,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":301328,"/size":0,"/vaddr":6442752272,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":102448,"/size":36,"/vaddr":6442553392,"@id":"__security_check_cookie"}
 {"/rva":256680,"/size":0,"/vaddr":6442707624,"@id":"api-ms-win-core-heap-l1-2-0_NULL_THUNK_DATA"}
