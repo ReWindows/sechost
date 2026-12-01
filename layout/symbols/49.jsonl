@@ -1,12 +1,12 @@
 {"/procedure_size":9,"/rva":109152,"/size":9,"/vaddr":6442560096,"@id":"<lambda_8ec8e57f4b031f008e7ad1e1d9567ab2>::<lambda_invoker_cdecl>"}
 {"/rva":506448,"/size":0,"/vaddr":6442957392,"@id":"??_C@_0BJ@NDLOPGCH@NtQuerySystemInformation@"}
-{"/rva":540520,"/size":0,"/vaddr":6442991464,"@id":"??_C@_15PEJIGKFD@?$AA?$DN?$AA?$DN@"}
-{"/rva":407712,"/size":0,"/vaddr":6442858656,"@id":"?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z"}
-{"/rva":410640,"/size":112,"/vaddr":6442861584,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":620432,"/size":0,"/vaddr":6443071376,"@id":"?g_SccClientProcessGuid@@3U_GUID@@A"}
+{"/rva":540536,"/size":0,"/vaddr":6442991480,"@id":"??_C@_15PEJIGKFD@?$AA?$DN?$AA?$DN@"}
+{"/rva":408032,"/size":0,"/vaddr":6442858976,"@id":"?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z"}
+{"/rva":410960,"/size":112,"/vaddr":6442861904,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":620448,"/size":0,"/vaddr":6443071392,"@id":"?g_SccClientProcessGuid@@3U_GUID@@A"}
 {"/rva":24172,"/size":148,"/vaddr":6442475116,"@id":"PLSA_LOOKPR_SERVER_NAME_bind"}
 {"/rva":488160,"/size":0,"/vaddr":6442939104,"@id":"WellKnownSidStringPrefixes"}
-{"/rva":593228,"/size":0,"/vaddr":6443044172,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":593292,"/size":0,"/vaddr":6443044236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":492092,"/size":0,"/vaddr":6442943036,"@id":"__guard_fids_table"}
 {"/rva":489960,"/size":0,"/vaddr":6442940904,"@id":"__imp_AddAccessAllowedAce"}
 {"/rva":489384,"/size":0,"/vaddr":6442940328,"@id":"__imp_RegOpenKeyExW"}
