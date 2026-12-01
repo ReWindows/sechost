@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4572,"/size":500,"@id":"EtwpGenerateLogHeaderForRealtime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181524,"/size":604,"@id":"EtwpSetWmiGuidSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150576,"/size":68,"@id":"GetDigitFromChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105801,"/size":28,"@id":"LsaInternalClientLookupSids$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181556,"/size":604,"@id":"EtwpSetWmiGuidSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150608,"/size":68,"@id":"GetDigitFromChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105881,"/size":28,"@id":"LsaInternalClientLookupSids$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27672,"/size":96,"@id":"LsapLookupVerifyReturnedNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5808,"/size":616,"@id":"ProcessTrace"}

@@ -1,5 +1,5 @@
-{"/procedure_size":28,"/rva":107372,"/size":28,"/vaddr":6442558316,"@id":"ChangeServiceConfig2W$filt$0"}
-{"/rva":139188,"/size":88,"/vaddr":6442590132,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
-{"/procedure_size":28,"/rva":106693,"/size":28,"/vaddr":6442557637,"@id":"QueryServiceConfigW$filt$1"}
-{"/rva":103262,"/size":12,"/vaddr":6442554206,"@id":"RtlLookupFunctionEntry"}
+{"/procedure_size":28,"/rva":107452,"/size":28,"/vaddr":6442558396,"@id":"ChangeServiceConfig2W$filt$0"}
+{"/rva":139220,"/size":88,"/vaddr":6442590164,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
+{"/procedure_size":28,"/rva":106773,"/size":28,"/vaddr":6442557717,"@id":"QueryServiceConfigW$filt$1"}
+{"/rva":103326,"/size":12,"/vaddr":6442554270,"@id":"RtlLookupFunctionEntry"}
 {"/rva":78800,"/size":228,"/vaddr":6442529744,"@id":"SDllBaseInitialize"}

@@ -1,5 +1,6 @@
-{"/rva":91964,"/size":436,"/vaddr":6442542908,"@id":"GetOperatorIndexByName"}
+{"/rva":92028,"/size":436,"/vaddr":6442542972,"@id":"GetOperatorIndexByName"}
 {"/rva":59472,"/size":76,"/vaddr":6442510416,"@id":"I_QueryTagInformation"}
-{"/rva":249808,"/size":0,"/vaddr":6442700752,"@id":"Operators"}
-{"/rva":167264,"/size":140,"/vaddr":6442618208,"@id":"QueryServiceDynamicInformation"}
-{"/rva":251216,"/size":0,"/vaddr":6442702160,"@id":"api-ms-win-core-io-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":255312,"/size":0,"/vaddr":6442706256,"@id":"Operators"}
+{"/rva":167296,"/size":140,"/vaddr":6442618240,"@id":"QueryServiceDynamicInformation"}
+{"/rva":257544,"/size":0,"/vaddr":6442708488,"@id":"__imp_BCryptGenerateSymmetricKey"}
+{"/rva":256736,"/size":0,"/vaddr":6442707680,"@id":"api-ms-win-core-io-l1-1-1_NULL_THUNK_DATA"}

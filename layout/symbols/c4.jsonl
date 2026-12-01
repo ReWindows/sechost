@@ -1,8 +1,8 @@
-{"/rva":260428,"/size":0,"/vaddr":6442711372,"@id":"??_C@_15GANGMFKL@?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":291192,"/size":0,"/vaddr":6442742136,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO?$AA?$AA@"}
-{"/rva":162224,"/size":0,"/vaddr":6442613168,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
+{"/rva":266332,"/size":0,"/vaddr":6442717276,"@id":"??_C@_15GANGMFKL@?$AA?$CF?$AAs?$AA?$AA@"}
+{"/rva":298008,"/size":0,"/vaddr":6442748952,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO?$AA?$AA@"}
+{"/rva":162256,"/size":0,"/vaddr":6442613200,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
 {"/rva":72900,"/size":252,"/vaddr":6442523844,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
-{"/rva":104160,"/size":0,"/vaddr":6442555104,"@id":"EtwpDefaultEventCallback"}
-{"/rva":252888,"/size":0,"/vaddr":6442703832,"@id":"__imp_EtwSendNotification"}
-{"/rva":251344,"/size":0,"/vaddr":6442702288,"@id":"__imp_ResumeThread"}
-{"/rva":252136,"/size":0,"/vaddr":6442703080,"@id":"__imp_WinSqmAddToStream"}
+{"/rva":104224,"/size":0,"/vaddr":6442555168,"@id":"EtwpDefaultEventCallback"}
+{"/rva":258208,"/size":0,"/vaddr":6442709152,"@id":"__imp_EtwSendNotification"}
+{"/rva":256824,"/size":0,"/vaddr":6442707768,"@id":"__imp_ResumeThread"}
+{"/rva":257952,"/size":0,"/vaddr":6442708896,"@id":"__imp_WinSqmAddToStream"}
