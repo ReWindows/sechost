@@ -1,6 +1,6 @@
-{"/procedure_size":79,"/rva":108642,"/size":79,"/vaddr":6442559586,"@id":"EtwpDoBufferCallback$filt$0"}
-{"/rva":65908,"/size":308,"/vaddr":6442516852,"@id":"EtwpGetLastBufferWithMarker"}
-{"/procedure_size":28,"/rva":108761,"/size":28,"/vaddr":6442559705,"@id":"LspReadPrivateData$filt$0"}
+{"/procedure_size":79,"/rva":108658,"/size":79,"/vaddr":6442559602,"@id":"EtwpDoBufferCallback$filt$0"}
+{"/rva":65928,"/size":308,"/vaddr":6442516872,"@id":"EtwpGetLastBufferWithMarker"}
+{"/procedure_size":28,"/rva":108777,"/size":28,"/vaddr":6442559721,"@id":"LspReadPrivateData$filt$0"}
 {"/rva":294256,"/size":0,"/vaddr":6442745200,"@id":"WnfGuid"}
 {"/rva":210272,"/size":0,"/vaddr":6442661216,"@id":"__imp_EqualSid"}
 {"/rva":219456,"/size":0,"/vaddr":6442670400,"@id":"__sz_CRYPTBASE_dll"}

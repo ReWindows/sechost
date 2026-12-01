@@ -1,5 +1,5 @@
 {"/rva":37952,"/size":240,"/vaddr":6442488896,"@id":"LsaLookupManageSidNameMapping"}
 {"/procedure_size":62,"/rva":37176,"/size":62,"/vaddr":6442488120,"@id":"RtlStringLengthWorkerW"}
-{"/procedure_size":28,"/rva":109361,"/size":28,"/vaddr":6442560305,"@id":"StartServiceW$filt$0"}
-{"/rva":82016,"/size":480,"/vaddr":6442532960,"@id":"WaitServiceState"}
+{"/procedure_size":28,"/rva":109377,"/size":28,"/vaddr":6442560321,"@id":"StartServiceW$filt$0"}
+{"/rva":82032,"/size":480,"/vaddr":6442532976,"@id":"WaitServiceState"}
 {"/rva":209088,"/size":0,"/vaddr":6442660032,"@id":"__imp_RpcBindingSetAuthInfoExW"}

@@ -1,8 +1,8 @@
-{"/procedure_size":28,"/rva":165784,"/size":28,"/vaddr":6442616728,"@id":"ChangeServiceConfig2A$filt$0"}
+{"/procedure_size":28,"/rva":165800,"/size":28,"/vaddr":6442616744,"@id":"ChangeServiceConfig2A$filt$0"}
 {"/rva":49628,"/size":96,"/vaddr":6442500572,"@id":"EtwpCalculateMaxStreams"}
-{"/rva":159792,"/size":60,"/vaddr":6442610736,"@id":"LocalGetStringForCondition"}
-{"/procedure_size":28,"/rva":109755,"/size":28,"/vaddr":6442560699,"@id":"OpenServiceW$filt$0"}
-{"/procedure_size":215,"/rva":76364,"/size":215,"/vaddr":6442527308,"@id":"ResolveCfgmgr32Imports"}
+{"/rva":159808,"/size":60,"/vaddr":6442610752,"@id":"LocalGetStringForCondition"}
+{"/procedure_size":28,"/rva":109771,"/size":28,"/vaddr":6442560715,"@id":"OpenServiceW$filt$0"}
+{"/procedure_size":215,"/rva":76380,"/size":215,"/vaddr":6442527324,"@id":"ResolveCfgmgr32Imports"}
 {"/rva":325360,"/size":0,"/vaddr":6442776304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":208984,"/size":0,"/vaddr":6442659928,"@id":"__imp_RpcBindingFromStringBindingW"}
 {"/rva":211440,"/size":0,"/vaddr":6442662384,"@id":"__imp_RtlAddAuditAccessObjectAce"}

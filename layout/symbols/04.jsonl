@@ -1,7 +1,7 @@
 {"/rva":213888,"/size":0,"/vaddr":6442664832,"@id":"??_C@_0BL@BPJLCNBF@CM_Unregister_Notification?$AA@"}
 {"/rva":230952,"/size":0,"/vaddr":6442681896,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI?$AA?$AA@"}
 {"/rva":213992,"/size":0,"/vaddr":6442664936,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?$AA@"}
-{"/procedure_size":28,"/rva":108196,"/size":28,"/vaddr":6442559140,"@id":"LsaLookupGetDomainInfo$filt$0"}
-{"/rva":207500,"/size":432,"/vaddr":6442658444,"@id":"ScCreateStartEventSD"}
-{"/procedure_size":125,"/rva":73928,"/size":125,"/vaddr":6442524872,"@id":"ScGetClientProcessIdentifier"}
+{"/procedure_size":28,"/rva":108212,"/size":28,"/vaddr":6442559156,"@id":"LsaLookupGetDomainInfo$filt$0"}
+{"/rva":207532,"/size":432,"/vaddr":6442658476,"@id":"ScCreateStartEventSD"}
+{"/procedure_size":125,"/rva":73944,"/size":125,"/vaddr":6442524888,"@id":"ScGetClientProcessIdentifier"}
 {"/rva":210496,"/size":0,"/vaddr":6442661440,"@id":"__imp_RtlReleaseSRWLockShared"}

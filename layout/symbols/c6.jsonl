@@ -1,5 +1,5 @@
 {"/rva":346160,"/size":0,"/vaddr":6442797104,"@id":"?g_pszAppName@@3REBGEB"}
 {"/rva":294464,"/size":0,"/vaddr":6442745408,"@id":"EventTraceGuid"}
-{"/rva":103184,"/size":188,"/vaddr":6442554128,"@id":"GetServiceKeyNameW"}
-{"/rva":85072,"/size":160,"/vaddr":6442536016,"@id":"OpenServiceW"}
+{"/rva":103200,"/size":188,"/vaddr":6442554144,"@id":"GetServiceKeyNameW"}
+{"/rva":85088,"/size":160,"/vaddr":6442536032,"@id":"OpenServiceW"}
 {"/rva":209120,"/size":0,"/vaddr":6442660064,"@id":"__imp_RpcSmDestroyClientContext"}

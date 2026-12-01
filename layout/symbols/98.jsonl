@@ -1,9 +1,9 @@
 {"/rva":296880,"/size":0,"/vaddr":6442747824,"@id":"??_C@_1M@OGLPPGPN@?$AA?$CF?$AAI?$AA6?$AA4?$AAu?$AA?$AA@"}
-{"/rva":87164,"/size":0,"/vaddr":6442538108,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
+{"/rva":87180,"/size":0,"/vaddr":6442538124,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
 {"/rva":52808,"/size":44,"/vaddr":6442503752,"@id":"EtwpPacketToGuid"}
 {"/rva":37936,"/size":16,"/vaddr":6442488880,"@id":"FreeTransientObjectSecurityDescriptor"}
 {"/rva":294016,"/size":0,"/vaddr":6442744960,"@id":"HypervisorTraceGuid"}
 {"/rva":10040,"/size":124,"/vaddr":6442460984,"@id":"ScAddWStrToWStrArray"}
-{"/procedure_size":486,"/rva":74984,"/size":486,"/vaddr":6442525928,"@id":"ScNotifyServiceStatusChangeLight"}
+{"/procedure_size":486,"/rva":75000,"/size":486,"/vaddr":6442525944,"@id":"ScNotifyServiceStatusChangeLight"}
 {"/rva":325380,"/size":0,"/vaddr":6442776324,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":209240,"/size":0,"/vaddr":6442660184,"@id":"__imp__errno"}

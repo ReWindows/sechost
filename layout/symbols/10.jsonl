@@ -1,10 +1,10 @@
-{"/procedure_size":28,"/rva":197260,"/size":28,"/vaddr":6442648204,"@id":"AuditEnumerateSubCategories$filt$0"}
+{"/procedure_size":28,"/rva":197292,"/size":28,"/vaddr":6442648236,"@id":"AuditEnumerateSubCategories$filt$0"}
 {"/rva":35204,"/size":36,"/vaddr":6442486148,"@id":"BaseSetLastNTError"}
-{"/rva":201840,"/size":75,"/vaddr":6442652784,"@id":"CredProfileLoaded"}
-{"/rva":202544,"/size":283,"/vaddr":6442653488,"@id":"CredReadDomainCredentialsA"}
-{"/procedure_size":53,"/rva":71072,"/size":53,"/vaddr":6442522016,"@id":"DeferredUnregisterCallback"}
-{"/rva":180624,"/size":1148,"/vaddr":6442631568,"@id":"EtwpGetLogicalDiskRecord"}
-{"/rva":96976,"/size":88,"/vaddr":6442547920,"@id":"LsaLookupClientDeleteSidCache"}
+{"/rva":201872,"/size":75,"/vaddr":6442652816,"@id":"CredProfileLoaded"}
+{"/rva":202576,"/size":283,"/vaddr":6442653520,"@id":"CredReadDomainCredentialsA"}
+{"/procedure_size":53,"/rva":71088,"/size":53,"/vaddr":6442522032,"@id":"DeferredUnregisterCallback"}
+{"/rva":180648,"/size":1148,"/vaddr":6442631592,"@id":"EtwpGetLogicalDiskRecord"}
+{"/rva":96992,"/size":88,"/vaddr":6442547936,"@id":"LsaLookupClientDeleteSidCache"}
 {"/rva":210584,"/size":0,"/vaddr":6442661528,"@id":"__imp_DbgPrintEx"}
 {"/rva":210248,"/size":0,"/vaddr":6442661192,"@id":"__imp_IsWow64Process"}
 {"/rva":299496,"/size":0,"/vaddr":6442750440,"@id":"__pfnDliFailureHook2"}

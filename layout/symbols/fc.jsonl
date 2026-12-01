@@ -1,5 +1,5 @@
-{"/rva":199104,"/size":214,"/vaddr":6442650048,"@id":"AuditpQueryGlobalSacl"}
+{"/rva":199136,"/size":214,"/vaddr":6442650080,"@id":"AuditpQueryGlobalSacl"}
 {"/rva":52624,"/size":184,"/vaddr":6442503568,"@id":"EtwpCalculateCurrentTime"}
 {"/rva":41320,"/size":32,"/vaddr":6442492264,"@id":"EtwpCheckFlagExtensions"}
-{"/procedure_size":255,"/rva":70272,"/size":255,"/vaddr":6442521216,"@id":"ScNotifyServiceStatusChangeCallback"}
+{"/procedure_size":255,"/rva":70288,"/size":255,"/vaddr":6442521232,"@id":"ScNotifyServiceStatusChangeCallback"}
 {"/rva":325120,"/size":0,"/vaddr":6442776064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}

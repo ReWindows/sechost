@@ -1,8 +1,8 @@
 {"/rva":213040,"/size":0,"/vaddr":6442663984,"@id":"??_C@_1CM@HLINPMPE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAT?$AAe?$AAm?$AAp?$AAl?$AAa?$AAt?$AAe?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
 {"/rva":343928,"/size":0,"/vaddr":6442794872,"@id":"?SccCritsec_DEBUG@@3U_RTL_CRITICAL_SECTION_DEBUG@@A"}
-{"/rva":200224,"/size":284,"/vaddr":6442651168,"@id":"CredEnumerateA"}
-{"/rva":204432,"/size":112,"/vaddr":6442655376,"@id":"CredMarshalCredentialA"}
+{"/rva":200256,"/size":284,"/vaddr":6442651200,"@id":"CredEnumerateA"}
+{"/rva":204464,"/size":112,"/vaddr":6442655408,"@id":"CredMarshalCredentialA"}
 {"/rva":37348,"/size":588,"/vaddr":6442488292,"@id":"GetNormalizedObjectPath"}
-{"/rva":192896,"/size":514,"/vaddr":6442643840,"@id":"LsaICLookupSidsWithCreds"}
-{"/rva":96868,"/size":108,"/vaddr":6442547812,"@id":"LsaLookupClientInitializeSidCacheLock"}
+{"/rva":192928,"/size":514,"/vaddr":6442643872,"@id":"LsaICLookupSidsWithCreds"}
+{"/rva":96884,"/size":108,"/vaddr":6442547828,"@id":"LsaLookupClientInitializeSidCacheLock"}
 {"/rva":344184,"/size":0,"/vaddr":6442795128,"@id":"g_hIdpCacheChangeEvent"}
