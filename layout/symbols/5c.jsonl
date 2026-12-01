@@ -1,11 +1,10 @@
-{"/rva":554552,"/size":0,"/vaddr":6443005496,"@id":"??_C@_1CG@DCACNGF@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAM?$AAu?$AAt?$AAe?$AAx@"}
-{"/rva":566696,"/size":0,"/vaddr":6443017640,"@id":"??_C@_1DC@GBBBEHPH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAO?$AAp?$AAe?$AAn?$AAP?$AAr?$AAo?$AAc?$AAe@"}
+{"/rva":554808,"/size":0,"/vaddr":6443005752,"@id":"??_C@_1CG@DCACNGF@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAM?$AAu?$AAt?$AAe?$AAx@"}
+{"/rva":566952,"/size":0,"/vaddr":6443017896,"@id":"??_C@_1DC@GBBBEHPH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAO?$AAp?$AAe?$AAn?$AAP?$AAr?$AAo?$AAc?$AAe@"}
 {"/rva":411008,"/size":64,"/vaddr":6442861952,"@id":"??_G?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":368400,"/size":48,"/vaddr":6442819344,"@id":"?DeleteDC@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@@Z"}
 {"/rva":61376,"/size":68,"/vaddr":6442512320,"@id":"?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z"}
 {"/rva":445572,"/size":136,"/vaddr":6442896516,"@id":"?construct@XmlDocument@@SAPEAV1@XZ"}
 {"/rva":628936,"/size":0,"/vaddr":6443079880,"@id":"?g_moduleFailureReportFlags@wil@@3W4WilFailureReportFlags@@A"}
 {"/rva":353232,"/size":112,"/vaddr":6442804176,"@id":"AuditSetSystemPolicy"}
 {"/procedure_size":5,"/rva":38864,"/size":5,"/vaddr":6442489808,"@id":"PLSA_LOOKPR_SERVER_NAME_bind_XFG"}
-{"/rva":502376,"/size":0,"/vaddr":6442953320,"@id":"__imp_EtwpGetCpuSpeed"}
-{"/rva":501960,"/size":0,"/vaddr":6442952904,"@id":"__imp_RtlDeleteCriticalSection"}
+{"/rva":502616,"/size":0,"/vaddr":6442953560,"@id":"__imp_EtwpGetCpuSpeed"}
+{"/rva":502200,"/size":0,"/vaddr":6442953144,"@id":"__imp_RtlDeleteCriticalSection"}

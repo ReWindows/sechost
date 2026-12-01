@@ -1,7 +1,7 @@
-{"/rva":497736,"/size":0,"/vaddr":6442948680,"@id":"??_7?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@6B@"}
-{"/rva":506412,"/size":0,"/vaddr":6442957356,"@id":"??_C@_15EGPOFAKI@?$AAF?$AAL@"}
-{"/rva":506396,"/size":0,"/vaddr":6442957340,"@id":"??_C@_15FCDDCLFG@?$AAX?$AAU@"}
-{"/rva":565176,"/size":0,"/vaddr":6443016120,"@id":"??_C@_19DHKNKHAD@?$AAT?$AAe?$AAx?$AAt@"}
+{"/rva":497976,"/size":0,"/vaddr":6442948920,"@id":"??_7?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@6B@"}
+{"/rva":506652,"/size":0,"/vaddr":6442957596,"@id":"??_C@_15EGPOFAKI@?$AAF?$AAL@"}
+{"/rva":506636,"/size":0,"/vaddr":6442957580,"@id":"??_C@_15FCDDCLFG@?$AAX?$AAU@"}
+{"/rva":565432,"/size":0,"/vaddr":6443016376,"@id":"??_C@_19DHKNKHAD@?$AAT?$AAe?$AAx?$AAt@"}
 {"/rva":411712,"/size":0,"/vaddr":6442862656,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":623492,"/size":0,"/vaddr":6443074436,"@id":"?EtwpTracelogHandleNumber@@3KA"}
 {"/rva":429744,"/size":120,"/vaddr":6442880688,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
@@ -10,8 +10,8 @@
 {"/rva":7584,"/size":108,"/vaddr":6442458528,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/rva":121776,"/size":144,"/vaddr":6442572720,"@id":"CredpEncodeCredential"}
 {"/rva":38592,"/size":144,"/vaddr":6442489536,"@id":"OpenSCManagerA"}
-{"/rva":502336,"/size":0,"/vaddr":6442953280,"@id":"__imp_NtSetSystemInformation"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"__imp_NtSetSystemInformation"}
 {"/rva":97723,"/size":18,"/vaddr":6442548667,"@id":"__imp_load_CreateAppContainerProfile"}
 {"/rva":99316,"/size":18,"/vaddr":6442550260,"@id":"__imp_load_RpcSsGetContextBinding"}
 {"/rva":97019,"/size":18,"/vaddr":6442547963,"@id":"__imp_load_UuidFromStringW"}
-{"/rva":500728,"/size":0,"/vaddr":6442951672,"@id":"api-ms-win-core-memory-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":500968,"/size":0,"/vaddr":6442951912,"@id":"api-ms-win-core-memory-l1-1-0_NULL_THUNK_DATA"}

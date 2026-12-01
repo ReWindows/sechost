@@ -1,11 +1,10 @@
 {"/rva":401688,"/size":444,"/vaddr":6442852632,"@id":"??$Write@U?$_tlgWrapSz@G@@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@33333@Z"}
 {"/rva":408484,"/size":28,"/vaddr":6442859428,"@id":"??0?$ReentrancyGuard@$0A@@detail@XWinRT@@QEAA@ZZ"}
-{"/rva":541664,"/size":0,"/vaddr":6442992608,"@id":"??_C@_15EKKGGDNK@?$AAK?$AAR@"}
-{"/rva":513088,"/size":0,"/vaddr":6442964032,"@id":"??_C@_1EG@DKDFBANN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAv?$AAe?$AAn@"}
+{"/rva":541968,"/size":0,"/vaddr":6442992912,"@id":"??_C@_15EKKGGDNK@?$AAK?$AAR@"}
+{"/rva":513328,"/size":0,"/vaddr":6442964272,"@id":"??_C@_1EG@DKDFBANN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAe?$AAv?$AAe?$AAn@"}
 {"/rva":444720,"/size":0,"/vaddr":6442895664,"@id":"??_EXmlText@@UEAAPEAXI@Z"}
 {"/rva":156964,"/size":40,"/vaddr":6442607908,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
 {"/rva":325444,"/size":372,"/vaddr":6442776388,"@id":"?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":94160,"/size":16,"/vaddr":6442545104,"@id":"?GdiGradientFill@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@PEAU_TRIVERTEX@@KPEAXKK@Z"}
 {"/rva":628904,"/size":0,"/vaddr":6443079848,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
 {"/procedure_size":34,"/rva":355205,"/size":34,"/vaddr":6442806149,"@id":"CredEnumerateA$filt$0"}
 {"/procedure_size":34,"/rva":357767,"/size":34,"/vaddr":6442808711,"@id":"CredReadA$filt$0"}
@@ -14,4 +13,4 @@
 {"/rva":75876,"/size":76,"/vaddr":6442526820,"@id":"MitigationPolicyInitialize"}
 {"/rva":322768,"/size":32,"/vaddr":6442773712,"@id":"StopTraceW"}
 {"/rva":322800,"/size":1947,"/vaddr":6442773744,"@id":"TraceSetInformation"}
-{"/rva":501152,"/size":0,"/vaddr":6442952096,"@id":"__imp_ReleaseSRWLockExclusive"}
+{"/rva":501392,"/size":0,"/vaddr":6442952336,"@id":"__imp_ReleaseSRWLockExclusive"}

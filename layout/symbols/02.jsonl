@@ -2,9 +2,9 @@
 {"/procedure_size":40,"/rva":298275,"/size":40,"/vaddr":6442749219,"@id":"CreateServiceEx$filt$1"}
 {"/procedure_size":125,"/rva":39444,"/size":125,"/vaddr":6442490388,"@id":"ScProcessServiceHandleClose"}
 {"/rva":100000,"/size":160,"/vaddr":6442550944,"@id":"__GSHandlerCheck_SEH"}
-{"/rva":501536,"/size":0,"/vaddr":6442952480,"@id":"__imp_CreateRestrictedToken"}
+{"/rva":501776,"/size":0,"/vaddr":6442952720,"@id":"__imp_CreateRestrictedToken"}
 {"/rva":651344,"/size":0,"/vaddr":6443102288,"@id":"__imp_RpcBindingCreateW"}
-{"/rva":501736,"/size":0,"/vaddr":6442952680,"@id":"__imp_RtlEqualSid"}
-{"/rva":500136,"/size":0,"/vaddr":6442951080,"@id":"__imp_wcsnlen"}
+{"/rva":501976,"/size":0,"/vaddr":6442952920,"@id":"__imp_RtlEqualSid"}
+{"/rva":500376,"/size":0,"/vaddr":6442951320,"@id":"__imp_wcsnlen"}
 {"/rva":96528,"/size":22,"/vaddr":6442547472,"@id":"_guard_check_icall_nop"}
 {"/rva":627848,"/size":0,"/vaddr":6443078792,"@id":"gbLsaLookupSucceeded"}
