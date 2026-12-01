@@ -1,11 +1,11 @@
-{"/rva":557472,"/size":0,"/vaddr":6443008416,"@id":"??_C@_1BE@PJHKNDNO@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
-{"/rva":557776,"/size":0,"/vaddr":6443008720,"@id":"??_C@_1BK@MMBBMFOB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAa?$AAn?$AAd?$AA?5?$AAs?$AAi?$AAd?$AA?$AA@"}
-{"/rva":414608,"/size":0,"/vaddr":6442865552,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":421232,"/size":172,"/vaddr":6442872176,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":557584,"/size":0,"/vaddr":6443008528,"@id":"??_C@_1BE@PJHKNDNO@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?$AA@"}
+{"/rva":557888,"/size":0,"/vaddr":6443008832,"@id":"??_C@_1BK@MMBBMFOB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAa?$AAn?$AAd?$AA?5?$AAs?$AAi?$AAd?$AA?$AA@"}
+{"/rva":415504,"/size":0,"/vaddr":6442866448,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":422128,"/size":172,"/vaddr":6442873072,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
 {"/rva":444880,"/size":0,"/vaddr":6442895824,"@id":"EtwpGuidMap"}
 {"/rva":45424,"/size":320,"/vaddr":6442496368,"@id":"I_ScSendPnPMessage"}
 {"/rva":93988,"/size":92,"/vaddr":6442544932,"@id":"LsaLookupInitialize"}
 {"/rva":109840,"/size":256,"/vaddr":6442560784,"@id":"LsaQueryInformationPolicy"}
-{"/rva":588808,"/size":0,"/vaddr":6443039752,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":589040,"/size":0,"/vaddr":6443039984,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":493960,"/size":0,"/vaddr":6442944904,"@id":"__imp_VirtualFreeEx"}
 {"/procedure_size":32,"/rva":83720,"/size":32,"/vaddr":6442534664,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
