@@ -3,9 +3,9 @@
 {"/rva":632856,"/size":0,"/vaddr":6443083800,"@id":"?EtwpEventCallbackList@@3U_LIST_ENTRY@@A"}
 {"/rva":312544,"/size":136,"/vaddr":6442763488,"@id":"?ScClientInitLegacyBindTlsSlot@@YAKXZ"}
 {"/rva":535760,"/size":0,"/vaddr":6442986704,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_6@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":434636,"/size":124,"/vaddr":6442885580,"@id":"?eatWhitespace@XmlInputBuffer@@QEAAXXZ"}
-{"/procedure_size":34,"/rva":450283,"/size":34,"/vaddr":6442901227,"@id":"AuditQuerySystemPolicy$filt$0"}
-{"/rva":376160,"/size":400,"/vaddr":6442827104,"@id":"CredProtectEx"}
+{"/rva":434652,"/size":124,"/vaddr":6442885596,"@id":"?eatWhitespace@XmlInputBuffer@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":450299,"/size":34,"/vaddr":6442901243,"@id":"AuditQuerySystemPolicy$filt$0"}
+{"/rva":376176,"/size":400,"/vaddr":6442827120,"@id":"CredProtectEx"}
 {"/rva":65216,"/size":2448,"/vaddr":6442516160,"@id":"LocalConvertSDToStringSD_Rev1"}
 {"/rva":309008,"/size":112,"/vaddr":6442759952,"@id":"StartServiceA"}
 {"/rva":512488,"/size":0,"/vaddr":6442963432,"@id":"__imp_RtlAbsoluteToSelfRelativeSD"}

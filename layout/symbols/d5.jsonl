@@ -1,4 +1,4 @@
-{"/rva":406768,"/size":76,"/vaddr":6442857712,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@1@0@Z"}
+{"/rva":406784,"/size":76,"/vaddr":6442857728,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@1@0@Z"}
 {"/rva":175032,"/size":32,"/vaddr":6442625976,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":528448,"/size":0,"/vaddr":6442979392,"@id":"??_C@_15KLKFDJD@?$AAG?$AAW@"}
 {"/rva":575376,"/size":0,"/vaddr":6443026320,"@id":"??_C@_1FI@EECIGOAM@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi@"}
@@ -6,12 +6,12 @@
 {"/rva":167692,"/size":100,"/vaddr":6442618636,"@id":"?EtwpDoBufferCallback2@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":177528,"/size":52,"/vaddr":6442628472,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
 {"/rva":166792,"/size":44,"/vaddr":6442617736,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/procedure_size":34,"/rva":450475,"/size":34,"/vaddr":6442901419,"@id":"CredDeleteA$filt$0"}
-{"/rva":380400,"/size":192,"/vaddr":6442831344,"@id":"CredpMarshalChar"}
+{"/procedure_size":34,"/rva":450491,"/size":34,"/vaddr":6442901435,"@id":"CredDeleteA$filt$0"}
+{"/rva":380416,"/size":192,"/vaddr":6442831360,"@id":"CredpMarshalChar"}
 {"/rva":189760,"/size":260,"/vaddr":6442640704,"@id":"GtbpAllocateLeafAndNodes"}
 {"/rva":197772,"/size":52,"/vaddr":6442648716,"@id":"IsLegalAttributeChar2"}
 {"/rva":184816,"/size":156,"/vaddr":6442635760,"@id":"LsaLookupClientCacheEntryAlreadyExists"}
-{"/procedure_size":34,"/rva":450283,"/size":34,"/vaddr":6442901227,"@id":"LsapSetSecretAes$filt$0"}
+{"/procedure_size":34,"/rva":450299,"/size":34,"/vaddr":6442901243,"@id":"LsapSetSecretAes$filt$0"}
 {"/rva":160672,"/size":20,"/vaddr":6442611616,"@id":"SC_MIDL_user_free"}
 {"/rva":170132,"/size":264,"/vaddr":6442621076,"@id":"__DllMainCRTStartup"}
-{"/procedure_size":34,"/rva":448178,"/size":34,"/vaddr":6442899122,"@id":"`ScProcessServiceHandleClose'::`1'::filt$1"}
+{"/procedure_size":34,"/rva":448194,"/size":34,"/vaddr":6442899138,"@id":"`ScProcessServiceHandleClose'::`1'::filt$1"}

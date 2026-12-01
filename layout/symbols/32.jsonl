@@ -2,13 +2,13 @@
 {"/rva":574640,"/size":0,"/vaddr":6443025584,"@id":"??_C@_1DI@IMODMOEB@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAo?$AAn?$AAv?$AAe?$AAr?$AAt?$AAS?$AAi@"}
 {"/rva":149424,"/size":232,"/vaddr":6442600368,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
 {"/rva":535784,"/size":0,"/vaddr":6442986728,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_3@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/procedure_size":34,"/rva":448096,"/size":34,"/vaddr":6442899040,"@id":"CloseServiceHandle$filt$0"}
-{"/rva":370512,"/size":384,"/vaddr":6442821456,"@id":"CredBackupCredentials"}
+{"/procedure_size":34,"/rva":448112,"/size":34,"/vaddr":6442899056,"@id":"CloseServiceHandle$filt$0"}
+{"/rva":370528,"/size":384,"/vaddr":6442821472,"@id":"CredBackupCredentials"}
 {"/rva":304896,"/size":128,"/vaddr":6442755840,"@id":"GetSharedServiceDirectory"}
-{"/procedure_size":34,"/rva":450927,"/size":34,"/vaddr":6442901871,"@id":"QueryServiceConfigA$filt$1"}
+{"/procedure_size":34,"/rva":450943,"/size":34,"/vaddr":6442901887,"@id":"QueryServiceConfigA$filt$1"}
 {"/rva":58624,"/size":416,"/vaddr":6442509568,"@id":"QueryUserServiceName"}
 {"/rva":170658,"/size":12,"/vaddr":6442621602,"@id":"RtlCaptureContext"}
 {"/rva":194544,"/size":624,"/vaddr":6442645488,"@id":"SddlAddAccessFilterAce"}
-{"/rva":644912,"/size":0,"/vaddr":6443095856,"@id":"WorldSid"}
+{"/rva":644920,"/size":0,"/vaddr":6443095864,"@id":"WorldSid"}
 {"/rva":512304,"/size":0,"/vaddr":6442963248,"@id":"__imp_RtlValidSid"}
 {"/rva":523936,"/size":0,"/vaddr":6442974880,"@id":"__sz_api_ms_win_core_com_l1_1_0_dll"}

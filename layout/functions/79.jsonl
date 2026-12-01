@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176240,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347120,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440016,"/size":428,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440032,"/size":428,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40608,"/size":1968,"@id":"ControlTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374432,"/size":224,"@id":"CredWriteDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360924,"/size":284,"@id":"LsaRetrievePrivateDataAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374448,"/size":224,"@id":"CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360940,"/size":284,"@id":"LsaRetrievePrivateDataAes"}

@@ -1,11 +1,11 @@
 {"/rva":319304,"/size":176,"/vaddr":6442770248,"@id":"??$_PushBackOne2@AEBQEBU_WMI_BUFFER_HEADER@@@?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@AEAA_NAEBQEBU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":528416,"/size":0,"/vaddr":6442979360,"@id":"??_C@_15JMMBCOHI@?$AAW?$AAO@"}
-{"/rva":416376,"/size":424,"/vaddr":6442867320,"@id":"?CreateAcProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/rva":416392,"/size":424,"/vaddr":6442867336,"@id":"?CreateAcProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":643816,"/size":0,"/vaddr":6443094760,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@_EEA"}
-{"/rva":645200,"/size":0,"/vaddr":6443096144,"@id":"?id@?$num_put@DV?$back_insert_iterator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@@std@@2V0locale@2@A"}
-{"/procedure_size":34,"/rva":450435,"/size":34,"/vaddr":6442901379,"@id":"CredRestoreCredentials$filt$0"}
-{"/procedure_size":34,"/rva":451159,"/size":34,"/vaddr":6442902103,"@id":"LsaRetrievePrivateData_Old$filt$1"}
-{"/rva":644868,"/size":0,"/vaddr":6443095812,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUhvxfirgbUrhlozgrlmUoryUrhlozgrlmklorxbUlyquivUznwGEUrhlozgrlmkxsOlyq@IsolationPolicy"}
+{"/rva":645208,"/size":0,"/vaddr":6443096152,"@id":"?id@?$num_put@DV?$back_insert_iterator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@@std@@2V0locale@2@A"}
+{"/procedure_size":34,"/rva":450451,"/size":34,"/vaddr":6442901395,"@id":"CredRestoreCredentials$filt$0"}
+{"/procedure_size":34,"/rva":451175,"/size":34,"/vaddr":6442902119,"@id":"LsaRetrievePrivateData_Old$filt$1"}
+{"/rva":644876,"/size":0,"/vaddr":6443095820,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUhvxfirgbUrhlozgrlmUoryUrhlozgrlmklorxbUlyquivUznwGEUrhlozgrlmkxsOlyq@IsolationPolicy"}
 {"/rva":511648,"/size":0,"/vaddr":6442962592,"@id":"__imp_InitializeCriticalSectionEx"}
 {"/rva":510904,"/size":0,"/vaddr":6442961848,"@id":"__imp__initterm_e"}
 {"/rva":171771,"/size":18,"/vaddr":6442622715,"@id":"__imp_load_SystemFunction041"}

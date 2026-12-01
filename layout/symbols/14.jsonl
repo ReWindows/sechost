@@ -2,9 +2,9 @@
 {"/rva":528792,"/size":0,"/vaddr":6442979736,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
 {"/rva":28032,"/size":608,"/vaddr":6442478976,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":177580,"/size":96,"/vaddr":6442628524,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/rva":382412,"/size":0,"/vaddr":6442833356,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
+{"/rva":382428,"/size":0,"/vaddr":6442833372,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
 {"/rva":191048,"/size":172,"/vaddr":6442641992,"@id":"GtbpGetSubTreeOfElement"}
-{"/procedure_size":34,"/rva":450283,"/size":34,"/vaddr":6442901227,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/procedure_size":34,"/rva":450299,"/size":34,"/vaddr":6442901243,"@id":"LsaEnumerateAccountRights$filt$0"}
 {"/rva":512064,"/size":0,"/vaddr":6442963008,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":511696,"/size":0,"/vaddr":6442962640,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":513144,"/size":0,"/vaddr":6442964088,"@id":"__imp_RtlAllocateAndInitializeSid"}

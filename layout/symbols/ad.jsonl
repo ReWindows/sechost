@@ -1,8 +1,8 @@
 {"/rva":528440,"/size":0,"/vaddr":6442979384,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
 {"/rva":528496,"/size":0,"/vaddr":6442979440,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
-{"/rva":433456,"/size":0,"/vaddr":6442884400,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
-{"/procedure_size":40,"/rva":450767,"/size":40,"/vaddr":6442901711,"@id":"CreateServiceEx$filt$2"}
-{"/procedure_size":34,"/rva":450853,"/size":34,"/vaddr":6442901797,"@id":"EnumDependentServicesW$filt$0"}
-{"/rva":428256,"/size":60,"/vaddr":6442879200,"@id":"LsapCrClearValueToUnicode"}
+{"/rva":433472,"/size":0,"/vaddr":6442884416,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
+{"/procedure_size":40,"/rva":450783,"/size":40,"/vaddr":6442901727,"@id":"CreateServiceEx$filt$2"}
+{"/procedure_size":34,"/rva":450869,"/size":34,"/vaddr":6442901813,"@id":"EnumDependentServicesW$filt$0"}
+{"/rva":428272,"/size":60,"/vaddr":6442879216,"@id":"LsapCrClearValueToUnicode"}
 {"/rva":168740,"/size":64,"/vaddr":6442619684,"@id":"RtlStringCbCopyW"}
 {"/rva":173448,"/size":18,"/vaddr":6442624392,"@id":"__imp_load_BCryptDestroyHash"}

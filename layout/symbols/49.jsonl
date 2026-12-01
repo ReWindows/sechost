@@ -1,10 +1,10 @@
 {"/procedure_size":9,"/rva":173552,"/size":9,"/vaddr":6442624496,"@id":"<lambda_8ec8e57f4b031f008e7ad1e1d9567ab2>::<lambda_invoker_cdecl>"}
 {"/rva":570512,"/size":0,"/vaddr":6443021456,"@id":"??_C@_0BJ@NDLOPGCH@NtQuerySystemInformation@"}
 {"/rva":522584,"/size":0,"/vaddr":6442973528,"@id":"??_C@_15PEJIGKFD@?$AA?$DN?$AA?$DN@"}
-{"/rva":422320,"/size":96,"/vaddr":6442873264,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":422336,"/size":96,"/vaddr":6442873280,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":325472,"/size":228,"/vaddr":6442776416,"@id":"?_SetCapacity@?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@AEAA_N_K@Z"}
 {"/rva":644744,"/size":0,"/vaddr":6443095688,"@id":"?g_SccClientProcessGuid@@3U_GUID@@A"}
-{"/rva":644936,"/size":0,"/vaddr":6443095880,"@id":"?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
+{"/rva":644944,"/size":0,"/vaddr":6443095888,"@id":"?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
 {"/rva":123120,"/size":168,"/vaddr":6442574064,"@id":"PLSA_LOOKPR_SERVER_NAME_bind"}
 {"/rva":462640,"/size":0,"/vaddr":6442913584,"@id":"WellKnownSidStringPrefixes"}
 {"/rva":616600,"/size":0,"/vaddr":6443067544,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
