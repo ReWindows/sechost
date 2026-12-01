@@ -1,9 +1,9 @@
-{"/rva":27840,"/size":192,"/vaddr":6442478784,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":340156,"/size":404,"/vaddr":6442791100,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
-{"/rva":137612,"/size":164,"/vaddr":6442588556,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
-{"/rva":179184,"/size":168,"/vaddr":6442630128,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":389884,"/size":2328,"/vaddr":6442840828,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
-{"/rva":402428,"/size":56,"/vaddr":6442853372,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
-{"/rva":362144,"/size":172,"/vaddr":6442813088,"@id":"LsaStorePrivateData"}
-{"/rva":365516,"/size":264,"/vaddr":6442816460,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
-{"/procedure_size":12,"/rva":8960,"/size":12,"/vaddr":6442459904,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/rva":102224,"/size":192,"/vaddr":6442553168,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":339148,"/size":404,"/vaddr":6442790092,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
+{"/rva":25132,"/size":216,"/vaddr":6442476076,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
+{"/rva":178176,"/size":168,"/vaddr":6442629120,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/rva":399772,"/size":2328,"/vaddr":6442850716,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/rva":412316,"/size":56,"/vaddr":6442863260,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":372032,"/size":172,"/vaddr":6442822976,"@id":"LsaStorePrivateData"}
+{"/rva":375404,"/size":264,"/vaddr":6442826348,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/procedure_size":12,"/rva":9008,"/size":12,"/vaddr":6442459952,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

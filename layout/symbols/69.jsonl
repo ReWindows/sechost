@@ -1,7 +1,7 @@
-{"/rva":528360,"/size":0,"/vaddr":6442979304,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
-{"/rva":23488,"/size":640,"/vaddr":6442474432,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":411340,"/size":348,"/vaddr":6442862284,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
-{"/procedure_size":40,"/rva":450617,"/size":40,"/vaddr":6442901561,"@id":"CreateServiceW$filt$1"}
-{"/rva":378152,"/size":792,"/vaddr":6442829096,"@id":"CredpDecodeSecretEx"}
-{"/procedure_size":35,"/rva":449368,"/size":35,"/vaddr":6442900312,"@id":"TraceQueryInformation$fin$1"}
-{"/rva":664024,"/size":0,"/vaddr":6443114968,"@id":"__imp_BCryptSetProperty"}
+{"/rva":536600,"/size":0,"/vaddr":6442987544,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
+{"/rva":23584,"/size":640,"/vaddr":6442474528,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/rva":421228,"/size":348,"/vaddr":6442872172,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/procedure_size":40,"/rva":460505,"/size":40,"/vaddr":6442911449,"@id":"CreateServiceW$filt$1"}
+{"/rva":388040,"/size":792,"/vaddr":6442838984,"@id":"CredpDecodeSecretEx"}
+{"/procedure_size":35,"/rva":459256,"/size":35,"/vaddr":6442910200,"@id":"TraceQueryInformation$fin$1"}
+{"/rva":676312,"/size":0,"/vaddr":6443127256,"@id":"__imp_BCryptSetProperty"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":412200,"/size":172,"@id":"?Lookup@MitigationOptionNames@@SA?AW4OptionIds@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159552,"/size":1120,"@id":"LsaICLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450259,"/size":34,"@id":"LsaLookupManageSidNameMapping$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451009,"/size":26,"@id":"TraceSetInformation$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422088,"/size":172,"@id":"?Lookup@MitigationOptionNames@@SA?AW4OptionIds@@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156288,"/size":1120,"@id":"LsaICLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460147,"/size":34,"@id":"LsaLookupManageSidNameMapping$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460897,"/size":26,"@id":"TraceSetInformation$fin$2"}
