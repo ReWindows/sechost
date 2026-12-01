@@ -5,6 +5,6 @@
 {"/procedure_size":39,"/rva":58064,"/size":39,"/vaddr":6442509008,"@id":"DeferredUnregisterCallback"}
 {"/rva":79280,"/size":88,"/vaddr":6442530224,"@id":"LsaLookupClientDeleteSidCache"}
 {"/rva":60416,"/size":704,"/vaddr":6442511360,"@id":"QueryLocalUserServiceName"}
-{"/rva":257984,"/size":0,"/vaddr":6442708928,"@id":"__imp_DbgPrintEx"}
-{"/rva":257256,"/size":0,"/vaddr":6442708200,"@id":"__imp_IsWow64Process"}
-{"/rva":301328,"/size":0,"/vaddr":6442752272,"@id":"__pfnDliFailureHook2"}
+{"/rva":258544,"/size":0,"/vaddr":6442709488,"@id":"__imp_DbgPrintEx"}
+{"/rva":257816,"/size":0,"/vaddr":6442708760,"@id":"__imp_IsWow64Process"}
+{"/rva":302192,"/size":0,"/vaddr":6442753136,"@id":"__pfnDliFailureHook2"}

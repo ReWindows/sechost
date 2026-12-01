@@ -6,7 +6,7 @@
 {"/rva":350409,"/size":0,"/vaddr":6442801353,"@id":"LsaLookupClientSidCacheInitialized"}
 {"/rva":176368,"/size":16,"/vaddr":6442627312,"@id":"QueryAllTracesA"}
 {"/rva":80744,"/size":508,"/vaddr":6442531688,"@id":"SecpLoadIdpCache"}
-{"/rva":257472,"/size":0,"/vaddr":6442708416,"@id":"__imp_BCryptDecrypt"}
-{"/rva":258224,"/size":0,"/vaddr":6442709168,"@id":"__imp_EtwEnumerateProcessRegGuids"}
-{"/rva":256864,"/size":0,"/vaddr":6442707808,"@id":"__imp_OpenThreadToken"}
+{"/rva":258032,"/size":0,"/vaddr":6442708976,"@id":"__imp_BCryptDecrypt"}
+{"/rva":258784,"/size":0,"/vaddr":6442709728,"@id":"__imp_EtwEnumerateProcessRegGuids"}
+{"/rva":257424,"/size":0,"/vaddr":6442708368,"@id":"__imp_OpenThreadToken"}
 {"/procedure_size":28,"/rva":106029,"/size":28,"/vaddr":6442556973,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
