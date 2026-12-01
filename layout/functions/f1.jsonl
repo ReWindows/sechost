@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133520,"/size":16,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133600,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346288,"/size":141,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133152,"/size":16,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133232,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344160,"/size":141,"@id":"AuditQuerySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26208,"/size":880,"@id":"InitializeSidLookupTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130410,"/size":12,"@id":"RtlVirtualUnwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128348,"/size":68,"@id":"ScWStrArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321869,"/size":28,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130122,"/size":12,"@id":"RtlVirtualUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128060,"/size":68,"@id":"ScWStrArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319741,"/size":28,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

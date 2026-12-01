@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":421492,"/size":60,"@id":"?IsValidIdChar@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119224,"/size":88,"@id":"CredpConvertStringSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180288,"/size":420,"@id":"LookupAccountSidLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419492,"/size":60,"@id":"?IsValidIdChar@@YAHG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118936,"/size":88,"@id":"CredpConvertStringSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180240,"/size":420,"@id":"LookupAccountSidLocalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8748,"/size":532,"@id":"QuerySecurityDescriptorValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":139,"@id":"__imp_load_EtwLogSysConfigRundown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131592,"/size":18,"@id":"__imp_load_WindowsGetStringRawBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183884,"/size":456,"@id":"wil_details_StagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131696,"/size":139,"@id":"__imp_load_EtwLogSysConfigRundown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131304,"/size":18,"@id":"__imp_load_WindowsGetStringRawBuffer"}

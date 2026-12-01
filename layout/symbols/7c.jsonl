@@ -1,14 +1,14 @@
-{"/rva":372140,"/size":224,"/vaddr":6442823084,"@id":"??ADeviceCapabilitySids@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV12@@Z"}
-{"/rva":545176,"/size":0,"/vaddr":6442996120,"@id":"??_C@_19HHIIBINK@?$AAn?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":402960,"/size":0,"/vaddr":6442853904,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
-{"/rva":34480,"/size":0,"/vaddr":6442485424,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
-{"/rva":132720,"/size":40,"/vaddr":6442583664,"@id":"?Reset@?$SP@PEAGV?$SP_MEM@PEAG@@@@QEAAXXZ"}
-{"/rva":320884,"/size":220,"/vaddr":6442771828,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
-{"/procedure_size":28,"/rva":135526,"/size":28,"/vaddr":6442586470,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
-{"/rva":312992,"/size":1056,"/vaddr":6442763936,"@id":"CreateServiceEx"}
-{"/rva":179952,"/size":336,"/vaddr":6442630896,"@id":"LookupAccountNameLocalA"}
-{"/rva":317808,"/size":153,"/vaddr":6442768752,"@id":"QueryServiceObjectSecurity"}
-{"/rva":484768,"/size":0,"/vaddr":6442935712,"@id":"__imp_GetOverlappedResult"}
-{"/rva":549464,"/size":0,"/vaddr":6443000408,"@id":"__pfnDefaultDliFailureHook2"}
-{"/rva":128784,"/size":36,"/vaddr":6442579728,"@id":"__security_check_cookie"}
-{"/procedure_size":77,"/rva":43056,"/size":77,"/vaddr":6442494000,"@id":"wil::mutex_t<wil::details::unique_storage<wil::details::resource_policy<void * __ptr64,void (__cdecl*)(void * __ptr64),&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void * __ptr64,0,std::nullptr_t> >,wil::err_returncode_policy>::acquire"}
+{"/rva":370140,"/size":224,"/vaddr":6442821084,"@id":"??ADeviceCapabilitySids@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV12@@Z"}
+{"/rva":541048,"/size":0,"/vaddr":6442991992,"@id":"??_C@_19HHIIBINK@?$AAn?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":400960,"/size":0,"/vaddr":6442851904,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
+{"/rva":34192,"/size":0,"/vaddr":6442485136,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
+{"/rva":132340,"/size":40,"/vaddr":6442583284,"@id":"?Reset@?$SP@PEAGV?$SP_MEM@PEAG@@@@QEAAXXZ"}
+{"/rva":318756,"/size":220,"/vaddr":6442769700,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
+{"/procedure_size":28,"/rva":135158,"/size":28,"/vaddr":6442586102,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
+{"/rva":310864,"/size":1056,"/vaddr":6442761808,"@id":"CreateServiceEx"}
+{"/rva":179904,"/size":336,"/vaddr":6442630848,"@id":"LookupAccountNameLocalA"}
+{"/rva":315680,"/size":153,"/vaddr":6442766624,"@id":"QueryServiceObjectSecurity"}
+{"/rva":480672,"/size":0,"/vaddr":6442931616,"@id":"__imp_GetOverlappedResult"}
+{"/rva":545336,"/size":0,"/vaddr":6442996280,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":128496,"/size":36,"/vaddr":6442579440,"@id":"__security_check_cookie"}
+{"/procedure_size":77,"/rva":42768,"/size":77,"/vaddr":6442493712,"@id":"wil::mutex_t<wil::details::unique_storage<wil::details::resource_policy<void * __ptr64,void (__cdecl*)(void * __ptr64),&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void * __ptr64,0,std::nullptr_t> >,wil::err_returncode_policy>::acquire"}

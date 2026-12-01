@@ -1,11 +1,11 @@
-{"/rva":367740,"/size":160,"/vaddr":6442818684,"@id":"??0?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@QEAA@AEBV01@@Z"}
-{"/rva":79404,"/size":0,"/vaddr":6442530348,"@id":"?EtwpCheckFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAK@Z"}
-{"/rva":80772,"/size":44,"/vaddr":6442531716,"@id":"?EtwpHeapCreate@@YAPEAU_TRACE_STREAM_HEAP@@K@Z"}
-{"/rva":38556,"/size":0,"/vaddr":6442489500,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":67092,"/size":0,"/vaddr":6442518036,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
-{"/rva":179360,"/size":96,"/vaddr":6442630304,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":40688,"/size":48,"/vaddr":6442491632,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/rva":428888,"/size":152,"/vaddr":6442879832,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
-{"/procedure_size":28,"/rva":135854,"/size":28,"/vaddr":6442586798,"@id":"LsaICLookupSids$filt$0"}
+{"/rva":365740,"/size":160,"/vaddr":6442816684,"@id":"??0?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@QEAA@AEBV01@@Z"}
+{"/rva":79116,"/size":0,"/vaddr":6442530060,"@id":"?EtwpCheckFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAK@Z"}
+{"/rva":80484,"/size":44,"/vaddr":6442531428,"@id":"?EtwpHeapCreate@@YAPEAU_TRACE_STREAM_HEAP@@K@Z"}
+{"/rva":38268,"/size":0,"/vaddr":6442489212,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":66804,"/size":0,"/vaddr":6442517748,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
+{"/rva":179312,"/size":96,"/vaddr":6442630256,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":40400,"/size":48,"/vaddr":6442491344,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":426888,"/size":152,"/vaddr":6442877832,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
+{"/procedure_size":28,"/rva":135486,"/size":28,"/vaddr":6442586430,"@id":"LsaICLookupSids$filt$0"}
 {"/rva":10260,"/size":120,"/vaddr":6442461204,"@id":"RtlStringCbLengthW"}
-{"/procedure_size":5,"/rva":136608,"/size":5,"/vaddr":6442587552,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/procedure_size":5,"/rva":136240,"/size":5,"/vaddr":6442587184,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
