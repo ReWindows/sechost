@@ -6,10 +6,10 @@
 {"/rva":181688,"/size":200,"/vaddr":6442632632,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
 {"/rva":322788,"/size":300,"/vaddr":6442773732,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
 {"/rva":325592,"/size":56,"/vaddr":6442776536,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/rva":377408,"/size":464,"/vaddr":6442828352,"@id":"CredUnprotectA"}
+{"/rva":376000,"/size":464,"/vaddr":6442826944,"@id":"CredUnprotectA"}
 {"/rva":667864,"/size":0,"/vaddr":6443118808,"@id":"__imp_NdrAsyncClientCall"}
 {"/rva":667712,"/size":0,"/vaddr":6443118656,"@id":"__imp_UuidFromStringW"}
 {"/rva":511872,"/size":0,"/vaddr":6442962816,"@id":"__imp_WaitForSingleObject"}
 {"/rva":176190,"/size":18,"/vaddr":6442627134,"@id":"__imp_load_BCryptGetProperty"}
-{"/procedure_size":34,"/rva":453232,"/size":34,"/vaddr":6442904176,"@id":"`ScGetNotifyResults'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":451824,"/size":34,"/vaddr":6442902768,"@id":"`ScGetNotifyResults'::`1'::filt$0"}
 {"/rva":645240,"/size":0,"/vaddr":6443096184,"@id":"g_wil_details_apiRecordFeatureUsage"}

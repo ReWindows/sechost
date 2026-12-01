@@ -3,9 +3,9 @@
 {"/rva":122480,"/size":240,"/vaddr":6442573424,"@id":"?EtwpRemovePlaybackEngineBufferReference@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":123328,"/size":672,"/vaddr":6442574272,"@id":"?ScNotifyServiceStatusChangeLight@@YAKPEAUSC_HANDLE__@@KPEAU_SERVICE_NOTIFY_2W@@@Z"}
 {"/rva":186468,"/size":112,"/vaddr":6442637412,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
-{"/rva":606040,"/size":0,"/vaddr":6443056984,"@id":"Feature_Servicing_ProcessTraceZeroFillPartialReads__descriptor"}
+{"/rva":605984,"/size":0,"/vaddr":6443056928,"@id":"Feature_Servicing_ProcessTraceZeroFillPartialReads__descriptor"}
 {"/rva":512288,"/size":0,"/vaddr":6442963232,"@id":"__imp_IsValidSecurityDescriptor"}
 {"/rva":513352,"/size":0,"/vaddr":6442964296,"@id":"__imp_RtlFreeUnicodeString"}
 {"/rva":176226,"/size":18,"/vaddr":6442627170,"@id":"__imp_load_BCryptOpenAlgorithmProvider"}
 {"/procedure_size":25,"/rva":138032,"/size":25,"/vaddr":6442588976,"@id":"`dynamic initializer for 'EtwpGlobalBufferReferenceTable''"}
-{"/rva":430856,"/size":148,"/vaddr":6442881800,"@id":"wil_details_IsEnabledFallback"}
+{"/rva":429448,"/size":148,"/vaddr":6442880392,"@id":"wil_details_IsEnabledFallback"}

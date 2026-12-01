@@ -1,6 +1,6 @@
 {"/rva":580712,"/size":0,"/vaddr":6443031656,"@id":"??_C@_1DA@FFJPCCBA@?$AAc?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?5?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn@"}
-{"/rva":352024,"/size":316,"/vaddr":6442802968,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
-{"/rva":369376,"/size":112,"/vaddr":6442820320,"@id":"AuditQueryGlobalSaclW"}
+{"/rva":350716,"/size":316,"/vaddr":6442801660,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/rva":367968,"/size":112,"/vaddr":6442818912,"@id":"AuditQueryGlobalSaclW"}
 {"/rva":159920,"/size":32,"/vaddr":6442610864,"@id":"BuildSecurityDescriptorForSharingAccess"}
 {"/rva":51440,"/size":720,"/vaddr":6442502384,"@id":"I_ScQueryServiceTagInfo"}
 {"/rva":191392,"/size":440,"/vaddr":6442642336,"@id":"LsaLookupClientInsertCacheEntry"}
@@ -12,5 +12,5 @@
 {"/rva":513072,"/size":0,"/vaddr":6442964016,"@id":"__imp_EtwEnumerateProcessRegGuids"}
 {"/rva":511464,"/size":0,"/vaddr":6442962408,"@id":"__imp_OpenThreadToken"}
 {"/rva":174253,"/size":18,"/vaddr":6442625197,"@id":"__imp_load_UuidCreate"}
-{"/procedure_size":34,"/rva":453040,"/size":34,"/vaddr":6442903984,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":451632,"/size":34,"/vaddr":6442902576,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
 {"/rva":668000,"/size":0,"/vaddr":6443118944,"@id":"USERENV_NULL_THUNK_DATA_DLA"}

@@ -2,9 +2,9 @@
 {"/rva":345604,"/size":404,"/vaddr":6442796548,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
 {"/rva":25632,"/size":224,"/vaddr":6442476576,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
 {"/rva":183488,"/size":216,"/vaddr":6442634432,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":390408,"/size":2340,"/vaddr":6442841352,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
-{"/rva":402912,"/size":56,"/vaddr":6442853856,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
-{"/rva":363056,"/size":172,"/vaddr":6442814000,"@id":"LsaStorePrivateData"}
-{"/rva":366500,"/size":264,"/vaddr":6442817444,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/rva":389000,"/size":2340,"/vaddr":6442839944,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/rva":401504,"/size":56,"/vaddr":6442852448,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":361648,"/size":172,"/vaddr":6442812592,"@id":"LsaStorePrivateData"}
+{"/rva":365092,"/size":264,"/vaddr":6442816036,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
 {"/procedure_size":21,"/rva":317916,"/size":21,"/vaddr":6442768860,"@id":"tlx::_UndoSolo<<lambda_5dcf4ad2a647d2a4e20c6db6faa6070b> >::~_UndoSolo<<lambda_5dcf4ad2a647d2a4e20c6db6faa6070b> >"}
-{"/procedure_size":12,"/rva":454128,"/size":12,"/vaddr":6442905072,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":12,"/rva":452720,"/size":12,"/vaddr":6442903664,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

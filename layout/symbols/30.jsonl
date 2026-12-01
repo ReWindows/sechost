@@ -1,12 +1,12 @@
 {"/rva":8184,"/size":176,"/vaddr":6442459128,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapSz@G@@@Z"}
 {"/rva":572408,"/size":0,"/vaddr":6443023352,"@id":"??_C@_1CG@CCEHAMNI@?$AAc?$AAo?$AAd?$AAe?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AAg?$AAu@"}
-{"/rva":385484,"/size":0,"/vaddr":6442836428,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":445216,"/size":16,"/vaddr":6442896160,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"}
+{"/rva":384076,"/size":0,"/vaddr":6442835020,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":443808,"/size":16,"/vaddr":6442894752,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"}
 {"/procedure_size":177,"/rva":48512,"/size":177,"/vaddr":6442499456,"@id":"DeviceNotifyEventCallback"}
 {"/rva":102988,"/size":420,"/vaddr":6442553932,"@id":"LsaInternalClientLookupNames"}
-{"/rva":360540,"/size":412,"/vaddr":6442811484,"@id":"LsaQuerySecretAes"}
-{"/rva":645952,"/size":0,"/vaddr":6443096896,"@id":"RootDomSidBuf"}
+{"/rva":359132,"/size":412,"/vaddr":6442810076,"@id":"LsaQuerySecretAes"}
+{"/rva":645888,"/size":0,"/vaddr":6443096832,"@id":"RootDomSidBuf"}
 {"/rva":511696,"/size":0,"/vaddr":6442962640,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":667824,"/size":0,"/vaddr":6443118768,"@id":"__imp_UuidEqual"}
 {"/rva":511016,"/size":0,"/vaddr":6442961960,"@id":"__imp__wcsicmp"}
-{"/rva":352648,"/size":244,"/vaddr":6442803592,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
+{"/rva":351252,"/size":244,"/vaddr":6442802196,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

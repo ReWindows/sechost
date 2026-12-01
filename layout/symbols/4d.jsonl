@@ -1,8 +1,7 @@
 {"/procedure_size":134,"/rva":101136,"/size":134,"/vaddr":6442552080,"@id":"<lambda_c27b5e9b4ba8ebb94b4f50b68ce23140>::operator()"}
 {"/rva":462224,"/size":0,"/vaddr":6442913168,"@id":"??_7XmlNodeSet@@6B@"}
-{"/rva":350144,"/size":116,"/vaddr":6442801088,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":329532,"/size":48,"/vaddr":6442780476,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/procedure_size":34,"/rva":452020,"/size":34,"/vaddr":6442902964,"@id":"LsaICLookupNames$filt$0"}
+{"/procedure_size":34,"/rva":450612,"/size":34,"/vaddr":6442901556,"@id":"LsaICLookupNames$filt$0"}
 {"/rva":523072,"/size":0,"/vaddr":6442974016,"@id":"_RpcTransferSyntax_2_0"}
 {"/rva":511792,"/size":0,"/vaddr":6442962736,"@id":"__imp_CreateMutexExW"}
 {"/rva":511712,"/size":0,"/vaddr":6442962656,"@id":"__imp_RtlCompareMemory"}

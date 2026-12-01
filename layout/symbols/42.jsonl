@@ -4,11 +4,11 @@
 {"/rva":525728,"/size":0,"/vaddr":6442976672,"@id":"??_C@_1BC@EPGPNFDA@?$AAS?$AA?9?$AA1?$AA?9?$AA4?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":575904,"/size":0,"/vaddr":6443026848,"@id":"??_C@_1EA@KJHAEIKO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAT@"}
 {"/rva":312280,"/size":88,"/vaddr":6442763224,"@id":"?ScIsCallbackPending@@YAHPEAUSC_HANDLE__@@@Z"}
-{"/rva":436716,"/size":68,"/vaddr":6442887660,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
-{"/rva":446288,"/size":16,"/vaddr":6442897232,"@id":"?getName@XmlTagPair@@UEAAPEBGXZ"}
+{"/rva":435308,"/size":68,"/vaddr":6442886252,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
+{"/rva":444880,"/size":16,"/vaddr":6442895824,"@id":"?getName@XmlTagPair@@UEAAPEBGXZ"}
 {"/rva":206808,"/size":65536,"/vaddr":6442657752,"@id":"CreateSystemCapabilitySecurityDescriptor"}
-{"/procedure_size":34,"/rva":453192,"/size":34,"/vaddr":6442904136,"@id":"GetSharedServiceDirectory$filt$0"}
-{"/rva":357136,"/size":208,"/vaddr":6442808080,"@id":"LsaEnumerateAccountsWithUserRight"}
-{"/procedure_size":34,"/rva":453232,"/size":34,"/vaddr":6442904176,"@id":"LsaRetrievePrivateDataAes$filt$0"}
+{"/procedure_size":34,"/rva":451784,"/size":34,"/vaddr":6442902728,"@id":"GetSharedServiceDirectory$filt$0"}
+{"/rva":355728,"/size":208,"/vaddr":6442806672,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/procedure_size":34,"/rva":451824,"/size":34,"/vaddr":6442902768,"@id":"LsaRetrievePrivateDataAes$filt$0"}
 {"/rva":522944,"/size":0,"/vaddr":6442973888,"@id":"StackWalkGuid"}
 {"/rva":512752,"/size":0,"/vaddr":6442963696,"@id":"__imp_RtlAllocateHeap"}

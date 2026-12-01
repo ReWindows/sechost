@@ -1,11 +1,11 @@
 {"/rva":571344,"/size":0,"/vaddr":6443022288,"@id":"??_C@_13IEJJBAMJ@?$AA2@"}
 {"/rva":528496,"/size":0,"/vaddr":6442979440,"@id":"??_C@_15CNLFACFL@?$AAN?$AAW@"}
 {"/rva":571608,"/size":0,"/vaddr":6443022552,"@id":"??_C@_17LGGGMOOB@?$AA?$CF?$AAh?$AAs@"}
-{"/rva":420960,"/size":36,"/vaddr":6442871904,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
+{"/rva":419552,"/size":36,"/vaddr":6442870496,"@id":"?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z"}
 {"/rva":183160,"/size":328,"/vaddr":6442634104,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":293924,"/size":252,"/vaddr":6442744868,"@id":"?OpenSCManagerLegacy@@YAKPEBG0KHPEAPEAX@Z"}
-{"/rva":352340,"/size":44,"/vaddr":6442803284,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/rva":403080,"/size":0,"/vaddr":6442854024,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@0_K@Z"}
+{"/rva":351032,"/size":44,"/vaddr":6442801976,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/rva":401672,"/size":0,"/vaddr":6442852616,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@0_K@Z"}
 {"/rva":644544,"/size":0,"/vaddr":6443095488,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":73328,"/size":2240,"/vaddr":6442524272,"@id":"LocalConvertStringSDToSD_Rev1"}
-{"/procedure_size":34,"/rva":452356,"/size":34,"/vaddr":6442903300,"@id":"LsaClose$filt$0"}
+{"/procedure_size":34,"/rva":450948,"/size":34,"/vaddr":6442901892,"@id":"LsaClose$filt$0"}

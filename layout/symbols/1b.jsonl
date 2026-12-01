@@ -3,13 +3,13 @@
 {"/rva":572160,"/size":0,"/vaddr":6443023104,"@id":"??_C@_1BI@HJMCFPEC@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA1?$AA?$CJ@"}
 {"/rva":575200,"/size":0,"/vaddr":6443026144,"@id":"??_C@_1DO@PCPABAGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAu?$AAl?$AAt@"}
 {"/rva":580192,"/size":0,"/vaddr":6443031136,"@id":"??_C@_1FI@LAFAHNHD@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAg?$AAr?$AAe?$AAa?$AAt?$AAe@"}
-{"/rva":416736,"/size":76,"/vaddr":6442867680,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
+{"/rva":415328,"/size":76,"/vaddr":6442866272,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
 {"/rva":345160,"/size":444,"/vaddr":6442796104,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAU_EVENT_TRACE_PROPERTIES@@KPEAU_TRACE_LOGFILE_HEADER@@@Z"}
 {"/rva":578416,"/size":0,"/vaddr":6443029360,"@id":"?RuntimeClass_Windows_ApplicationModel_Core_RestrictedAppContainer@@3QBGB"}
-{"/rva":384804,"/size":136,"/vaddr":6442835748,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
+{"/rva":383396,"/size":136,"/vaddr":6442834340,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
 {"/rva":644408,"/size":0,"/vaddr":6443095352,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
 {"/rva":332472,"/size":488,"/vaddr":6442783416,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":522592,"/size":0,"/vaddr":6442973536,"@id":"DiskIoGuid"}
 {"/rva":578976,"/size":0,"/vaddr":6443029920,"@id":"Feature_2276433208_logged_traits"}
 {"/rva":174271,"/size":18,"/vaddr":6442625215,"@id":"__imp_load_NdrClientCall2"}
-{"/rva":606184,"/size":0,"/vaddr":6443057128,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
+{"/rva":606080,"/size":0,"/vaddr":6443057024,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}

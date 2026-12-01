@@ -6,8 +6,8 @@
 {"/rva":310780,"/size":680,"/vaddr":6442761724,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
 {"/rva":138724,"/size":588,"/vaddr":6442589668,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@Z"}
 {"/rva":644552,"/size":0,"/vaddr":6443095496,"@id":"AccountDomainSid"}
-{"/procedure_size":34,"/rva":451512,"/size":34,"/vaddr":6442902456,"@id":"CredProfileLoadedEx$filt$0"}
+{"/procedure_size":34,"/rva":450104,"/size":34,"/vaddr":6442901048,"@id":"CredProfileLoadedEx$filt$0"}
 {"/rva":141540,"/size":208,"/vaddr":6442592484,"@id":"LsapCreateBindingHandleForLocal"}
 {"/rva":522848,"/size":0,"/vaddr":6442973792,"@id":"PowerGuid"}
-{"/procedure_size":34,"/rva":453690,"/size":34,"/vaddr":6442904634,"@id":"QueryServiceConfigA$filt$0"}
+{"/procedure_size":34,"/rva":452282,"/size":34,"/vaddr":6442903226,"@id":"QueryServiceConfigA$filt$0"}
 {"/rva":173664,"/size":0,"/vaddr":6442624608,"@id":"__tailMerge_rpcrt4_dll"}

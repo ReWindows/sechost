@@ -2,7 +2,7 @@
 {"/rva":144224,"/size":400,"/vaddr":6442595168,"@id":"?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z"}
 {"/rva":633056,"/size":0,"/vaddr":6443084000,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
 {"/rva":173562,"/size":12,"/vaddr":6442624506,"@id":"GetLastError"}
-{"/rva":367484,"/size":88,"/vaddr":6442818428,"@id":"LsarQueryAuditPolicy"}
+{"/rva":366076,"/size":88,"/vaddr":6442817020,"@id":"LsarQueryAuditPolicy"}
 {"/rva":314852,"/size":108,"/vaddr":6442765796,"@id":"REnumServicesStatusW"}
 {"/rva":139312,"/size":64,"/vaddr":6442590256,"@id":"UnsubscribeServiceChangeNotifications"}
 {"/rva":578368,"/size":0,"/vaddr":6443029312,"@id":"_GUID_08c77958_89bf_5cf8_a9cd_c72147b9b3a9"}

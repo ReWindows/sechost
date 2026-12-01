@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":435920,"/size":56,"@id":"??_EXmlStreamProcessor@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434512,"/size":56,"@id":"??_EXmlStreamProcessor@@MEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330956,"/size":180,"@id":"?_InsertAt@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@utl@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@2@@2@AEBU_InsertPosResult@12@PEAU?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150640,"/size":64,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369024,"/size":352,"@id":"AuditLookupSubCategoryNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367616,"/size":352,"@id":"AuditLookupSubCategoryNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113864,"/size":56,"@id":"CredrWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100160,"/size":976,"@id":"EnumerateTraceGuidsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132888,"/size":72,"@id":"RQueryServiceConfigW"}

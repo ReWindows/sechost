@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":319440,"/size":103,"@id":"<lambda_ffcf65062e366d93c40b4fa18467543c>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344792,"/size":368,"@id":"?EtwpGenerateHeaderEventForRealtime@@YAKKPEAU_TRACE_LOGFILE_HEADER@@PEAPEAU_SYSTEM_TRACE_HEADER@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167768,"/size":56,"@id":"?FailFast_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425372,"/size":96,"@id":"?LogCreateIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350708,"/size":92,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423964,"/size":96,"@id":"?LogCreateIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349672,"/size":92,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163296,"/size":352,"@id":"ChangeServiceConfigW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141748,"/size":140,"@id":"LsapCreatePrivateHandleFromString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315056,"/size":64,"@id":"RQueryServiceConfigA"}

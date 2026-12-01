@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20932,"/size":476,"@id":"?EtwpGetNextBuffer@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323612,"/size":92,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136876,"/size":116,"@id":"?_Assign_rv@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX$$QEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372624,"/size":112,"@id":"CredGetSessionTypes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362480,"/size":124,"@id":"LsaSetSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371216,"/size":112,"@id":"CredGetSessionTypes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361072,"/size":124,"@id":"LsaSetSecret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314492,"/size":120,"@id":"REnumServiceGroupW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46400,"/size":1668,"@id":"TraceQueryInformation"}

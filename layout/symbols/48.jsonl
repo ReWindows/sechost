@@ -1,15 +1,15 @@
-{"/rva":396744,"/size":76,"/vaddr":6442847688,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@0@Z"}
+{"/rva":395336,"/size":76,"/vaddr":6442846280,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@0@Z"}
 {"/rva":144708,"/size":68,"/vaddr":6442595652,"@id":"??1?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@QEAA@XZ"}
 {"/rva":561532,"/size":0,"/vaddr":6443012476,"@id":"??_C@_13COJANIEC@?$AA0@"}
 {"/rva":521788,"/size":0,"/vaddr":6442972732,"@id":"??_C@_15DCAAPKNL@?$AAE?$AAA@"}
 {"/rva":525752,"/size":0,"/vaddr":6442976696,"@id":"??_C@_1BE@INNGHBJP@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA6?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":164128,"/size":0,"/vaddr":6442615072,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
-{"/procedure_size":34,"/rva":453272,"/size":34,"/vaddr":6442904216,"@id":"ChangeServiceConfig2W$filt$0"}
+{"/procedure_size":34,"/rva":451864,"/size":34,"/vaddr":6442902808,"@id":"ChangeServiceConfig2W$filt$0"}
 {"/rva":188712,"/size":88,"/vaddr":6442639656,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
-{"/procedure_size":34,"/rva":451746,"/size":34,"/vaddr":6442902690,"@id":"QueryServiceConfigW$filt$1"}
+{"/procedure_size":34,"/rva":450338,"/size":34,"/vaddr":6442901282,"@id":"QueryServiceConfigW$filt$1"}
 {"/rva":173502,"/size":12,"/vaddr":6442624446,"@id":"RtlLookupFunctionEntry"}
 {"/rva":120056,"/size":484,"/vaddr":6442571000,"@id":"SDllBaseInitialize"}
 {"/rva":645200,"/size":0,"/vaddr":6443096144,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
 {"/rva":645184,"/size":0,"/vaddr":6443096128,"@id":"g_wil_details_featureProcessUsageHook"}
-{"/procedure_size":52,"/rva":453968,"/size":52,"/vaddr":6442904912,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":27,"/rva":454080,"/size":27,"/vaddr":6442905024,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/procedure_size":52,"/rva":452560,"/size":52,"/vaddr":6442903504,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":27,"/rva":452672,"/size":27,"/vaddr":6442903616,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

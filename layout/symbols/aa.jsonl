@@ -4,9 +4,9 @@
 {"/rva":45028,"/size":600,"/vaddr":6442495972,"@id":"?EtwpSendUmLogRequest@@YAKW4ETWTRACECONTROLCODE@@PEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
 {"/rva":645176,"/size":0,"/vaddr":6443096120,"@id":"?machineStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
 {"/rva":535968,"/size":0,"/vaddr":6442986912,"@id":"DefaultTraceSecurityGuid"}
-{"/rva":645464,"/size":0,"/vaddr":6443096408,"@id":"Feature_Servicing_ProcessTraceZeroFillPartialReads__private_cppFeatureState"}
+{"/rva":645432,"/size":0,"/vaddr":6443096376,"@id":"Feature_Servicing_ProcessTraceZeroFillPartialReads__private_cppFeatureState"}
 {"/rva":511624,"/size":0,"/vaddr":6442962568,"@id":"__imp_GetProcessMitigationPolicy"}
 {"/rva":667656,"/size":0,"/vaddr":6443118600,"@id":"__imp_SystemFunction004"}
 {"/rva":645304,"/size":0,"/vaddr":6443096248,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
-{"/rva":449711,"/size":12,"/vaddr":6442900655,"@id":"memcpy"}
-{"/rva":352892,"/size":244,"/vaddr":6442803836,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":448303,"/size":12,"/vaddr":6442899247,"@id":"memcpy"}
+{"/rva":351496,"/size":244,"/vaddr":6442802440,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

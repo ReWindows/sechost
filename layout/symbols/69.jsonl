@@ -1,8 +1,8 @@
 {"/rva":528552,"/size":0,"/vaddr":6442979496,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC@"}
 {"/rva":20256,"/size":676,"/vaddr":6442471200,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":411920,"/size":348,"/vaddr":6442862864,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
-{"/rva":645424,"/size":0,"/vaddr":6443096368,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_LocPerfVal@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@3@XZ@4V453@A"}
-{"/procedure_size":40,"/rva":453398,"/size":40,"/vaddr":6442904342,"@id":"CreateServiceW$filt$1"}
-{"/rva":378848,"/size":816,"/vaddr":6442829792,"@id":"CredpDecodeSecretEx"}
-{"/procedure_size":38,"/rva":450541,"/size":38,"/vaddr":6442901485,"@id":"TraceQueryInformation$fin$1"}
+{"/rva":410512,"/size":348,"/vaddr":6442861456,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/rva":645392,"/size":0,"/vaddr":6443096336,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_LocPerfVal@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@3@XZ@4V453@A"}
+{"/procedure_size":40,"/rva":451990,"/size":40,"/vaddr":6442902934,"@id":"CreateServiceW$filt$1"}
+{"/rva":377440,"/size":816,"/vaddr":6442828384,"@id":"CredpDecodeSecretEx"}
+{"/procedure_size":38,"/rva":449133,"/size":38,"/vaddr":6442900077,"@id":"TraceQueryInformation$fin$1"}
 {"/rva":668120,"/size":0,"/vaddr":6443119064,"@id":"__imp_BCryptSetProperty"}

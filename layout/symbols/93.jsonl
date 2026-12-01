@@ -1,10 +1,10 @@
-{"/rva":416296,"/size":76,"/vaddr":6442867240,"@id":"??1FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAA@XZ"}
+{"/rva":414888,"/size":76,"/vaddr":6442865832,"@id":"??1FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAA@XZ"}
 {"/rva":570888,"/size":0,"/vaddr":6443021832,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe@"}
-{"/rva":445008,"/size":0,"/vaddr":6442895952,"@id":"??_EXmlProcInst@@UEAAPEAXI@Z"}
-{"/procedure_size":34,"/rva":453272,"/size":34,"/vaddr":6442904216,"@id":"CredGetTargetInfoW$filt$0"}
-{"/rva":373328,"/size":256,"/vaddr":6442824272,"@id":"CredReadA"}
+{"/rva":443600,"/size":0,"/vaddr":6442894544,"@id":"??_EXmlProcInst@@UEAAPEAXI@Z"}
+{"/procedure_size":34,"/rva":451864,"/size":34,"/vaddr":6442902808,"@id":"CredGetTargetInfoW$filt$0"}
+{"/rva":371920,"/size":256,"/vaddr":6442822864,"@id":"CredReadA"}
 {"/rva":165552,"/size":20,"/vaddr":6442616496,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/rva":606488,"/size":0,"/vaddr":6443057432,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
+{"/rva":606384,"/size":0,"/vaddr":6443057328,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
 {"/rva":512016,"/size":0,"/vaddr":6442962960,"@id":"__imp_CreateThreadpoolWork"}
 {"/rva":512576,"/size":0,"/vaddr":6442963520,"@id":"__imp_RtlAddAccessAllowedAceEx"}
 {"/rva":512928,"/size":0,"/vaddr":6442963872,"@id":"__imp_RtlRunOnceExecuteOnce"}

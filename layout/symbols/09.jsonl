@@ -6,6 +6,6 @@
 {"/rva":200384,"/size":32,"/vaddr":6442651328,"@id":"GetOperatorCodeAtIndex"}
 {"/rva":153188,"/size":236,"/vaddr":6442604132,"@id":"GetStringOperandValue"}
 {"/rva":195636,"/size":256,"/vaddr":6442646580,"@id":"GtbpSplitNode"}
-{"/rva":365648,"/size":236,"/vaddr":6442816592,"@id":"LsapSetSecretAes"}
+{"/rva":364240,"/size":236,"/vaddr":6442815184,"@id":"LsapSetSecretAes"}
 {"/rva":512000,"/size":0,"/vaddr":6442962944,"@id":"__imp_GetTickCount"}
 {"/rva":510760,"/size":0,"/vaddr":6442961704,"@id":"__imp_memmove"}

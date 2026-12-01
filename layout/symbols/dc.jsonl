@@ -1,10 +1,10 @@
 {"/rva":528764,"/size":0,"/vaddr":6442979708,"@id":"??_C@_15GBPBABGA@?$AAO?$AAL@"}
 {"/rva":54368,"/size":352,"/vaddr":6442505312,"@id":"?ScWaitForStart@@YAKXZ"}
-{"/procedure_size":34,"/rva":453192,"/size":34,"/vaddr":6442904136,"@id":"ControlServiceExA$filt$0"}
+{"/procedure_size":34,"/rva":451784,"/size":34,"/vaddr":6442902728,"@id":"ControlServiceExA$filt$0"}
 {"/rva":156656,"/size":0,"/vaddr":6442607600,"@id":"CredFree"}
 {"/rva":340576,"/size":864,"/vaddr":6442791520,"@id":"EventAccessQuery"}
 {"/rva":159888,"/size":32,"/vaddr":6442610832,"@id":"I_RegisterSvchostNotificationCallback"}
 {"/rva":578704,"/size":0,"/vaddr":6443029648,"@id":"_GUID_07e1dc01_18ba_596a_b745_79f9cde44ccc"}
 {"/rva":510808,"/size":0,"/vaddr":6442961752,"@id":"__imp_strstr"}
 {"/rva":645288,"/size":0,"/vaddr":6443096232,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
-{"/rva":449747,"/size":13,"/vaddr":6442900691,"@id":"wcscmp"}
+{"/rva":448339,"/size":13,"/vaddr":6442899283,"@id":"wcscmp"}
