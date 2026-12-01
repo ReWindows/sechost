@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200240,"/size":254,"@id":"CredFindBestCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202847,"/size":28,"@id":"CredReadDomainCredentialsW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204576,"/size":160,"@id":"CredUnmarshalCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44192,"/size":428,"@id":"EtwpCopyLogfileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194503,"/size":28,"@id":"LsaQuerySecret_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104352,"/size":276,"@id":"_GetUserSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200544,"/size":254,"@id":"CredFindBestCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203151,"/size":28,"@id":"CredReadDomainCredentialsW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204880,"/size":160,"@id":"CredUnmarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43600,"/size":428,"@id":"EtwpCopyLogfileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194695,"/size":28,"@id":"LsaQuerySecret_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104592,"/size":276,"@id":"_GetUserSid"}

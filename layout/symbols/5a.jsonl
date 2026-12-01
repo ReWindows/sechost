@@ -1,9 +1,9 @@
-{"/rva":198112,"/size":112,"/vaddr":6442649056,"@id":"AuditSetGlobalSaclW"}
-{"/rva":92896,"/size":276,"/vaddr":6442543840,"@id":"CredpUnmarshalandDecodeStringEx"}
-{"/rva":74720,"/size":0,"/vaddr":6442525664,"@id":"I_ScRpcBindW"}
-{"/rva":144160,"/size":16,"/vaddr":6442595104,"@id":"LsaLookupClientGenericTable2Allocate"}
-{"/rva":208196,"/size":49,"/vaddr":6442659140,"@id":"LsapCrUnicodeToClearValue"}
-{"/procedure_size":28,"/rva":108773,"/size":28,"/vaddr":6442559717,"@id":"OpenServiceA$filt$0"}
-{"/rva":42512,"/size":1232,"/vaddr":6442493456,"@id":"StartTraceW"}
+{"/rva":198416,"/size":112,"/vaddr":6442649360,"@id":"AuditSetGlobalSaclW"}
+{"/rva":92304,"/size":276,"/vaddr":6442543248,"@id":"CredpUnmarshalandDecodeStringEx"}
+{"/rva":74128,"/size":0,"/vaddr":6442525072,"@id":"I_ScRpcBindW"}
+{"/rva":144352,"/size":16,"/vaddr":6442595296,"@id":"LsaLookupClientGenericTable2Allocate"}
+{"/rva":208500,"/size":49,"/vaddr":6442659444,"@id":"LsapCrUnicodeToClearValue"}
+{"/procedure_size":28,"/rva":108965,"/size":28,"/vaddr":6442559909,"@id":"OpenServiceA$filt$0"}
+{"/rva":41920,"/size":1232,"/vaddr":6442492864,"@id":"StartTraceW"}
 {"/rva":210264,"/size":0,"/vaddr":6442661208,"@id":"__imp_GetTokenInformation"}
 {"/rva":209312,"/size":0,"/vaddr":6442660256,"@id":"__imp_qsort_s"}

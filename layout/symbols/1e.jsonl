@@ -1,10 +1,10 @@
-{"/procedure_size":28,"/rva":201203,"/size":28,"/vaddr":6442652147,"@id":"CredGetTargetInfoA$filt$0"}
-{"/rva":185152,"/size":112,"/vaddr":6442636096,"@id":"EtwpHeapRangeRunDownCallback"}
-{"/procedure_size":28,"/rva":109971,"/size":28,"/vaddr":6442560915,"@id":"GetServiceKeyNameW$filt$0"}
+{"/procedure_size":28,"/rva":201507,"/size":28,"/vaddr":6442652451,"@id":"CredGetTargetInfoA$filt$0"}
+{"/rva":185344,"/size":112,"/vaddr":6442636288,"@id":"EtwpHeapRangeRunDownCallback"}
+{"/procedure_size":28,"/rva":110163,"/size":28,"/vaddr":6442561107,"@id":"GetServiceKeyNameW$filt$0"}
 {"/rva":4336,"/size":200,"/vaddr":6442455280,"@id":"LsaSetInformationPolicy"}
 {"/rva":6616,"/size":88,"/vaddr":6442457560,"@id":"LspUpdatePrivateData"}
-{"/rva":287408,"/size":0,"/vaddr":6442738352,"@id":"SplitIoGuid"}
+{"/rva":294048,"/size":0,"/vaddr":6442744992,"@id":"SplitIoGuid"}
 {"/rva":209456,"/size":0,"/vaddr":6442660400,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":209552,"/size":0,"/vaddr":6442660496,"@id":"__imp_GetFullPathNameW"}
 {"/rva":209832,"/size":0,"/vaddr":6442660776,"@id":"__imp_OpenProcess"}
-{"/rva":105840,"/size":32,"/vaddr":6442556784,"@id":"__imp_load_EtwLogSysConfigExtension"}
+{"/rva":106080,"/size":32,"/vaddr":6442557024,"@id":"__imp_load_EtwLogSysConfigExtension"}

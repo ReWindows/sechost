@@ -1,5 +1,5 @@
-{"/procedure_size":28,"/rva":108739,"/size":28,"/vaddr":6442559683,"@id":"ControlServiceExW$filt$0"}
-{"/rva":68160,"/size":204,"/vaddr":6442519104,"@id":"LsaRetrievePrivateData"}
-{"/procedure_size":146,"/rva":82228,"/size":146,"/vaddr":6442533172,"@id":"NotifyEventSubscriber"}
-{"/procedure_size":110,"/rva":37652,"/size":110,"/vaddr":6442488596,"@id":"RtlStringCopyWorkerW"}
+{"/procedure_size":28,"/rva":108931,"/size":28,"/vaddr":6442559875,"@id":"ControlServiceExW$filt$0"}
+{"/rva":67568,"/size":204,"/vaddr":6442518512,"@id":"LsaRetrievePrivateData"}
+{"/procedure_size":146,"/rva":81636,"/size":146,"/vaddr":6442532580,"@id":"NotifyEventSubscriber"}
+{"/procedure_size":110,"/rva":37060,"/size":110,"/vaddr":6442488004,"@id":"RtlStringCopyWorkerW"}
 {"/rva":210216,"/size":0,"/vaddr":6442661160,"@id":"__imp_CloseThreadpoolWork"}
