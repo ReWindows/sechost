@@ -4,6 +4,7 @@
 {"/rva":155656,"/size":792,"/vaddr":6442606600,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
 {"/rva":348448,"/size":140,"/vaddr":6442799392,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":422420,"/size":456,"/vaddr":6442873364,"@id":"?RestrictTokenIfElevated@@YAJPEAXPEAPEAX@Z"}
+{"/rva":640208,"/size":0,"/vaddr":6443091152,"@id":"?g_arModuleInfo@WARBIRD@@3PAU_MODULE_INFO@1@A"}
 {"/rva":170742,"/size":12,"/vaddr":6442621686,"@id":"CloseHandle"}
 {"/procedure_size":330,"/rva":50848,"/size":330,"/vaddr":6442501792,"@id":"HandleDeviceInterfaceEvents"}
 {"/procedure_size":34,"/rva":449841,"/size":34,"/vaddr":6442900785,"@id":"I_ScValidatePnPService$filt$0"}

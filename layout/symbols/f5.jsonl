@@ -4,6 +4,7 @@
 {"/rva":417636,"/size":228,"/vaddr":6442868580,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":352708,"/size":340,"/vaddr":6442803652,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
 {"/rva":27776,"/size":64,"/vaddr":6442478720,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
+{"/rva":382144,"/size":0,"/vaddr":6442833088,"@id":"?GetUserObjectInformationW@WARBIRD_DELAY_LOAD@@YAHPEAXH0KPEAK@Z"}
 {"/rva":640352,"/size":0,"/vaddr":6443091296,"@id":"?LpacServicesManagementCapabilityGroupSidBuffer@@3PAEA"}
 {"/rva":196984,"/size":56,"/vaddr":6442647928,"@id":"GetDigitFromChar2"}
 {"/rva":355536,"/size":208,"/vaddr":6442806480,"@id":"LsaEnumerateAccountRights"}
