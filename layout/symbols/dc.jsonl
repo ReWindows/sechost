@@ -1,8 +1,8 @@
-{"/rva":73128,"/size":0,"/vaddr":6442524072,"@id":"?ScWaitForStart@@YAKXZ"}
-{"/procedure_size":28,"/rva":163315,"/size":28,"/vaddr":6442614259,"@id":"ControlServiceExA$filt$0"}
-{"/rva":83088,"/size":0,"/vaddr":6442534032,"@id":"CredFree"}
-{"/rva":80344,"/size":332,"/vaddr":6442531288,"@id":"EtwpCleanupTraceLog"}
-{"/rva":176176,"/size":352,"/vaddr":6442627120,"@id":"EventAccessQuery"}
-{"/procedure_size":28,"/rva":104872,"/size":28,"/vaddr":6442555816,"@id":"OpenSCManagerA$filt$0"}
+{"/rva":55032,"/size":0,"/vaddr":6442505976,"@id":"?ScWaitForStart@@YAKXZ"}
+{"/procedure_size":28,"/rva":162659,"/size":28,"/vaddr":6442613603,"@id":"ControlServiceExA$filt$0"}
+{"/rva":84320,"/size":0,"/vaddr":6442535264,"@id":"CredFree"}
+{"/rva":76044,"/size":332,"/vaddr":6442526988,"@id":"EtwpCleanupTraceLog"}
+{"/rva":175520,"/size":352,"/vaddr":6442626464,"@id":"EventAccessQuery"}
+{"/procedure_size":28,"/rva":106030,"/size":28,"/vaddr":6442556974,"@id":"OpenSCManagerA$filt$0"}
 {"/rva":247424,"/size":0,"/vaddr":6442698368,"@id":"__imp_strstr"}
-{"/rva":102554,"/size":14,"/vaddr":6442553498,"@id":"wcscmp"}
+{"/rva":103930,"/size":14,"/vaddr":6442554874,"@id":"wcscmp"}

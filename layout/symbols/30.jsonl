@@ -1,5 +1,5 @@
-{"/procedure_size":166,"/rva":67648,"/size":166,"/vaddr":6442518592,"@id":"DeviceNotifyEventCallback"}
-{"/procedure_size":98,"/rva":64028,"/size":98,"/vaddr":6442514972,"@id":"I_ScOpenServiceStatusHandle"}
+{"/procedure_size":166,"/rva":49552,"/size":166,"/vaddr":6442500496,"@id":"DeviceNotifyEventCallback"}
+{"/procedure_size":98,"/rva":45932,"/size":98,"/vaddr":6442496876,"@id":"I_ScOpenServiceStatusHandle"}
 {"/rva":25400,"/size":344,"/vaddr":6442476344,"@id":"LsaInternalClientLookupNames"}
 {"/rva":337664,"/size":0,"/vaddr":6442788608,"@id":"RootDomSidBuf"}
 {"/rva":247992,"/size":0,"/vaddr":6442698936,"@id":"__imp_RegNotifyChangeKeyValue"}

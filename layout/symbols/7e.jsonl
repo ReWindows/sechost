@@ -1,7 +1,7 @@
 {"/rva":205760,"/size":0,"/vaddr":6442656704,"@id":"ControlLookup"}
-{"/rva":68064,"/size":612,"/vaddr":6442519008,"@id":"EnumServicesStatusExW"}
-{"/rva":140328,"/size":592,"/vaddr":6442591272,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
+{"/rva":49968,"/size":612,"/vaddr":6442500912,"@id":"EnumServicesStatusExW"}
+{"/rva":139672,"/size":592,"/vaddr":6442590616,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
 {"/rva":247520,"/size":0,"/vaddr":6442698464,"@id":"__imp_IsDebuggerPresent"}
 {"/rva":249208,"/size":0,"/vaddr":6442700152,"@id":"__imp_NtQueueApcThread"}
 {"/rva":249216,"/size":0,"/vaddr":6442700160,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
-{"/rva":309024,"/size":0,"/vaddr":6442759968,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":308352,"/size":0,"/vaddr":6442759296,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLB"}

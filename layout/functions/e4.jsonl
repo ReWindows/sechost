@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71736,"/size":329,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53640,"/size":329,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4656,"/size":192,"@id":"CredpConvertCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97424,"/size":80,"@id":"CredpDecodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31776,"/size":536,"@id":"EtwpAddTraceStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98800,"/size":80,"@id":"CredpDecodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64188,"/size":536,"@id":"EtwpAddTraceStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9300,"/size":44,"@id":"LocalConvertStringSidToSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29060,"/size":140,"@id":"RtlStringCbCatW"}

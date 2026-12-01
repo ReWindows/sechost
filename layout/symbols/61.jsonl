@@ -1,11 +1,11 @@
 {"/rva":250432,"/size":0,"/vaddr":6442701376,"@id":"??_C@_13MKMNOPIJ@?$AAD?$AA?$AA@"}
-{"/rva":286968,"/size":0,"/vaddr":6442737912,"@id":"??_C@_1BE@EKOFFKD@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
+{"/rva":286984,"/size":0,"/vaddr":6442737928,"@id":"??_C@_1BE@EKOFFKD@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
 {"/rva":4112,"/size":256,"/vaddr":6442455056,"@id":"CredReadW"}
-{"/rva":179860,"/size":104,"/vaddr":6442630804,"@id":"EtwpCleanupCompression"}
-{"/rva":102992,"/size":198,"/vaddr":6442553936,"@id":"EtwpCopyLogHeader"}
-{"/rva":32800,"/size":1312,"/vaddr":6442483744,"@id":"EtwpLoadEventTrigger"}
-{"/rva":101622,"/size":26,"/vaddr":6442552566,"@id":"RtlUnhandledExceptionFilter"}
-{"/procedure_size":500,"/rva":62068,"/size":500,"/vaddr":6442513012,"@id":"ScNotifyServiceStatusChange"}
+{"/rva":179204,"/size":104,"/vaddr":6442630148,"@id":"EtwpCleanupCompression"}
+{"/rva":104368,"/size":198,"/vaddr":6442555312,"@id":"EtwpCopyLogHeader"}
+{"/rva":65216,"/size":1488,"/vaddr":6442516160,"@id":"EtwpLoadEventTrigger"}
+{"/rva":102998,"/size":26,"/vaddr":6442553942,"@id":"RtlUnhandledExceptionFilter"}
+{"/procedure_size":500,"/rva":43972,"/size":500,"/vaddr":6442494916,"@id":"ScNotifyServiceStatusChange"}
 {"/rva":248824,"/size":0,"/vaddr":6442699768,"@id":"__imp_NtOpenProcessTokenEx"}
 {"/rva":248104,"/size":0,"/vaddr":6442699048,"@id":"__imp_ReleaseSRWLockShared"}
 {"/rva":248544,"/size":0,"/vaddr":6442699488,"@id":"__imp_RtlInitializeSid"}
