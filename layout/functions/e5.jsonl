@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79300,"/size":68,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312192,"/size":192,"@id":"GetServiceDisplayNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205040,"/size":464,"@id":"SddlpGetRootDomainSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98506,"/size":12,"@id":"SetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105192,"/size":128,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79268,"/size":68,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310896,"/size":192,"@id":"GetServiceDisplayNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203744,"/size":464,"@id":"SddlpGetRootDomainSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98474,"/size":12,"@id":"SetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105148,"/size":128,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

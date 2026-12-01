@@ -1,12 +1,12 @@
-{"/rva":521124,"/size":0,"/vaddr":6442972068,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
-{"/rva":527016,"/size":0,"/vaddr":6442977960,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
-{"/rva":96160,"/size":0,"/vaddr":6442547104,"@id":"?GetTrustLevel@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":410812,"/size":0,"/vaddr":6442861756,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KE@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":458404,"/size":144,"/vaddr":6442909348,"@id":"?addNodeSet@XmlNodeSet@@QEAAHPEAV1@@Z"}
-{"/procedure_size":211,"/rva":31744,"/size":211,"/vaddr":6442482688,"@id":"EtwpValidateLogFileMode"}
-{"/rva":106056,"/size":213,"/vaddr":6442557000,"@id":"LsaStorePrivateDataAes"}
-{"/rva":356556,"/size":324,"/vaddr":6442807500,"@id":"LsapNeutralizeNt4Emulation"}
-{"/procedure_size":64,"/rva":69880,"/size":64,"/vaddr":6442520824,"@id":"_TRACELOG_CONTEXT::`scalar deleting destructor'"}
+{"/rva":521108,"/size":0,"/vaddr":6442972052,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
+{"/rva":527000,"/size":0,"/vaddr":6442977944,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
+{"/rva":96128,"/size":0,"/vaddr":6442547072,"@id":"?GetTrustLevel@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":409308,"/size":0,"/vaddr":6442860252,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KE@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":456900,"/size":144,"/vaddr":6442907844,"@id":"?addNodeSet@XmlNodeSet@@QEAAHPEAV1@@Z"}
+{"/procedure_size":211,"/rva":31712,"/size":211,"/vaddr":6442482656,"@id":"EtwpValidateLogFileMode"}
+{"/rva":106012,"/size":213,"/vaddr":6442556956,"@id":"LsaStorePrivateDataAes"}
+{"/rva":355052,"/size":324,"/vaddr":6442805996,"@id":"LsapNeutralizeNt4Emulation"}
+{"/procedure_size":64,"/rva":69848,"/size":64,"/vaddr":6442520792,"@id":"_TRACELOG_CONTEXT::`scalar deleting destructor'"}
 {"/rva":516528,"/size":0,"/vaddr":6442967472,"@id":"__imp_RtlAddAce"}
 {"/rva":516816,"/size":0,"/vaddr":6442967760,"@id":"__imp_RtlInitializeSRWLock"}
 {"/rva":648072,"/size":0,"/vaddr":6443099016,"@id":"g_pIdpCache"}

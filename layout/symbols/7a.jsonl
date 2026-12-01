@@ -1,14 +1,14 @@
-{"/rva":564992,"/size":0,"/vaddr":6443015936,"@id":"??_C@_1DA@LDIDOEIL@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAl?$AAo?$AAw?$AAl?$AAa?$AAb?$AAe?$AAl?$AAi?$AAm@"}
-{"/rva":531552,"/size":0,"/vaddr":6442982496,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
-{"/rva":60836,"/size":0,"/vaddr":6442511780,"@id":"?EtwpLookupNextBufferIndex@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":382740,"/size":0,"/vaddr":6442833684,"@id":"?Reset@?$SP@GV?$SP_MEM@G@@@@QEAAXXZ"}
-{"/rva":403724,"/size":0,"/vaddr":6442854668,"@id":"?_Init@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/rva":405000,"/size":172,"/vaddr":6442855944,"@id":"?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
-{"/rva":649788,"/size":0,"/vaddr":6443100732,"@id":"?g_dwNotifyBlockSequence@@3KA"}
-{"/rva":451176,"/size":596,"/vaddr":6442902120,"@id":"?parsePassive@XmlDocument@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
-{"/procedure_size":34,"/rva":367853,"/size":34,"/vaddr":6442818797,"@id":"CredDeleteW$filt$0"}
-{"/procedure_size":34,"/rva":314697,"/size":34,"/vaddr":6442765641,"@id":"QueryServiceConfig2A$filt$0"}
+{"/rva":564976,"/size":0,"/vaddr":6443015920,"@id":"??_C@_1DA@LDIDOEIL@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAl?$AAo?$AAw?$AAl?$AAa?$AAb?$AAe?$AAl?$AAi?$AAm@"}
+{"/rva":531536,"/size":0,"/vaddr":6442982480,"@id":"??_C@_1O@GKBAHMNF@?$AAS?$AAH?$AAA?$AA5?$AA1?$AA2@"}
+{"/rva":60804,"/size":0,"/vaddr":6442511748,"@id":"?EtwpLookupNextBufferIndex@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/rva":381236,"/size":0,"/vaddr":6442832180,"@id":"?Reset@?$SP@GV?$SP_MEM@G@@@@QEAAXXZ"}
+{"/rva":402220,"/size":0,"/vaddr":6442853164,"@id":"?_Init@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":403496,"/size":172,"/vaddr":6442854440,"@id":"?_Reallocate@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
+{"/rva":649756,"/size":0,"/vaddr":6443100700,"@id":"?g_dwNotifyBlockSequence@@3KA"}
+{"/rva":449672,"/size":596,"/vaddr":6442900616,"@id":"?parsePassive@XmlDocument@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
+{"/procedure_size":34,"/rva":366349,"/size":34,"/vaddr":6442817293,"@id":"CredDeleteW$filt$0"}
+{"/procedure_size":34,"/rva":313401,"/size":34,"/vaddr":6442764345,"@id":"QueryServiceConfig2A$filt$0"}
 {"/rva":517464,"/size":0,"/vaddr":6442968408,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":514840,"/size":0,"/vaddr":6442965784,"@id":"__imp__ultow"}
 {"/rva":517592,"/size":0,"/vaddr":6442968536,"@id":"__xi_z"}
-{"/procedure_size":4,"/rva":116848,"/size":4,"/vaddr":6442567792,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''#1"}
+{"/procedure_size":4,"/rva":115552,"/size":4,"/vaddr":6442566496,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''#1"}

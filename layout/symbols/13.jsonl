@@ -1,10 +1,10 @@
-{"/rva":570352,"/size":0,"/vaddr":6443021296,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
-{"/rva":433440,"/size":0,"/vaddr":6442884384,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":441696,"/size":120,"/vaddr":6442892640,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":570320,"/size":0,"/vaddr":6443021264,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
+{"/rva":431936,"/size":0,"/vaddr":6442882880,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":440192,"/size":120,"/vaddr":6442891136,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
 {"/rva":465440,"/size":0,"/vaddr":6442916384,"@id":"EtwpGuidMap"}
-{"/rva":38480,"/size":320,"/vaddr":6442489424,"@id":"I_ScSendPnPMessage"}
-{"/rva":76716,"/size":144,"/vaddr":6442527660,"@id":"LsaLookupInitialize"}
-{"/rva":74512,"/size":320,"/vaddr":6442525456,"@id":"LsaQueryInformationPolicy"}
-{"/rva":610040,"/size":0,"/vaddr":6443060984,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":38448,"/size":320,"/vaddr":6442489392,"@id":"I_ScSendPnPMessage"}
+{"/rva":76684,"/size":144,"/vaddr":6442527628,"@id":"LsaLookupInitialize"}
+{"/rva":74480,"/size":320,"/vaddr":6442525424,"@id":"LsaQueryInformationPolicy"}
+{"/rva":609792,"/size":0,"/vaddr":6443060736,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":515360,"/size":0,"/vaddr":6442966304,"@id":"__imp_VirtualFreeEx"}
-{"/procedure_size":33,"/rva":69952,"/size":33,"/vaddr":6442520896,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
+{"/procedure_size":33,"/rva":69920,"/size":33,"/vaddr":6442520864,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
