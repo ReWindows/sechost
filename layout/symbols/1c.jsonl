@@ -1,7 +1,7 @@
-{"/rva":472688,"/size":0,"/vaddr":6442923632,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@"}
-{"/rva":502180,"/size":0,"/vaddr":6442953124,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI@"}
-{"/rva":524160,"/size":0,"/vaddr":6442975104,"@id":"??_C@_15LEJEIIHF@?$AAF?$AAA@"}
-{"/rva":529024,"/size":0,"/vaddr":6442979968,"@id":"??_C@_1GC@MIJCAPDC@?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9@"}
+{"/rva":472944,"/size":0,"/vaddr":6442923888,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@"}
+{"/rva":502436,"/size":0,"/vaddr":6442953380,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI@"}
+{"/rva":524464,"/size":0,"/vaddr":6442975408,"@id":"??_C@_15LEJEIIHF@?$AAF?$AAA@"}
+{"/rva":529328,"/size":0,"/vaddr":6442980272,"@id":"??_C@_1GC@MIJCAPDC@?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9@"}
 {"/rva":49908,"/size":0,"/vaddr":6442500852,"@id":"?EtwpCalculateMaxStreams@@YAKKPEAPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":347788,"/size":228,"/vaddr":6442798732,"@id":"?ExtractIsolationManifestResource@@YAJPEAUHINSTANCE__@@_KAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAH@Z"}
 {"/rva":350068,"/size":0,"/vaddr":6442801012,"@id":"?InternalRelease@?$ComPtr@VFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@WRL@Microsoft@@IEAAKXZ"}
@@ -11,8 +11,8 @@
 {"/procedure_size":14,"/rva":34632,"/size":14,"/vaddr":6442485576,"@id":"EtwpIsQpcDeltaEvent"}
 {"/procedure_size":34,"/rva":129322,"/size":34,"/vaddr":6442580266,"@id":"GetServiceRegistryStateKey$filt$0"}
 {"/procedure_size":633,"/rva":13412,"/size":633,"/vaddr":6442464356,"@id":"ScCheckServiceSids"}
-{"/rva":485784,"/size":0,"/vaddr":6442936728,"@id":"SystemTraceControlGuid"}
+{"/rva":486040,"/size":0,"/vaddr":6442936984,"@id":"SystemTraceControlGuid"}
 {"/rva":627032,"/size":0,"/vaddr":6443077976,"@id":"__imp_DeleteAppContainerProfile"}
-{"/rva":476344,"/size":0,"/vaddr":6442927288,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
-{"/rva":476272,"/size":0,"/vaddr":6442927216,"@id":"__imp_RtlGUIDFromString"}
+{"/rva":476600,"/size":0,"/vaddr":6442927544,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
+{"/rva":476528,"/size":0,"/vaddr":6442927472,"@id":"__imp_RtlGUIDFromString"}
 {"/rva":125632,"/size":96,"/vaddr":6442576576,"@id":"_alloca_probe"}

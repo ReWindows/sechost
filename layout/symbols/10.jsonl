@@ -1,7 +1,7 @@
-{"/rva":527396,"/size":0,"/vaddr":6442978340,"@id":"??_C@_15JKLEPB@?$AAT?$AAS@"}
-{"/rva":489464,"/size":0,"/vaddr":6442940408,"@id":"??_C@_1BG@OHPGIPDH@?$AAr?$AAp?$AAc?$AAr?$AAt?$AA4?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":543152,"/size":0,"/vaddr":6442994096,"@id":"??_C@_1EE@CKJNDCPL@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAe?$AA?9@"}
-{"/rva":540016,"/size":0,"/vaddr":6442990960,"@id":"??_C@_1GE@KCENLNLD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAD?$AAe?$AAr?$AAi?$AAv?$AAe?$AAA?$AAp?$AAp@"}
+{"/rva":527700,"/size":0,"/vaddr":6442978644,"@id":"??_C@_15JKLEPB@?$AAT?$AAS@"}
+{"/rva":489720,"/size":0,"/vaddr":6442940664,"@id":"??_C@_1BG@OHPGIPDH@?$AAr?$AAp?$AAc?$AAr?$AAt?$AA4?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":543456,"/size":0,"/vaddr":6442994400,"@id":"??_C@_1EE@CKJNDCPL@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAe?$AA?9@"}
+{"/rva":540320,"/size":0,"/vaddr":6442991264,"@id":"??_C@_1GE@KCENLNLD@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAD?$AAe?$AAr?$AAi?$AAv?$AAe?$AAA?$AAp?$AAp@"}
 {"/rva":92704,"/size":152,"/vaddr":6442543648,"@id":"??_GMitigationOptionNames@@QEAAPEAXI@Z"}
 {"/rva":180236,"/size":48,"/vaddr":6442631180,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
 {"/rva":367480,"/size":64,"/vaddr":6442818424,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
@@ -13,8 +13,8 @@
 {"/rva":92856,"/size":92,"/vaddr":6442543800,"@id":"LsaLookupClientDeleteSidCache"}
 {"/rva":305296,"/size":856,"/vaddr":6442756240,"@id":"QueryLocalUserServiceName"}
 {"/rva":121336,"/size":248,"/vaddr":6442572280,"@id":"_CRT_INIT"}
-{"/rva":542256,"/size":0,"/vaddr":6442993200,"@id":"_GUID_9a8f222b_12c6_42b8_9c51_a390e368e0d6"}
+{"/rva":542560,"/size":0,"/vaddr":6442993504,"@id":"_GUID_9a8f222b_12c6_42b8_9c51_a390e368e0d6"}
 {"/procedure_size":16,"/rva":129692,"/size":16,"/vaddr":6442580636,"@id":"__DllMainCRTStartup$fin$5"}
-{"/rva":476552,"/size":0,"/vaddr":6442927496,"@id":"__imp_DbgPrintEx"}
-{"/rva":542408,"/size":0,"/vaddr":6442993352,"@id":"__pfnDliFailureHook2"}
-{"/rva":474872,"/size":0,"/vaddr":6442925816,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":476808,"/size":0,"/vaddr":6442927752,"@id":"__imp_DbgPrintEx"}
+{"/rva":542712,"/size":0,"/vaddr":6442993656,"@id":"__pfnDliFailureHook2"}
+{"/rva":475128,"/size":0,"/vaddr":6442926072,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

@@ -1,6 +1,6 @@
 {"/rva":347144,"/size":104,"/vaddr":6442798088,"@id":"??$?0PEAG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0PEAPEAX@Z"}
-{"/rva":490240,"/size":0,"/vaddr":6442941184,"@id":"??_C@_08IAOKKAJK@FailFast@"}
-{"/rva":543664,"/size":0,"/vaddr":6442994608,"@id":"??_C@_1FE@EBNAHJCA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAi?$AAn@"}
+{"/rva":490496,"/size":0,"/vaddr":6442941440,"@id":"??_C@_08IAOKKAJK@FailFast@"}
+{"/rva":543968,"/size":0,"/vaddr":6442994912,"@id":"??_C@_1FE@EBNAHJCA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAi?$AAn@"}
 {"/rva":374508,"/size":192,"/vaddr":6442825452,"@id":"?AddOptionStateOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
 {"/rva":400368,"/size":40,"/vaddr":6442851312,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
 {"/rva":376136,"/size":56,"/vaddr":6442827080,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
@@ -8,4 +8,4 @@
 {"/rva":118864,"/size":568,"/vaddr":6442569808,"@id":"ScCreateStartEventSD"}
 {"/procedure_size":138,"/rva":9948,"/size":138,"/vaddr":6442460892,"@id":"ScGetClientProcessIdentifier"}
 {"/procedure_size":18,"/rva":129620,"/size":18,"/vaddr":6442580564,"@id":"__DllMainCRTStartup$filt$1"}
-{"/rva":476624,"/size":0,"/vaddr":6442927568,"@id":"__imp_RtlReleaseSRWLockShared"}
+{"/rva":476880,"/size":0,"/vaddr":6442927824,"@id":"__imp_RtlReleaseSRWLockShared"}

@@ -1,8 +1,8 @@
 {"/rva":386432,"/size":232,"/vaddr":6442837376,"@id":"??0?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@QEAA@PEAV?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@1234@Upermission@01234@@Z"}
 {"/rva":387404,"/size":140,"/vaddr":6442838348,"@id":"??0FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@QEAA@XZ"}
 {"/rva":419632,"/size":80,"/vaddr":6442870576,"@id":"??1XmlComment@@UEAA@XZ"}
-{"/rva":544352,"/size":0,"/vaddr":6442995296,"@id":"??_C@_17FDGIMOGL@?$AA?9?$AA?9?$AA?$DO@"}
-{"/rva":528544,"/size":0,"/vaddr":6442979488,"@id":"??_C@_1BK@HBPLAKCM@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AAs?$AAv?$AAc?$AAc?$AAt?$AAl@"}
+{"/rva":544656,"/size":0,"/vaddr":6442995600,"@id":"??_C@_17FDGIMOGL@?$AA?9?$AA?9?$AA?$DO@"}
+{"/rva":528848,"/size":0,"/vaddr":6442979792,"@id":"??_C@_1BK@HBPLAKCM@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AAs?$AAv?$AAc?$AAc?$AAt?$AAl@"}
 {"/rva":47340,"/size":0,"/vaddr":6442498284,"@id":"??_G_TRACELOG_CONTEXT@@QEAAPEAXI@Z"}
 {"/rva":314804,"/size":492,"/vaddr":6442765748,"@id":"?ScNotifyThreadCallback@@YAXPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@PEAU_SCC_SERVER_NOTIFY_LIST@@@Z"}
 {"/rva":109632,"/size":16,"/vaddr":6442560576,"@id":"?getValue@XmlAttr@@UEAAPEBGXZ"}
@@ -11,5 +11,5 @@
 {"/rva":114220,"/size":280,"/vaddr":6442565164,"@id":"LspReadPrivateData"}
 {"/procedure_size":34,"/rva":128031,"/size":34,"/vaddr":6442578975,"@id":"ProcessTrace$fin$0"}
 {"/procedure_size":90,"/rva":55416,"/size":90,"/vaddr":6442506360,"@id":"StringCchCopyNA"}
-{"/rva":493216,"/size":0,"/vaddr":6442944160,"@id":"__real@416312d000000000"}
-{"/rva":489920,"/size":0,"/vaddr":6442940864,"@id":"__sz_ext_ms_win_eventing_rundown_l1_1_0_dll"}
+{"/rva":493472,"/size":0,"/vaddr":6442944416,"@id":"__real@416312d000000000"}
+{"/rva":490176,"/size":0,"/vaddr":6442941120,"@id":"__sz_ext_ms_win_eventing_rundown_l1_1_0_dll"}

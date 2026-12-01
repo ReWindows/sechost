@@ -1,4 +1,3 @@
-{"/rva":524384,"/size":0,"/vaddr":6442975328,"@id":"?LangFontIndexMapping@?1??GetFontsForLCIDIndex@?$CUxDisplayStringsT@VCEmptyType@@@@CAJIPEAU_LANG_FONT_NAMES@@@Z@4QBU_LANG_FONT_INDEX_INFO@?1??12@CAJI0@Z@B"}
 {"/rva":126112,"/size":32,"/vaddr":6442577056,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":113728,"/size":160,"/vaddr":6442564672,"@id":"AuditQueryPerUserPolicy"}
 {"/rva":59376,"/size":320,"/vaddr":6442510320,"@id":"CredpConvertCredentials"}
@@ -7,6 +6,6 @@
 {"/rva":58308,"/size":104,"/vaddr":6442509252,"@id":"LsapCreateNullTerminatedServerName"}
 {"/rva":603980,"/size":0,"/vaddr":6443054924,"@id":"RootDomInited"}
 {"/rva":602240,"/size":0,"/vaddr":6443053184,"@id":"__hmod__ext_ms_win_eventing_rundown_l1_1_0_dll"}
-{"/rva":476832,"/size":0,"/vaddr":6442927776,"@id":"__imp_NtQueryLicenseValue"}
-{"/rva":474768,"/size":0,"/vaddr":6442925712,"@id":"__imp__ultow_s"}
+{"/rva":477088,"/size":0,"/vaddr":6442928032,"@id":"__imp_NtQueryLicenseValue"}
+{"/rva":475024,"/size":0,"/vaddr":6442925968,"@id":"__imp__ultow_s"}
 {"/rva":602304,"/size":0,"/vaddr":6443053248,"@id":"gDnsDomainSidLookup"}

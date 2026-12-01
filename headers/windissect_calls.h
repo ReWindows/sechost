@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1228503405U || rva >= image_size) return nullptr;
+if (live_timestamp != 3429749296U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "5c6305a1007e65e767ab9ec04a49a987e9cd62a292a0ed7f32d97c00f3358a8a"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "9f8655483cfae85c2c8317dff23db390a340f49844b333f50269766ca6a3c0eb"; }
 
 // RVA 0x1A38; ?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z; PDB internal.
 inline void global_EtwpCleanupRealTimeState(void* p0) {
@@ -687,69 +687,6 @@ inline void global_EtwpDefaultEventCallback(void* p0) {
     target(p0);
 }
 
-// RVA 0x1AAB0; ?DrawTextExW@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@PEAGHPEAUtagRECT@@IPEAUtagDRAWTEXTPARAMS@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_DrawTextExW(void* self, void* p0, void* p1, std::int32_t p2, void* p3, std::uint32_t p4, void* p5) {
-    using Fn = std::int32_t (*)(void*, void*, void*, std::int32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AAB0U)));
-    return target(self, p0, p1, p2, p3, p4, p5);
-}
-
-// RVA 0x1AAD0; ?GdiGradientFill@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@PEAU_TRIVERTEX@@KPEAXKK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_GdiGradientFill(void* self, void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, std::uint32_t p5) {
-    using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AAD0U)));
-    return target(self, p0, p1, p2, p3, p4, p5);
-}
-
-// RVA 0x1AAE0; ?GetMonitorInfoW@WARBIRD_DELAY_LOAD@@YAHPEAUHMONITOR__@@PEAUtagMONITORINFO@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_GetMonitorInfoW(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AAE0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x1AAF0; ?LogicalToPhysicalPointForPerMonitorDPI@WARBIRD_DELAY_LOAD@@YAHPEAUHWND__@@PEAUtagPOINT@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_LogicalToPhysicalPointForPerMonitorDPI(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AAF0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x1AB00; ?MonitorFromWindow@WARBIRD_DELAY_LOAD@@YAPEAUHMONITOR__@@PEAUHWND__@@K@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_MonitorFromWindow(void* self, void* p0, std::uint32_t p1) {
-    using Fn = void* (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AB00U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x1AB10; ?MulDiv@WARBIRD_DELAY_LOAD@@YAHHHH@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_MulDiv(void* self, std::int32_t p0, std::int32_t p1, std::int32_t p2) {
-    using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AB10U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x1AB20; ?OffsetRect@WARBIRD_DELAY_LOAD@@YAHPEAUtagRECT@@HH@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_OffsetRect(void* self, void* p0, std::int32_t p1, std::int32_t p2) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AB20U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x1AB30; ?RedrawWindow@WARBIRD_DELAY_LOAD@@YAHPEAUHWND__@@PEBUtagRECT@@PEAUHRGN__@@I@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_RedrawWindow(void* self, void* p0, const void* p1, void* p2, std::uint32_t p3) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AB30U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x1AB40; ?SetBkMode@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_SetBkMode(void* self, void* p0, std::int32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1AB40U)));
-    return target(self, p0, p1);
-}
-
 // RVA 0x1AB50; ?GetTrustLevel@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t SimpleVectorIterator_struct_HSTRING_____class_Windows__Foundation__Collections__790ceaf84fc53d53(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, void*);
@@ -1205,216 +1142,6 @@ inline void global_EtwpAddSystemExtendedItems(std::uint32_t p0, void* p1, void* 
     return target(p0);
 }
 
-// RVA 0x54490; ?BitBlt@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@HHHH0HHK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_BitBlt(void* self, void* p0, std::int32_t p1, std::int32_t p2, std::int32_t p3, std::int32_t p4, void* p5, std::int32_t p6, std::int32_t p7, std::uint32_t p8) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::int32_t, std::int32_t, std::int32_t, void*, std::int32_t, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54490U)));
-    return target(self, p0, p1, p2, p3, p4, p5, p6, p7, p8);
-}
-
-// RVA 0x544C0; ?CreateCompatibleBitmap@WARBIRD_DELAY_LOAD@@YAPEAUHBITMAP__@@PEAUHDC__@@HH@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_CreateCompatibleBitmap(void* self, void* p0, std::int32_t p1, std::int32_t p2) {
-    using Fn = void* (*)(void*, void*, std::int32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x544C0U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x544F0; ?CreateCompatibleDC@WARBIRD_DELAY_LOAD@@YAPEAUHDC__@@PEAU2@@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_CreateCompatibleDC(void* self, void* p0) {
-    using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x544F0U)));
-    return target(self, p0);
-}
-
-// RVA 0x54520; ?CreateDIBSection@WARBIRD_DELAY_LOAD@@YAPEAUHBITMAP__@@PEAUHDC__@@PEBUtagBITMAPINFO@@IPEAPEAXPEAXK@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_CreateDIBSection(void* self, void* p0, const void* p1, std::uint32_t p2, void* p3, void* p4, std::uint32_t p5) {
-    using Fn = void* (*)(void*, void*, const void*, std::uint32_t, void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54520U)));
-    return target(self, p0, p1, p2, p3, p4, p5);
-}
-
-// RVA 0x54550; ?CreateFontIndirectW@WARBIRD_DELAY_LOAD@@YAPEAUHFONT__@@PEBUtagLOGFONTW@@@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_CreateFontIndirectW(void* self, const void* p0) {
-    using Fn = void* (*)(void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54550U)));
-    return target(self, p0);
-}
-
-// RVA 0x54580; ?CreateSolidBrush@WARBIRD_DELAY_LOAD@@YAPEAUHBRUSH__@@K@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_CreateSolidBrush(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54580U)));
-    return target(self, p0);
-}
-
-// RVA 0x545B0; ?DeleteDC@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_DeleteDC(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x545B0U)));
-    return target(self, p0);
-}
-
-// RVA 0x545E0; ?DeleteObject@WARBIRD_DELAY_LOAD@@YAHPEAX@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_DeleteObject(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x545E0U)));
-    return target(self, p0);
-}
-
-// RVA 0x54610; ?EnumDisplaySettingsW@WARBIRD_DELAY_LOAD@@YAHPEBGKPEAU_devicemodeW@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_EnumDisplaySettingsW(void* self, const void* p0, std::uint32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54610U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x54640; ?FillRect@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@PEBUtagRECT@@PEAUHBRUSH__@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_FillRect(void* self, void* p0, const void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54640U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x54670; ?GetCurrentObject@WARBIRD_DELAY_LOAD@@YAPEAXPEAUHDC__@@I@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_GetCurrentObject(void* self, void* p0, std::uint32_t p1) {
-    using Fn = void* (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54670U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x546A0; ?GetDC@WARBIRD_DELAY_LOAD@@YAPEAUHDC__@@PEAUHWND__@@@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_GetDC(void* self, void* p0) {
-    using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x546A0U)));
-    return target(self, p0);
-}
-
-// RVA 0x546D0; ?GetDCEx@WARBIRD_DELAY_LOAD@@YAPEAUHDC__@@PEAUHWND__@@PEAUHRGN__@@K@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_GetDCEx(void* self, void* p0, void* p1, std::uint32_t p2) {
-    using Fn = void* (*)(void*, void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x546D0U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x54700; ?GetDIBits@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@PEAUHBITMAP__@@IIPEAXPEAUtagBITMAPINFO@@I@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_GetDIBits(void* self, void* p0, void* p1, std::uint32_t p2, std::uint32_t p3, void* p4, void* p5, std::uint32_t p6) {
-    using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, std::uint32_t, void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54700U)));
-    return target(self, p0, p1, p2, p3, p4, p5, p6);
-}
-
-// RVA 0x54730; ?GetDesktopWindow@WARBIRD_DELAY_LOAD@@YAPEAUHWND__@@XZ; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_GetDesktopWindow(void* self) {
-    using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54730U)));
-    return target(self);
-}
-
-// RVA 0x54760; ?GetDeviceCaps@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_GetDeviceCaps(void* self, void* p0, std::int32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54760U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x54790; ?GetLocaleInfoEx@WARBIRD_DELAY_LOAD@@YAHPEBGKPEAGH@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_GetLocaleInfoEx(void* self, const void* p0, std::uint32_t p1, void* p2, std::int32_t p3) {
-    using Fn = std::int32_t (*)(void*, const void*, std::uint32_t, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54790U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x547C0; ?GetObjectW@WARBIRD_DELAY_LOAD@@YAHPEAXH0@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_GetObjectW(void* self, void* p0, std::int32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x547C0U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x547F0; ?GetProcessWindowStation@WARBIRD_DELAY_LOAD@@YAPEAUHWINSTA__@@XZ; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_GetProcessWindowStation(void* self) {
-    using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x547F0U)));
-    return target(self);
-}
-
-// RVA 0x54820; ?GetStockObject@WARBIRD_DELAY_LOAD@@YAPEAXH@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_GetStockObject(void* self, std::int32_t p0) {
-    using Fn = void* (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54820U)));
-    return target(self, p0);
-}
-
-// RVA 0x54850; ?GetSysColor@WARBIRD_DELAY_LOAD@@YAKH@Z; PDB internal.
-[[nodiscard]] inline std::uint32_t WARBIRD_DELAY_LOAD_GetSysColor(void* self, std::int32_t p0) {
-    using Fn = std::uint32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54850U)));
-    return target(self, p0);
-}
-
-// RVA 0x54880; ?GetSystemMetrics@WARBIRD_DELAY_LOAD@@YAHH@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_GetSystemMetrics(void* self, std::int32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54880U)));
-    return target(self, p0);
-}
-
-// RVA 0x548B0; ?GetThreadDesktop@WARBIRD_DELAY_LOAD@@YAPEAUHDESK__@@K@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_GetThreadDesktop(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x548B0U)));
-    return target(self, p0);
-}
-
-// RVA 0x54910; ?GetUserObjectInformationW@WARBIRD_DELAY_LOAD@@YAHPEAXH0KPEAK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_GetUserObjectInformationW(void* self, void* p0, std::int32_t p1, void* p2, std::uint32_t p3, void* p4) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54910U)));
-    return target(self, p0, p1, p2, p3, p4);
-}
-
-// RVA 0x54940; ?GetUserPreferredUILanguages@WARBIRD_DELAY_LOAD@@YAHKPEAKPEAG0@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_GetUserPreferredUILanguages(void* self, std::uint32_t p0, void* p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54940U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x54970; ?InvalidateRect@WARBIRD_DELAY_LOAD@@YAHPEAUHWND__@@PEBUtagRECT@@H@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_InvalidateRect(void* self, void* p0, const void* p1, std::int32_t p2) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54970U)));
-    return target(self, p0, p1, p2);
-}
-
-// RVA 0x549A0; ?LCIDToLocaleName@WARBIRD_DELAY_LOAD@@YAHKPEAGHK@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_LCIDToLocaleName(void* self, std::uint32_t p0, void* p1, std::int32_t p2, std::uint32_t p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, std::int32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x549A0U)));
-    return target(self, p0, p1, p2, p3);
-}
-
-// RVA 0x549D0; ?LocaleNameToLCID@WARBIRD_DELAY_LOAD@@YAKPEBGK@Z; PDB internal.
-[[nodiscard]] inline std::uint32_t WARBIRD_DELAY_LOAD_LocaleNameToLCID(void* self, const void* p0, std::uint32_t p1) {
-    using Fn = std::uint32_t (*)(void*, const void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x549D0U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x54A30; ?MultiByteToWideChar@WARBIRD_DELAY_LOAD@@YAHIKPEBDHPEAGH@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_MultiByteToWideChar(void* self, std::uint32_t p0, std::uint32_t p1, const void* p2, std::int32_t p3, void* p4, std::int32_t p5) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, const void*, std::int32_t, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54A30U)));
-    return target(self, p0, p1, p2, p3, p4, p5);
-}
-
-// RVA 0x54A60; ?ReleaseDC@WARBIRD_DELAY_LOAD@@YAHPEAUHWND__@@PEAUHDC__@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_ReleaseDC(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54A60U)));
-    return target(self, p0, p1);
-}
-
 // RVA 0x54A84; ?Reset@?$SH@PEAXVSH_HANDLE@@@@QEAAXXZ; PDB internal.
 inline void SH_void____class_SH_HANDLE__Reset(void* self) {
     using Fn = void (*)(void*);
@@ -1455,34 +1182,6 @@ inline void SP_unsigned_short____class_SP_MEM_unsigned_short______Reset(void* se
     using Fn = void (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54AE4U)));
     target(self);
-}
-
-// RVA 0x54B10; ?SelectObject@WARBIRD_DELAY_LOAD@@YAPEAXPEAUHDC__@@PEAX@Z; PDB internal.
-[[nodiscard]] inline void* WARBIRD_DELAY_LOAD_SelectObject(void* self, void* p0, void* p1) {
-    using Fn = void* (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54B10U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x54B40; ?SetTextColor@WARBIRD_DELAY_LOAD@@YAKPEAUHDC__@@K@Z; PDB internal.
-[[nodiscard]] inline std::uint32_t WARBIRD_DELAY_LOAD_SetTextColor(void* self, void* p0, std::uint32_t p1) {
-    using Fn = std::uint32_t (*)(void*, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54B40U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x54B70; ?SleepEx@WARBIRD_DELAY_LOAD@@YAKKH@Z; PDB internal.
-[[nodiscard]] inline std::uint32_t WARBIRD_DELAY_LOAD_SleepEx(void* self, std::uint32_t p0, std::int32_t p1) {
-    using Fn = std::uint32_t (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54B70U)));
-    return target(self, p0, p1);
-}
-
-// RVA 0x54BA0; ?SystemParametersInfoW@WARBIRD_DELAY_LOAD@@YAHIIPEAXI@Z; PDB internal.
-[[nodiscard]] inline std::int32_t WARBIRD_DELAY_LOAD_SystemParametersInfoW(void* self, std::uint32_t p0, std::uint32_t p1, void* p2, std::uint32_t p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x54BA0U)));
-    return target(self, p0, p1, p2, p3);
 }
 
 // RVA 0x55140; ?ParseIsolationManifest@@YAJPEBU_UNICODE_STRING@@PEAVIsolationConfig@@PEAH@Z; PDB internal.

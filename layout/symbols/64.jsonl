@@ -1,6 +1,6 @@
 {"/rva":87032,"/size":132,"/vaddr":6442537976,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@$$QEAV01@@Z"}
-{"/rva":528772,"/size":0,"/vaddr":6442979716,"@id":"??_C@_02DPKJAMEF@?$CFd@"}
-{"/rva":537408,"/size":0,"/vaddr":6442988352,"@id":"??_C@_19FHBCDCCA@?$AAt?$AAy?$AAp?$AAe@"}
+{"/rva":529076,"/size":0,"/vaddr":6442980020,"@id":"??_C@_02DPKJAMEF@?$CFd@"}
+{"/rva":537712,"/size":0,"/vaddr":6442988656,"@id":"??_C@_19FHBCDCCA@?$AAt?$AAy?$AAp?$AAe@"}
 {"/rva":323172,"/size":160,"/vaddr":6442774116,"@id":"?EtwpAllocateXboxMemory@@YAPEAXPEAX0_KKK0@Z"}
 {"/rva":109184,"/size":32,"/vaddr":6442560128,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
 {"/rva":420592,"/size":32,"/vaddr":6442871536,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNode@@@Z"}
@@ -8,7 +8,7 @@
 {"/rva":599008,"/size":0,"/vaddr":6443049952,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
 {"/rva":201648,"/size":320,"/vaddr":6442652592,"@id":"EncodeAttributeName"}
 {"/rva":117856,"/size":112,"/vaddr":6442568800,"@id":"GetDefaultIdentityProvider"}
-{"/rva":475880,"/size":0,"/vaddr":6442926824,"@id":"__imp_AdjustTokenPrivileges"}
-{"/rva":475096,"/size":0,"/vaddr":6442926040,"@id":"__imp_DeviceIoControl"}
-{"/rva":476712,"/size":0,"/vaddr":6442927656,"@id":"__imp_RtlFreeAnsiString"}
-{"/rva":474512,"/size":0,"/vaddr":6442925456,"@id":"__imp_memcpy"}
+{"/rva":476136,"/size":0,"/vaddr":6442927080,"@id":"__imp_AdjustTokenPrivileges"}
+{"/rva":475352,"/size":0,"/vaddr":6442926296,"@id":"__imp_DeviceIoControl"}
+{"/rva":476968,"/size":0,"/vaddr":6442927912,"@id":"__imp_RtlFreeAnsiString"}
+{"/rva":474768,"/size":0,"/vaddr":6442925712,"@id":"__imp_memcpy"}

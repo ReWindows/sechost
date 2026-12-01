@@ -11,6 +11,6 @@
 {"/rva":35696,"/size":312,"/vaddr":6442486640,"@id":"EtwpGetNextEventOffsetType"}
 {"/rva":22896,"/size":256,"/vaddr":6442473840,"@id":"OpenSCManagerW"}
 {"/procedure_size":37,"/rva":104800,"/size":37,"/vaddr":6442555744,"@id":"PLSAPR_SERVER_NAME_unbind_XFG"}
-{"/rva":475256,"/size":0,"/vaddr":6442926200,"@id":"__imp_GetCurrentProcessId"}
-{"/rva":476568,"/size":0,"/vaddr":6442927512,"@id":"__imp_RtlCreateServiceSid"}
-{"/rva":474544,"/size":0,"/vaddr":6442925488,"@id":"__imp_memcpy_s"}
+{"/rva":475512,"/size":0,"/vaddr":6442926456,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":476824,"/size":0,"/vaddr":6442927768,"@id":"__imp_RtlCreateServiceSid"}
+{"/rva":474800,"/size":0,"/vaddr":6442925744,"@id":"__imp_memcpy_s"}

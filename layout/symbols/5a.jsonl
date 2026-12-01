@@ -1,5 +1,5 @@
-{"/rva":474152,"/size":0,"/vaddr":6442925096,"@id":"??_7XmlInputBuffer@@6B@"}
-{"/rva":525072,"/size":0,"/vaddr":6442976016,"@id":"??_C@_1BC@KFLLKCKJ@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAs@"}
+{"/rva":474408,"/size":0,"/vaddr":6442925352,"@id":"??_7XmlInputBuffer@@6B@"}
+{"/rva":525376,"/size":0,"/vaddr":6442976320,"@id":"??_C@_1BC@KFLLKCKJ@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAs@"}
 {"/rva":389560,"/size":40,"/vaddr":6442840504,"@id":"?AddOne@HStringReference@Wrappers@WRL@Microsoft@@CAII@Z"}
 {"/rva":421808,"/size":192,"/vaddr":6442872752,"@id":"?output@XmlAttr@@UEAAHP6AHPEBG@Z@Z"}
 {"/rva":335712,"/size":112,"/vaddr":6442786656,"@id":"AuditSetGlobalSaclW"}
@@ -9,6 +9,6 @@
 {"/rva":410160,"/size":68,"/vaddr":6442861104,"@id":"LsapCrUnicodeToClearValue"}
 {"/procedure_size":34,"/rva":126752,"/size":34,"/vaddr":6442577696,"@id":"OpenServiceA$filt$0"}
 {"/rva":42816,"/size":1240,"/vaddr":6442493760,"@id":"StartTraceW"}
-{"/rva":577556,"/size":0,"/vaddr":6443028500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
-{"/rva":475952,"/size":0,"/vaddr":6442926896,"@id":"__imp_GetTokenInformation"}
-{"/rva":474640,"/size":0,"/vaddr":6442925584,"@id":"__imp_qsort_s"}
+{"/rva":577860,"/size":0,"/vaddr":6443028804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
+{"/rva":476208,"/size":0,"/vaddr":6442927152,"@id":"__imp_GetTokenInformation"}
+{"/rva":474896,"/size":0,"/vaddr":6442925840,"@id":"__imp_qsort_s"}

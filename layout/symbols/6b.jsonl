@@ -1,5 +1,5 @@
-{"/rva":486404,"/size":0,"/vaddr":6442937348,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
-{"/rva":485712,"/size":0,"/vaddr":6442936656,"@id":"??_C@_1EC@GGFNFADD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAS?$AAv?$AAc?$AAc?$AAt?$AAr?$AAl?$AAS@"}
+{"/rva":486660,"/size":0,"/vaddr":6442937604,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
+{"/rva":485968,"/size":0,"/vaddr":6442936912,"@id":"??_C@_1EC@GGFNFADD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAS?$AAv?$AAc?$AAc?$AAt?$AAr?$AAl?$AAS@"}
 {"/rva":326276,"/size":124,"/vaddr":6442777220,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":318092,"/size":60,"/vaddr":6442769036,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
 {"/rva":96608,"/size":0,"/vaddr":6442547552,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@@Z"}
@@ -9,6 +9,6 @@
 {"/procedure_size":34,"/rva":29668,"/size":34,"/vaddr":6442480612,"@id":"StringCchCopyW"}
 {"/rva":603648,"/size":0,"/vaddr":6443054592,"@id":"WellKnownSidPrefixes"}
 {"/rva":121584,"/size":68,"/vaddr":6442572528,"@id":"_DllMainCRTStartup"}
-{"/rva":577336,"/size":0,"/vaddr":6443028280,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":475816,"/size":0,"/vaddr":6442926760,"@id":"__imp_IsWow64Process2"}
+{"/rva":577640,"/size":0,"/vaddr":6443028584,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":476072,"/size":0,"/vaddr":6442927016,"@id":"__imp_IsWow64Process2"}
 {"/rva":104192,"/size":112,"/vaddr":6442555136,"@id":"_tlgEnableCallback"}

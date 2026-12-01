@@ -1,5 +1,5 @@
-{"/rva":490528,"/size":0,"/vaddr":6442941472,"@id":"??_C@_13LBAGMAIH@?$AA?6@"}
-{"/rva":538872,"/size":0,"/vaddr":6442989816,"@id":"??_C@_1DI@IMODMOEB@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAo?$AAn?$AAv?$AAe?$AAr?$AAt?$AAS?$AAi@"}
+{"/rva":490784,"/size":0,"/vaddr":6442941728,"@id":"??_C@_13LBAGMAIH@?$AA?6@"}
+{"/rva":539176,"/size":0,"/vaddr":6442990120,"@id":"??_C@_1DI@IMODMOEB@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAo?$AAn?$AAv?$AAe?$AAr?$AAt?$AAS?$AAi@"}
 {"/rva":125792,"/size":0,"/vaddr":6442576736,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAKXZ"}
 {"/rva":106192,"/size":0,"/vaddr":6442557136,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
 {"/procedure_size":34,"/rva":127778,"/size":34,"/vaddr":6442578722,"@id":"CloseServiceHandle$filt$0"}
@@ -10,5 +10,5 @@
 {"/rva":122290,"/size":12,"/vaddr":6442573234,"@id":"RtlCaptureContext"}
 {"/rva":199840,"/size":580,"/vaddr":6442650784,"@id":"SddlAddAccessFilterAce"}
 {"/rva":603592,"/size":0,"/vaddr":6443054536,"@id":"WorldSid"}
-{"/rva":476136,"/size":0,"/vaddr":6442927080,"@id":"__imp_RtlValidSid"}
-{"/rva":489616,"/size":0,"/vaddr":6442940560,"@id":"__sz_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":476392,"/size":0,"/vaddr":6442927336,"@id":"__imp_RtlValidSid"}
+{"/rva":489872,"/size":0,"/vaddr":6442940816,"@id":"__sz_api_ms_win_core_com_l1_1_0_dll"}

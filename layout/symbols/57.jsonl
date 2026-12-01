@@ -1,12 +1,11 @@
-{"/rva":544000,"/size":0,"/vaddr":6442994944,"@id":"??_C@_1FC@CJBINLDF@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAl?$AAe?$AAs?$AAs?$AA?9?$AAt@"}
-{"/rva":525024,"/size":0,"/vaddr":6442975968,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
+{"/rva":544304,"/size":0,"/vaddr":6442995248,"@id":"??_C@_1FC@CJBINLDF@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAl?$AAe?$AAs?$AAs?$AA?9?$AAt@"}
+{"/rva":525328,"/size":0,"/vaddr":6442976272,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
 {"/rva":399692,"/size":52,"/vaddr":6442850636,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
 {"/rva":400880,"/size":0,"/vaddr":6442851824,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":377096,"/size":76,"/vaddr":6442828040,"@id":"?erase@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@2@0@Z"}
 {"/rva":411872,"/size":1556,"/vaddr":6442862816,"@id":"?parsePassive@XmlAttr@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
 {"/rva":188344,"/size":104,"/vaddr":6442639288,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/rva":491568,"/size":0,"/vaddr":6442942512,"@id":"?wszFontArray@?1??GetFontsForLCIDIndex@?$CUxDisplayStringsT@VCEmptyType@@@@CAJIPEAU_LANG_FONT_NAMES@@@Z@4QBGB"}
 {"/procedure_size":245,"/rva":34020,"/size":245,"/vaddr":6442484964,"@id":"EtwpAddBufferToStream"}
 {"/procedure_size":34,"/rva":128688,"/size":34,"/vaddr":6442579632,"@id":"LsaICLookupSids$filt$1"}
 {"/procedure_size":34,"/rva":128848,"/size":34,"/vaddr":6442579792,"@id":"LsaInternalClientLookupNames$filt$0"}
-{"/rva":577096,"/size":0,"/vaddr":6443028040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
+{"/rva":577400,"/size":0,"/vaddr":6443028344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
