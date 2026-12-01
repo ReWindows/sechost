@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":361724,"/size":204,"@id":"??0IsolationContainer@@QEAA@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125344,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34832,"/size":838,"@id":"?EtwpAdvanceToNewEvent@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396140,"/size":196,"@id":"?GetManifestProperties@@YAXPEBG00PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397648,"/size":48,"@id":"?GetRuntimeClassName@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125888,"/size":32,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109056,"/size":16,"@id":"?RedrawWindow@WARBIRD_DELAY_LOAD@@YAHPEAUHWND__@@PEBUtagRECT@@PEAUHRGN__@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104264,"/size":180,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423804,"/size":292,"@id":"?syncParent@XmlNodeSet@@QEAAPEAV1@PEAVXmlNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404576,"/size":144,"@id":"CreateIsolatedProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299520,"/size":1752,"@id":"CreateServiceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329872,"/size":222,"@id":"LsaOpenSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409172,"/size":280,"@id":"LsapCrDecryptValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108592,"/size":54,"@id":"PLSAPR_SERVER_NAME_bind_XFG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122425,"/size":18,"@id":"__imp_load_UuidToStringW"}

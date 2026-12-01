@@ -1,0 +1,19 @@
+{"/rva":319488,"/size":0,"/vaddr":6442770432,"@id":"#ordinal1001"}
+{"/rva":540688,"/size":0,"/vaddr":6442991632,"@id":"??_C@_13HOIJIPNN@?$AA?5@"}
+{"/rva":533704,"/size":0,"/vaddr":6442984648,"@id":"??_C@_1BA@HANLFFFG@?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
+{"/rva":395456,"/size":96,"/vaddr":6442846400,"@id":"?GetAt@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
+{"/rva":405832,"/size":108,"/vaddr":6442856776,"@id":"?LogAcProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/rva":185424,"/size":44,"/vaddr":6442636368,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/rva":490064,"/size":0,"/vaddr":6442941008,"@id":"?RuntimeClass_Windows_ApplicationModel_Core_CoreApplication@@3QBGB"}
+{"/rva":109184,"/size":0,"/vaddr":6442560128,"@id":"?getName@XmlAttr@@UEAAPEBGXZ"}
+{"/rva":599016,"/size":0,"/vaddr":6443049960,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
+{"/rva":70080,"/size":0,"/vaddr":6442521024,"@id":"AuditFree"}
+{"/rva":424820,"/size":137,"/vaddr":6442875764,"@id":"CopyString"}
+{"/rva":76848,"/size":272,"/vaddr":6442527792,"@id":"LocalGetSidForString"}
+{"/rva":326656,"/size":118,"/vaddr":6442777600,"@id":"LsaAddAccountRights"}
+{"/rva":473552,"/size":0,"/vaddr":6442924496,"@id":"__imp_InitializeSecurityDescriptor"}
+{"/rva":472520,"/size":0,"/vaddr":6442923464,"@id":"__imp_ReadFile"}
+{"/rva":473928,"/size":0,"/vaddr":6442924872,"@id":"__imp_RtlCreateSecurityDescriptor"}
+{"/rva":474224,"/size":0,"/vaddr":6442925168,"@id":"__imp_RtlUnsubscribeWnfNotificationWaitForCompletion"}
+{"/rva":123811,"/size":18,"/vaddr":6442574755,"@id":"__imp_load_WindowsDeleteString"}
+{"/procedure_size":78,"/rva":104560,"/size":78,"/vaddr":6442555504,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"}
