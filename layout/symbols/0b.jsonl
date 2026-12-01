@@ -1,14 +1,14 @@
-{"/rva":394860,"/size":152,"/vaddr":6442845804,"@id":"??$insert@U?$pair@_KE@std@@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@_KE@1@@Z"}
-{"/rva":496520,"/size":0,"/vaddr":6442947464,"@id":"??_7?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@6B@"}
-{"/rva":550104,"/size":0,"/vaddr":6443001048,"@id":"??_C@_15MEHGPIAC@?$AAR?$AAP@"}
-{"/rva":410768,"/size":20,"/vaddr":6442861712,"@id":"?Append@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@@Z"}
-{"/rva":413844,"/size":68,"/vaddr":6442864788,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
-{"/rva":385936,"/size":2480,"/vaddr":6442836880,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
+{"/rva":394044,"/size":152,"/vaddr":6442844988,"@id":"??$insert@U?$pair@_KE@std@@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@_KE@1@@Z"}
+{"/rva":492424,"/size":0,"/vaddr":6442943368,"@id":"??_7?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@6B@"}
+{"/rva":546008,"/size":0,"/vaddr":6442996952,"@id":"??_C@_15MEHGPIAC@?$AAR?$AAP@"}
+{"/rva":409952,"/size":20,"/vaddr":6442860896,"@id":"?Append@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAUHSTRING__@@@Z"}
+{"/rva":413028,"/size":68,"/vaddr":6442863972,"@id":"?CreateReference@HStringReference@Wrappers@WRL@Microsoft@@AEAAXPEBGII@Z"}
+{"/rva":385120,"/size":2480,"/vaddr":6442836064,"@id":"?GetMitigationPolicy@IsolationContainer@@QEBA_N_KPEAU_PS_MITIGATION_OPTIONS_MAP@@PEAU_WIN32K_SYSCALL_FILTER@@@Z"}
 {"/rva":30160,"/size":172,"/vaddr":6442481104,"@id":"I_ScQueryServiceConfig"}
-{"/procedure_size":34,"/rva":149169,"/size":34,"/vaddr":6442600113,"@id":"I_ScQueryServiceTagInfo$filt$0"}
-{"/rva":631232,"/size":0,"/vaddr":6443082176,"@id":"LsaLookupClientSidCacheTable"}
-{"/rva":147652,"/size":96,"/vaddr":6442598596,"@id":"LsapFreeAesCipherValue"}
-{"/rva":602636,"/size":0,"/vaddr":6443053580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
-{"/rva":553816,"/size":0,"/vaddr":6443004760,"@id":"__WIL_WNF_WIL_USER_FEATURE_STORE"}
-{"/rva":147851,"/size":12,"/vaddr":6442598795,"@id":"memset"}
+{"/procedure_size":34,"/rva":148657,"/size":34,"/vaddr":6442599601,"@id":"I_ScQueryServiceTagInfo$filt$0"}
+{"/rva":627136,"/size":0,"/vaddr":6443078080,"@id":"LsaLookupClientSidCacheTable"}
+{"/rva":147152,"/size":96,"/vaddr":6442598096,"@id":"LsapFreeAesCipherValue"}
+{"/rva":598444,"/size":0,"/vaddr":6443049388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":549704,"/size":0,"/vaddr":6443000648,"@id":"__WIL_WNF_WIL_USER_FEATURE_STORE"}
+{"/rva":147351,"/size":12,"/vaddr":6442598295,"@id":"memset"}
 {"/procedure_size":172,"/rva":93108,"/size":172,"/vaddr":6442544052,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,0> >::lower_bound"}

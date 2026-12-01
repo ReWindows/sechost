@@ -1,7 +1,7 @@
-{"/rva":554992,"/size":0,"/vaddr":6443005936,"@id":"??_C@_0BG@ICCLOMHM@NeutralizeNt4Emulator@"}
-{"/rva":322632,"/size":148,"/vaddr":6442773576,"@id":"?ScClientBindToServerUsingNamedPipes@@YAKPEAGPEAPEAX@Z"}
-{"/procedure_size":40,"/rva":317475,"/size":40,"/vaddr":6442768419,"@id":"CreateServiceW$filt$2"}
-{"/rva":201724,"/size":648,"/vaddr":6442652668,"@id":"LsaLookupClientUpdateCacheUsingNames"}
-{"/rva":428472,"/size":56,"/vaddr":6442879416,"@id":"LsapCrFreeMemoryValue"}
-{"/rva":500184,"/size":0,"/vaddr":6442951128,"@id":"__imp_RtlCaptureContext"}
+{"/rva":550880,"/size":0,"/vaddr":6443001824,"@id":"??_C@_0BG@ICCLOMHM@NeutralizeNt4Emulator@"}
+{"/rva":321816,"/size":148,"/vaddr":6442772760,"@id":"?ScClientBindToServerUsingNamedPipes@@YAKPEAGPEAPEAX@Z"}
+{"/procedure_size":40,"/rva":316659,"/size":40,"/vaddr":6442767603,"@id":"CreateServiceW$filt$2"}
+{"/rva":201212,"/size":648,"/vaddr":6442652156,"@id":"LsaLookupClientUpdateCacheUsingNames"}
+{"/rva":427656,"/size":56,"/vaddr":6442878600,"@id":"LsapCrFreeMemoryValue"}
+{"/rva":496088,"/size":0,"/vaddr":6442947032,"@id":"__imp_RtlCaptureContext"}
 {"/procedure_size":89,"/rva":51712,"/size":89,"/vaddr":6442502656,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Tidy"}

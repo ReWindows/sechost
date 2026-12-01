@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96848,"/size":248,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148448,"/size":16,"@id":"?GetTrustLevel@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAW4TrustLevel@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363612,"/size":34,"@id":"CredGetTargetInfoA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147936,"/size":16,"@id":"?GetTrustLevel@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362796,"/size":34,"@id":"CredGetTargetInfoA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102860,"/size":484,"@id":"FormatSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150286,"/size":34,"@id":"GetServiceKeyNameW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352816,"/size":248,"@id":"LsaSetInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145580,"/size":1008,"@id":"LsapDecryptUnicodeStringAes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357700,"/size":93,"@id":"LspUpdatePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149774,"/size":34,"@id":"GetServiceKeyNameW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352000,"/size":248,"@id":"LsaSetInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145104,"/size":996,"@id":"LsapDecryptUnicodeStringAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356884,"/size":93,"@id":"LspUpdatePrivateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120286,"/size":12,"@id":"RpcBindingBind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120012,"/size":44,"@id":"_onexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123432,"/size":360,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

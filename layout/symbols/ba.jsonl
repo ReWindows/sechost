@@ -1,8 +1,8 @@
-{"/rva":511660,"/size":0,"/vaddr":6442962604,"@id":"??_C@_15NCEILIAF@?$AAn?$AAx@"}
-{"/rva":509592,"/size":0,"/vaddr":6442960536,"@id":"??_C@_1DG@LOGHPCLB@?$AAd?$AAe?$AAv?$AAi?$AAc?$AAe?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt@"}
-{"/rva":410736,"/size":0,"/vaddr":6442861680,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":399156,"/size":52,"/vaddr":6442850100,"@id":"?_Tidy@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAXXZ"}
-{"/rva":631704,"/size":0,"/vaddr":6443082648,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
-{"/rva":439696,"/size":416,"/vaddr":6442890640,"@id":"?output@XmlTagPair@@UEAAHP6AHPEBG@Z@Z"}
-{"/rva":351680,"/size":475,"/vaddr":6442802624,"@id":"LsaICLookupNamesWithCreds"}
-{"/procedure_size":34,"/rva":148935,"/size":34,"/vaddr":6442599879,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}
+{"/rva":507564,"/size":0,"/vaddr":6442958508,"@id":"??_C@_15NCEILIAF@?$AAn?$AAx@"}
+{"/rva":505496,"/size":0,"/vaddr":6442956440,"@id":"??_C@_1DG@LOGHPCLB@?$AAd?$AAe?$AAv?$AAi?$AAc?$AAe?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt@"}
+{"/rva":409920,"/size":0,"/vaddr":6442860864,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":398340,"/size":52,"/vaddr":6442849284,"@id":"?_Tidy@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAXXZ"}
+{"/rva":627608,"/size":0,"/vaddr":6443078552,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
+{"/rva":438880,"/size":416,"/vaddr":6442889824,"@id":"?output@XmlTagPair@@UEAAHP6AHPEBG@Z@Z"}
+{"/rva":350864,"/size":475,"/vaddr":6442801808,"@id":"LsaICLookupNamesWithCreds"}
+{"/procedure_size":34,"/rva":148423,"/size":34,"/vaddr":6442599367,"@id":"`ScOpenServiceChannelHandle'::`1'::filt$0"}

@@ -1,10 +1,10 @@
-{"/rva":125008,"/size":12,"/vaddr":6442575952,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z"}
-{"/rva":408856,"/size":40,"/vaddr":6442859800,"@id":"??1?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAA@XZ"}
-{"/rva":550340,"/size":0,"/vaddr":6443001284,"@id":"??_C@_15EMOABJHF@?$AAO?$AAU@"}
-{"/rva":554608,"/size":0,"/vaddr":6443005552,"@id":"??_C@_1CA@GCICNJFG@?$AAE?$AAT?$AAW?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAP?$AAa?$AAt?$AAh@"}
-{"/rva":563600,"/size":0,"/vaddr":6443014544,"@id":"??_C@_1CE@FMDJLBKC@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAE?$AAl?$AAe?$AAm?$AAe@"}
+{"/rva":124592,"/size":12,"/vaddr":6442575536,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z"}
+{"/rva":408040,"/size":40,"/vaddr":6442858984,"@id":"??1?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAA@XZ"}
+{"/rva":546244,"/size":0,"/vaddr":6442997188,"@id":"??_C@_15EMOABJHF@?$AAO?$AAU@"}
+{"/rva":550496,"/size":0,"/vaddr":6443001440,"@id":"??_C@_1CA@GCICNJFG@?$AAE?$AAT?$AAW?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAP?$AAa?$AAt?$AAh@"}
+{"/rva":559488,"/size":0,"/vaddr":6443010432,"@id":"??_C@_1CE@FMDJLBKC@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAE?$AAl?$AAe?$AAm?$AAe@"}
 {"/rva":58096,"/size":272,"/vaddr":6442509040,"@id":"LsaLookupManageSidNameMapping"}
 {"/procedure_size":65,"/rva":100584,"/size":65,"/vaddr":6442551528,"@id":"RtlStringLengthWorkerW"}
-{"/procedure_size":34,"/rva":148895,"/size":34,"/vaddr":6442599839,"@id":"StartServiceW$filt$0"}
+{"/procedure_size":34,"/rva":148383,"/size":34,"/vaddr":6442599327,"@id":"StartServiceW$filt$0"}
 {"/rva":56960,"/size":544,"/vaddr":6442507904,"@id":"WaitServiceState"}
-{"/rva":497544,"/size":0,"/vaddr":6442948488,"@id":"__imp_RpcBindingSetAuthInfoExW"}
+{"/rva":493448,"/size":0,"/vaddr":6442944392,"@id":"__imp_RpcBindingSetAuthInfoExW"}
