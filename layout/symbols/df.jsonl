@@ -2,5 +2,5 @@
 {"/rva":90448,"/size":260,"/vaddr":6442541392,"@id":"LsaRetrievePrivateData"}
 {"/procedure_size":105,"/rva":70500,"/size":105,"/vaddr":6442521444,"@id":"NotifyEventSubscriber"}
 {"/procedure_size":111,"/rva":49120,"/size":111,"/vaddr":6442500064,"@id":"RtlStringCopyWorkerW"}
-{"/rva":257480,"/size":0,"/vaddr":6442708424,"@id":"__imp_BCryptOpenAlgorithmProvider"}
-{"/rva":257232,"/size":0,"/vaddr":6442708176,"@id":"__imp_CloseThreadpoolWork"}
+{"/rva":258040,"/size":0,"/vaddr":6442708984,"@id":"__imp_BCryptOpenAlgorithmProvider"}
+{"/rva":257792,"/size":0,"/vaddr":6442708736,"@id":"__imp_CloseThreadpoolWork"}
