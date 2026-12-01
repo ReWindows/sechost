@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91072,"/size":122,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203315,"/size":28,"@id":"CredReadByTokenHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91792,"/size":122,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202195,"/size":28,"@id":"CredReadByTokenHandle$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11008,"/size":160,"@id":"CredWriteW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157612,"/size":3108,"@id":"LocalGetRelativeAttributeForString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143160,"/size":44,"@id":"LsaLookupClientAllocateMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156492,"/size":3108,"@id":"LocalGetRelativeAttributeForString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142040,"/size":44,"@id":"LsaLookupClientAllocateMemory"}

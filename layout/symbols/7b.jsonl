@@ -1,8 +1,8 @@
-{"/procedure_size":28,"/rva":106042,"/size":28,"/vaddr":6442556986,"@id":"CredProfileUnloaded$filt$0"}
-{"/procedure_size":28,"/rva":205038,"/size":28,"/vaddr":6442655982,"@id":"CredWriteDomainCredentialsW$filt$0"}
-{"/rva":63844,"/size":44,"/vaddr":6442514788,"@id":"EtwpHeapPop"}
+{"/procedure_size":28,"/rva":107338,"/size":28,"/vaddr":6442558282,"@id":"CredProfileUnloaded$filt$0"}
+{"/procedure_size":28,"/rva":203918,"/size":28,"/vaddr":6442654862,"@id":"CredWriteDomainCredentialsW$filt$0"}
+{"/rva":65428,"/size":44,"/vaddr":6442516372,"@id":"EtwpHeapPop"}
 {"/rva":17744,"/size":56,"/vaddr":6442468688,"@id":"FreeOperandValue"}
-{"/procedure_size":122,"/rva":91072,"/size":122,"/vaddr":6442542016,"@id":"I_ScSetServiceBitsW"}
-{"/rva":157408,"/size":76,"/vaddr":6442608352,"@id":"IsEncodedAttributeChar"}
-{"/rva":68260,"/size":72,"/vaddr":6442519204,"@id":"LspSecureFreeSecretValue"}
-{"/rva":99552,"/size":0,"/vaddr":6442550496,"@id":"PLSAPR_SERVER_NAME_unbind"}
+{"/procedure_size":122,"/rva":91792,"/size":122,"/vaddr":6442542736,"@id":"I_ScSetServiceBitsW"}
+{"/rva":156288,"/size":76,"/vaddr":6442607232,"@id":"IsEncodedAttributeChar"}
+{"/rva":68980,"/size":72,"/vaddr":6442519924,"@id":"LspSecureFreeSecretValue"}
+{"/rva":100272,"/size":0,"/vaddr":6442551216,"@id":"PLSAPR_SERVER_NAME_unbind"}

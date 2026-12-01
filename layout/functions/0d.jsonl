@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168101,"/size":34,"@id":"CreateServiceA$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62704,"/size":396,"@id":"EtwpGetNextBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106076,"/size":28,"@id":"LsaOpenSecret$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82784,"/size":272,"@id":"QueryServiceConfigW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164648,"/size":128,"@id":"RtlStringCchPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166981,"/size":34,"@id":"CreateServiceA$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64288,"/size":396,"@id":"EtwpGetNextBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107372,"/size":28,"@id":"LsaOpenSecret$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83504,"/size":272,"@id":"QueryServiceConfigW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163528,"/size":128,"@id":"RtlStringCchPrintfW"}

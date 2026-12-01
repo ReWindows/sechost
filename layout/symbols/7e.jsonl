@@ -1,7 +1,7 @@
-{"/rva":295520,"/size":0,"/vaddr":6442746464,"@id":"??_C@_1O@GHDNIFBI@?$AA?2?$AA?2?$AA?4?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":224448,"/size":0,"/vaddr":6442675392,"@id":"ControlLookup"}
-{"/rva":77136,"/size":608,"/vaddr":6442528080,"@id":"EnumServicesStatusExW"}
-{"/rva":143832,"/size":592,"/vaddr":6442594776,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
-{"/rva":213520,"/size":0,"/vaddr":6442664464,"@id":"__imp_IsDebuggerPresent"}
-{"/rva":214560,"/size":0,"/vaddr":6442665504,"@id":"__imp_NtQueueApcThread"}
-{"/rva":214576,"/size":0,"/vaddr":6442665520,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
+{"/rva":291440,"/size":0,"/vaddr":6442742384,"@id":"??_C@_1O@GHDNIFBI@?$AA?2?$AA?2?$AA?4?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
+{"/rva":220352,"/size":0,"/vaddr":6442671296,"@id":"ControlLookup"}
+{"/rva":77856,"/size":608,"/vaddr":6442528800,"@id":"EnumServicesStatusExW"}
+{"/rva":142712,"/size":592,"/vaddr":6442593656,"@id":"LsaLookupClientFindTranslationsByNameInCache"}
+{"/rva":209424,"/size":0,"/vaddr":6442660368,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":210464,"/size":0,"/vaddr":6442661408,"@id":"__imp_NtQueueApcThread"}
+{"/rva":210480,"/size":0,"/vaddr":6442661424,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":198076,"/size":28,"@id":"AuditEnumerateSubCategories$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196956,"/size":28,"@id":"AuditEnumerateSubCategories$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35796,"/size":36,"@id":"BaseSetLastNTError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202656,"/size":75,"@id":"CredProfileLoaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203360,"/size":283,"@id":"CredReadDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70944,"/size":53,"@id":"DeferredUnregisterCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181552,"/size":1148,"@id":"EtwpGetLogicalDiskRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96016,"/size":88,"@id":"LsaLookupClientDeleteSidCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201536,"/size":75,"@id":"CredProfileLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202240,"/size":283,"@id":"CredReadDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71664,"/size":53,"@id":"DeferredUnregisterCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180432,"/size":1148,"@id":"EtwpGetLogicalDiskRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96736,"/size":88,"@id":"LsaLookupClientDeleteSidCache"}
