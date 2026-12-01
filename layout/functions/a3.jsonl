@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45740,"/size":692,"@id":"?EtwpFlushLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9284,"/size":280,"@id":"?EtwpGetLastBufferWithMarker@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356568,"/size":68,"@id":"?EtwpGuidToGroup@@YAEPEBU_GUID@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429896,"/size":108,"@id":"?LogUnknownParsingError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356984,"/size":68,"@id":"?EtwpGuidToGroup@@YAEPEBU_GUID@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430312,"/size":108,"@id":"?LogUnknownParsingError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180044,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309264,"/size":44,"@id":"?ScCompareServiceTags@@YAHPEAXPEBX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450768,"/size":224,"@id":"?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451184,"/size":224,"@id":"?syncParent@XmlProcInst@@UEAAPEAVXmlNode@@PEAV2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108856,"/size":248,"@id":"WilInitialize"}

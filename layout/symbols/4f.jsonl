@@ -1,8 +1,8 @@
 {"/rva":572456,"/size":0,"/vaddr":6443023400,"@id":"??_C@_1CE@NOMOOEJG@?$AAv?$AAa?$AAl?$AAi?$AAd?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr?$AAm?$AAa@"}
-{"/rva":437872,"/size":48,"/vaddr":6442888816,"@id":"??_GObjBase@@UEAAPEAXI@Z"}
-{"/rva":372176,"/size":336,"/vaddr":6442823120,"@id":"AuditEnumerateSubCategories"}
-{"/procedure_size":34,"/rva":454691,"/size":34,"/vaddr":6442905635,"@id":"I_ScRegisterPreshutdownRestart$filt$0"}
-{"/rva":366108,"/size":436,"/vaddr":6442817052,"@id":"LsaSetSecret_Old"}
+{"/rva":438288,"/size":48,"/vaddr":6442889232,"@id":"??_GObjBase@@UEAAPEAXI@Z"}
+{"/rva":372592,"/size":336,"/vaddr":6442823536,"@id":"AuditEnumerateSubCategories"}
+{"/procedure_size":34,"/rva":455107,"/size":34,"/vaddr":6442906051,"@id":"I_ScRegisterPreshutdownRestart$filt$0"}
+{"/rva":366524,"/size":436,"/vaddr":6442817468,"@id":"LsaSetSecret_Old"}
 {"/rva":514352,"/size":0,"/vaddr":6442965296,"@id":"__imp_AdjustTokenGroups"}
 {"/rva":513760,"/size":0,"/vaddr":6442964704,"@id":"__imp_RegSetValueExW"}
 {"/rva":513248,"/size":0,"/vaddr":6442964192,"@id":"__imp_ResolveDelayLoadedAPI"}

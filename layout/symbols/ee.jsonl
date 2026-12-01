@@ -2,5 +2,5 @@
 {"/rva":328552,"/size":336,"/vaddr":6442779496,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":346656,"/size":512,"/vaddr":6442797600,"@id":"EventAccessControl"}
 {"/rva":515256,"/size":0,"/vaddr":6442966200,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":34,"/rva":454061,"/size":34,"/vaddr":6442905005,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/rva":609184,"/size":0,"/vaddr":6443060128,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":34,"/rva":454477,"/size":34,"/vaddr":6442905421,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/rva":609216,"/size":0,"/vaddr":6443060160,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

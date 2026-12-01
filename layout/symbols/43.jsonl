@@ -4,10 +4,10 @@
 {"/rva":29856,"/size":72,"/vaddr":6442480800,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
 {"/rva":178064,"/size":256,"/vaddr":6442629008,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/rva":11508,"/size":44,"/vaddr":6442462452,"@id":"?_Uninit@?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@AEAAXXZ"}
-{"/rva":407912,"/size":96,"/vaddr":6442858856,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
-{"/procedure_size":34,"/rva":454691,"/size":34,"/vaddr":6442905635,"@id":"AuditQuerySecurity$filt$0"}
+{"/rva":408328,"/size":96,"/vaddr":6442859272,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":455107,"/size":34,"/vaddr":6442906051,"@id":"AuditQuerySecurity$filt$0"}
 {"/rva":66208,"/size":336,"/vaddr":6442517152,"@id":"ConvertSidToStringSidW"}
-{"/procedure_size":34,"/rva":453512,"/size":34,"/vaddr":6442904456,"@id":"CredEnumerateW$filt$0"}
+{"/procedure_size":34,"/rva":453928,"/size":34,"/vaddr":6442904872,"@id":"CredEnumerateW$filt$0"}
 {"/rva":113488,"/size":444,"/vaddr":6442564432,"@id":"CredpConvertOneCredentialSize"}
 {"/rva":313760,"/size":48,"/vaddr":6442764704,"@id":"SVCCTL_HANDLEW_bind"}
 {"/rva":464328,"/size":0,"/vaddr":6442915272,"@id":"g_LsapBindingHandleSecurityQos"}

@@ -2,12 +2,12 @@
 {"/rva":166484,"/size":72,"/vaddr":6442617428,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBG@Z"}
 {"/rva":572968,"/size":0,"/vaddr":6443023912,"@id":"??_C@_1DC@PPAFKDJK@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi@"}
 {"/rva":168628,"/size":0,"/vaddr":6442619572,"@id":"?_FreeBuckets@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAAXXZ"}
-{"/procedure_size":34,"/rva":454883,"/size":34,"/vaddr":6442905827,"@id":"CredGetTargetInfoA$filt$0"}
+{"/procedure_size":34,"/rva":455299,"/size":34,"/vaddr":6442906243,"@id":"CredGetTargetInfoA$filt$0"}
 {"/rva":294176,"/size":456,"/vaddr":6442745120,"@id":"FormatSecurityDescriptor"}
-{"/procedure_size":34,"/rva":454457,"/size":34,"/vaddr":6442905401,"@id":"GetServiceKeyNameW$filt$0"}
-{"/rva":362416,"/size":296,"/vaddr":6442813360,"@id":"LsaSetInformationPolicy"}
-{"/rva":435436,"/size":988,"/vaddr":6442886380,"@id":"LsapDecryptUnicodeStringAes"}
-{"/rva":369812,"/size":104,"/vaddr":6442820756,"@id":"LspUpdatePrivateData"}
+{"/procedure_size":34,"/rva":454873,"/size":34,"/vaddr":6442905817,"@id":"GetServiceKeyNameW$filt$0"}
+{"/rva":362832,"/size":296,"/vaddr":6442813776,"@id":"LsaSetInformationPolicy"}
+{"/rva":435852,"/size":988,"/vaddr":6442886796,"@id":"LsapDecryptUnicodeStringAes"}
+{"/rva":370228,"/size":104,"/vaddr":6442821172,"@id":"LspUpdatePrivateData"}
 {"/rva":171349,"/size":12,"/vaddr":6442622293,"@id":"RpcBindingBind"}
 {"/rva":524728,"/size":0,"/vaddr":6442975672,"@id":"SplitIoGuid"}
 {"/rva":514168,"/size":0,"/vaddr":6442965112,"@id":"__imp_CreateThreadpoolTimer"}

@@ -3,8 +3,8 @@
 {"/rva":328888,"/size":92,"/vaddr":6442779832,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
 {"/rva":149580,"/size":116,"/vaddr":6442600524,"@id":"?_Assign_rv@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX$$QEAV12@@Z"}
 {"/rva":644272,"/size":0,"/vaddr":6443095216,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@_EEA"}
-{"/rva":376416,"/size":112,"/vaddr":6442827360,"@id":"CredGetSessionTypes"}
-{"/rva":365984,"/size":124,"/vaddr":6442816928,"@id":"LsaSetSecret"}
+{"/rva":376832,"/size":112,"/vaddr":6442827776,"@id":"CredGetSessionTypes"}
+{"/rva":366400,"/size":124,"/vaddr":6442817344,"@id":"LsaSetSecret"}
 {"/rva":318492,"/size":120,"/vaddr":6442769436,"@id":"REnumServiceGroupW"}
 {"/rva":131280,"/size":1620,"/vaddr":6442582224,"@id":"TraceQueryInformation"}
 {"/rva":664128,"/size":0,"/vaddr":6443115072,"@id":"__imp_EtwLogSysConfigRundown"}

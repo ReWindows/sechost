@@ -1,11 +1,11 @@
 {"/rva":531984,"/size":0,"/vaddr":6442982928,"@id":"??_C@_1BC@DGJGIGFF@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
 {"/rva":573368,"/size":0,"/vaddr":6443024312,"@id":"??_C@_1BI@PPFGCNOM@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA2?$AA?$CJ@"}
 {"/rva":580192,"/size":0,"/vaddr":6443031136,"@id":"??_C@_1CC@DMMMEHOM@?$AAH?$AAa?$AAs?$AAh?$AAD?$AAi?$AAg?$AAe?$AAs?$AAt?$AAL?$AAe?$AAn?$AAg?$AAt@"}
-{"/rva":402120,"/size":168,"/vaddr":6442853064,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
+{"/rva":402536,"/size":168,"/vaddr":6442853480,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
 {"/rva":11308,"/size":156,"/vaddr":6442462252,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
 {"/rva":297248,"/size":0,"/vaddr":6442748192,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
 {"/rva":107716,"/size":252,"/vaddr":6442558660,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
-{"/rva":406164,"/size":64,"/vaddr":6442857108,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
+{"/rva":406580,"/size":64,"/vaddr":6442857524,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
 {"/rva":318272,"/size":220,"/vaddr":6442769216,"@id":"RCreateWowService"}
 {"/rva":515184,"/size":0,"/vaddr":6442966128,"@id":"__imp_EtwSendNotification"}
 {"/rva":513680,"/size":0,"/vaddr":6442964624,"@id":"__imp_ResumeThread"}

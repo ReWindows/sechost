@@ -3,7 +3,7 @@
 {"/rva":573320,"/size":0,"/vaddr":6443024264,"@id":"??_C@_1BI@LCJOIMOH@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA0?$AA?$CJ@"}
 {"/rva":336148,"/size":292,"/vaddr":6442787092,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
 {"/rva":632696,"/size":0,"/vaddr":6443083640,"@id":"?g_SccLocalNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/procedure_size":40,"/rva":455215,"/size":40,"/vaddr":6442906159,"@id":"CreateServiceEx$filt$3"}
-{"/procedure_size":34,"/rva":454883,"/size":34,"/vaddr":6442905827,"@id":"I_ScReparseServiceDatabase$filt$0"}
+{"/procedure_size":40,"/rva":455631,"/size":40,"/vaddr":6442906575,"@id":"CreateServiceEx$filt$3"}
+{"/procedure_size":34,"/rva":455299,"/size":34,"/vaddr":6442906243,"@id":"I_ScReparseServiceDatabase$filt$0"}
 {"/rva":136208,"/size":736,"/vaddr":6442587152,"@id":"RpcpBindRpc"}
 {"/rva":514832,"/size":0,"/vaddr":6442965776,"@id":"__imp_RtlLengthSecurityDescriptor"}

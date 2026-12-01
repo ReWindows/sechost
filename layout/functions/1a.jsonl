@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":304048,"/size":112,"@id":"DeleteService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304592,"/size":128,"@id":"GetServiceDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305168,"/size":128,"@id":"GetSharedServiceRegistryStateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367692,"/size":152,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435216,"/size":220,"@id":"LsapCrPrepareDataForHMACSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368108,"/size":152,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435632,"/size":220,"@id":"LsapCrPrepareDataForHMACSignature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170707,"/size":12,"@id":"_initterm_e"}

@@ -3,10 +3,10 @@
 {"/rva":465744,"/size":0,"/vaddr":6442916688,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":573696,"/size":0,"/vaddr":6443024640,"@id":"??_C@_1BK@MKCCKLCD@?$AAb?$AAo?$AAt?$AAt?$AAo?$AAm?$AAu?$AAp?$AAa?$AAs?$AAl?$AAr@"}
 {"/rva":531904,"/size":0,"/vaddr":6442982848,"@id":"??_C@_1CC@LECIHOHD@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAR?$AAp?$AAc?$AAA?$AAc?$AAc?$AAe?$AAs@"}
-{"/rva":420496,"/size":16,"/vaddr":6442871440,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":420912,"/size":16,"/vaddr":6442871856,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":23260,"/size":260,"/vaddr":6442474204,"@id":"?EtwpFreeRtBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":367444,"/size":248,"/vaddr":6442818388,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
-{"/procedure_size":34,"/rva":455607,"/size":34,"/vaddr":6442906551,"@id":"LspReadPrivateData$filt$0"}
+{"/rva":367860,"/size":248,"/vaddr":6442818804,"@id":"LsapClientEncryptRPCUnicodeStringAes"}
+{"/procedure_size":34,"/rva":456023,"/size":34,"/vaddr":6442906967,"@id":"LspReadPrivateData$filt$0"}
 {"/rva":524520,"/size":0,"/vaddr":6442975464,"@id":"WnfGuid"}
 {"/rva":514304,"/size":0,"/vaddr":6442965248,"@id":"__imp_EqualSid"}
 {"/rva":526192,"/size":0,"/vaddr":6442977136,"@id":"__sz_CRYPTBASE_dll"}

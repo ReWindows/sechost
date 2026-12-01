@@ -2,13 +2,13 @@
 {"/rva":524272,"/size":0,"/vaddr":6442975216,"@id":"??_C@_1BC@BELPDGGJ@?$AA?$EA?$AAD?$AAE?$AAV?$AAI?$AAC?$AAE?$AA?4@"}
 {"/rva":526720,"/size":0,"/vaddr":6442977664,"@id":"??_C@_1EI@KBKAPKGG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu@"}
 {"/rva":29420,"/size":68,"/vaddr":6442480364,"@id":"?EtwpValidateBuffer@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":425020,"/size":656,"/vaddr":6442875964,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_STARTUPINFOEXW@@@Z"}
+{"/rva":425436,"/size":656,"/vaddr":6442876380,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_STARTUPINFOEXW@@@Z"}
 {"/rva":66912,"/size":224,"/vaddr":6442517856,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/procedure_size":40,"/rva":454969,"/size":40,"/vaddr":6442905913,"@id":"CreateServiceA$filt$0"}
+{"/procedure_size":40,"/rva":455385,"/size":40,"/vaddr":6442906329,"@id":"CreateServiceA$filt$0"}
 {"/rva":131084,"/size":108,"/vaddr":6442582028,"@id":"LsapVerifyReturnedNames"}
 {"/rva":136944,"/size":104,"/vaddr":6442587888,"@id":"QueryServiceStatus"}
 {"/rva":318068,"/size":204,"/vaddr":6442769012,"@id":"RCreateServiceWOW64W"}
-{"/rva":606424,"/size":0,"/vaddr":6443057368,"@id":"__DELAY_IMPORT_DESCRIPTOR_rpcrt4_dll"}
+{"/rva":606456,"/size":0,"/vaddr":6443057400,"@id":"__DELAY_IMPORT_DESCRIPTOR_rpcrt4_dll"}
 {"/rva":515464,"/size":0,"/vaddr":6442966408,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
 {"/rva":645696,"/size":0,"/vaddr":6443096640,"@id":"gDomainSidLookup"}
 {"/rva":645056,"/size":0,"/vaddr":6443096000,"@id":"gbDnsDomainSidCached"}
