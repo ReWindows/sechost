@@ -1,0 +1,15 @@
+{"/rva":541160,"/size":0,"/vaddr":6442992104,"@id":"??_C@_1BE@MNHOIDFP@?$AAn?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe?$AA?$AA@"}
+{"/rva":546928,"/size":0,"/vaddr":6442997872,"@id":"??_C@_1FC@CJBINLDF@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAl?$AAe?$AAs?$AAs?$AA?9?$AAt?$AAh?$AAa?$AAn?$AA?5?$AAs?$AAi?$AAg?$AAn?$AA?5?$AAi?$AAn?$AA?5?$AAd?$AAo?$AAc?$AAu?$AAm@"}
+{"/rva":490720,"/size":0,"/vaddr":6442941664,"@id":"??_C@_1M@JBLBEOOM@?$AAA?$AAl?$AAi?$AAa?$AAs?$AA?$AA@"}
+{"/rva":530328,"/size":0,"/vaddr":6442981272,"@id":"??_C@_1M@NJBLEBAG@?$AA?$CF?$AAI?$AA6?$AA4?$AAo?$AA?$AA@"}
+{"/rva":129644,"/size":0,"/vaddr":6442580588,"@id":"?Attach@?$SP@KV?$SP_MEM@K@@@@QEAAXPEAK@Z"}
+{"/rva":66056,"/size":0,"/vaddr":6442517000,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
+{"/rva":177248,"/size":68,"/vaddr":6442628192,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":375888,"/size":88,"/vaddr":6442826832,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@0_K@Z"}
+{"/rva":100912,"/size":224,"/vaddr":6442551856,"@id":"I_ScValidatePnPService"}
+{"/procedure_size":28,"/rva":337463,"/size":28,"/vaddr":6442788407,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/rva":316400,"/size":160,"/vaddr":6442767344,"@id":"QueryUserServiceNameForContext"}
+{"/procedure_size":32,"/rva":131084,"/size":32,"/vaddr":6442582028,"@id":"SetServiceStatus$filt$0"}
+{"/rva":481496,"/size":0,"/vaddr":6442932440,"@id":"__imp_EventRegister"}
+{"/rva":482392,"/size":0,"/vaddr":6442933336,"@id":"__imp_NtSetIntervalProfile"}
+{"/rva":482496,"/size":0,"/vaddr":6442933440,"@id":"__imp_RtlGetCurrentServiceSessionId"}

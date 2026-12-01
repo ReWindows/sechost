@@ -1,0 +1,14 @@
+{"/rva":399496,"/size":196,"/vaddr":6442850440,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/rva":492584,"/size":0,"/vaddr":6442943528,"@id":"??_C@_1CO@KFLIOHML@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAe?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAp?$AAo?$AAi?$AAn?$AAt?$AAs?$AA?$AA@"}
+{"/rva":401792,"/size":0,"/vaddr":6442852736,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
+{"/rva":110752,"/size":0,"/vaddr":6442561696,"@id":"?GetTrustLevel@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":374548,"/size":156,"/vaddr":6442825492,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
+{"/rva":607376,"/size":0,"/vaddr":6443058320,"@id":"?g_hSCManager@@3PEAUSC_HANDLE__@@EA"}
+{"/rva":608416,"/size":0,"/vaddr":6443059360,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
+{"/rva":381408,"/size":120,"/vaddr":6442832352,"@id":"?stoul@std@@YAKAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@PEA_KH@Z"}
+{"/procedure_size":492,"/rva":80932,"/size":492,"/vaddr":6442531876,"@id":"EtwpGenerateLogHeaderForRealtime"}
+{"/rva":193868,"/size":68,"/vaddr":6442644812,"@id":"GetDigitFromChar"}
+{"/procedure_size":28,"/rva":130852,"/size":28,"/vaddr":6442581796,"@id":"LsaInternalClientLookupSids$filt$0"}
+{"/rva":31860,"/size":0,"/vaddr":6442482804,"@id":"LsapLookupVerifyReturnedNames"}
+{"/rva":79024,"/size":644,"/vaddr":6442529968,"@id":"ProcessTrace"}
+{"/rva":481832,"/size":0,"/vaddr":6442932776,"@id":"__imp_RtlUnicodeToMultiByteSize"}

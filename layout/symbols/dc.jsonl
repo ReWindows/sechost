@@ -1,0 +1,20 @@
+{"/rva":496888,"/size":0,"/vaddr":6442947832,"@id":"??_C@_0BP@IKPJGMBG@internal?2sdk?2inc?2wil?2staging?4h?$AA@"}
+{"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"??_C@_1DA@LDIDOEIL@?$AAb?$AAl?$AAo?$AAc?$AAk?$AAl?$AAo?$AAw?$AAl?$AAa?$AAb?$AAe?$AAl?$AAi?$AAm?$AAa?$AAg?$AAe?$AAl?$AAo?$AAa?$AAd?$AAs?$AA?$AA@"}
+{"/rva":408384,"/size":448,"/vaddr":6442859328,"@id":"?GetMany@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/rva":411904,"/size":104,"/vaddr":6442862848,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":48660,"/size":0,"/vaddr":6442499604,"@id":"?ScWaitForStart@@YAKXZ"}
+{"/rva":608112,"/size":0,"/vaddr":6443059056,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
+{"/rva":608184,"/size":0,"/vaddr":6443059128,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/procedure_size":28,"/rva":309587,"/size":28,"/vaddr":6442760531,"@id":"ControlServiceExA$filt$0"}
+{"/rva":124544,"/size":0,"/vaddr":6442575488,"@id":"CredFree"}
+{"/procedure_size":378,"/rva":77700,"/size":378,"/vaddr":6442528644,"@id":"EtwpCleanupTraceLog"}
+{"/rva":328304,"/size":528,"/vaddr":6442779248,"@id":"EventAccessQuery"}
+{"/rva":105744,"/size":16,"/vaddr":6442556688,"@id":"I_RegisterSvchostNotificationCallback"}
+{"/procedure_size":28,"/rva":131320,"/size":28,"/vaddr":6442582264,"@id":"OpenSCManagerA$filt$0"}
+{"/procedure_size":90,"/rva":111800,"/size":90,"/vaddr":6442562744,"@id":"ScMapRpcError"}
+{"/rva":545296,"/size":0,"/vaddr":6442996240,"@id":"_GUID_07e1dc01_18ba_596a_b745_79f9cde44ccc"}
+{"/rva":480232,"/size":0,"/vaddr":6442931176,"@id":"__imp_strstr"}
+{"/rva":129880,"/size":12,"/vaddr":6442580824,"@id":"wcscmp"}
+{"/procedure_size":256,"/rva":102444,"/size":256,"/vaddr":6442553388,"@id":"wil::details_abi::SemaphoreValue::GetValueFromSemaphore"}
+{"/procedure_size":365,"/rva":34296,"/size":365,"/vaddr":6442485240,"@id":"wil_details_StagingConfig_Load"}
+{"/procedure_size":5,"/rva":110672,"/size":5,"/vaddr":6442561616,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}

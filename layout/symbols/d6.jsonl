@@ -1,0 +1,13 @@
+{"/rva":127292,"/size":0,"/vaddr":6442578236,"@id":"??2@YAPEAX_K@Z"}
+{"/rva":478368,"/size":0,"/vaddr":6442929312,"@id":"??_7?$RuntimeClass@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
+{"/rva":478424,"/size":0,"/vaddr":6442929368,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
+{"/rva":485516,"/size":0,"/vaddr":6442936460,"@id":"??_C@_15EGPOFAKI@?$AAF?$AAL?$AA?$AA@"}
+{"/rva":492056,"/size":0,"/vaddr":6442943000,"@id":"??_C@_1DE@JIEACHPN@?$AAl?$AAo?$AAa?$AAd?$AAe?$AAr?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AAc?$AAo?$AAn?$AAt?$AAi?$AAn?$AAu?$AAi?$AAt?$AAy?$AA?$AA@"}
+{"/rva":110688,"/size":32,"/vaddr":6442561632,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/procedure_size":254,"/rva":104432,"/size":254,"/vaddr":6442555376,"@id":"EtwpGetLastBufferWithMarker"}
+{"/procedure_size":28,"/rva":133138,"/size":28,"/vaddr":6442584082,"@id":"LspReadPrivateData$filt$0"}
+{"/rva":526864,"/size":0,"/vaddr":6442977808,"@id":"WnfGuid"}
+{"/rva":481664,"/size":0,"/vaddr":6442932608,"@id":"__imp_EqualSid"}
+{"/rva":494144,"/size":0,"/vaddr":6442945088,"@id":"__sz_CRYPTBASE_dll"}
+{"/procedure_size":140,"/rva":90556,"/size":140,"/vaddr":6442541500,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> >,0> >::_Init"}
+{"/procedure_size":231,"/rva":32784,"/size":231,"/vaddr":6442483728,"@id":"wil_details_RecordUsageInPropertyCache"}

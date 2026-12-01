@@ -1,0 +1,14 @@
+{"/rva":322552,"/size":184,"/vaddr":6442773496,"@id":"??$_EqualRangeImpl@U_GUID@@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEBAXU?$integral_constant@_N$0A@@1@AEBU_GUID@@AEAV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@1@2AEA_K@Z"}
+{"/rva":478696,"/size":0,"/vaddr":6442929640,"@id":"??_7?$RuntimeClass@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@WRL@Microsoft@@6B?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@"}
+{"/rva":530284,"/size":0,"/vaddr":6442981228,"@id":"??_C@_15NHJLDDPA@?$AAT?$AAX?$AA?$AA@"}
+{"/rva":111980,"/size":0,"/vaddr":6442562924,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":81432,"/size":0,"/vaddr":6442532376,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
+{"/rva":60568,"/size":0,"/vaddr":6442511512,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
+{"/rva":387204,"/size":2272,"/vaddr":6442838148,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/rva":33548,"/size":196,"/vaddr":6442484492,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIAEATwil_details_FeaturePropertyCache@@@Z"}
+{"/rva":375504,"/size":60,"/vaddr":6442826448,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":98212,"/size":0,"/vaddr":6442549156,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/procedure_size":493,"/rva":60856,"/size":493,"/vaddr":6442511800,"@id":"EtwpSetupLogFileStreams"}
+{"/rva":341856,"/size":152,"/vaddr":6442792800,"@id":"LsaStorePrivateData"}
+{"/rva":117308,"/size":200,"/vaddr":6442568252,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/procedure_size":12,"/rva":133600,"/size":12,"/vaddr":6442584544,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

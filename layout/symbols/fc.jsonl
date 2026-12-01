@@ -1,0 +1,12 @@
+{"/rva":84676,"/size":332,"/vaddr":6442535620,"@id":"??0DeviceCapabilitySids@@AEAA@XZ"}
+{"/rva":55224,"/size":152,"/vaddr":6442506168,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
+{"/rva":412736,"/size":16,"/vaddr":6442863680,"@id":"?RemoveAtEnd@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJXZ"}
+{"/rva":413792,"/size":336,"/vaddr":6442864736,"@id":"?SetAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
+{"/rva":428672,"/size":272,"/vaddr":6442879616,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
+{"/rva":419948,"/size":144,"/vaddr":6442870892,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
+{"/rva":345536,"/size":204,"/vaddr":6442796480,"@id":"AuditpQueryGlobalSacl"}
+{"/procedure_size":43,"/rva":76116,"/size":43,"/vaddr":6442527060,"@id":"EtwpCalculateCurrentTime"}
+{"/procedure_size":41,"/rva":76688,"/size":41,"/vaddr":6442527632,"@id":"EtwpCheckFlagExtensions"}
+{"/procedure_size":263,"/rva":99600,"/size":263,"/vaddr":6442550544,"@id":"ScNotifyServiceStatusChangeCallback"}
+{"/procedure_size":177,"/rva":395592,"/size":177,"/vaddr":6442846536,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_39eedefe37a80846e535c735d9a763a9>,<lambda_b89fddb907c8cd1cc3d76a3ba35f51c7> >"}
+{"/rva":630896,"/size":0,"/vaddr":6443081840,"@id":"__imp_CoWaitForMultipleHandles"}
