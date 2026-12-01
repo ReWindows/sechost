@@ -1,10 +1,10 @@
-{"/rva":542768,"/size":0,"/vaddr":6442993712,"@id":"??_C@_15JMMBCOHI@?$AAW?$AAO?$AA?$AA@"}
-{"/rva":556200,"/size":0,"/vaddr":6443007144,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe?$AA?$AA@"}
+{"/rva":543632,"/size":0,"/vaddr":6442994576,"@id":"??_C@_15JMMBCOHI@?$AAW?$AAO?$AA?$AA@"}
+{"/rva":557064,"/size":0,"/vaddr":6443008008,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe?$AA?$AA@"}
 {"/rva":4452,"/size":0,"/vaddr":6442455396,"@id":"?EtwpQueryAllTraces@@YAKPEAPEAU_EVENT_TRACE_PROPERTIES@@KPEAKK@Z"}
 {"/rva":416568,"/size":0,"/vaddr":6442867512,"@id":"?InternalRelease@?$ComPtr@UICoreApplication@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":92432,"/size":0,"/vaddr":6442543376,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
 {"/rva":357840,"/size":32,"/vaddr":6442808784,"@id":"CredUnprotectW"}
-{"/rva":560368,"/size":0,"/vaddr":6443011312,"@id":"_GUID_af86e2e0_b12d_4c6a_9c5a_d7aa65101e90"}
+{"/rva":561232,"/size":0,"/vaddr":6443012176,"@id":"_GUID_af86e2e0_b12d_4c6a_9c5a_d7aa65101e90"}
 {"/rva":138564,"/size":100,"/vaddr":6442589508,"@id":"__GSHandlerCheckCommon"}
 {"/rva":130190,"/size":18,"/vaddr":6442581134,"@id":"__imp_load_CoWaitForMultipleHandles"}
 {"/procedure_size":276,"/rva":94288,"/size":276,"/vaddr":6442545232,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > > > > >::_Insert_n"}
