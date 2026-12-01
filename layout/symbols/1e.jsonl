@@ -1,8 +1,8 @@
-{"/procedure_size":28,"/rva":203283,"/size":28,"/vaddr":6442654227,"@id":"CredGetTargetInfoA$filt$0"}
-{"/procedure_size":28,"/rva":105701,"/size":28,"/vaddr":6442556645,"@id":"GetServiceKeyNameW$filt$0"}
-{"/rva":194192,"/size":229,"/vaddr":6442645136,"@id":"LsaSetInformationPolicy"}
-{"/rva":198340,"/size":80,"/vaddr":6442649284,"@id":"LspUpdatePrivateData"}
-{"/rva":101634,"/size":6,"/vaddr":6442552578,"@id":"RpcBindingBind"}
+{"/procedure_size":28,"/rva":202899,"/size":28,"/vaddr":6442653843,"@id":"CredGetTargetInfoA$filt$0"}
+{"/procedure_size":28,"/rva":106981,"/size":28,"/vaddr":6442557925,"@id":"GetServiceKeyNameW$filt$0"}
+{"/rva":193808,"/size":229,"/vaddr":6442644752,"@id":"LsaSetInformationPolicy"}
+{"/rva":197956,"/size":80,"/vaddr":6442648900,"@id":"LspUpdatePrivateData"}
+{"/rva":102914,"/size":6,"/vaddr":6442553858,"@id":"RpcBindingBind"}
 {"/rva":294832,"/size":0,"/vaddr":6442745776,"@id":"SplitIoGuid"}
 {"/rva":256128,"/size":0,"/vaddr":6442707072,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":256200,"/size":0,"/vaddr":6442707144,"@id":"__imp_GetFullPathNameW"}

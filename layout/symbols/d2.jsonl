@@ -1,8 +1,8 @@
-{"/rva":20864,"/size":92,"/vaddr":6442471808,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":166072,"/size":328,"/vaddr":6442617016,"@id":"IsTokenUserGrantedCapability"}
+{"/rva":22152,"/size":92,"/vaddr":6442473096,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":165688,"/size":328,"/vaddr":6442616632,"@id":"IsTokenUserGrantedCapability"}
 {"/rva":295056,"/size":0,"/vaddr":6442746000,"@id":"LbrGuid"}
-{"/rva":73628,"/size":36,"/vaddr":6442524572,"@id":"LsaLookupClientFreeMemory"}
-{"/procedure_size":60,"/rva":76608,"/size":60,"/vaddr":6442527552,"@id":"ScServiceChangeNotificationCallback"}
+{"/rva":74908,"/size":36,"/vaddr":6442525852,"@id":"LsaLookupClientFreeMemory"}
+{"/procedure_size":60,"/rva":77888,"/size":60,"/vaddr":6442528832,"@id":"ScServiceChangeNotificationCallback"}
 {"/rva":255624,"/size":0,"/vaddr":6442706568,"@id":"__imp_I_RpcExceptionFilter"}
 {"/rva":295248,"/size":0,"/vaddr":6442746192,"@id":"g_LsapLocalSystemSid"}
 {"/rva":256232,"/size":0,"/vaddr":6442707176,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

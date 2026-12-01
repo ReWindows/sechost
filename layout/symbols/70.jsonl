@@ -1,9 +1,9 @@
 {"/rva":259480,"/size":0,"/vaddr":6442710424,"@id":"??_C@_1M@JBLBEOOM@?$AAA?$AAl?$AAi?$AAa?$AAs?$AA?$AA@"}
 {"/rva":296840,"/size":0,"/vaddr":6442747784,"@id":"??_C@_1M@NJBLEBAG@?$AA?$CF?$AAI?$AA6?$AA4?$AAo?$AA?$AA@"}
-{"/rva":43720,"/size":0,"/vaddr":6442494664,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
-{"/rva":40672,"/size":224,"/vaddr":6442491616,"@id":"I_ScValidatePnPService"}
-{"/procedure_size":28,"/rva":192935,"/size":28,"/vaddr":6442643879,"@id":"LsaRemoveAccountRights$filt$0"}
-{"/rva":77216,"/size":144,"/vaddr":6442528160,"@id":"QueryUserServiceNameForContext"}
-{"/procedure_size":32,"/rva":104497,"/size":32,"/vaddr":6442555441,"@id":"SetServiceStatus$filt$0"}
+{"/rva":45000,"/size":0,"/vaddr":6442495944,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
+{"/rva":41952,"/size":224,"/vaddr":6442492896,"@id":"I_ScValidatePnPService"}
+{"/procedure_size":28,"/rva":192551,"/size":28,"/vaddr":6442643495,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/rva":78496,"/size":144,"/vaddr":6442529440,"@id":"QueryUserServiceNameForContext"}
+{"/procedure_size":32,"/rva":105777,"/size":32,"/vaddr":6442556721,"@id":"SetServiceStatus$filt$0"}
 {"/rva":257712,"/size":0,"/vaddr":6442708656,"@id":"__imp_NtSetIntervalProfile"}
 {"/rva":257608,"/size":0,"/vaddr":6442708552,"@id":"__imp_RtlGetCurrentServiceSessionId"}

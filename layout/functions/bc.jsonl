@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46724,"/size":96,"@id":"?EtwpQueryLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97760,"/size":186,"@id":"?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81400,"/size":160,"@id":"AppendCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94236,"/size":312,"@id":"CredpUnmarshalBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184784,"/size":192,"@id":"EventAccessRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102080,"/size":78,"@id":"IsGetCapabilitySidsExPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89064,"/size":164,"@id":"QueryRegValueHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48004,"/size":96,"@id":"?EtwpQueryLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99040,"/size":186,"@id":"?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82680,"/size":160,"@id":"AppendCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95516,"/size":312,"@id":"CredpUnmarshalBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184400,"/size":192,"@id":"EventAccessRemove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103360,"/size":78,"@id":"IsGetCapabilitySidsExPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90344,"/size":164,"@id":"QueryRegValueHelper"}

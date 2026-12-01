@@ -1,9 +1,9 @@
 {"/rva":264384,"/size":0,"/vaddr":6442715328,"@id":"??_C@_0BK@OBOELPMH@CMP_Register_Notification?$AA@"}
 {"/rva":296912,"/size":0,"/vaddr":6442747856,"@id":"??_C@_1M@DNOAINIG@?$AA?$CF?$AAl?$AAs?$AA?0?$AA?5?$AA?$AA@"}
-{"/rva":17216,"/size":0,"/vaddr":6442468160,"@id":"?EtwpMapEventToEventRecord@@YAKPEAU_TRACELOG_CONTEXT@@PEAXPEAU_ETW_EVENT_INFO@@KPEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":142184,"/size":108,"/vaddr":6442593128,"@id":"LsaLookupClientFindCacheEntryByName"}
-{"/procedure_size":1047,"/rva":22592,"/size":1047,"/vaddr":6442473536,"@id":"ScInitOnceSQMServiceList"}
+{"/rva":18496,"/size":0,"/vaddr":6442469440,"@id":"?EtwpMapEventToEventRecord@@YAKPEAU_TRACELOG_CONTEXT@@PEAXPEAU_ETW_EVENT_INFO@@KPEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":141800,"/size":108,"/vaddr":6442592744,"@id":"LsaLookupClientFindCacheEntryByName"}
+{"/procedure_size":1047,"/rva":23872,"/size":1047,"/vaddr":6442474816,"@id":"ScInitOnceSQMServiceList"}
 {"/rva":257112,"/size":0,"/vaddr":6442708056,"@id":"__imp_LdrQueryModuleServiceTags"}
 {"/rva":255648,"/size":0,"/vaddr":6442706592,"@id":"__imp_RpcStringBindingComposeW"}
 {"/rva":257792,"/size":0,"/vaddr":6442708736,"@id":"__imp_RtlSetLastWin32Error"}
-{"/rva":102158,"/size":133,"/vaddr":6442553102,"@id":"__imp_load_SystemFunction028"}
+{"/rva":103438,"/size":133,"/vaddr":6442554382,"@id":"__imp_load_SystemFunction028"}

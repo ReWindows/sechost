@@ -1,10 +1,10 @@
 {"/rva":297600,"/size":0,"/vaddr":6442748544,"@id":"??_C@_0GO@MAJNGFIH@?$FLSC?9CLIENT?$FN?5?$CB?$CB?5Service?5timeout?3?5@"}
 {"/rva":5352,"/size":64,"/vaddr":6442456296,"@id":"?EtwpQueryMaximumProcessors@@YAKXZ"}
-{"/rva":182608,"/size":80,"/vaddr":6442633552,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
-{"/rva":206432,"/size":336,"/vaddr":6442657376,"@id":"CredProtectA"}
-{"/rva":82456,"/size":376,"/vaddr":6442533400,"@id":"LsapLookupSids"}
-{"/procedure_size":189,"/rva":75488,"/size":189,"/vaddr":6442526432,"@id":"ScNotifyServiceStatusChangeApc"}
-{"/rva":152280,"/size":340,"/vaddr":6442603224,"@id":"SddlAddProcessTrustLabelAce"}
-{"/rva":325856,"/size":0,"/vaddr":6442776800,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":182224,"/size":80,"/vaddr":6442633168,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
+{"/rva":206048,"/size":336,"/vaddr":6442656992,"@id":"CredProtectA"}
+{"/rva":83736,"/size":376,"/vaddr":6442534680,"@id":"LsapLookupSids"}
+{"/procedure_size":189,"/rva":76768,"/size":189,"/vaddr":6442527712,"@id":"ScNotifyServiceStatusChangeApc"}
+{"/rva":151896,"/size":340,"/vaddr":6442602840,"@id":"SddlAddProcessTrustLabelAce"}
+{"/rva":325488,"/size":0,"/vaddr":6442776432,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":257784,"/size":0,"/vaddr":6442708728,"@id":"__imp_NtQueryInformationFile"}
 {"/rva":360464,"/size":0,"/vaddr":6442811408,"@id":"__imp_SystemFunction041"}

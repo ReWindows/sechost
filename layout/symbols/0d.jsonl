@@ -1,11 +1,11 @@
 {"/rva":294848,"/size":0,"/vaddr":6442745792,"@id":"ALPCGuid"}
-{"/procedure_size":34,"/rva":170409,"/size":34,"/vaddr":6442621353,"@id":"CreateServiceA$filt$1"}
-{"/procedure_size":381,"/rva":19860,"/size":381,"/vaddr":6442470804,"@id":"EtwpGetNextBuffer"}
-{"/procedure_size":28,"/rva":195617,"/size":28,"/vaddr":6442646561,"@id":"LsaOpenSecret$filt$0"}
-{"/rva":33728,"/size":272,"/vaddr":6442484672,"@id":"QueryServiceConfigW"}
+{"/procedure_size":34,"/rva":170025,"/size":34,"/vaddr":6442620969,"@id":"CreateServiceA$filt$1"}
+{"/procedure_size":381,"/rva":21140,"/size":381,"/vaddr":6442472084,"@id":"EtwpGetNextBuffer"}
+{"/procedure_size":28,"/rva":195233,"/size":28,"/vaddr":6442646177,"@id":"LsaOpenSecret$filt$0"}
+{"/rva":35008,"/size":272,"/vaddr":6442485952,"@id":"QueryServiceConfigW"}
 {"/rva":295104,"/size":0,"/vaddr":6442746048,"@id":"RegistryGuid"}
-{"/rva":164928,"/size":120,"/vaddr":6442615872,"@id":"RtlStringCchPrintfW"}
-{"/rva":325916,"/size":0,"/vaddr":6442776860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":164544,"/size":120,"/vaddr":6442615488,"@id":"RtlStringCchPrintfW"}
+{"/rva":325548,"/size":0,"/vaddr":6442776492,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":257696,"/size":0,"/vaddr":6442708640,"@id":"__imp_NtQueryIntervalProfile"}
 {"/rva":257768,"/size":0,"/vaddr":6442708712,"@id":"__imp_NtTraceControl"}
 {"/rva":256576,"/size":0,"/vaddr":6442707520,"@id":"__imp_RegOpenKeyExA"}
