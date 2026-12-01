@@ -1,5 +1,5 @@
 {"/rva":402624,"/size":164,"/vaddr":6442853568,"@id":"??0MitigationOptions@@QEAA@AEBV0@@Z"}
-{"/rva":522376,"/size":0,"/vaddr":6442973320,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
+{"/rva":522520,"/size":0,"/vaddr":6442973464,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
 {"/rva":441392,"/size":0,"/vaddr":6442892336,"@id":"??_EXmlStreamProcessor@@MEAAPEAXI@Z"}
 {"/rva":428480,"/size":456,"/vaddr":6442879424,"@id":"?InsertAtInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJIPEAUHSTRING__@@_N@Z"}
 {"/rva":323560,"/size":180,"/vaddr":6442774504,"@id":"?_InsertAt@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@utl@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@2@@2@AEBU_InsertPosResult@12@PEAU?$_HashNode@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@2@@Z"}
@@ -7,6 +7,6 @@
 {"/rva":358032,"/size":332,"/vaddr":6442808976,"@id":"AuditLookupSubCategoryNameW"}
 {"/rva":126224,"/size":470,"/vaddr":6442577168,"@id":"EnumerateTraceGuidsEx"}
 {"/procedure_size":133,"/rva":5696,"/size":133,"/vaddr":6442456640,"@id":"RtlStringVPrintfWorkerW"}
-{"/rva":512176,"/size":0,"/vaddr":6442963120,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
+{"/rva":512320,"/size":0,"/vaddr":6442963264,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}
 {"/rva":667648,"/size":0,"/vaddr":6443118592,"@id":"__imp_SystemFunction005"}
-{"/rva":510736,"/size":0,"/vaddr":6442961680,"@id":"__imp__purecall"}
+{"/rva":510880,"/size":0,"/vaddr":6442961824,"@id":"__imp__purecall"}

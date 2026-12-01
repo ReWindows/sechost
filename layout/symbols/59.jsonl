@@ -4,5 +4,5 @@
 {"/procedure_size":34,"/rva":124896,"/size":34,"/vaddr":6442575840,"@id":"ControlService$filt$0"}
 {"/rva":632824,"/size":0,"/vaddr":6443083768,"@id":"SddlSidLookupCritical_DEBUG"}
 {"/rva":36112,"/size":256,"/vaddr":6442487056,"@id":"SubscribeServiceChangeNotifications"}
-{"/rva":616076,"/size":0,"/vaddr":6443067020,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
-{"/rva":510384,"/size":0,"/vaddr":6442961328,"@id":"__imp_ApiSetQueryApiSetPresence"}
+{"/rva":616332,"/size":0,"/vaddr":6443067276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":510528,"/size":0,"/vaddr":6442961472,"@id":"__imp_ApiSetQueryApiSetPresence"}

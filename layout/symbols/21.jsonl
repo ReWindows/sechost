@@ -4,8 +4,8 @@
 {"/rva":397124,"/size":0,"/vaddr":6442848068,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
 {"/rva":94720,"/size":16,"/vaddr":6442545664,"@id":"?getType@XmlAttr@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":366320,"/size":247,"/vaddr":6442817264,"@id":"CredWriteDomainCredentialsW"}
-{"/rva":537392,"/size":0,"/vaddr":6442988336,"@id":"ImageLoadGuid"}
+{"/rva":537536,"/size":0,"/vaddr":6442988480,"@id":"ImageLoadGuid"}
 {"/procedure_size":5,"/rva":319344,"/size":5,"/vaddr":6442770288,"@id":"SVCCTL_HANDLEA_bind_XFG"}
-{"/rva":510904,"/size":0,"/vaddr":6442961848,"@id":"__imp_CloseHandle"}
-{"/rva":511840,"/size":0,"/vaddr":6442962784,"@id":"__imp_GetSidSubAuthority"}
-{"/rva":510840,"/size":0,"/vaddr":6442961784,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":511048,"/size":0,"/vaddr":6442961992,"@id":"__imp_CloseHandle"}
+{"/rva":511984,"/size":0,"/vaddr":6442962928,"@id":"__imp_GetSidSubAuthority"}
+{"/rva":510984,"/size":0,"/vaddr":6442961928,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

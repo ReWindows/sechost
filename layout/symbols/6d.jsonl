@@ -1,7 +1,7 @@
 {"/rva":413576,"/size":460,"/vaddr":6442864520,"@id":"??$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
 {"/rva":162216,"/size":32,"/vaddr":6442613160,"@id":"??1?$unique_any_t@V?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
 {"/rva":416784,"/size":76,"/vaddr":6442867728,"@id":"??1FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAA@XZ"}
-{"/rva":583380,"/size":0,"/vaddr":6443034324,"@id":"??_C@_15KLOFGELG@?$AA?$DP?$AA?$DO@"}
+{"/rva":583636,"/size":0,"/vaddr":6443034580,"@id":"??_C@_15KLOFGELG@?$AA?$DP?$AA?$DO@"}
 {"/rva":417600,"/size":0,"/vaddr":6442868544,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":336588,"/size":376,"/vaddr":6442787532,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/rva":376260,"/size":0,"/vaddr":6442827204,"@id":"?Reset@?$SP@EV?$SP_MEM@E@@@@QEAAXXZ"}
@@ -14,5 +14,5 @@
 {"/procedure_size":385,"/rva":65824,"/size":385,"/vaddr":6442516768,"@id":"EtwpCopyLogfileInfo"}
 {"/procedure_size":34,"/rva":351926,"/size":34,"/vaddr":6442802870,"@id":"LsaQuerySecret_Old$filt$1"}
 {"/rva":90556,"/size":324,"/vaddr":6442541500,"@id":"_GetUserSid"}
-{"/rva":512952,"/size":0,"/vaddr":6442963896,"@id":"__imp_LdrResSearchResource"}
-{"/rva":510632,"/size":0,"/vaddr":6442961576,"@id":"__imp__wcsnicmp"}
+{"/rva":513096,"/size":0,"/vaddr":6442964040,"@id":"__imp_LdrResSearchResource"}
+{"/rva":510776,"/size":0,"/vaddr":6442961720,"@id":"__imp__wcsnicmp"}

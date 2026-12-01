@@ -1,5 +1,5 @@
-{"/rva":526440,"/size":0,"/vaddr":6442977384,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
-{"/rva":566376,"/size":0,"/vaddr":6443017320,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":526584,"/size":0,"/vaddr":6442977528,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
+{"/rva":566632,"/size":0,"/vaddr":6443017576,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
 {"/rva":50032,"/size":0,"/vaddr":6442500976,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":165188,"/size":100,"/vaddr":6442616132,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
 {"/rva":107472,"/size":32,"/vaddr":6442558416,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
@@ -7,8 +7,8 @@
 {"/procedure_size":1901,"/rva":61876,"/size":1901,"/vaddr":6442512820,"@id":"EtwpProcessLogHeader"}
 {"/rva":179292,"/size":192,"/vaddr":6442630236,"@id":"GtbpGetSubTreeOfElement"}
 {"/procedure_size":34,"/rva":347568,"/size":34,"/vaddr":6442798512,"@id":"LsaEnumerateAccountRights$filt$0"}
-{"/rva":511848,"/size":0,"/vaddr":6442962792,"@id":"__imp_GetSidSubAuthorityCount"}
-{"/rva":511536,"/size":0,"/vaddr":6442962480,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":512960,"/size":0,"/vaddr":6442963904,"@id":"__imp_RtlAllocateAndInitializeSid"}
+{"/rva":511992,"/size":0,"/vaddr":6442962936,"@id":"__imp_GetSidSubAuthorityCount"}
+{"/rva":511680,"/size":0,"/vaddr":6442962624,"@id":"__imp_ReleaseSemaphore"}
+{"/rva":513104,"/size":0,"/vaddr":6442964048,"@id":"__imp_RtlAllocateAndInitializeSid"}
 {"/rva":97481,"/size":18,"/vaddr":6442548425,"@id":"__imp_load_RpcBindingSetOption"}
 {"/rva":639866,"/size":0,"/vaddr":6443090810,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
