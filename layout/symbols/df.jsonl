@@ -1,5 +1,5 @@
-{"/rva":528728,"/size":0,"/vaddr":6442979672,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO@"}
-{"/rva":505960,"/size":0,"/vaddr":6442956904,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
+{"/rva":528984,"/size":0,"/vaddr":6442979928,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO@"}
+{"/rva":506120,"/size":0,"/vaddr":6442957064,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
 {"/rva":398944,"/size":16,"/vaddr":6442849888,"@id":"?IncrementStrongReference@StrongReference@Details@WRL@Microsoft@@QEAAKXZ"}
 {"/rva":370056,"/size":76,"/vaddr":6442821000,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
 {"/procedure_size":34,"/rva":133040,"/size":34,"/vaddr":6442583984,"@id":"ControlServiceExW$filt$0"}
@@ -7,6 +7,6 @@
 {"/procedure_size":106,"/rva":29868,"/size":106,"/vaddr":6442480812,"@id":"NotifyEventSubscriber"}
 {"/procedure_size":118,"/rva":99916,"/size":118,"/vaddr":6442550860,"@id":"RtlStringCopyWorkerW"}
 {"/procedure_size":200,"/rva":385412,"/size":200,"/vaddr":6442836356,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_f38b7ce0bd6773de2dd72b4a069cdc7c>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}
-{"/rva":478608,"/size":0,"/vaddr":6442929552,"@id":"__imp_BCryptOpenAlgorithmProvider"}
-{"/rva":478232,"/size":0,"/vaddr":6442929176,"@id":"__imp_CloseThreadpoolWork"}
-{"/rva":572864,"/size":0,"/vaddr":6443023808,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":478768,"/size":0,"/vaddr":6442929712,"@id":"__imp_BCryptOpenAlgorithmProvider"}
+{"/rva":478392,"/size":0,"/vaddr":6442929336,"@id":"__imp_CloseThreadpoolWork"}
+{"/rva":573120,"/size":0,"/vaddr":6443024064,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLB"}

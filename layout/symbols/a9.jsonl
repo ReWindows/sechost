@@ -2,6 +2,6 @@
 {"/rva":423040,"/size":40,"/vaddr":6442873984,"@id":"?release@ObjBase@@UEAAXXZ"}
 {"/procedure_size":34,"/rva":336577,"/size":34,"/vaddr":6442787521,"@id":"AuditSetSecurity$filt$0"}
 {"/rva":193120,"/size":140,"/vaddr":6442644064,"@id":"GetFlags"}
-{"/rva":477696,"/size":0,"/vaddr":6442928640,"@id":"__imp_GetCurrentProcess"}
-{"/rva":477832,"/size":0,"/vaddr":6442928776,"@id":"__imp_GetThreadPriority"}
+{"/rva":477856,"/size":0,"/vaddr":6442928800,"@id":"__imp_GetCurrentProcess"}
+{"/rva":477992,"/size":0,"/vaddr":6442928936,"@id":"__imp_GetThreadPriority"}
 {"/rva":122688,"/size":136,"/vaddr":6442573632,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

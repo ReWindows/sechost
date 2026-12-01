@@ -1,6 +1,6 @@
 {"/rva":125116,"/size":20,"/vaddr":6442576060,"@id":"??$assign_null_to_opt_param@PEBG@wil@@YAXPEAPEBG@Z"}
-{"/rva":488260,"/size":0,"/vaddr":6442939204,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
-{"/rva":491280,"/size":0,"/vaddr":6442942224,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
+{"/rva":488420,"/size":0,"/vaddr":6442939364,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
+{"/rva":491440,"/size":0,"/vaddr":6442942384,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
 {"/rva":105856,"/size":0,"/vaddr":6442556800,"@id":"?GetTrustLevel@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"}
 {"/rva":378472,"/size":0,"/vaddr":6442829416,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KE@std@@PEAX@2@PEAU32@0@Z"}
 {"/rva":419380,"/size":156,"/vaddr":6442870324,"@id":"?addNodeSet@XmlNodeSet@@QEAAHPEAV1@@Z"}
@@ -8,6 +8,6 @@
 {"/rva":123932,"/size":213,"/vaddr":6442574876,"@id":"LsaStorePrivateDataAes"}
 {"/rva":329648,"/size":336,"/vaddr":6442780592,"@id":"LsapNeutralizeNt4Emulation"}
 {"/procedure_size":64,"/rva":7464,"/size":64,"/vaddr":6442458408,"@id":"_TRACELOG_CONTEXT::`scalar deleting destructor'"}
-{"/rva":478744,"/size":0,"/vaddr":6442929688,"@id":"__imp_RtlAddAce"}
-{"/rva":479032,"/size":0,"/vaddr":6442929976,"@id":"__imp_RtlInitializeSRWLock"}
+{"/rva":478904,"/size":0,"/vaddr":6442929848,"@id":"__imp_RtlAddAce"}
+{"/rva":479192,"/size":0,"/vaddr":6442930136,"@id":"__imp_RtlInitializeSRWLock"}
 {"/rva":606728,"/size":0,"/vaddr":6443057672,"@id":"g_pIdpCache"}

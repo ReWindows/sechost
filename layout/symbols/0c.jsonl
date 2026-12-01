@@ -5,5 +5,5 @@
 {"/rva":331984,"/size":124,"/vaddr":6442782928,"@id":"LsaSetSecret"}
 {"/rva":319600,"/size":888,"/vaddr":6442770544,"@id":"TraceQueryInformation"}
 {"/rva":631032,"/size":0,"/vaddr":6443081976,"@id":"__imp_EtwLogSysConfigRundown"}
-{"/rva":477136,"/size":0,"/vaddr":6442928080,"@id":"__imp_strnlen"}
+{"/rva":477296,"/size":0,"/vaddr":6442928240,"@id":"__imp_strnlen"}
 {"/rva":606296,"/size":0,"/vaddr":6443057240,"@id":"svcctl_handle"}

@@ -4,10 +4,10 @@
 {"/rva":114560,"/size":448,"/vaddr":6442565504,"@id":"AuditComputeEffectivePolicyBySid"}
 {"/procedure_size":34,"/rva":339377,"/size":34,"/vaddr":6442790321,"@id":"CredGetSessionTypes$filt$0"}
 {"/rva":343136,"/size":64,"/vaddr":6442794080,"@id":"CredIsMarshaledCredentialW"}
-{"/rva":479496,"/size":0,"/vaddr":6442930440,"@id":"__imp_RtlCompareUnicodeString"}
-{"/rva":479576,"/size":0,"/vaddr":6442930520,"@id":"__imp_RtlDllShutdownInProgress"}
-{"/rva":478680,"/size":0,"/vaddr":6442929624,"@id":"__imp_RtlGetSaclSecurityDescriptor"}
+{"/rva":479656,"/size":0,"/vaddr":6442930600,"@id":"__imp_RtlCompareUnicodeString"}
+{"/rva":479736,"/size":0,"/vaddr":6442930680,"@id":"__imp_RtlDllShutdownInProgress"}
+{"/rva":478840,"/size":0,"/vaddr":6442929784,"@id":"__imp_RtlGetSaclSecurityDescriptor"}
 {"/rva":120271,"/size":18,"/vaddr":6442571215,"@id":"__imp_load_CoCreateFreeThreadedMarshaler"}
 {"/rva":602729,"/size":0,"/vaddr":6443053673,"@id":"g_header_init_WilInitialize_ResultMacros_DesktopOrSystem"}
 {"/rva":608064,"/size":0,"/vaddr":6443059008,"@id":"g_wil_details_ntdllModuleHandle"}
-{"/rva":477856,"/size":0,"/vaddr":6442928800,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":478016,"/size":0,"/vaddr":6442928960,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}
