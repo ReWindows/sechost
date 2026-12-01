@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45992,"/size":519,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAGPEAU_TRACE_LOGFILE_HEADER@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319600,"/size":136,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306368,"/size":60,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328336,"/size":136,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315104,"/size":60,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51628,"/size":271,"@id":"?_Insert_n@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@std@@@std@@@std@@@2@_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291880,"/size":34,"@id":"DeleteService$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300616,"/size":34,"@id":"DeleteService$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85616,"/size":160,"@id":"LsaLookupGetDomainInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125919,"/size":34,"@id":"OpenSCManagerW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118384,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132735,"/size":34,"@id":"OpenSCManagerW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118448,"/size":68,"@id":"_DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55312,"/size":96,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283408,"/size":56,"@id":"wil_details_GetNtDllModuleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290656,"/size":56,"@id":"wil_details_GetNtDllModuleHandle"}
