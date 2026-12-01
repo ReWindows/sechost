@@ -1,9 +1,9 @@
-{"/rva":528344,"/size":0,"/vaddr":6442979288,"@id":"??_C@_0DH@IKCLNCEC@Microsoft?5LSAD?5MAC?5key?5AEAD?9AES@"}
-{"/rva":540776,"/size":0,"/vaddr":6442991720,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl@"}
-{"/rva":531184,"/size":0,"/vaddr":6442982128,"@id":"??_C@_1CM@HLINPMPE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAT?$AAe?$AAm?$AAp?$AAl@"}
+{"/rva":529208,"/size":0,"/vaddr":6442980152,"@id":"??_C@_0DH@IKCLNCEC@Microsoft?5LSAD?5MAC?5key?5AEAD?9AES@"}
+{"/rva":541640,"/size":0,"/vaddr":6442992584,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl@"}
+{"/rva":532048,"/size":0,"/vaddr":6442982992,"@id":"??_C@_1CM@HLINPMPE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAT?$AAe?$AAm?$AAp?$AAl@"}
 {"/rva":403136,"/size":96,"/vaddr":6442854080,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
 {"/rva":111416,"/size":512,"/vaddr":6442562360,"@id":"CredpEncodeSecretEx"}
 {"/rva":595656,"/size":0,"/vaddr":6443046600,"@id":"SddlSidLookupCritical"}
-{"/rva":482060,"/size":0,"/vaddr":6442933004,"@id":"__guard_iat_table"}
+{"/rva":482620,"/size":0,"/vaddr":6442933564,"@id":"__guard_iat_table"}
 {"/rva":121326,"/size":18,"/vaddr":6442572270,"@id":"__imp_load_SystemFunction005"}
 {"/procedure_size":257,"/rva":90608,"/size":257,"/vaddr":6442541552,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::_Insert<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> > > > >"}
