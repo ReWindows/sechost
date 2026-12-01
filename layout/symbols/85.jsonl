@@ -1,0 +1,6 @@
+{"/rva":167088,"/size":979,"/vaddr":6442618032,"@id":"CreateServiceA"}
+{"/rva":4928,"/size":224,"/vaddr":6442455872,"@id":"LsaOpenSecret"}
+{"/rva":208800,"/size":252,"/vaddr":6442659744,"@id":"LsapCrDecryptValue"}
+{"/rva":214432,"/size":0,"/vaddr":6442665376,"@id":"__imp_EqualDomainSid"}
+{"/rva":215072,"/size":0,"/vaddr":6442666016,"@id":"__imp_RtlValidAcl"}
+{"/rva":213472,"/size":0,"/vaddr":6442664416,"@id":"__imp___C_specific_handler"}

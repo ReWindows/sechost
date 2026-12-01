@@ -1,0 +1,9 @@
+{"/rva":223120,"/size":0,"/vaddr":6442674064,"@id":"??_C@_1FG@KEPGOKAG@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAd?$AAe?$AAn?$AAt?$AAi?$AAt?$AAy?$AAS?$AAt?$AAo?$AAr?$AAe@"}
+{"/procedure_size":28,"/rva":201324,"/size":28,"/vaddr":6442652268,"@id":"CredEnumerateA$filt$0"}
+{"/procedure_size":28,"/rva":203022,"/size":28,"/vaddr":6442653966,"@id":"CredReadA$filt$0"}
+{"/rva":96720,"/size":252,"/vaddr":6442547664,"@id":"EnumerateIdentityProviders"}
+{"/rva":17700,"/size":44,"/vaddr":6442468644,"@id":"GetOperatorIndexByToken"}
+{"/rva":101264,"/size":32,"/vaddr":6442552208,"@id":"StopTraceW"}
+{"/rva":100576,"/size":352,"/vaddr":6442551520,"@id":"TraceSetInformation"}
+{"/rva":322972,"/size":0,"/vaddr":6442773916,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
+{"/rva":214128,"/size":0,"/vaddr":6442665072,"@id":"__imp_ReleaseSRWLockExclusive"}

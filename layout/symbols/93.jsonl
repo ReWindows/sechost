@@ -1,0 +1,7 @@
+{"/procedure_size":28,"/rva":202611,"/size":28,"/vaddr":6442653555,"@id":"CredGetTargetInfoW$filt$0"}
+{"/rva":202768,"/size":254,"/vaddr":6442653712,"@id":"CredReadA"}
+{"/rva":186064,"/size":208,"/vaddr":6442637008,"@id":"EtwpHeapQueryCallback"}
+{"/rva":77104,"/size":32,"/vaddr":6442528048,"@id":"RegisterServiceCtrlHandlerExW"}
+{"/rva":214328,"/size":0,"/vaddr":6442665272,"@id":"__imp_CreateThreadpoolWork"}
+{"/rva":214936,"/size":0,"/vaddr":6442665880,"@id":"__imp_RtlAddAccessAllowedAceEx"}
+{"/rva":214728,"/size":0,"/vaddr":6442665672,"@id":"__imp_RtlRunOnceExecuteOnce"}

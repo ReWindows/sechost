@@ -1,0 +1,4 @@
+{"/rva":38784,"/size":528,"/vaddr":6442489728,"@id":"GetAppUserSID"}
+{"/procedure_size":28,"/rva":169657,"/size":28,"/vaddr":6442620601,"@id":"QueryServiceObjectSecurity$filt$0"}
+{"/rva":185592,"/size":136,"/vaddr":6442636536,"@id":"StringCchCatW"}
+{"/rva":214928,"/size":0,"/vaddr":6442665872,"@id":"__imp_RtlSubAuthorityCountSid"}
