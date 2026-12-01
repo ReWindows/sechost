@@ -1,7 +1,7 @@
-{"/rva":584704,"/size":0,"/vaddr":6443035648,"@id":"??_C@_1FG@BAECOMFL@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
-{"/rva":345752,"/size":336,"/vaddr":6442796696,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/rva":349980,"/size":144,"/vaddr":6442800924,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ProcessTraceZeroFillPartialReads@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":330608,"/size":512,"/vaddr":6442781552,"@id":"EventAccessControl"}
+{"/rva":584560,"/size":0,"/vaddr":6443035504,"@id":"??_C@_1FG@BAECOMFL@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
+{"/rva":327144,"/size":336,"/vaddr":6442778088,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/rva":357236,"/size":144,"/vaddr":6442808180,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ProcessTraceZeroFillPartialReads@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":345872,"/size":512,"/vaddr":6442796816,"@id":"EventAccessControl"}
 {"/rva":517760,"/size":0,"/vaddr":6442968704,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":34,"/rva":455437,"/size":34,"/vaddr":6442906381,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/rva":613448,"/size":0,"/vaddr":6443064392,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":34,"/rva":456334,"/size":34,"/vaddr":6442907278,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/rva":613496,"/size":0,"/vaddr":6443064440,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
