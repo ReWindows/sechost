@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":40708,"/size":158,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168800,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168736,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44016,"/size":232,"@id":"I_ScValidatePnPService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321332,"/size":34,"@id":"LsaRemoveAccountRights$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295152,"/size":160,"@id":"QueryUserServiceNameForContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125609,"/size":38,"@id":"SetServiceStatus$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321268,"/size":34,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295088,"/size":160,"@id":"QueryUserServiceNameForContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125545,"/size":38,"@id":"SetServiceStatus$filt$0"}

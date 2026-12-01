@@ -1,6 +1,6 @@
 {"/rva":494448,"/size":0,"/vaddr":6442945392,"@id":"??_C@_1CK@GKLPGIJI@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo@"}
 {"/rva":72320,"/size":496,"/vaddr":6442523264,"@id":"ConvertStringSidToSidW"}
-{"/rva":291824,"/size":88,"/vaddr":6442742768,"@id":"DeleteService"}
+{"/rva":291760,"/size":88,"/vaddr":6442742704,"@id":"DeleteService"}
 {"/rva":57808,"/size":120,"/vaddr":6442508752,"@id":"GetServiceDirectory"}
 {"/rva":108784,"/size":132,"/vaddr":6442559728,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
 {"/rva":467480,"/size":0,"/vaddr":6442918424,"@id":"__imp_RegDeleteValueW"}

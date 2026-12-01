@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":44428,"/size":28,"@id":"?EtwpCheckFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46792,"/size":56,"@id":"?EtwpHeapCreate@@YAPEAU_TRACE_STREAM_HEAP@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28664,"/size":138,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171712,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410856,"/size":152,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127188,"/size":34,"@id":"LsaICLookupSids$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171648,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410792,"/size":152,"@id":"?pushMode@XmlParserState@@QEAAHW4_XML_MODE@@PEAVXmlNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127124,"/size":34,"@id":"LsaICLookupSids$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99792,"/size":120,"@id":"RtlStringCbLengthW"}

@@ -3,9 +3,9 @@
 {"/rva":464904,"/size":0,"/vaddr":6442915848,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":480112,"/size":0,"/vaddr":6442931056,"@id":"??_C@_1BK@MKCCKLCD@?$AAb?$AAo?$AAt?$AAt?$AAo?$AAm?$AAu?$AAp?$AAa?$AAs?$AAl?$AAr@"}
 {"/rva":520184,"/size":0,"/vaddr":6442971128,"@id":"??_C@_1CC@LECIHOHD@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAR?$AAp?$AAc?$AAA?$AAc?$AAc?$AAe?$AAs@"}
-{"/rva":384992,"/size":16,"/vaddr":6442835936,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":384928,"/size":16,"/vaddr":6442835872,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/procedure_size":255,"/rva":6936,"/size":255,"/vaddr":6442457880,"@id":"EtwpGetLastBufferWithMarker"}
-{"/procedure_size":34,"/rva":127616,"/size":34,"/vaddr":6442578560,"@id":"LspReadPrivateData$filt$0"}
+{"/procedure_size":34,"/rva":127552,"/size":34,"/vaddr":6442578496,"@id":"LspReadPrivateData$filt$0"}
 {"/procedure_size":414,"/rva":34592,"/size":414,"/vaddr":6442485536,"@id":"ScClientBindToLocalMachineUsingAlpc"}
 {"/rva":515904,"/size":0,"/vaddr":6442966848,"@id":"WnfGuid"}
 {"/rva":468080,"/size":0,"/vaddr":6442919024,"@id":"__imp_EqualSid"}

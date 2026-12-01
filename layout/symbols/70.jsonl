@@ -2,12 +2,12 @@
 {"/rva":477192,"/size":0,"/vaddr":6442928136,"@id":"??_C@_1CC@EOPECBIH@?$AAN?$AAT?$AA?5?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?5?$AAL?$AAo?$AAg?$AAg?$AAe@"}
 {"/rva":476952,"/size":0,"/vaddr":6442927896,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs@"}
 {"/rva":40708,"/size":0,"/vaddr":6442491652,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
-{"/rva":168800,"/size":68,"/vaddr":6442619744,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/rva":364216,"/size":92,"/vaddr":6442815160,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@0_K@Z"}
+{"/rva":168736,"/size":68,"/vaddr":6442619680,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":364152,"/size":92,"/vaddr":6442815096,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@0_K@Z"}
 {"/rva":44016,"/size":232,"/vaddr":6442494960,"@id":"I_ScValidatePnPService"}
-{"/procedure_size":34,"/rva":321332,"/size":34,"/vaddr":6442772276,"@id":"LsaRemoveAccountRights$filt$0"}
-{"/rva":295152,"/size":160,"/vaddr":6442746096,"@id":"QueryUserServiceNameForContext"}
-{"/procedure_size":38,"/rva":125609,"/size":38,"/vaddr":6442576553,"@id":"SetServiceStatus$filt$0"}
+{"/procedure_size":34,"/rva":321268,"/size":34,"/vaddr":6442772212,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/rva":295088,"/size":160,"/vaddr":6442746032,"@id":"QueryUserServiceNameForContext"}
+{"/procedure_size":38,"/rva":125545,"/size":38,"/vaddr":6442576489,"@id":"SetServiceStatus$filt$0"}
 {"/rva":467888,"/size":0,"/vaddr":6442918832,"@id":"__imp_EventRegister"}
 {"/rva":468784,"/size":0,"/vaddr":6442919728,"@id":"__imp_NtSetIntervalProfile"}
 {"/rva":468888,"/size":0,"/vaddr":6442919832,"@id":"__imp_RtlGetCurrentServiceSessionId"}

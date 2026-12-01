@@ -1,8 +1,8 @@
 {"/rva":519204,"/size":0,"/vaddr":6442970148,"@id":"??_C@_15NHJLDDPA@?$AAT?$AAX@"}
 {"/rva":529352,"/size":0,"/vaddr":6442980296,"@id":"??_C@_1BG@OGPAPHDJ@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn@"}
-{"/rva":332896,"/size":268,"/vaddr":6442783840,"@id":"CredGetTargetInfoA"}
+{"/rva":332832,"/size":268,"/vaddr":6442783776,"@id":"CredGetTargetInfoA"}
 {"/rva":59856,"/size":384,"/vaddr":6442510800,"@id":"LsaOpenPolicy"}
-{"/procedure_size":34,"/rva":125653,"/size":34,"/vaddr":6442576597,"@id":"QueryUserServiceName$filt$0"}
+{"/procedure_size":34,"/rva":125589,"/size":34,"/vaddr":6442576533,"@id":"QueryUserServiceName$filt$0"}
 {"/rva":120048,"/size":18,"/vaddr":6442570992,"@id":"__imp_load_WindowsDuplicateString"}
 {"/rva":466808,"/size":0,"/vaddr":6442917752,"@id":"__imp_wcscmp"}
 {"/rva":120289,"/size":0,"/vaddr":6442571233,"@id":"__tailMerge_api_ms_win_appmodel_identity_l1_2_0_dll"}
