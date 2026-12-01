@@ -1,9 +1,9 @@
-{"/rva":568744,"/size":0,"/vaddr":6443019688,"@id":"??_C@_1BE@MNHOIDFP@?$AAn?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
+{"/rva":567848,"/size":0,"/vaddr":6443018792,"@id":"??_C@_1BE@MNHOIDFP@?$AAn?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
 {"/rva":382144,"/size":0,"/vaddr":6442833088,"@id":"?CreateDIBSection@WARBIRD_DELAY_LOAD@@YAPEAUHBITMAP__@@PEAUHDC__@@PEBUtagBITMAPINFO@@IPEAPEAXPEAXK@Z"}
 {"/rva":26208,"/size":868,"/vaddr":6442477152,"@id":"?EtwpGetCurrentBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
 {"/rva":49960,"/size":596,"/vaddr":6442500904,"@id":"?EtwpSendUmLogRequest@@YAKW4ETWTRACECONTROLCODE@@PEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":534160,"/size":0,"/vaddr":6442985104,"@id":"DefaultTraceSecurityGuid"}
-{"/rva":510224,"/size":0,"/vaddr":6442961168,"@id":"__imp_GetProcessMitigationPolicy"}
+{"/rva":533584,"/size":0,"/vaddr":6442984528,"@id":"DefaultTraceSecurityGuid"}
+{"/rva":509648,"/size":0,"/vaddr":6442960592,"@id":"__imp_GetProcessMitigationPolicy"}
 {"/rva":659464,"/size":0,"/vaddr":6443110408,"@id":"__imp_SystemFunction004"}
 {"/rva":640720,"/size":0,"/vaddr":6443091664,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
 {"/rva":447151,"/size":12,"/vaddr":6442898095,"@id":"memcpy"}

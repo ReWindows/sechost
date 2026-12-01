@@ -1,9 +1,9 @@
-{"/rva":520516,"/size":0,"/vaddr":6442971460,"@id":"??_C@_15MAIAEKJF@?$AAZ?$AAA@"}
-{"/rva":569896,"/size":0,"/vaddr":6443020840,"@id":"??_C@_1BC@BPKMNJNA@?$AAP?$AAr?$AAo?$AAc?$AAI?$AAn?$AAs?$AAt@"}
-{"/rva":523952,"/size":0,"/vaddr":6442974896,"@id":"??_C@_1FG@KEPGOKAG@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":575472,"/size":0,"/vaddr":6443026416,"@id":"??_C@_1GM@EGBCMCGJ@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAO?$AAp@"}
-{"/rva":570320,"/size":0,"/vaddr":6443021264,"@id":"??_C@_1M@HBKDADLN@?$AAs?$AAe?$AAh?$AAo?$AAp@"}
-{"/rva":520560,"/size":0,"/vaddr":6442971504,"@id":"??_C@_1O@KEANMPML@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc@"}
+{"/rva":519940,"/size":0,"/vaddr":6442970884,"@id":"??_C@_15MAIAEKJF@?$AAZ?$AAA@"}
+{"/rva":569000,"/size":0,"/vaddr":6443019944,"@id":"??_C@_1BC@BPKMNJNA@?$AAP?$AAr?$AAo?$AAc?$AAI?$AAn?$AAs?$AAt@"}
+{"/rva":523376,"/size":0,"/vaddr":6442974320,"@id":"??_C@_1FG@KEPGOKAG@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":574576,"/size":0,"/vaddr":6443025520,"@id":"??_C@_1GM@EGBCMCGJ@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAO?$AAp@"}
+{"/rva":569424,"/size":0,"/vaddr":6443020368,"@id":"??_C@_1M@HBKDADLN@?$AAs?$AAe?$AAh?$AAo?$AAp@"}
+{"/rva":519984,"/size":0,"/vaddr":6442970928,"@id":"??_C@_1O@KEANMPML@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc@"}
 {"/rva":29624,"/size":2712,"/vaddr":6442480568,"@id":"?EtwpProcessLogHeader@@YAKPEAPEAU_TRACELOG_CONTEXT@@KE@Z"}
 {"/rva":353864,"/size":712,"/vaddr":6442804808,"@id":"?EtwpSetWmiGuidSecurity@@YAKPEAGPEAU_ACL@@K@Z"}
 {"/rva":421488,"/size":92,"/vaddr":6442872432,"@id":"?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z"}
@@ -13,7 +13,7 @@
 {"/rva":305488,"/size":160,"/vaddr":6442756432,"@id":"I_ScReparseServiceDatabase"}
 {"/rva":99328,"/size":160,"/vaddr":6442550272,"@id":"LsaLookupOpenLocalPolicy"}
 {"/rva":160672,"/size":0,"/vaddr":6442611616,"@id":"MIDL_user_free"}
-{"/rva":521144,"/size":0,"/vaddr":6442972088,"@id":"ThreadPoolGuid"}
-{"/rva":511232,"/size":0,"/vaddr":6442962176,"@id":"__imp_RtlAddAccessDeniedAceEx"}
-{"/rva":510840,"/size":0,"/vaddr":6442961784,"@id":"__imp_SetSecurityDescriptorSacl"}
+{"/rva":520568,"/size":0,"/vaddr":6442971512,"@id":"ThreadPoolGuid"}
+{"/rva":510656,"/size":0,"/vaddr":6442961600,"@id":"__imp_RtlAddAccessDeniedAceEx"}
+{"/rva":510264,"/size":0,"/vaddr":6442961208,"@id":"__imp_SetSecurityDescriptorSacl"}
 {"/rva":169484,"/size":28,"/vaddr":6442620428,"@id":"__report_rangecheckfailure"}

@@ -1,11 +1,11 @@
-{"/rva":523632,"/size":0,"/vaddr":6442974576,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":523056,"/size":0,"/vaddr":6442974000,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":181964,"/size":84,"/vaddr":6442632908,"@id":"?WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z"}
 {"/rva":384236,"/size":40,"/vaddr":6442835180,"@id":"?end@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA?AV?$_String_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@XZ"}
 {"/rva":366704,"/size":48,"/vaddr":6442817648,"@id":"LsapCreateLspPrivateDataBindingHandle"}
-{"/rva":603008,"/size":0,"/vaddr":6443053952,"@id":"__DELAY_IMPORT_DESCRIPTOR_userenv_dll"}
+{"/rva":602112,"/size":0,"/vaddr":6443053056,"@id":"__DELAY_IMPORT_DESCRIPTOR_userenv_dll"}
 {"/rva":447680,"/size":0,"/vaddr":6442898624,"@id":"__chkstk"}
 {"/rva":659968,"/size":0,"/vaddr":6443110912,"@id":"__imp_BCryptEncrypt"}
-{"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"__imp_GetProcessTimes"}
-{"/rva":510528,"/size":0,"/vaddr":6442961472,"@id":"__imp_OpenSemaphoreW"}
-{"/rva":603336,"/size":0,"/vaddr":6443054280,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}
-{"/rva":605432,"/size":0,"/vaddr":6443056376,"@id":"RPCRT4_NULL_THUNK_DATA_DLB"}
+{"/rva":509584,"/size":0,"/vaddr":6442960528,"@id":"__imp_GetProcessTimes"}
+{"/rva":509952,"/size":0,"/vaddr":6442960896,"@id":"__imp_OpenSemaphoreW"}
+{"/rva":602440,"/size":0,"/vaddr":6443053384,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}
+{"/rva":604536,"/size":0,"/vaddr":6443055480,"@id":"RPCRT4_NULL_THUNK_DATA_DLB"}

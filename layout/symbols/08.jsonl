@@ -1,6 +1,6 @@
 {"/rva":414404,"/size":392,"/vaddr":6442865348,"@id":"??$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
 {"/rva":461832,"/size":0,"/vaddr":6442912776,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@"}
-{"/rva":577232,"/size":0,"/vaddr":6443028176,"@id":"??_C@_1GO@KBBICBDF@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
+{"/rva":576336,"/size":0,"/vaddr":6443027280,"@id":"??_C@_1GO@KBBICBDF@?$AAi?$AAn?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5?$AAf?$AAi?$AAr?$AAs?$AAt?$AA?5?$AAc@"}
 {"/rva":442432,"/size":64,"/vaddr":6442893376,"@id":"??_GXmlComment@@UEAAPEAXI@Z"}
 {"/rva":640680,"/size":0,"/vaddr":6443091624,"@id":"?EtwpMaxLoggers@@3KA"}
 {"/rva":433884,"/size":40,"/vaddr":6442884828,"@id":"?IsWhitespace@@YAHG@Z"}
@@ -9,5 +9,5 @@
 {"/procedure_size":40,"/rva":450467,"/size":40,"/vaddr":6442901411,"@id":"ChangeServiceConfigW$filt$0"}
 {"/rva":197244,"/size":324,"/vaddr":6442648188,"@id":"GetValueType"}
 {"/procedure_size":38,"/rva":449339,"/size":38,"/vaddr":6442900283,"@id":"TraceQueryInformation$fin$0"}
-{"/rva":511264,"/size":0,"/vaddr":6442962208,"@id":"__imp_RtlSetGroupSecurityDescriptor"}
+{"/rva":510688,"/size":0,"/vaddr":6442961632,"@id":"__imp_RtlSetGroupSecurityDescriptor"}
 {"/rva":660016,"/size":0,"/vaddr":6443110960,"@id":"bcrypt_NULL_THUNK_DATA_DLA"}

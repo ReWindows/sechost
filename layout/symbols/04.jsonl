@@ -1,10 +1,10 @@
 {"/rva":382472,"/size":104,"/vaddr":6442833416,"@id":"??$?0PEAG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0PEAPEAX@Z"}
-{"/rva":523280,"/size":0,"/vaddr":6442974224,"@id":"??_C@_08IAOKKAJK@FailFast@"}
-{"/rva":578368,"/size":0,"/vaddr":6443029312,"@id":"??_C@_1FE@EBNAHJCA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAi?$AAn@"}
+{"/rva":522704,"/size":0,"/vaddr":6442973648,"@id":"??_C@_08IAOKKAJK@FailFast@"}
+{"/rva":577472,"/size":0,"/vaddr":6443028416,"@id":"??_C@_1FE@EBNAHJCA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAi?$AAn@"}
 {"/rva":421632,"/size":40,"/vaddr":6442872576,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
 {"/rva":349420,"/size":156,"/vaddr":6442800364,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":409600,"/size":56,"/vaddr":6442860544,"@id":"?_Incsize@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAX_K@Z"}
 {"/procedure_size":34,"/rva":448468,"/size":34,"/vaddr":6442899412,"@id":"LsaLookupGetDomainInfo$filt$0"}
 {"/rva":427472,"/size":596,"/vaddr":6442878416,"@id":"ScCreateStartEventSD"}
 {"/procedure_size":18,"/rva":450293,"/size":18,"/vaddr":6442901237,"@id":"__DllMainCRTStartup$filt$1"}
-{"/rva":511520,"/size":0,"/vaddr":6442962464,"@id":"__imp_RtlReleaseSRWLockShared"}
+{"/rva":510944,"/size":0,"/vaddr":6442961888,"@id":"__imp_RtlReleaseSRWLockShared"}
