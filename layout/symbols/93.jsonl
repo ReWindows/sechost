@@ -1,8 +1,6 @@
-{"/rva":301616,"/size":0,"/vaddr":6442752560,"@id":"??_C@_1CI@NNDBCPCJ@?$AAA?$AAv?$AAg?$AAF?$AAr?$AAa?$AAg?$AAm?$AAe?$AAn?$AAt?$AAs?$AAP?$AAe?$AAr?$AAF?$AAi?$AAl?$AAe?$AA?$AA@"}
-{"/procedure_size":28,"/rva":205651,"/size":28,"/vaddr":6442656595,"@id":"CredGetTargetInfoW$filt$0"}
-{"/rva":205920,"/size":254,"/vaddr":6442656864,"@id":"CredReadA"}
-{"/rva":188624,"/size":208,"/vaddr":6442639568,"@id":"EtwpHeapQueryCallback"}
-{"/rva":17792,"/size":20,"/vaddr":6442468736,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/rva":218424,"/size":0,"/vaddr":6442669368,"@id":"__imp_CreateThreadpoolWork"}
-{"/rva":219072,"/size":0,"/vaddr":6442670016,"@id":"__imp_RtlAddAccessAllowedAceEx"}
-{"/rva":218864,"/size":0,"/vaddr":6442669808,"@id":"__imp_RtlRunOnceExecuteOnce"}
+{"/procedure_size":28,"/rva":194499,"/size":28,"/vaddr":6442645443,"@id":"CredGetTargetInfoW$filt$0"}
+{"/rva":194768,"/size":254,"/vaddr":6442645712,"@id":"CredReadA"}
+{"/rva":64496,"/size":32,"/vaddr":6442515440,"@id":"RegisterServiceCtrlHandlerExW"}
+{"/rva":248240,"/size":0,"/vaddr":6442699184,"@id":"__imp_CreateThreadpoolWork"}
+{"/rva":248912,"/size":0,"/vaddr":6442699856,"@id":"__imp_RtlAddAccessAllowedAceEx"}
+{"/rva":248648,"/size":0,"/vaddr":6442699592,"@id":"__imp_RtlRunOnceExecuteOnce"}

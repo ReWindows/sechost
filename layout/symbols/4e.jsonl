@@ -1,4 +1,3 @@
-{"/rva":77360,"/size":28,"/vaddr":6442528304,"@id":"CloseTrace"}
-{"/rva":182584,"/size":348,"/vaddr":6442633528,"@id":"EtwpRegQueryValueKey"}
-{"/rva":22384,"/size":144,"/vaddr":6442473328,"@id":"QueryServiceStatusEx"}
-{"/rva":364608,"/size":0,"/vaddr":6442815552,"@id":"__imp_GetCapabilitySidsEx"}
+{"/rva":52176,"/size":28,"/vaddr":6442503120,"@id":"CloseTrace"}
+{"/rva":69776,"/size":144,"/vaddr":6442520720,"@id":"QueryServiceStatusEx"}
+{"/rva":352328,"/size":0,"/vaddr":6442803272,"@id":"__imp_GetCapabilitySidsEx"}

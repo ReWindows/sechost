@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28488,"/size":513,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174244,"/size":616,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109344,"/size":28,"@id":"CredProfileLoadedEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189836,"/size":260,"@id":"EtwpGetHyperThreadingFlag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56936,"/size":404,"@id":"EtwpStopLogger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79860,"/size":204,"@id":"LsapCreateBindingHandleForLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109988,"/size":28,"@id":"QueryServiceConfigA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73200,"/size":513,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170572,"/size":616,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103420,"/size":28,"@id":"CredProfileLoadedEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49580,"/size":404,"@id":"EtwpStopLogger"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84076,"/size":212,"@id":"LsapCreateBindingHandleForLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104306,"/size":28,"@id":"QueryServiceConfigA$filt$0"}

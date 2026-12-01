@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111216,"/size":79,"@id":"EtwpDoEventCallbacks$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190096,"/size":188,"@id":"EtwpGetMemorySpeed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86292,"/size":76,"@id":"EtwpQueryMaximumProcessors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17120,"/size":224,"@id":"I_ScValidatePnPService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196183,"/size":28,"@id":"LsaRemoveAccountRights$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110254,"/size":32,"@id":"SetServiceStatus$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103920,"/size":79,"@id":"EtwpDoEventCallbacks$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53204,"/size":72,"@id":"EtwpQueryMaximumProcessors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63680,"/size":224,"@id":"I_ScValidatePnPService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183687,"/size":28,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104770,"/size":32,"@id":"SetServiceStatus$filt$0"}

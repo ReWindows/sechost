@@ -1,6 +1,5 @@
-{"/rva":191336,"/size":336,"/vaddr":6442642280,"@id":"EtwpLogMachineId"}
-{"/rva":94924,"/size":140,"/vaddr":6442545868,"@id":"GetConditionToken"}
-{"/rva":79600,"/size":48,"/vaddr":6442530544,"@id":"LsapCreateLspPrivateDataBindingHandle"}
-{"/rva":108704,"/size":0,"/vaddr":6442559648,"@id":"__chkstk"}
-{"/rva":218016,"/size":0,"/vaddr":6442668960,"@id":"__imp_GetProcessTimes"}
-{"/rva":322744,"/size":0,"/vaddr":6442773688,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}
+{"/rva":92224,"/size":140,"/vaddr":6442543168,"@id":"GetConditionToken"}
+{"/rva":89868,"/size":40,"/vaddr":6442540812,"@id":"LsapCreateLspPrivateDataBindingHandle"}
+{"/rva":102848,"/size":0,"/vaddr":6442553792,"@id":"__chkstk"}
+{"/rva":247912,"/size":0,"/vaddr":6442698856,"@id":"__imp_GetProcessTimes"}
+{"/rva":308768,"/size":0,"/vaddr":6442759712,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}

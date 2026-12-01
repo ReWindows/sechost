@@ -1,5 +1,5 @@
-{"/rva":23136,"/size":0,"/vaddr":6442474080,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/rva":80896,"/size":208,"/vaddr":6442531840,"@id":"GetIdentityProviderInfoByGUID"}
-{"/procedure_size":28,"/rva":110500,"/size":28,"/vaddr":6442561444,"@id":"I_ScQueryServiceConfig$filt$0"}
-{"/procedure_size":28,"/rva":195833,"/size":28,"/vaddr":6442646777,"@id":"LsaAddAccountRights$filt$0"}
-{"/rva":147824,"/size":32,"/vaddr":6442598768,"@id":"LsaLookupClientGenericTable2Free"}
+{"/rva":69380,"/size":0,"/vaddr":6442520324,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
+{"/rva":77824,"/size":208,"/vaddr":6442528768,"@id":"GetIdentityProviderInfoByGUID"}
+{"/procedure_size":28,"/rva":104600,"/size":28,"/vaddr":6442555544,"@id":"I_ScQueryServiceConfig$filt$0"}
+{"/procedure_size":28,"/rva":183337,"/size":28,"/vaddr":6442634281,"@id":"LsaAddAccountRights$filt$0"}
+{"/rva":141856,"/size":32,"/vaddr":6442592800,"@id":"LsaLookupClientGenericTable2Free"}

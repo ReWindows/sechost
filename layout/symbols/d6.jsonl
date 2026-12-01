@@ -1,7 +1,6 @@
-{"/rva":301920,"/size":0,"/vaddr":6442752864,"@id":"??_C@_1DA@ONNPLHOK@?$AAL?$AAa?$AAs?$AAt?$AAR?$AAu?$AAn?$AAA?$AAc?$AAt?$AAu?$AAa?$AAl?$AAP?$AAu?$AAr?$AAg?$AAe?$AAS?$AAl?$AAa?$AAb?$AAs?$AA?$AA@"}
-{"/procedure_size":79,"/rva":111346,"/size":79,"/vaddr":6442562290,"@id":"EtwpDoBufferCallback$filt$0"}
-{"/rva":76092,"/size":308,"/vaddr":6442527036,"@id":"EtwpGetLastBufferWithMarker"}
-{"/procedure_size":28,"/rva":109688,"/size":28,"/vaddr":6442560632,"@id":"LspReadPrivateData$filt$0"}
-{"/rva":295296,"/size":0,"/vaddr":6442746240,"@id":"WnfGuid"}
-{"/rva":218496,"/size":0,"/vaddr":6442669440,"@id":"__imp_EqualSid"}
-{"/rva":227840,"/size":0,"/vaddr":6442678784,"@id":"__sz_CRYPTBASE_dll"}
+{"/procedure_size":79,"/rva":104050,"/size":79,"/vaddr":6442554994,"@id":"EtwpDoBufferCallback$filt$0"}
+{"/rva":51760,"/size":296,"/vaddr":6442502704,"@id":"EtwpGetLastBufferWithMarker"}
+{"/procedure_size":28,"/rva":105722,"/size":28,"/vaddr":6442556666,"@id":"LspReadPrivateData$filt$0"}
+{"/rva":285104,"/size":0,"/vaddr":6442736048,"@id":"WnfGuid"}
+{"/rva":248288,"/size":0,"/vaddr":6442699232,"@id":"__imp_EqualSid"}
+{"/rva":256752,"/size":0,"/vaddr":6442707696,"@id":"__sz_CRYPTBASE_dll"}

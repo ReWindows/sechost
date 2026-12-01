@@ -1,6 +1,6 @@
-{"/rva":166608,"/size":291,"/vaddr":6442617552,"@id":"ControlServiceExA"}
-{"/rva":204688,"/size":255,"/vaddr":6442655632,"@id":"CredFindBestCredentialW"}
-{"/rva":72800,"/size":352,"/vaddr":6442523744,"@id":"EtwpGetNextEventOffsetType"}
-{"/rva":26368,"/size":224,"/vaddr":6442477312,"@id":"OpenSCManagerW"}
-{"/rva":218080,"/size":0,"/vaddr":6442669024,"@id":"__imp_GetCurrentProcessId"}
-{"/rva":218824,"/size":0,"/vaddr":6442669768,"@id":"__imp_RtlCreateServiceSid"}
+{"/rva":162976,"/size":291,"/vaddr":6442613920,"@id":"ControlServiceExA"}
+{"/rva":193536,"/size":255,"/vaddr":6442644480,"@id":"CredFindBestCredentialW"}
+{"/rva":47004,"/size":260,"/vaddr":6442497948,"@id":"EtwpGetNextEventOffsetType"}
+{"/rva":70752,"/size":224,"/vaddr":6442521696,"@id":"OpenSCManagerW"}
+{"/rva":247840,"/size":0,"/vaddr":6442698784,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":248616,"/size":0,"/vaddr":6442699560,"@id":"__imp_RtlCreateServiceSid"}

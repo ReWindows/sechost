@@ -1,5 +1,5 @@
-{"/rva":75064,"/size":108,"/vaddr":6442526008,"@id":"EtwpDoBufferCallback"}
-{"/rva":65844,"/size":220,"/vaddr":6442516788,"@id":"EtwpGetNextEvent"}
-{"/rva":90032,"/size":336,"/vaddr":6442540976,"@id":"GetPrintableAttributeName"}
-{"/rva":23552,"/size":640,"/vaddr":6442474496,"@id":"QueryServiceConfig2W"}
-{"/rva":219360,"/size":0,"/vaddr":6442670304,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":49120,"/size":96,"/vaddr":6442500064,"@id":"EtwpDoBufferCallback"}
+{"/rva":39252,"/size":192,"/vaddr":6442490196,"@id":"EtwpGetNextEvent"}
+{"/rva":151268,"/size":496,"/vaddr":6442602212,"@id":"GetPrintableAttributeName"}
+{"/rva":70976,"/size":692,"/vaddr":6442521920,"@id":"QueryServiceConfig2W"}
+{"/rva":249376,"/size":0,"/vaddr":6442700320,"@id":"__imp_RtlNtStatusToDosError"}

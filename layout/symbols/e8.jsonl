@@ -1,5 +1,5 @@
-{"/rva":301272,"/size":0,"/vaddr":6442752216,"@id":"??_C@_1BO@ELEMGPMD@?$AAF?$AAr?$AAe?$AAe?$AAS?$AAp?$AAa?$AAc?$AAe?$AAC?$AAo?$AAu?$AAn?$AAt?$AA?$AA@"}
-{"/rva":99628,"/size":532,"/vaddr":6442550572,"@id":"GetAppUserSID"}
-{"/procedure_size":28,"/rva":170489,"/size":28,"/vaddr":6442621433,"@id":"QueryServiceObjectSecurity$filt$0"}
-{"/rva":188280,"/size":136,"/vaddr":6442639224,"@id":"StringCchCatW"}
-{"/rva":219064,"/size":0,"/vaddr":6442670008,"@id":"__imp_RtlSubAuthorityCountSid"}
+{"/rva":95276,"/size":532,"/vaddr":6442546220,"@id":"GetAppUserSID"}
+{"/rva":22368,"/size":280,"/vaddr":6442473312,"@id":"LocalConvertSidToStringSidW"}
+{"/procedure_size":28,"/rva":166857,"/size":28,"/vaddr":6442617801,"@id":"QueryServiceObjectSecurity$filt$0"}
+{"/rva":182564,"/size":136,"/vaddr":6442633508,"@id":"StringCchCatW"}
+{"/rva":248928,"/size":0,"/vaddr":6442699872,"@id":"__imp_RtlSubAuthorityCountSid"}

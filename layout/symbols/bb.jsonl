@@ -1,6 +1,6 @@
-{"/rva":202384,"/size":106,"/vaddr":6442653328,"@id":"AuditSetPerUserPolicy"}
-{"/procedure_size":28,"/rva":207657,"/size":28,"/vaddr":6442658601,"@id":"CredWriteA$filt$0"}
-{"/rva":350376,"/size":0,"/vaddr":6442801320,"@id":"LsaLookupClientSidCacheEnabled"}
-{"/rva":23296,"/size":256,"/vaddr":6442474240,"@id":"SetServiceStatus"}
-{"/rva":219328,"/size":0,"/vaddr":6442670272,"@id":"__imp_NtSetEvent"}
-{"/rva":218808,"/size":0,"/vaddr":6442669752,"@id":"__imp_RtlAcquireSRWLockShared"}
+{"/rva":191216,"/size":106,"/vaddr":6442642160,"@id":"AuditSetPerUserPolicy"}
+{"/procedure_size":28,"/rva":196505,"/size":28,"/vaddr":6442647449,"@id":"CredWriteA$filt$0"}
+{"/rva":338104,"/size":0,"/vaddr":6442789048,"@id":"LsaLookupClientSidCacheEnabled"}
+{"/rva":70000,"/size":256,"/vaddr":6442520944,"@id":"SetServiceStatus"}
+{"/rva":248992,"/size":0,"/vaddr":6442699936,"@id":"__imp_NtSetEvent"}
+{"/rva":249248,"/size":0,"/vaddr":6442700192,"@id":"__imp_RtlAcquireSRWLockShared"}

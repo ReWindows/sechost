@@ -1,5 +1,4 @@
-{"/rva":15260,"/size":0,"/vaddr":6442466204,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
-{"/rva":347928,"/size":0,"/vaddr":6442798872,"@id":"EtwpTracelogHandleNumber"}
-{"/procedure_size":28,"/rva":109446,"/size":28,"/vaddr":6442560390,"@id":"LsaICLookupSids$filt$0"}
-{"/rva":52140,"/size":104,"/vaddr":6442503084,"@id":"RtlStringCbLengthW"}
-{"/rva":218400,"/size":0,"/vaddr":6442669344,"@id":"__imp_GlobalMemoryStatusEx"}
+{"/rva":61604,"/size":0,"/vaddr":6442512548,"@id":"?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z"}
+{"/rva":335888,"/size":0,"/vaddr":6442786832,"@id":"EtwpTracelogHandleNumber"}
+{"/procedure_size":28,"/rva":103556,"/size":28,"/vaddr":6442554500,"@id":"LsaICLookupSids$filt$0"}
+{"/rva":29388,"/size":104,"/vaddr":6442480332,"@id":"RtlStringCbLengthW"}

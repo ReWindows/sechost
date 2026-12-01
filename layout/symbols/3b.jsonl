@@ -1,7 +1,7 @@
-{"/rva":173560,"/size":156,"/vaddr":6442624504,"@id":"?ScCleanupNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@@Z"}
-{"/rva":146840,"/size":532,"/vaddr":6442597784,"@id":"LsaLookupClientFindTranslationsBySidInCache"}
-{"/rva":197984,"/size":156,"/vaddr":6442648928,"@id":"LsaQuerySecret"}
-{"/rva":51544,"/size":196,"/vaddr":6442502488,"@id":"RtlStringCbCopyExW"}
-{"/rva":348048,"/size":0,"/vaddr":6442798992,"@id":"SizeofRootDomSidBuf"}
-{"/rva":217704,"/size":0,"/vaddr":6442668648,"@id":"__imp_GetVolumeInformationW"}
-{"/rva":217240,"/size":0,"/vaddr":6442668184,"@id":"__imp_RpcBindingSetOption"}
+{"/rva":169928,"/size":156,"/vaddr":6442620872,"@id":"?ScCleanupNotifyList@@YAXPEAU_SCC_SERVER_NOTIFY_LIST@@@Z"}
+{"/rva":140872,"/size":532,"/vaddr":6442591816,"@id":"LsaLookupClientFindTranslationsBySidInCache"}
+{"/rva":186432,"/size":156,"/vaddr":6442637376,"@id":"LsaQuerySecret"}
+{"/rva":28792,"/size":196,"/vaddr":6442479736,"@id":"RtlStringCbCopyExW"}
+{"/rva":335920,"/size":0,"/vaddr":6442786864,"@id":"SizeofRootDomSidBuf"}
+{"/rva":247144,"/size":0,"/vaddr":6442698088,"@id":"__imp_RpcBindingSetOption"}
+{"/rva":352320,"/size":0,"/vaddr":6442803264,"@id":"ext-ms-win-eventing-rundown-l1-1-0_NULL_THUNK_DATA_DLA"}

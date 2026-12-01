@@ -1,7 +1,6 @@
-{"/rva":201152,"/size":289,"/vaddr":6442652096,"@id":"AuditLookupCategoryNameW"}
-{"/rva":349768,"/size":0,"/vaddr":6442800712,"@id":"EtwpConsumerLockOwner"}
-{"/rva":60580,"/size":236,"/vaddr":6442511524,"@id":"EtwpQueryAllTraces"}
-{"/rva":153848,"/size":880,"/vaddr":6442604792,"@id":"RtlInsertElementGenericTable2"}
-{"/rva":217536,"/size":0,"/vaddr":6442668480,"@id":"__imp_strrchr"}
-{"/rva":303016,"/size":0,"/vaddr":6442753960,"@id":"__real@4024000000000000"}
-{"/rva":219712,"/size":0,"/vaddr":6442670656,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":190144,"/size":289,"/vaddr":6442641088,"@id":"AuditLookupCategoryNameW"}
+{"/rva":34280,"/size":280,"/vaddr":6442485224,"@id":"EtwpQueryAllTraces"}
+{"/rva":147720,"/size":836,"/vaddr":6442598664,"@id":"RtlInsertElementGenericTable2"}
+{"/rva":247440,"/size":0,"/vaddr":6442698384,"@id":"__imp_strrchr"}
+{"/rva":289272,"/size":0,"/vaddr":6442740216,"@id":"__real@4024000000000000"}
+{"/rva":249424,"/size":0,"/vaddr":6442700368,"@id":"ntdll_NULL_THUNK_DATA"}

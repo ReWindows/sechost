@@ -1,7 +1,6 @@
-{"/rva":298624,"/size":0,"/vaddr":6442749568,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
-{"/rva":77152,"/size":44,"/vaddr":6442528096,"@id":"EtwpLookupTracelogContextLocked"}
-{"/rva":179696,"/size":80,"/vaddr":6442630640,"@id":"EventAccessControl"}
-{"/rva":217688,"/size":0,"/vaddr":6442668632,"@id":"__imp_LocalFileTimeToFileTime"}
-{"/rva":219416,"/size":0,"/vaddr":6442670360,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":28,"/rva":109852,"/size":28,"/vaddr":6442560796,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/rva":322976,"/size":0,"/vaddr":6442773920,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/rva":287168,"/size":0,"/vaddr":6442738112,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
+{"/rva":52968,"/size":44,"/vaddr":6442503912,"@id":"EtwpLookupTracelogContextLocked"}
+{"/rva":176048,"/size":80,"/vaddr":6442626992,"@id":"EventAccessControl"}
+{"/rva":249032,"/size":0,"/vaddr":6442699976,"@id":"__imp_NtWaitForMultipleObjects"}
+{"/procedure_size":28,"/rva":104430,"/size":28,"/vaddr":6442555374,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/rva":309032,"/size":0,"/vaddr":6442759976,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
