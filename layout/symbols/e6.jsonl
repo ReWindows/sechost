@@ -1,11 +1,2 @@
-{"/procedure_size":16,"/rva":318544,"/size":16,"/vaddr":6442769488,"@id":"<lambda_db02232a6d3420840c8be9f15f7be5c5>::<lambda_db02232a6d3420840c8be9f15f7be5c5>"}
-{"/rva":527008,"/size":0,"/vaddr":6442977952,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
-{"/rva":508252,"/size":0,"/vaddr":6442959196,"@id":"??_C@_13EFKPHINO@?$AA?$EA@"}
-{"/rva":520388,"/size":0,"/vaddr":6442971332,"@id":"??_C@_15CBONDBCJ@?$AAC?$AAI@"}
-{"/rva":375808,"/size":0,"/vaddr":6442826752,"@id":"?GetDeviceCaps@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
-{"/rva":329440,"/size":64,"/vaddr":6442780384,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/rva":168628,"/size":204,"/vaddr":6442619572,"@id":"ScCreateServiceSidFromString"}
-{"/rva":503920,"/size":0,"/vaddr":6442954864,"@id":"__imp_IsValidSid"}
-{"/rva":502696,"/size":0,"/vaddr":6442953640,"@id":"__imp___dllonexit3"}
-{"/rva":177366,"/size":18,"/vaddr":6442628310,"@id":"__imp_load_BCryptCloseAlgorithmProvider"}
-{"/rva":597560,"/size":0,"/vaddr":6443048504,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":294,"/rva":133124,"/size":294,"/vaddr":6442584068,"@id":"sub_00020804"}
+{"/procedure_size":113,"/rva":437204,"/size":113,"/vaddr":6442888148,"@id":"sub_0006ABD4"}

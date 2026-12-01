@@ -1,10 +1,1 @@
-{"/rva":168116,"/size":240,"/vaddr":6442619060,"@id":"?EtwpQueryRealTimeTraceProperties@@YAKPEAGPEAU_REALTIME_TRACE_PROPERTIES@@PEAK2@Z"}
-{"/rva":396908,"/size":72,"/vaddr":6442847852,"@id":"?_Tidy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAXXZ"}
-{"/rva":441136,"/size":40,"/vaddr":6442892080,"@id":"?release@ObjBase@@UEAAXXZ"}
-{"/procedure_size":34,"/rva":444880,"/size":34,"/vaddr":6442895824,"@id":"AuditSetSecurity$filt$0"}
-{"/rva":293056,"/size":92,"/vaddr":6442744000,"@id":"IsAppContainer"}
-{"/rva":147688,"/size":36,"/vaddr":6442598632,"@id":"LsarClose"}
-{"/rva":503144,"/size":0,"/vaddr":6442954088,"@id":"__imp_GetCurrentProcess"}
-{"/rva":503168,"/size":0,"/vaddr":6442954112,"@id":"__imp_GetThreadPriority"}
-{"/rva":503672,"/size":0,"/vaddr":6442954616,"@id":"__imp_SetThreadpoolTimer"}
-{"/rva":502504,"/size":0,"/vaddr":6442953448,"@id":"__imp_strncmp"}
+{"/procedure_size":59,"/rva":406520,"/size":59,"/vaddr":6442857464,"@id":"sub_000633F8"}

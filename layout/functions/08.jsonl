@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":408032,"/size":404,"@id":"??$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427868,"/size":40,"@id":"?IsWhitespace@@YAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386748,"/size":504,"@id":"?ParseIsolationConfigMitigationsElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403916,"/size":112,"@id":"?erase@?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444648,"/size":34,"@id":"ChangeServiceConfigW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201516,"/size":324,"@id":"GetValueType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442227,"/size":38,"@id":"TraceQueryInformation$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129568,"/size":121,"@id":"sub_0001FA20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173000,"/size":27,"@id":"sub_0002A3C8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192496,"/size":432,"@id":"sub_0002EFF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306600,"/size":172,"@id":"sub_0004ADA8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374116,"/size":47,"@id":"sub_0005B564"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395840,"/size":47,"@id":"sub_00060A40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441360,"/size":29,"@id":"sub_0006BC10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442650,"/size":34,"@id":"sub_0006C11A"}

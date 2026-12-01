@@ -1,7 +1,9 @@
-{"@id":"?EtwpGetNextBuffer@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z","symbol_ids":["?EtwpGetNextBuffer@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"]}
-{"@id":"?NtStatusToHr@details@wil@@YAJJ@Z","symbol_ids":["?NtStatusToHr@details@wil@@YAJJ@Z"]}
-{"@id":"?_Assign_rv@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX$$QEAV12@@Z","symbol_ids":["?_Assign_rv@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX$$QEAV12@@Z"]}
 {"@id":"CredGetSessionTypes","symbol_ids":["CredGetSessionTypes"]}
 {"@id":"LsaSetSecret","symbol_ids":["LsaSetSecret"]}
-{"@id":"REnumServiceGroupW","symbol_ids":["REnumServiceGroupW"]}
 {"@id":"TraceQueryInformation","symbol_ids":["TraceQueryInformation"]}
+{"@id":"sub_00013CDC","symbol_ids":["sub_00013CDC"]}
+{"@id":"sub_00014E2C","symbol_ids":["sub_00014E2C"]}
+{"@id":"sub_0001E4B4","symbol_ids":["sub_0001E4B4"]}
+{"@id":"sub_00023520","symbol_ids":["sub_00023520"]}
+{"@id":"sub_0002ED80","symbol_ids":["sub_0002ED80"]}
+{"@id":"sub_0006AEA0","symbol_ids":["sub_0006AEA0"]}

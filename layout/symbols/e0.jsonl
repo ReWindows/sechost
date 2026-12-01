@@ -1,10 +1,4 @@
-{"/rva":332960,"/size":0,"/vaddr":6442783904,"@id":"#ordinal1000"}
-{"/rva":454336,"/size":0,"/vaddr":6442905280,"@id":"??_7XmlText@@6B@"}
-{"/rva":521424,"/size":0,"/vaddr":6442972368,"@id":"??_C@_1BG@GLFHKKME@?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@"}
-{"/rva":378460,"/size":0,"/vaddr":6442829404,"@id":"?InternalRelease@?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":375808,"/size":0,"/vaddr":6442826752,"@id":"?InvalidateRect@WARBIRD_DELAY_LOAD@@YAHPEAUHWND__@@PEBUtagRECT@@H@Z"}
-{"/rva":187920,"/size":56,"/vaddr":6442638864,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":361216,"/size":320,"/vaddr":6442812160,"@id":"AuditEnumerateCategories"}
-{"/rva":108080,"/size":1280,"/vaddr":6442559024,"@id":"LookupAccountSidInternal"}
-{"/rva":503688,"/size":0,"/vaddr":6442954632,"@id":"__imp_CloseThreadpoolTimer"}
-{"/rva":174528,"/size":29,"/vaddr":6442625472,"@id":"atexit"}
+{"/procedure_size":112,"/rva":332912,"/size":112,"/vaddr":6442783856,"@id":"#ordinal1000"}
+{"/procedure_size":304,"/rva":361168,"/size":304,"/vaddr":6442812112,"@id":"AuditEnumerateCategories"}
+{"/procedure_size":107,"/rva":181120,"/size":107,"/vaddr":6442632064,"@id":"sub_0002C380"}
+{"/procedure_size":48,"/rva":422552,"/size":48,"/vaddr":6442873496,"@id":"sub_00067298"}

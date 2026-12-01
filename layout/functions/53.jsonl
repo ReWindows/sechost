@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427504,"/size":64,"@id":"??_EXmlParserState@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139092,"/size":380,"@id":"?ScAdjustSidState@@YAKPEAU_INTERNAL_DISPATCH_ENTRY@@HPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397860,"/size":232,"@id":"?_Reallocate@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116960,"/size":112,"@id":"CredProfileUnloaded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371216,"/size":608,"@id":"CredpConvertTargetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69424,"/size":224,"@id":"EncloseSubCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69648,"/size":1552,"@id":"GetPrintableOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159088,"/size":112,"@id":"GetServiceRegistryStateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442784,"/size":34,"@id":"LsaLookupOpenLocalPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116960,"/size":97,"@id":"CredProfileUnloaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371168,"/size":600,"@id":"CredpConvertTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69648,"/size":1544,"@id":"GetPrintableOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159088,"/size":105,"@id":"GetServiceRegistryStateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175894,"/size":119,"@id":"sub_0002AF16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338036,"/size":21,"@id":"sub_00052874"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443728,"/size":34,"@id":"sub_0006C550"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444436,"/size":26,"@id":"sub_0006C814"}

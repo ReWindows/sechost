@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91140,"/size":116,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133424,"/size":48,"@id":"?copy@?$char_traits@G@std@@SAPEAGPEAGPEBG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437952,"/size":16,"@id":"?getContents@XmlTagPair@@UEAAPEAVXmlNodeSet@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132284,"/size":36,"@id":"AccessHlprAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445086,"/size":40,"@id":"CreateServiceA$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152736,"/size":408,"@id":"LsapIsLocalServerName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140364,"/size":109,"@id":"sub_0002244C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174690,"/size":6,"@id":"sub_0002AA62"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377160,"/size":227,"@id":"sub_0005C148"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436608,"/size":48,"@id":"sub_0006A980"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438000,"/size":6,"@id":"sub_0006AEF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441664,"/size":30,"@id":"sub_0006BD40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442530,"/size":34,"@id":"sub_0006C0A2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444640,"/size":34,"@id":"sub_0006C8E0"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":80284,"/size":180,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181312,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104592,"/size":304,"@id":"I_ScValidatePnPService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304896,"/size":160,"@id":"QueryUserServiceNameForContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443816,"/size":34,"@id":"SetServiceStatus$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177402,"/size":18,"@id":"__imp_load_BCryptHashData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175177,"/size":18,"@id":"__imp_load_RpcRevertToSelfEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104592,"/size":285,"@id":"I_ScValidatePnPService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304848,"/size":146,"@id":"QueryUserServiceNameForContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356908,"/size":241,"@id":"sub_0005722C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397364,"/size":31,"@id":"sub_00061034"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427008,"/size":76,"@id":"sub_00068400"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442944,"/size":34,"@id":"sub_0006C240"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444236,"/size":34,"@id":"sub_0006C74C"}

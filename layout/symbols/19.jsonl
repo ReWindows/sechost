@@ -1,10 +1,6 @@
-{"/rva":570632,"/size":0,"/vaddr":6443021576,"@id":"??_C@_0DH@IKCLNCEC@Microsoft?5LSAD?5MAC?5key?5AEAD?9AES@"}
-{"/rva":562632,"/size":0,"/vaddr":6443013576,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl@"}
-{"/rva":521168,"/size":0,"/vaddr":6442972112,"@id":"??_C@_1CM@HLINPMPE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAT?$AAe?$AAm?$AAp?$AAl@"}
-{"/rva":372696,"/size":724,"/vaddr":6442823640,"@id":"CredpEncodeSecretEx"}
-{"/rva":359740,"/size":60,"/vaddr":6442810684,"@id":"CredrDelete"}
-{"/rva":624328,"/size":0,"/vaddr":6443075272,"@id":"SddlSidLookupCritical"}
-{"/rva":200176,"/size":48,"/vaddr":6442651120,"@id":"SddlpUuidToString"}
-{"/rva":507920,"/size":0,"/vaddr":6442958864,"@id":"__guard_iat_table"}
-{"/rva":177240,"/size":18,"/vaddr":6442628184,"@id":"__imp_load_SystemFunction005"}
-{"/procedure_size":21,"/rva":319156,"/size":21,"/vaddr":6442770100,"@id":"tlx::_UndoSolo<<lambda_db02232a6d3420840c8be9f15f7be5c5> >::~_UndoSolo<<lambda_db02232a6d3420840c8be9f15f7be5c5> >"}
+{"/procedure_size":30,"/rva":179544,"/size":30,"/vaddr":6442630488,"@id":"sub_0002BD58"}
+{"/procedure_size":149,"/rva":331924,"/size":149,"/vaddr":6442782868,"@id":"sub_00051094"}
+{"/procedure_size":81,"/rva":345932,"/size":81,"/vaddr":6442796876,"@id":"sub_0005474C"}
+{"/procedure_size":82,"/rva":378540,"/size":82,"/vaddr":6442829484,"@id":"sub_0005C6AC"}
+{"/procedure_size":82,"/rva":403980,"/size":82,"/vaddr":6442854924,"@id":"sub_00062A0C"}
+{"/procedure_size":55,"/rva":404520,"/size":55,"/vaddr":6442855464,"@id":"sub_00062C28"}

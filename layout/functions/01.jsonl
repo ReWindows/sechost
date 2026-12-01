@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319360,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415344,"/size":40,"@id":"?Invoke@FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@UEAAJ0W4AsyncStatus@34ABI@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331148,"/size":268,"@id":"?_Rehash@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAA_NE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104192,"/size":141,"@id":"DereferenceClientContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19244,"/size":2703,"@id":"sub_00004B2C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175423,"/size":119,"@id":"sub_0002AD3F"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196996,"/size":839,"@id":"sub_00030184"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326888,"/size":501,"@id":"sub_0004FCE8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374172,"/size":334,"@id":"sub_0005B59C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417760,"/size":100,"@id":"sub_00065FE0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419528,"/size":215,"@id":"sub_000666C8"}

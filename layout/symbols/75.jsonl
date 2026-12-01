@@ -1,7 +1,8 @@
-{"/rva":562264,"/size":0,"/vaddr":6443013208,"@id":"??_C@_1O@MCBKJPNO@?$AAo?$AAp?$AAt?$AAi?$AAo?$AAn@"}
-{"/rva":346292,"/size":244,"/vaddr":6442797236,"@id":"?EtwpAddSystemExtendedItems@@YAXKPEAU_EVENT_RECORD@@PEAXPEAK@Z"}
-{"/rva":378460,"/size":0,"/vaddr":6442829404,"@id":"?InternalRelease@?$ComPtr@UIUnknown@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":206256,"/size":944,"/vaddr":6442657200,"@id":"BuildSecurityDescriptorForSharingAccessInternal"}
-{"/rva":508968,"/size":0,"/vaddr":6442959912,"@id":"TcpIpGuid"}
-{"/rva":504112,"/size":0,"/vaddr":6442955056,"@id":"__imp_RtlEqualUnicodeString"}
-{"/rva":502552,"/size":0,"/vaddr":6442953496,"@id":"__imp_wcscat_s"}
+{"/procedure_size":177,"/rva":93936,"/size":177,"/vaddr":6442544880,"@id":"sub_00016EF0"}
+{"/procedure_size":478,"/rva":123600,"/size":478,"/vaddr":6442574544,"@id":"sub_0001E2D0"}
+{"/procedure_size":104,"/rva":191568,"/size":104,"/vaddr":6442642512,"@id":"sub_0002EC50"}
+{"/procedure_size":317,"/rva":201548,"/size":317,"/vaddr":6442652492,"@id":"sub_0003134C"}
+{"/procedure_size":45,"/rva":321156,"/size":45,"/vaddr":6442772100,"@id":"sub_0004E684"}
+{"/rva":376032,"/size":22,"/vaddr":6442826976,"@id":"sub_0005BCE0"}
+{"/procedure_size":323,"/rva":406588,"/size":323,"/vaddr":6442857532,"@id":"sub_0006343C"}
+{"/procedure_size":40,"/rva":445084,"/size":40,"/vaddr":6442896028,"@id":"sub_0006CA9C"}

@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":310792,"/size":248,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398216,"/size":72,"@id":"?_Tidy@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444880,"/size":34,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298800,"/size":992,"@id":"CreateServiceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167136,"/size":376,"@id":"LookupAccountNameLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304688,"/size":208,"@id":"QueryServiceObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441712,"/size":64,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298752,"/size":976,"@id":"CreateServiceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167136,"/size":370,"@id":"LookupAccountNameLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304640,"/size":189,"@id":"QueryServiceObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4516,"/size":85,"@id":"sub_000011A4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174618,"/size":6,"@id":"sub_0002AA1A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177488,"/size":8,"@id":"sub_0002B550"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310744,"/size":235,"@id":"sub_0004BDD8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328584,"/size":146,"@id":"sub_00050388"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346100,"/size":138,"@id":"sub_000547F4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400168,"/size":68,"@id":"sub_00061B28"}

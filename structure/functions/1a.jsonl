@@ -1,8 +1,9 @@
-{"@id":"??1_TRACELOG_CONTEXT@@QEAA@XZ","symbol_ids":["??1_TRACELOG_CONTEXT@@QEAA@XZ"]}
 {"@id":"ConvertStringSidToSidW","symbol_ids":["ConvertStringSidToSidW"]}
 {"@id":"DeleteService","symbol_ids":["DeleteService"]}
 {"@id":"GetServiceDirectory","symbol_ids":["GetServiceDirectory"]}
 {"@id":"GetSharedServiceRegistryStateKey","symbol_ids":["GetSharedServiceRegistryStateKey"]}
-{"@id":"LsapCopyPrivateDataValueToUnicodeString","symbol_ids":["LsapCopyPrivateDataValueToUnicodeString"]}
-{"@id":"LsapCrPrepareDataForHMACSignature","symbol_ids":["LsapCrPrepareDataForHMACSignature"]}
-{"@id":"_initterm_e","symbol_ids":["_initterm_e"]}
+{"@id":"sub_000256C0","symbol_ids":["sub_000256C0"]}
+{"@id":"sub_0002D2F4","symbol_ids":["sub_0002D2F4"]}
+{"@id":"sub_000612DC","symbol_ids":["sub_000612DC"]}
+{"@id":"sub_000671A8","symbol_ids":["sub_000671A8"]}
+{"@id":"sub_0006B510","symbol_ids":["sub_0006B510"]}

@@ -1,10 +1,7 @@
-{"/rva":516704,"/size":0,"/vaddr":6442967648,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":377916,"/size":40,"/vaddr":6442828860,"@id":"?end@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA?AV?$_String_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@XZ"}
-{"/rva":360624,"/size":48,"/vaddr":6442811568,"@id":"LsapCreateLspPrivateDataBindingHandle"}
-{"/rva":596824,"/size":0,"/vaddr":6443047768,"@id":"__DELAY_IMPORT_DESCRIPTOR_userenv_dll"}
-{"/rva":441904,"/size":0,"/vaddr":6442892848,"@id":"__chkstk"}
-{"/rva":655872,"/size":0,"/vaddr":6443106816,"@id":"__imp_BCryptEncrypt"}
-{"/rva":503136,"/size":0,"/vaddr":6442954080,"@id":"__imp_GetProcessTimes"}
-{"/rva":503552,"/size":0,"/vaddr":6442954496,"@id":"__imp_OpenSemaphoreW"}
-{"/rva":597152,"/size":0,"/vaddr":6443048096,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}
-{"/rva":599248,"/size":0,"/vaddr":6443050192,"@id":"RPCRT4_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":35,"/rva":15184,"/size":35,"/vaddr":6442466128,"@id":"sub_00003B50"}
+{"/rva":129696,"/size":75,"/vaddr":6442580640,"@id":"sub_0001FAA0"}
+{"/procedure_size":233,"/rva":154472,"/size":233,"/vaddr":6442605416,"@id":"sub_00025B68"}
+{"/procedure_size":134,"/rva":173452,"/size":134,"/vaddr":6442624396,"@id":"sub_0002A58C"}
+{"/procedure_size":494,"/rva":308188,"/size":494,"/vaddr":6442759132,"@id":"sub_0004B3DC"}
+{"/procedure_size":84,"/rva":377908,"/size":84,"/vaddr":6442828852,"@id":"sub_0005C434"}
+{"/procedure_size":417,"/rva":433928,"/size":417,"/vaddr":6442884872,"@id":"sub_00069F08"}

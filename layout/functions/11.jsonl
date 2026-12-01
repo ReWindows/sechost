@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4696,"/size":116,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$07@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310304,"/size":16,"@id":"I_ScRpcBindA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315764,"/size":108,"@id":"REnumServicesStatusA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165536,"/size":304,"@id":"RpcClientCapabilityCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443040,"/size":34,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310256,"/size":5,"@id":"I_ScRpcBindA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165536,"/size":286,"@id":"RpcClientCapabilityCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147688,"/size":22,"@id":"sub_000240E8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168628,"/size":196,"@id":"sub_000292B4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180640,"/size":7,"@id":"sub_0002C1A0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380784,"/size":2544,"@id":"sub_0005CF70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386700,"/size":495,"@id":"sub_0005E68C"}
