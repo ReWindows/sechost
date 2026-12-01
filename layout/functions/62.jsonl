@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164612,"/size":68,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349212,"/size":356,"@id":"?EtwpGenerateHeaderEventForRealtime@@YAKKPEAU_TRACE_LOGFILE_HEADER@@PEAPEAU_SYSTEM_TRACE_HEADER@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414944,"/size":48,"@id":"?FailFast_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442568,"/size":164,"@id":"?LogCreateIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164516,"/size":68,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349116,"/size":356,"@id":"?EtwpGenerateHeaderEventForRealtime@@YAKKPEAU_TRACE_LOGFILE_HEADER@@PEAPEAU_SYSTEM_TRACE_HEADER@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414688,"/size":48,"@id":"?FailFast_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442312,"/size":164,"@id":"?LogCreateIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100868,"/size":64,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93872,"/size":384,"@id":"ChangeServiceConfigW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77004,"/size":116,"@id":"LsapCreatePrivateHandleFromString"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":134424,"/size":74,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115605,"/size":34,"@id":"ControlServiceExW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358736,"/size":276,"@id":"LsaRetrievePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134328,"/size":74,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115509,"/size":34,"@id":"ControlServiceExW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358672,"/size":260,"@id":"LsaRetrievePrivateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38356,"/size":116,"@id":"NotifyEventSubscriber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29812,"/size":118,"@id":"RtlStringCopyWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98007,"/size":18,"@id":"__imp_load_RpcImpersonateClient"}

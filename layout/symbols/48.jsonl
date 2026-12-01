@@ -1,14 +1,14 @@
-{"/rva":398252,"/size":76,"/vaddr":6442849196,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@0@Z"}
-{"/rva":583756,"/size":0,"/vaddr":6443034700,"@id":"??_C@_13COJANIEC@?$AA0@"}
-{"/rva":524524,"/size":0,"/vaddr":6442975468,"@id":"??_C@_15DCAAPKNL@?$AAE?$AAA@"}
-{"/rva":573312,"/size":0,"/vaddr":6443024256,"@id":"??_C@_1BE@INNGHBJP@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA6?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":112592,"/size":32,"/vaddr":6442563536,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
+{"/rva":397996,"/size":76,"/vaddr":6442848940,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@0@Z"}
+{"/rva":579644,"/size":0,"/vaddr":6443030588,"@id":"??_C@_13COJANIEC@?$AA0@"}
+{"/rva":520428,"/size":0,"/vaddr":6442971372,"@id":"??_C@_15DCAAPKNL@?$AAE?$AAA@"}
+{"/rva":569200,"/size":0,"/vaddr":6443020144,"@id":"??_C@_1BE@INNGHBJP@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA6?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":112496,"/size":32,"/vaddr":6442563440,"@id":"?AddRef@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
 {"/rva":94928,"/size":16,"/vaddr":6442545872,"@id":"?EtwpDefaultEventCallback@@YAXPEAU_EVENT_TRACE@@@Z"}
-{"/procedure_size":34,"/rva":306209,"/size":34,"/vaddr":6442757153,"@id":"ChangeServiceConfig2W$filt$0"}
-{"/rva":177456,"/size":88,"/vaddr":6442628400,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
-{"/procedure_size":34,"/rva":114167,"/size":34,"/vaddr":6442565111,"@id":"QueryServiceConfigW$filt$1"}
+{"/procedure_size":34,"/rva":306113,"/size":34,"/vaddr":6442757057,"@id":"ChangeServiceConfig2W$filt$0"}
+{"/rva":177360,"/size":88,"/vaddr":6442628304,"@id":"LsaLookupClientAllocateAndCopyBuffer"}
+{"/procedure_size":34,"/rva":114071,"/size":34,"/vaddr":6442565015,"@id":"QueryServiceConfigW$filt$1"}
 {"/rva":97406,"/size":12,"/vaddr":6442548350,"@id":"RtlLookupFunctionEntry"}
 {"/rva":75088,"/size":320,"/vaddr":6442526032,"@id":"SDllBaseInitialize"}
-{"/rva":653936,"/size":0,"/vaddr":6443104880,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
-{"/procedure_size":12,"/rva":115984,"/size":12,"/vaddr":6442566928,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":12,"/rva":116016,"/size":12,"/vaddr":6442566960,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":649824,"/size":0,"/vaddr":6443100768,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/procedure_size":12,"/rva":115888,"/size":12,"/vaddr":6442566832,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":12,"/rva":115920,"/size":12,"/vaddr":6442566864,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
