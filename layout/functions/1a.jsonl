@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19072,"/size":432,"@id":"ConvertStringSidToSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309888,"/size":88,"@id":"DeleteService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105676,"/size":40,"@id":"Feature_Servicing_ADSD_SecretsMemoryLeak__private_IsEnabledDeviceUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310464,"/size":108,"@id":"GetServiceDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311264,"/size":102,"@id":"GetSharedServiceRegistryStateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358252,"/size":152,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107576,"/size":220,"@id":"LsapCrPrepareDataForHMACSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97099,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19008,"/size":432,"@id":"ConvertStringSidToSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306240,"/size":88,"@id":"DeleteService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306816,"/size":108,"@id":"GetServiceDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307616,"/size":102,"@id":"GetSharedServiceRegistryStateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353772,"/size":152,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104276,"/size":220,"@id":"LsapCrPrepareDataForHMACSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96683,"/size":12,"@id":"_initterm_e"}

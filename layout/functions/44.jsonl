@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":208,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapSz@G@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30344,"/size":612,"@id":"?EtwpCheckForEnoughFreeSpace@@YAKPEBGKKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58608,"/size":220,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51276,"/size":117,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95104,"/size":16,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30200,"/size":612,"@id":"?EtwpCheckForEnoughFreeSpace@@YAKPEBGKKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58464,"/size":220,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51132,"/size":117,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94688,"/size":16,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
