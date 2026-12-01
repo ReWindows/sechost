@@ -1,7 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":323572,"/size":103,"@id":"<lambda_aaab58aa06ed16a7994396219e75845e>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4316,"/size":200,"@id":"??$Write@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$07@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401628,"/size":168,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115696,"/size":196,"@id":"CredpConvertCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161488,"/size":80,"@id":"CredpDecodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84260,"/size":76,"@id":"LocalConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167016,"/size":120,"@id":"RtlStringCbCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172513,"/size":139,"@id":"__imp_load_RoActivateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406412,"/size":168,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116016,"/size":196,"@id":"CredpConvertCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161184,"/size":80,"@id":"CredpDecodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84580,"/size":76,"@id":"LocalConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167112,"/size":120,"@id":"RtlStringCbCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172609,"/size":139,"@id":"__imp_load_RoActivateInstance"}

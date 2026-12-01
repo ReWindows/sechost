@@ -1,9 +1,11 @@
-{"/rva":342464,"/size":48,"/vaddr":6442793408,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":567800,"/size":0,"/vaddr":6443018744,"@id":"??_C@_1BC@MEJFNJJE@?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr@"}
-{"/rva":403756,"/size":188,"/vaddr":6442854700,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
-{"/rva":325908,"/size":36,"/vaddr":6442776852,"@id":"?hex_to_u4@tlx@@YAII@Z"}
-{"/rva":365528,"/size":60,"/vaddr":6442816472,"@id":"CredrGetTargetInfo"}
-{"/rva":188404,"/size":400,"/vaddr":6442639348,"@id":"LsaLookupClientUpdateCacheNames"}
-{"/rva":137104,"/size":32,"/vaddr":6442588048,"@id":"LsaLookupFreeMemory"}
-{"/rva":171235,"/size":18,"/vaddr":6442622179,"@id":"__imp_load_RpcBindingCreateW"}
-{"/procedure_size":100,"/rva":151824,"/size":100,"/vaddr":6442602768,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/rva":322680,"/size":48,"/vaddr":6442773624,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":572024,"/size":0,"/vaddr":6443022968,"@id":"??_C@_1BC@MEJFNJJE@?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr@"}
+{"/rva":408540,"/size":188,"/vaddr":6442859484,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
+{"/rva":337792,"/size":36,"/vaddr":6442788736,"@id":"?hex_to_u4@tlx@@YAII@Z"}
+{"/rva":370312,"/size":60,"/vaddr":6442821256,"@id":"CredrGetTargetInfo"}
+{"/rva":188500,"/size":400,"/vaddr":6442639444,"@id":"LsaLookupClientUpdateCacheNames"}
+{"/rva":137424,"/size":32,"/vaddr":6442588368,"@id":"LsaLookupFreeMemory"}
+{"/rva":171331,"/size":18,"/vaddr":6442622275,"@id":"__imp_load_RpcBindingCreateW"}
+{"/rva":645208,"/size":0,"/vaddr":6443096152,"@id":"g_wil_details_realtimeFeatureUsageHook"}
+{"/procedure_size":16,"/rva":167792,"/size":16,"/vaddr":6442618736,"@id":"tlx::make_undo<<lambda_aaab58aa06ed16a7994396219e75845e> >"}
+{"/procedure_size":100,"/rva":9120,"/size":100,"/vaddr":6442460064,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

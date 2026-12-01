@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":154968,"/size":72,"@id":"?IsBufferFromBufferCacheSpace@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381996,"/size":48,"@id":"?Reset@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305200,"/size":208,"@id":"I_ScBroadcastServiceControlMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425220,"/size":52,"@id":"ScAStrArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163940,"/size":140,"@id":"?IsBufferFromBufferCacheSpace@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386780,"/size":48,"@id":"?Reset@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305296,"/size":208,"@id":"I_ScBroadcastServiceControlMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430004,"/size":52,"@id":"ScAStrArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322332,"/size":21,"@id":"tlx::_UndoSolo<<lambda_c59a96b993772167b34450c775417165> >::~_UndoSolo<<lambda_c59a96b993772167b34450c775417165> >"}

@@ -1,12 +1,13 @@
-{"/rva":527824,"/size":0,"/vaddr":6442978768,"@id":"??_C@_1BC@DGJGIGFF@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
-{"/rva":569144,"/size":0,"/vaddr":6443020088,"@id":"??_C@_1BI@PPFGCNOM@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA2?$AA?$CJ@"}
-{"/rva":575968,"/size":0,"/vaddr":6443026912,"@id":"??_C@_1CC@DMMMEHOM@?$AAH?$AAa?$AAs?$AAh?$AAD?$AAi?$AAg?$AAe?$AAs?$AAt?$AAL?$AAe?$AAn?$AAg?$AAt@"}
-{"/rva":397336,"/size":168,"/vaddr":6442848280,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
-{"/rva":11004,"/size":156,"/vaddr":6442461948,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
-{"/rva":297152,"/size":0,"/vaddr":6442748096,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
-{"/rva":107396,"/size":252,"/vaddr":6442558340,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
-{"/rva":401380,"/size":64,"/vaddr":6442852324,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
-{"/rva":318176,"/size":220,"/vaddr":6442769120,"@id":"RCreateWowService"}
-{"/rva":511088,"/size":0,"/vaddr":6442962032,"@id":"__imp_EtwSendNotification"}
-{"/rva":509504,"/size":0,"/vaddr":6442960448,"@id":"__imp_ResumeThread"}
-{"/rva":171283,"/size":18,"/vaddr":6442622227,"@id":"__imp_load_RpcServerUseProtseqW"}
+{"/rva":531984,"/size":0,"/vaddr":6442982928,"@id":"??_C@_1BC@DGJGIGFF@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
+{"/rva":573368,"/size":0,"/vaddr":6443024312,"@id":"??_C@_1BI@PPFGCNOM@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA2?$AA?$CJ@"}
+{"/rva":580192,"/size":0,"/vaddr":6443031136,"@id":"??_C@_1CC@DMMMEHOM@?$AAH?$AAa?$AAs?$AAh?$AAD?$AAi?$AAg?$AAe?$AAs?$AAt?$AAL?$AAe?$AAn?$AAg?$AAt@"}
+{"/rva":402120,"/size":168,"/vaddr":6442853064,"@id":"?AddConsumerCapability@IsolationContainer@@QEAA_NPEBVCapability@@_K@Z"}
+{"/rva":11308,"/size":156,"/vaddr":6442462252,"@id":"?EtwpCleanupStreamList@@YAXPEAU_LIST_ENTRY@@@Z"}
+{"/rva":297248,"/size":0,"/vaddr":6442748192,"@id":"?I_ScSetServiceBitsA@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAD@Z"}
+{"/rva":107716,"/size":252,"/vaddr":6442558660,"@id":"?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z"}
+{"/rva":406164,"/size":64,"/vaddr":6442857108,"@id":"?SetMitigationOptionIfConfigured@IsolationContainer@@AEBA_NW4OptionIds@@W4_PS_MITIGATION_OPTION@@_KPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
+{"/rva":318272,"/size":220,"/vaddr":6442769216,"@id":"RCreateWowService"}
+{"/rva":515184,"/size":0,"/vaddr":6442966128,"@id":"__imp_EtwSendNotification"}
+{"/rva":513680,"/size":0,"/vaddr":6442964624,"@id":"__imp_ResumeThread"}
+{"/rva":171379,"/size":18,"/vaddr":6442622323,"@id":"__imp_load_RpcServerUseProtseqW"}
+{"/procedure_size":21,"/rva":322108,"/size":21,"/vaddr":6442773052,"@id":"tlx::_UndoSolo<<lambda_7169fed44f278afe17d98302533fc051> >::~_UndoSolo<<lambda_7169fed44f278afe17d98302533fc051> >"}
