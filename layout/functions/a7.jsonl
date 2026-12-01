@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":112720,"/size":239,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112800,"/size":239,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42372,"/size":99,"@id":"?GetCurrentFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_DeclarativeIsolation@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_NPEAW4wil_details_CachedHasNotificationState@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411640,"/size":28,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348304,"/size":259,"@id":"CredReadByTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134838,"/size":28,"@id":"LsaOpenPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411656,"/size":28,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348320,"/size":259,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134918,"/size":28,"@id":"LsaOpenPolicy$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79984,"/size":20,"@id":"RegisterServiceCtrlHandlerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134344,"/size":28,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134424,"/size":28,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}

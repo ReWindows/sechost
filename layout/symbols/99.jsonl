@@ -1,15 +1,15 @@
-{"/rva":396956,"/size":396,"/vaddr":6442847900,"@id":"??$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
-{"/rva":481200,"/size":0,"/vaddr":6442932144,"@id":"??_7FtmBase@WRL@Microsoft@@6B@"}
-{"/rva":496248,"/size":0,"/vaddr":6442947192,"@id":"??_C@_1BK@NJLILCKE@?$AAt?$AAa?$AAs?$AAk?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
-{"/rva":545344,"/size":0,"/vaddr":6442996288,"@id":"??_C@_1M@HFKLPHDI@?$AAw?$AAr?$AAi?$AAt?$AAe?$AA?$AA@"}
-{"/rva":408400,"/size":96,"/vaddr":6442859344,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
-{"/rva":373468,"/size":128,"/vaddr":6442824412,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/rva":396972,"/size":396,"/vaddr":6442847916,"@id":"??$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
+{"/rva":481456,"/size":0,"/vaddr":6442932400,"@id":"??_7FtmBase@WRL@Microsoft@@6B@"}
+{"/rva":496504,"/size":0,"/vaddr":6442947448,"@id":"??_C@_1BK@NJLILCKE@?$AAt?$AAa?$AAs?$AAk?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
+{"/rva":545648,"/size":0,"/vaddr":6442996592,"@id":"??_C@_1M@HFKLPHDI@?$AAw?$AAr?$AAi?$AAt?$AAe?$AA?$AA@"}
+{"/rva":408416,"/size":96,"/vaddr":6442859360,"@id":"?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z"}
+{"/rva":373484,"/size":128,"/vaddr":6442824428,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
 {"/rva":611056,"/size":0,"/vaddr":6443062000,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
-{"/rva":342896,"/size":78,"/vaddr":6442793840,"@id":"AuditEnumeratePerUserPolicy"}
-{"/rva":113872,"/size":296,"/vaddr":6442564816,"@id":"EnumDependentServicesW"}
+{"/rva":342912,"/size":78,"/vaddr":6442793856,"@id":"AuditEnumeratePerUserPolicy"}
+{"/rva":113952,"/size":296,"/vaddr":6442564896,"@id":"EnumDependentServicesW"}
 {"/procedure_size":1592,"/rva":84256,"/size":1592,"/vaddr":6442535200,"@id":"EtwpMapEventToEventRecord"}
-{"/rva":535888,"/size":0,"/vaddr":6442986832,"@id":"RTLostEventsGuid"}
+{"/rva":536192,"/size":0,"/vaddr":6442987136,"@id":"RTLostEventsGuid"}
 {"/rva":635072,"/size":0,"/vaddr":6443086016,"@id":"__imp_WindowsCreateString"}
-{"/rva":130661,"/size":139,"/vaddr":6442581605,"@id":"__imp_load_AppContainerDeriveSidFromMoniker"}
+{"/rva":130741,"/size":139,"/vaddr":6442581685,"@id":"__imp_load_AppContainerDeriveSidFromMoniker"}
 {"/procedure_size":270,"/rva":94572,"/size":270,"/vaddr":6442545516,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > > > > >::_Insert_n"}
 {"/rva":635008,"/size":0,"/vaddr":6443085952,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLA"}

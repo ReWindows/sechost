@@ -1,16 +1,16 @@
-{"/rva":394812,"/size":176,"/vaddr":6442845756,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":545016,"/size":0,"/vaddr":6442995960,"@id":"??_C@_1BC@MEJFNJJE@?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr?$AA?$AA@"}
-{"/rva":534368,"/size":0,"/vaddr":6442985312,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
-{"/rva":493048,"/size":0,"/vaddr":6442943992,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs?$AA?$AA@"}
-{"/rva":325028,"/size":852,"/vaddr":6442775972,"@id":"?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":394828,"/size":176,"/vaddr":6442845772,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":545320,"/size":0,"/vaddr":6442996264,"@id":"??_C@_1BC@MEJFNJJE@?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr?$AA?$AA@"}
+{"/rva":534672,"/size":0,"/vaddr":6442985616,"@id":"??_C@_1BM@HKDMMLMD@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?5?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
+{"/rva":493304,"/size":0,"/vaddr":6442944248,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs?$AA?$AA@"}
+{"/rva":325044,"/size":852,"/vaddr":6442775988,"@id":"?EtwpValidateFilterDescriptors@@YAKEKKPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
 {"/rva":104460,"/size":0,"/vaddr":6442555404,"@id":"?MemoryFree@@YAXPEAX@Z"}
-{"/rva":133408,"/size":16,"/vaddr":6442584352,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":179048,"/size":120,"/vaddr":6442629992,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":427324,"/size":32,"/vaddr":6442878268,"@id":"?setMode@XmlParserState@@QEAAXW4_XML_MODE@@@Z"}
+{"/rva":133488,"/size":16,"/vaddr":6442584432,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":179064,"/size":120,"/vaddr":6442630008,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":427340,"/size":32,"/vaddr":6442878284,"@id":"?setMode@XmlParserState@@QEAAXW4_XML_MODE@@@Z"}
 {"/rva":31288,"/size":344,"/vaddr":6442482232,"@id":"LsaInternalClientLookupSids"}
 {"/procedure_size":401,"/rva":66560,"/size":401,"/vaddr":6442517504,"@id":"ScClientBindToServer"}
-{"/rva":530592,"/size":0,"/vaddr":6442981536,"@id":"UmsEventGuid"}
-{"/rva":483936,"/size":0,"/vaddr":6442934880,"@id":"__imp_GetSystemDirectoryW"}
-{"/rva":485192,"/size":0,"/vaddr":6442936136,"@id":"__imp_RtlCopySid"}
+{"/rva":530896,"/size":0,"/vaddr":6442981840,"@id":"UmsEventGuid"}
+{"/rva":484192,"/size":0,"/vaddr":6442935136,"@id":"__imp_GetSystemDirectoryW"}
+{"/rva":485448,"/size":0,"/vaddr":6442936392,"@id":"__imp_RtlCopySid"}
 {"/rva":610808,"/size":0,"/vaddr":6443061752,"@id":"g_fUpdatingIdpCache"}
 {"/procedure_size":62,"/rva":100788,"/size":62,"/vaddr":6442551732,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER * __ptr64,void (__cdecl*)(_TP_TIMER * __ptr64),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER * __ptr64,0,std::nullptr_t> >::reset"}

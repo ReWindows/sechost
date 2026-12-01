@@ -1,12 +1,12 @@
-{"/rva":398404,"/size":224,"/vaddr":6442849348,"@id":"??$_VectorGetMany@U?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IVector_impl@PEAUHSTRING__@@$00@123@IIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/rva":531812,"/size":0,"/vaddr":6442982756,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU?$AA?$AA@"}
-{"/rva":531600,"/size":0,"/vaddr":6442982544,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP?$AA?$AA@"}
-{"/rva":545120,"/size":0,"/vaddr":6442996064,"@id":"??_C@_19OEJGHIEG@?$AAn?$AAo?$AAn?$AAe?$AA?$AA@"}
+{"/rva":398420,"/size":224,"/vaddr":6442849364,"@id":"??$_VectorGetMany@U?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IVector_impl@PEAUHSTRING__@@$00@123@IIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/rva":532116,"/size":0,"/vaddr":6442983060,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU?$AA?$AA@"}
+{"/rva":531904,"/size":0,"/vaddr":6442982848,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP?$AA?$AA@"}
+{"/rva":545424,"/size":0,"/vaddr":6442996368,"@id":"??_C@_19OEJGHIEG@?$AAn?$AAo?$AAn?$AAe?$AA?$AA@"}
 {"/rva":80048,"/size":0,"/vaddr":6442530992,"@id":"?ScLowerThreadPriorityAndResume@@YAKPEAXPEAU_INTERNAL_DISPATCH_ENTRY@@@Z"}
-{"/rva":117160,"/size":528,"/vaddr":6442568104,"@id":"CredpConvertOneCredential"}
-{"/rva":584520,"/size":0,"/vaddr":6443035464,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
-{"/rva":483784,"/size":0,"/vaddr":6442934728,"@id":"__imp_DeleteCriticalSection"}
-{"/rva":484440,"/size":0,"/vaddr":6442935384,"@id":"__imp_RtlAddAuditAccessAceEx"}
-{"/rva":483552,"/size":0,"/vaddr":6442934496,"@id":"__imp_SetThreadPriority"}
-{"/rva":482824,"/size":0,"/vaddr":6442933768,"@id":"__imp_wcsncmp"}
-{"/procedure_size":45,"/rva":358784,"/size":45,"/vaddr":6442809728,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
+{"/rva":117240,"/size":528,"/vaddr":6442568184,"@id":"CredpConvertOneCredential"}
+{"/rva":584792,"/size":0,"/vaddr":6443035736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
+{"/rva":484040,"/size":0,"/vaddr":6442934984,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":484696,"/size":0,"/vaddr":6442935640,"@id":"__imp_RtlAddAuditAccessAceEx"}
+{"/rva":483808,"/size":0,"/vaddr":6442934752,"@id":"__imp_SetThreadPriority"}
+{"/rva":483080,"/size":0,"/vaddr":6442934024,"@id":"__imp_wcsncmp"}
+{"/procedure_size":45,"/rva":358800,"/size":45,"/vaddr":6442809744,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
