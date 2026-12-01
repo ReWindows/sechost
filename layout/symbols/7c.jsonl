@@ -1,7 +1,7 @@
-{"/rva":523392,"/size":0,"/vaddr":6442974336,"@id":"??_C@_09FBNMMHMJ@Exception@"}
-{"/rva":564664,"/size":0,"/vaddr":6443015608,"@id":"??_C@_1BC@KAKNLOAO@?$AAS?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":523952,"/size":0,"/vaddr":6442974896,"@id":"??_C@_09FBNMMHMJ@Exception@"}
+{"/rva":565432,"/size":0,"/vaddr":6443016376,"@id":"??_C@_1BC@KAKNLOAO@?$AAS?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":417856,"/size":0,"/vaddr":6442868800,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
-{"/rva":376228,"/size":224,"/vaddr":6442827172,"@id":"?Reset@?$SP@PEAGV?$SP_MEM@PEAG@@@@QEAAXXZ"}
+{"/rva":376228,"/size":44,"/vaddr":6442827172,"@id":"?Reset@?$SP@PEAGV?$SP_MEM@PEAG@@@@QEAAXXZ"}
 {"/rva":315636,"/size":252,"/vaddr":6442766580,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
 {"/procedure_size":34,"/rva":356720,"/size":34,"/vaddr":6442807664,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
 {"/rva":303744,"/size":1099,"/vaddr":6442754688,"@id":"CreateServiceEx"}
@@ -9,7 +9,7 @@
 {"/rva":309536,"/size":172,"/vaddr":6442760480,"@id":"QueryServiceObjectSecurity"}
 {"/procedure_size":34,"/rva":309851,"/size":34,"/vaddr":6442760795,"@id":"ReparseServiceConfig$filt$0"}
 {"/procedure_size":37,"/rva":84864,"/size":37,"/vaddr":6442535808,"@id":"SVCCTL_HANDLEW_unbind_XFG"}
-{"/rva":510440,"/size":0,"/vaddr":6442961384,"@id":"__imp_GetOverlappedResult"}
-{"/rva":580552,"/size":0,"/vaddr":6443031496,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":511000,"/size":0,"/vaddr":6442961944,"@id":"__imp_GetOverlappedResult"}
+{"/rva":581320,"/size":0,"/vaddr":6443032264,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":95136,"/size":36,"/vaddr":6442546080,"@id":"__security_check_cookie"}
-{"/rva":522736,"/size":0,"/vaddr":6442973680,"@id":"__sz_RPCRT4_dll"}
+{"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"__sz_RPCRT4_dll"}
