@@ -1,9 +1,9 @@
 {"/rva":514600,"/size":0,"/vaddr":6442965544,"@id":"??_C@_1BC@KNLDMOEJ@?$AAS?$AA?9?$AA1?$AA?9?$AA3?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":525984,"/size":0,"/vaddr":6442976928,"@id":"??_C@_1BI@LCJOIMOH@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA0?$AA?$CJ@"}
-{"/rva":395504,"/size":16,"/vaddr":6442846448,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
-{"/rva":305828,"/size":284,"/vaddr":6442756772,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
+{"/rva":395376,"/size":16,"/vaddr":6442846320,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
+{"/rva":305700,"/size":284,"/vaddr":6442756644,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
 {"/rva":579352,"/size":0,"/vaddr":6443030296,"@id":"?g_SccLocalNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/procedure_size":40,"/rva":290259,"/size":40,"/vaddr":6442741203,"@id":"CreateServiceEx$filt$3"}
-{"/procedure_size":34,"/rva":292161,"/size":34,"/vaddr":6442743105,"@id":"I_ScReparseServiceDatabase$filt$0"}
-{"/rva":400024,"/size":736,"/vaddr":6442850968,"@id":"RpcpBindRpc"}
+{"/procedure_size":40,"/rva":290131,"/size":40,"/vaddr":6442741075,"@id":"CreateServiceEx$filt$3"}
+{"/procedure_size":34,"/rva":292033,"/size":34,"/vaddr":6442742977,"@id":"I_ScReparseServiceDatabase$filt$0"}
+{"/rva":399896,"/size":736,"/vaddr":6442850840,"@id":"RpcpBindRpc"}
 {"/rva":465976,"/size":0,"/vaddr":6442916920,"@id":"__imp_RtlLengthSecurityDescriptor"}

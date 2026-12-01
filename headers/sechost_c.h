@@ -19,7 +19,6 @@ extern "C" {
 #endif
 
 // Export: QueryAllTracesW (ABI unverified)
-// Export: RegisterServiceCtrlHandlerW (ABI unverified)
 // Export: StartServiceW (ABI unverified)
 // Export: RegisterServiceCtrlHandlerExW (ABI unverified)
 // Export: StartServiceCtrlDispatcherW (ABI unverified)
@@ -69,6 +68,7 @@ extern "C" {
 // Export: I_RegisterSvchostNotificationCallback (ABI unverified)
 // Export: ControlService (ABI unverified)
 // Export: UnsubscribeServiceChangeNotifications (ABI unverified)
+// Export: RegisterServiceCtrlHandlerW (ABI unverified)
 // Export: AuditFree (ABI unverified)
 // Export: CredFree (ABI unverified)
 // Export: MIDL_user_free (ABI unverified)
