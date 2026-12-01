@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363104,"/size":112,"@id":"AuditQueryGlobalSaclW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204016,"/size":32,"@id":"BuildSecurityDescriptorForSharingAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35116,"/size":516,"@id":"I_ScQueryServiceTagInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179152,"/size":444,"@id":"LsaLookupClientInsertCacheEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333056,"/size":16,"@id":"QueryAllTracesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79640,"/size":532,"@id":"SecpLoadIdpCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98041,"/size":18,"@id":"__imp_load_UuidCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112914,"/size":34,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101500,"/size":220,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365376,"/size":112,"@id":"AuditQueryGlobalSaclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205776,"/size":32,"@id":"BuildSecurityDescriptorForSharingAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35180,"/size":516,"@id":"I_ScQueryServiceTagInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180912,"/size":444,"@id":"LsaLookupClientInsertCacheEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345904,"/size":16,"@id":"QueryAllTracesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79704,"/size":532,"@id":"SecpLoadIdpCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98169,"/size":18,"@id":"__imp_load_UuidCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114722,"/size":34,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}

@@ -1,8 +1,9 @@
-{"/rva":556896,"/size":0,"/vaddr":6443007840,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
-{"/rva":556952,"/size":0,"/vaddr":6443007896,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
-{"/rva":445904,"/size":0,"/vaddr":6442896848,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
-{"/procedure_size":40,"/rva":308651,"/size":40,"/vaddr":6442759595,"@id":"CreateServiceEx$filt$2"}
-{"/procedure_size":34,"/rva":310499,"/size":34,"/vaddr":6442761443,"@id":"EnumDependentServicesW$filt$0"}
-{"/rva":444896,"/size":56,"/vaddr":6442895840,"@id":"LsapCrClearValueToUnicode"}
-{"/rva":29004,"/size":48,"/vaddr":6442479948,"@id":"RtlStringCbCopyW"}
-{"/procedure_size":63,"/rva":28344,"/size":63,"/vaddr":6442479288,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::_Hashval"}
+{"/rva":561040,"/size":0,"/vaddr":6443011984,"@id":"??_C@_15DNGEKDKB@?$AAG?$AAR@"}
+{"/rva":561096,"/size":0,"/vaddr":6443012040,"@id":"??_C@_15IAKJLKL@?$AAK?$AAA@"}
+{"/rva":448176,"/size":0,"/vaddr":6442899120,"@id":"??_EObjBase@@UEAAPEAXI@Z"}
+{"/rva":101720,"/size":60,"/vaddr":6442552664,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_645848380@@@details@wil@@QEAA_NXZ"}
+{"/procedure_size":40,"/rva":310411,"/size":40,"/vaddr":6442761355,"@id":"CreateServiceEx$filt$2"}
+{"/procedure_size":34,"/rva":312259,"/size":34,"/vaddr":6442763203,"@id":"EnumDependentServicesW$filt$0"}
+{"/rva":447168,"/size":56,"/vaddr":6442898112,"@id":"LsapCrClearValueToUnicode"}
+{"/rva":29068,"/size":48,"/vaddr":6442480012,"@id":"RtlStringCbCopyW"}
+{"/procedure_size":63,"/rva":28408,"/size":63,"/vaddr":6442479352,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::_Hashval"}

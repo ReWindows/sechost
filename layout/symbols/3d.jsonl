@@ -1,6 +1,8 @@
-{"/rva":511576,"/size":0,"/vaddr":6442962520,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
-{"/rva":84532,"/size":88,"/vaddr":6442535476,"@id":"?EtwpIsPathExpandableA@@YAEPEBD@Z"}
-{"/rva":168676,"/size":108,"/vaddr":6442619620,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/rva":111712,"/size":15,"/vaddr":6442562656,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
-{"/procedure_size":403,"/rva":50176,"/size":403,"/vaddr":6442501120,"@id":"EtwpBuildEventTable"}
-{"/rva":318944,"/size":40,"/vaddr":6442769888,"@id":"SVCCTL_HANDLEA_bind"}
+{"/rva":515672,"/size":0,"/vaddr":6442966616,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
+{"/rva":84596,"/size":88,"/vaddr":6442535540,"@id":"?EtwpIsPathExpandableA@@YAEPEBD@Z"}
+{"/rva":170436,"/size":108,"/vaddr":6442621380,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":85656,"/size":0,"/vaddr":6442536600,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
+{"/rva":113520,"/size":15,"/vaddr":6442564464,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
+{"/procedure_size":403,"/rva":50240,"/size":403,"/vaddr":6442501184,"@id":"EtwpBuildEventTable"}
+{"/rva":320704,"/size":40,"/vaddr":6442771648,"@id":"SVCCTL_HANDLEA_bind"}
+{"/rva":653600,"/size":0,"/vaddr":6443104544,"@id":"g_wil_details_RecordSRUMFeatureUsage"}

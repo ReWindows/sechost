@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":420404,"/size":148,"@id":"??0FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167488,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94944,"/size":16,"@id":"?OffsetRect@WARBIRD_DELAY_LOAD@@YAHPEAUtagRECT@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343824,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452984,"/size":492,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82048,"/size":1172,"@id":"ControlTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370704,"/size":252,"@id":"CredWriteDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101784,"/size":271,"@id":"LsaRetrievePrivateDataAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422676,"/size":148,"@id":"??0FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169248,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333892,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455256,"/size":492,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82112,"/size":1172,"@id":"ControlTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372976,"/size":252,"@id":"CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104624,"/size":271,"@id":"LsaRetrievePrivateDataAes"}

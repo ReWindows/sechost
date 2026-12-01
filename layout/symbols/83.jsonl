@@ -1,15 +1,15 @@
-{"/rva":96980,"/size":0,"/vaddr":6442547924,"@id":"??3@YAXPEAX@Z"}
-{"/rva":527528,"/size":0,"/vaddr":6442978472,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":564200,"/size":0,"/vaddr":6443015144,"@id":"??_C@_1BE@KOJKMIGC@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAc?$AAf?$AAg@"}
-{"/rva":584128,"/size":0,"/vaddr":6443035072,"@id":"??_C@_1IM@FDAEEEEH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
-{"/rva":645088,"/size":0,"/vaddr":6443096032,"@id":"?m_singleton@PredefinedIsolationManifests@@0V1@A"}
-{"/rva":458752,"/size":176,"/vaddr":6442909696,"@id":"?shallowCopy@XmlProcInst@@UEAAPEAVXmlNode@@XZ"}
-{"/rva":374872,"/size":292,"/vaddr":6442825816,"@id":"CredpConvertString"}
-{"/procedure_size":37,"/rva":85280,"/size":37,"/vaddr":6442536224,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind_XFG"}
-{"/rva":540872,"/size":0,"/vaddr":6442991816,"@id":"ThreadGuid"}
-{"/rva":514592,"/size":0,"/vaddr":6442965536,"@id":"__imp_GetProcAddress"}
-{"/rva":516584,"/size":0,"/vaddr":6442967528,"@id":"__imp_RtlInitAnsiString"}
-{"/rva":667832,"/size":0,"/vaddr":6443118776,"@id":"__imp_UuidIsNil"}
-{"/rva":99181,"/size":139,"/vaddr":6442550125,"@id":"__imp_load_CreateAppContainerToken"}
-{"/procedure_size":12,"/rva":4528,"/size":12,"/vaddr":6442455472,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''"}
-{"/rva":668016,"/size":0,"/vaddr":6443118960,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLA"}
+{"/rva":97108,"/size":0,"/vaddr":6442548052,"@id":"??3@YAXPEAX@Z"}
+{"/rva":531656,"/size":0,"/vaddr":6442982600,"@id":"??_C@_00CNPNBAHC@@"}
+{"/rva":568344,"/size":0,"/vaddr":6443019288,"@id":"??_C@_1BE@KOJKMIGC@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAc?$AAf?$AAg@"}
+{"/rva":588416,"/size":0,"/vaddr":6443039360,"@id":"??_C@_1IM@FDAEEEEH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
+{"/rva":653280,"/size":0,"/vaddr":6443104224,"@id":"?m_singleton@PredefinedIsolationManifests@@0V1@A"}
+{"/rva":461024,"/size":176,"/vaddr":6442911968,"@id":"?shallowCopy@XmlProcInst@@UEAAPEAVXmlNode@@XZ"}
+{"/rva":377144,"/size":292,"/vaddr":6442828088,"@id":"CredpConvertString"}
+{"/procedure_size":37,"/rva":85344,"/size":37,"/vaddr":6442536288,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind_XFG"}
+{"/rva":545016,"/size":0,"/vaddr":6442995960,"@id":"ThreadGuid"}
+{"/rva":518688,"/size":0,"/vaddr":6442969632,"@id":"__imp_GetProcAddress"}
+{"/rva":520696,"/size":0,"/vaddr":6442971640,"@id":"__imp_RtlInitAnsiString"}
+{"/rva":676024,"/size":0,"/vaddr":6443126968,"@id":"__imp_UuidIsNil"}
+{"/rva":99309,"/size":139,"/vaddr":6442550253,"@id":"__imp_load_CreateAppContainerToken"}
+{"/procedure_size":12,"/rva":4992,"/size":12,"/vaddr":6442455936,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''"}
+{"/rva":676208,"/size":0,"/vaddr":6443127152,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLA"}

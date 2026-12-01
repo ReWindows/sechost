@@ -185,9 +185,6 @@ pub struct TRACELOG_CONTEXT { _opaque: [u8; 0] }
 pub struct TRACE_STREAM_CONTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct WARBIRD_DELAY_LOAD { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Windows_Foundation { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -272,6 +269,9 @@ pub struct XmlText { _opaque: [u8; 0] }
 pub struct lambda_003cee29089a4cc48f3dc5efe772f063 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -288,6 +288,9 @@ pub struct lambda_733c2e4cfdf718b1cf39189056f9595e { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_9e1085e85d4cc44578c0a406426b19ad { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_c24a92934f4eb227d8d38f396df28faa { _opaque: [u8; 0] }
