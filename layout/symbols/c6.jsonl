@@ -3,7 +3,7 @@
 {"/rva":423760,"/size":160,"/vaddr":6442874704,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":391580,"/size":180,"/vaddr":6442842524,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
 {"/rva":628816,"/size":0,"/vaddr":6443079760,"@id":"?g_pszAppName@@3REBGEB"}
-{"/rva":512112,"/size":0,"/vaddr":6442963056,"@id":"EventTraceGuid"}
+{"/rva":512352,"/size":0,"/vaddr":6442963296,"@id":"EventTraceGuid"}
 {"/rva":300608,"/size":192,"/vaddr":6442751552,"@id":"GetServiceKeyNameW"}
 {"/rva":38736,"/size":128,"/vaddr":6442489680,"@id":"OpenServiceW"}
 {"/rva":318592,"/size":304,"/vaddr":6442769536,"@id":"OpenTraceFromFile"}

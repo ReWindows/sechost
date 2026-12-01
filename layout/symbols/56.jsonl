@@ -1,5 +1,5 @@
 {"/rva":409916,"/size":0,"/vaddr":6442860860,"@id":"??1?$MakeAllocator@VFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@Details@WRL@Microsoft@@QEAA@XZ"}
-{"/rva":512360,"/size":0,"/vaddr":6442963304,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger@"}
+{"/rva":512600,"/size":0,"/vaddr":6442963544,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger@"}
 {"/rva":411280,"/size":0,"/vaddr":6442862224,"@id":"??_E?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAPEAXI@Z"}
 {"/rva":444336,"/size":64,"/vaddr":6442895280,"@id":"??_GXmlAttr@@UEAAPEAXI@Z"}
 {"/rva":325816,"/size":212,"/vaddr":6442776760,"@id":"?EtwpDeliverEventsLostEvent@@YAXPEAU_TRACELOG_CONTEXT@@_K@Z"}
@@ -13,8 +13,8 @@
 {"/rva":345732,"/size":344,"/vaddr":6442796676,"@id":"LsaRetrievePrivateData_Old"}
 {"/rva":348640,"/size":148,"/vaddr":6442799584,"@id":"LsapStorePrivateData2"}
 {"/procedure_size":34,"/rva":101737,"/size":34,"/vaddr":6442552681,"@id":"QueryServiceStatusEx$filt$0"}
-{"/rva":603652,"/size":0,"/vaddr":6443054596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
-{"/rva":500792,"/size":0,"/vaddr":6442951736,"@id":"__imp_CreateProcessW"}
+{"/rva":603908,"/size":0,"/vaddr":6443054852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":501032,"/size":0,"/vaddr":6442951976,"@id":"__imp_CreateProcessW"}
 {"/rva":97301,"/size":18,"/vaddr":6442548245,"@id":"__imp_load_UuidIsNil"}
 {"/rva":98876,"/size":0,"/vaddr":6442549820,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":100160,"/size":32,"/vaddr":6442551104,"@id":"_guard_dispatch_icall_nop"}

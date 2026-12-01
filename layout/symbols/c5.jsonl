@@ -1,5 +1,5 @@
-{"/rva":553688,"/size":0,"/vaddr":6443004632,"@id":"??_C@_13FLOCNAAB@?$AA?$CG@"}
-{"/rva":541700,"/size":0,"/vaddr":6442992644,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD@"}
+{"/rva":553944,"/size":0,"/vaddr":6443004888,"@id":"??_C@_13FLOCNAAB@?$AA?$CG@"}
+{"/rva":542004,"/size":0,"/vaddr":6442992948,"@id":"??_C@_15KEEFCJIP@?$AAO?$AAD@"}
 {"/rva":31756,"/size":0,"/vaddr":6442482700,"@id":"?ScRemoveDispatchEntry@@YAKPEAUSC_HANDLE__@@PEAPEAX1@Z"}
 {"/rva":89888,"/size":112,"/vaddr":6442540832,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
 {"/rva":442260,"/size":140,"/vaddr":6442893204,"@id":"?popMode@XmlParserState@@QEAAXXZ"}
@@ -7,5 +7,5 @@
 {"/rva":114608,"/size":240,"/vaddr":6442565552,"@id":"GetIdentityProviderInfoByName"}
 {"/procedure_size":34,"/rva":341908,"/size":34,"/vaddr":6442792852,"@id":"LsaDelete$filt$0"}
 {"/rva":651416,"/size":0,"/vaddr":6443102360,"@id":"__imp_RpcAsyncInitializeHandle"}
-{"/rva":501304,"/size":0,"/vaddr":6442952248,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
+{"/rva":501544,"/size":0,"/vaddr":6442952488,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
 {"/rva":99420,"/size":0,"/vaddr":6442550364,"@id":"_tlgDefineProvider_annotation__Tlgg_hEtwUmDiagnosticProviderProv"}
