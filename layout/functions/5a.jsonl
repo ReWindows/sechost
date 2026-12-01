@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":40096,"/size":329,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401464,"/size":56,"@id":"?AddOne@HStringReference@Wrappers@WRL@Microsoft@@CAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429520,"/size":144,"@id":"?output@XmlAttr@@UEAAHP6AHPEBG@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344288,"/size":96,"@id":"AuditSetGlobalSaclW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122760,"/size":284,"@id":"CredpUnmarshalandDecodeStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408008,"/size":56,"@id":"?AddOne@HStringReference@Wrappers@WRL@Microsoft@@CAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436064,"/size":144,"@id":"?output@XmlAttr@@UEAAHP6AHPEBG@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350832,"/size":96,"@id":"AuditSetGlobalSaclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122824,"/size":284,"@id":"CredpUnmarshalandDecodeStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66528,"/size":32,"@id":"I_ScRpcBindW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182784,"/size":16,"@id":"LsaLookupClientGenericTable2Allocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418904,"/size":72,"@id":"LsapCrUnicodeToClearValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134884,"/size":28,"@id":"OpenServiceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189008,"/size":16,"@id":"LsaLookupClientGenericTable2Allocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425448,"/size":72,"@id":"LsapCrUnicodeToClearValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141172,"/size":28,"@id":"OpenServiceA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73024,"/size":1196,"@id":"StartTraceW"}

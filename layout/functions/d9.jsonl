@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":398820,"/size":196,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405364,"/size":196,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81012,"/size":44,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66560,"/size":401,"@id":"?ScClientBindToServer@@YAKPEAGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377768,"/size":84,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384312,"/size":84,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100480,"/size":240,"@id":"CapabilityCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316035,"/size":28,"@id":"StartServiceA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136384,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129987,"/size":139,"@id":"__imp_load_CoTaskMemAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322259,"/size":28,"@id":"StartServiceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142672,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130051,"/size":139,"@id":"__imp_load_CoTaskMemAlloc"}

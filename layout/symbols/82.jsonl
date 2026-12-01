@@ -1,8 +1,9 @@
-{"/rva":367600,"/size":596,"/vaddr":6442818544,"@id":"??4?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/rva":544432,"/size":0,"/vaddr":6442995376,"@id":"??_C@_1CM@LEMGHGDD@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAE?$AAl?$AAe?$AAm?$AAe?$AAn?$AAt?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
-{"/rva":370596,"/size":208,"/vaddr":6442821540,"@id":"?AddOption@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N1_K0@Z"}
-{"/rva":401680,"/size":0,"/vaddr":6442852624,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":193488,"/size":132,"/vaddr":6442644432,"@id":"GetNextNoneWhiteSpace"}
-{"/rva":530816,"/size":0,"/vaddr":6442981760,"@id":"HypervisorXTraceGuid"}
-{"/rva":549296,"/size":0,"/vaddr":6443000240,"@id":"_GUID_b7bff96c_30d6_461c_8416_20f6c237ffd4"}
-{"/rva":484088,"/size":0,"/vaddr":6442935032,"@id":"__imp_CreateEventA"}
+{"/rva":374144,"/size":596,"/vaddr":6442825088,"@id":"??4?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/rva":555424,"/size":0,"/vaddr":6443006368,"@id":"??_C@_1CM@LEMGHGDD@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAE?$AAl?$AAe?$AAm?$AAe?$AAn?$AAt?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
+{"/rva":377140,"/size":208,"/vaddr":6442828084,"@id":"?AddOption@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N1_K0@Z"}
+{"/rva":408224,"/size":0,"/vaddr":6442859168,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":199712,"/size":132,"/vaddr":6442650656,"@id":"GetNextNoneWhiteSpace"}
+{"/rva":541680,"/size":0,"/vaddr":6442992624,"@id":"HypervisorXTraceGuid"}
+{"/rva":560288,"/size":0,"/vaddr":6443011232,"@id":"_GUID_b7bff96c_30d6_461c_8416_20f6c237ffd4"}
+{"/rva":494136,"/size":0,"/vaddr":6442945080,"@id":"__imp_BCryptCreateHash"}
+{"/rva":493728,"/size":0,"/vaddr":6442944672,"@id":"__imp_CreateEventA"}
