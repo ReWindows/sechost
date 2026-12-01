@@ -1,7 +1,7 @@
-{"/rva":285184,"/size":0,"/vaddr":6442736128,"@id":"DbgPrintGuid"}
-{"/rva":185996,"/size":495,"/vaddr":6442636940,"@id":"LsaQuerySecret_Old"}
-{"/procedure_size":186,"/rva":41200,"/size":186,"/vaddr":6442492144,"@id":"ScConvertToUnicode"}
-{"/rva":249008,"/size":0,"/vaddr":6442699952,"@id":"__imp_RtlDecompressBufferEx"}
-{"/rva":247328,"/size":0,"/vaddr":6442698272,"@id":"__imp_wcsncpy_s"}
-{"/rva":257000,"/size":0,"/vaddr":6442707944,"@id":"__real@0000000000000000"}
-{"/procedure_size":28,"/rva":106710,"/size":28,"/vaddr":6442557654,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}
+{"/rva":289872,"/size":0,"/vaddr":6442740816,"@id":"DbgPrintGuid"}
+{"/rva":186252,"/size":495,"/vaddr":6442637196,"@id":"LsaQuerySecret_Old"}
+{"/procedure_size":186,"/rva":61040,"/size":186,"/vaddr":6442511984,"@id":"ScConvertToUnicode"}
+{"/rva":252064,"/size":0,"/vaddr":6442703008,"@id":"__imp_RtlDecompressBufferEx"}
+{"/rva":250384,"/size":0,"/vaddr":6442701328,"@id":"__imp_wcsncpy_s"}
+{"/rva":259944,"/size":0,"/vaddr":6442710888,"@id":"__real@0000000000000000"}
+{"/procedure_size":28,"/rva":107190,"/size":28,"/vaddr":6442558134,"@id":"`I_ScSetServiceBitsW'::`1'::filt$0"}

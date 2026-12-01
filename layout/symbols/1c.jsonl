@@ -1,6 +1,6 @@
-{"/rva":328952,"/size":0,"/vaddr":6442779896,"@id":"?SccCritsec@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/procedure_size":537,"/rva":41728,"/size":537,"/vaddr":6442492672,"@id":"ScCheckServiceSids"}
-{"/rva":250936,"/size":0,"/vaddr":6442701880,"@id":"SystemTraceControlGuid"}
-{"/rva":248888,"/size":0,"/vaddr":6442699832,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
-{"/rva":249312,"/size":0,"/vaddr":6442700256,"@id":"__imp_RtlGUIDFromString"}
-{"/rva":104304,"/size":80,"/vaddr":6442555248,"@id":"_alloca_probe"}
+{"/rva":333048,"/size":0,"/vaddr":6442783992,"@id":"?SccCritsec@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/procedure_size":537,"/rva":61568,"/size":537,"/vaddr":6442512512,"@id":"ScCheckServiceSids"}
+{"/rva":254344,"/size":0,"/vaddr":6442705288,"@id":"SystemTraceControlGuid"}
+{"/rva":251944,"/size":0,"/vaddr":6442702888,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
+{"/rva":252368,"/size":0,"/vaddr":6442703312,"@id":"__imp_RtlGUIDFromString"}
+{"/rva":104496,"/size":80,"/vaddr":6442555440,"@id":"_alloca_probe"}
