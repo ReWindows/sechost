@@ -1,12 +1,12 @@
-{"/rva":536088,"/size":0,"/vaddr":6442987032,"@id":"??_C@_1BK@BPGFLIHL@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAi?$AAp?$AA_?$AAt?$AAc?$AAp@"}
+{"/rva":536104,"/size":0,"/vaddr":6442987048,"@id":"??_C@_1BK@BPGFLIHL@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAi?$AAp?$AA_?$AAt?$AAc?$AAp@"}
 {"/rva":494600,"/size":0,"/vaddr":6442945544,"@id":"??_C@_1CC@EJCOHNJL@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAR?$AAp?$AAc?$AA?$CF?$AA5@"}
-{"/rva":393520,"/size":0,"/vaddr":6442844464,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":403840,"/size":160,"/vaddr":6442854784,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":393408,"/size":0,"/vaddr":6442844352,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":403728,"/size":160,"/vaddr":6442854672,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":24128,"/size":0,"/vaddr":6442475072,"@id":"?RegisterServiceCtrlHandlerHelp@@YAPEAUSERVICE_STATUS_HANDLE__@@PEBGT_HANDLER_FUNCTION_TYPE@@PEAXK@Z"}
-{"/procedure_size":34,"/rva":134802,"/size":34,"/vaddr":6442585746,"@id":"LsaICLookupNames$filt$1"}
+{"/procedure_size":34,"/rva":134722,"/size":34,"/vaddr":6442585666,"@id":"LsaICLookupNames$filt$1"}
 {"/rva":55568,"/size":0,"/vaddr":6442506512,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind"}
 {"/rva":482112,"/size":0,"/vaddr":6442933056,"@id":"__imp_BCryptHashData"}
 {"/rva":480984,"/size":0,"/vaddr":6442931928,"@id":"__imp_GetFullPathNameA"}
 {"/rva":481424,"/size":0,"/vaddr":6442932368,"@id":"__imp_RegQueryValueExA"}
 {"/rva":480376,"/size":0,"/vaddr":6442931320,"@id":"__imp_RpcServerUseProtseqW"}
-{"/rva":120848,"/size":12,"/vaddr":6442571792,"@id":"_purecall"}
+{"/rva":120832,"/size":12,"/vaddr":6442571776,"@id":"_purecall"}

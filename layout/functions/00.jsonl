@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":338688,"/size":112,"@id":"AuditQueryGlobalSaclW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338576,"/size":112,"@id":"AuditQueryGlobalSaclW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104528,"/size":32,"@id":"BuildSecurityDescriptorForSharingAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30076,"/size":532,"@id":"I_ScQueryServiceTagInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184112,"/size":448,"@id":"LsaLookupClientInsertCacheEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321248,"/size":16,"@id":"QueryAllTracesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184032,"/size":448,"@id":"LsaLookupClientInsertCacheEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321168,"/size":16,"@id":"QueryAllTracesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52824,"/size":532,"@id":"SecpLoadIdpCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132736,"/size":34,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132656,"/size":34,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}

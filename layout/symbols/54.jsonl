@@ -1,9 +1,9 @@
 {"/rva":509160,"/size":0,"/vaddr":6442960104,"@id":"??_C@_1DC@DBOCMLEK@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
-{"/rva":546832,"/size":0,"/vaddr":6442997776,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp@"}
-{"/rva":550208,"/size":0,"/vaddr":6443001152,"@id":"??_C@_1EM@BHAEFFDO@?$AAu?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAh?$AAa?$AAr@"}
-{"/rva":132704,"/size":16,"/vaddr":6442583648,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
-{"/rva":310940,"/size":404,"/vaddr":6442761884,"@id":"?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z"}
-{"/rva":373616,"/size":152,"/vaddr":6442824560,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/rva":295136,"/size":392,"/vaddr":6442746080,"@id":"ChangeServiceConfig2A"}
-{"/procedure_size":175,"/rva":314536,"/size":175,"/vaddr":6442765480,"@id":"EtwpDoEventTraceCallbacks"}
+{"/rva":546848,"/size":0,"/vaddr":6442997792,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp@"}
+{"/rva":550064,"/size":0,"/vaddr":6443001008,"@id":"??_C@_1EM@BHAEFFDO@?$AAu?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAh?$AAa?$AAr@"}
+{"/rva":132624,"/size":16,"/vaddr":6442583568,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
+{"/rva":310860,"/size":404,"/vaddr":6442761804,"@id":"?ScGetNotifyResults@@YAKPEAX0PEAPEAU_SC_RPC_NOTIFY_PARAMS_LIST@@@Z"}
+{"/rva":373504,"/size":152,"/vaddr":6442824448,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":295056,"/size":392,"/vaddr":6442746000,"@id":"ChangeServiceConfig2A"}
+{"/procedure_size":175,"/rva":314456,"/size":175,"/vaddr":6442765400,"@id":"EtwpDoEventTraceCallbacks"}
 {"/rva":600256,"/size":0,"/vaddr":6443051200,"@id":"__security_cookie"}

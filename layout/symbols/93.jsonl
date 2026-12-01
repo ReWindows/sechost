@@ -1,14 +1,14 @@
-{"/rva":544632,"/size":0,"/vaddr":6442995576,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe@"}
-{"/rva":421488,"/size":0,"/vaddr":6442872432,"@id":"??_EXmlProcInst@@UEAAPEAXI@Z"}
-{"/rva":348472,"/size":52,"/vaddr":6442799416,"@id":"?free@XWinRT@@YAXPEAX@Z"}
-{"/procedure_size":34,"/rva":343036,"/size":34,"/vaddr":6442793980,"@id":"CredGetTargetInfoW$filt$0"}
-{"/rva":343216,"/size":279,"/vaddr":6442794160,"@id":"CredReadA"}
-{"/procedure_size":186,"/rva":389088,"/size":186,"/vaddr":6442840032,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>"}
+{"/rva":544648,"/size":0,"/vaddr":6442995592,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe@"}
+{"/rva":421376,"/size":0,"/vaddr":6442872320,"@id":"??_EXmlProcInst@@UEAAPEAXI@Z"}
+{"/rva":348360,"/size":52,"/vaddr":6442799304,"@id":"?free@XWinRT@@YAXPEAX@Z"}
+{"/procedure_size":34,"/rva":342924,"/size":34,"/vaddr":6442793868,"@id":"CredGetTargetInfoW$filt$0"}
+{"/rva":343104,"/size":279,"/vaddr":6442794048,"@id":"CredReadA"}
+{"/procedure_size":186,"/rva":388976,"/size":186,"/vaddr":6442839920,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>"}
 {"/rva":21872,"/size":20,"/vaddr":6442472816,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/rva":575200,"/size":0,"/vaddr":6443026144,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
+{"/rva":575176,"/size":0,"/vaddr":6443026120,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
 {"/rva":481776,"/size":0,"/vaddr":6442932720,"@id":"__imp_CreateThreadpoolWork"}
 {"/rva":482256,"/size":0,"/vaddr":6442933200,"@id":"__imp_RtlAddAccessAllowedAceEx"}
 {"/rva":483152,"/size":0,"/vaddr":6442934096,"@id":"__imp_RtlRunOnceExecuteOnce"}
-{"/rva":120341,"/size":139,"/vaddr":6442571285,"@id":"__imp_load_RoGetActivationFactory"}
-{"/procedure_size":107,"/rva":392452,"/size":107,"/vaddr":6442843396,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::FTMEventDelegate"}
+{"/rva":120325,"/size":139,"/vaddr":6442571269,"@id":"__imp_load_RoGetActivationFactory"}
+{"/procedure_size":107,"/rva":392340,"/size":107,"/vaddr":6442843284,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::FTMEventDelegate"}
 {"/rva":481504,"/size":0,"/vaddr":6442932448,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}

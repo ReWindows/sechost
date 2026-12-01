@@ -1,9 +1,9 @@
 {"/rva":17844,"/size":0,"/vaddr":6442468788,"@id":"?EtwpGetNextBuffer@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":403172,"/size":16,"/vaddr":6442854116,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":403060,"/size":16,"/vaddr":6442854004,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":92084,"/size":116,"/vaddr":6442543028,"@id":"?_Assign_rv@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX$$QEAV12@@Z"}
-{"/rva":342304,"/size":97,"/vaddr":6442793248,"@id":"CredGetSessionTypes"}
-{"/rva":334848,"/size":136,"/vaddr":6442785792,"@id":"LsaSetSecret"}
-{"/rva":322592,"/size":888,"/vaddr":6442773536,"@id":"TraceQueryInformation"}
+{"/rva":342192,"/size":97,"/vaddr":6442793136,"@id":"CredGetSessionTypes"}
+{"/rva":334896,"/size":124,"/vaddr":6442785840,"@id":"LsaSetSecret"}
+{"/rva":322512,"/size":888,"/vaddr":6442773456,"@id":"TraceQueryInformation"}
 {"/rva":635128,"/size":0,"/vaddr":6443086072,"@id":"__imp_EtwLogSysConfigRundown"}
 {"/rva":480672,"/size":0,"/vaddr":6442931616,"@id":"__imp_strnlen"}
 {"/rva":610392,"/size":0,"/vaddr":6443061336,"@id":"svcctl_handle"}

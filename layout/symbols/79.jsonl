@@ -1,10 +1,11 @@
-{"/rva":386572,"/size":168,"/vaddr":6442837516,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
+{"/rva":386460,"/size":168,"/vaddr":6442837404,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
 {"/rva":491480,"/size":0,"/vaddr":6442942424,"@id":"??_C@_1CA@HAFKJHDB@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAP?$AAr?$AAo?$AAv?$AAi?$AAd?$AAe?$AAr@"}
-{"/rva":348472,"/size":0,"/vaddr":6442799416,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/rva":419256,"/size":424,"/vaddr":6442870200,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/rva":318384,"/size":1648,"/vaddr":6442769328,"@id":"ControlTraceA"}
-{"/rva":345520,"/size":252,"/vaddr":6442796464,"@id":"CredWriteDomainCredentialsA"}
+{"/rva":348360,"/size":0,"/vaddr":6442799304,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":105824,"/size":0,"/vaddr":6442556768,"@id":"?OffsetRect@WARBIRD_DELAY_LOAD@@YAHPEAUtagRECT@@HH@Z"}
+{"/rva":419144,"/size":424,"/vaddr":6442870088,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/rva":318304,"/size":1648,"/vaddr":6442769248,"@id":"ControlTraceA"}
+{"/rva":345408,"/size":252,"/vaddr":6442796352,"@id":"CredWriteDomainCredentialsA"}
 {"/rva":610952,"/size":0,"/vaddr":6443061896,"@id":"HotPatchSpareGlobal5"}
-{"/rva":124368,"/size":271,"/vaddr":6442575312,"@id":"LsaRetrievePrivateDataAes"}
+{"/rva":124292,"/size":271,"/vaddr":6442575236,"@id":"LsaRetrievePrivateDataAes"}
 {"/rva":480464,"/size":0,"/vaddr":6442931408,"@id":"__imp_I_RpcMapWin32Status"}
 {"/rva":482488,"/size":0,"/vaddr":6442933432,"@id":"__imp_RtlCheckTokenMembershipEx"}
