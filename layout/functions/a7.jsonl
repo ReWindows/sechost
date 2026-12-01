@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":78472,"/size":340,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434152,"/size":32,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437952,"/size":128,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368688,"/size":294,"@id":"CredReadByTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113231,"/size":34,"@id":"LsaOpenPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94704,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112449,"/size":34,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79584,"/size":340,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436296,"/size":32,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440096,"/size":128,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370832,"/size":294,"@id":"CredReadByTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116127,"/size":34,"@id":"LsaOpenPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95872,"/size":32,"@id":"RegisterServiceCtrlHandlerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115345,"/size":34,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}

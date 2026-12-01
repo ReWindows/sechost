@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":408004,"/size":140,"@id":"?AddOptionDataOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105592,"/size":184,"@id":"?Lookup@DeviceCapabilitySids@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172068,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371600,"/size":496,"@id":"CredMarshalCredentialW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311584,"/size":162,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331056,"/size":256,"@id":"RemoveTraceCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113891,"/size":18,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410148,"/size":140,"@id":"?AddOptionDataOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108476,"/size":184,"@id":"?Lookup@DeviceCapabilitySids@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173700,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373744,"/size":496,"@id":"CredMarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313216,"/size":162,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343728,"/size":256,"@id":"RemoveTraceCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116787,"/size":18,"@id":"__DllMainCRTStartup$filt$4"}

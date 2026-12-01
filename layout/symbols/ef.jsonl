@@ -1,8 +1,9 @@
-{"/rva":565456,"/size":0,"/vaddr":6443016400,"@id":"??_C@_1CG@LALAFHAF@?$AAr?$AAo?$AAp?$AAg?$AAa?$AAd?$AAg?$AAe?$AAt?$AAd?$AAe?$AAt?$AAe?$AAc?$AAt@"}
-{"/rva":565904,"/size":0,"/vaddr":6443016848,"@id":"??_C@_1EO@NAILCNAM@?$AAa?$AAl?$AAl?$AAo?$AAw?$AAt?$AAh?$AAr?$AAe?$AAa?$AAd?$AAs?$AAo?$AAp?$AAt@"}
-{"/rva":421936,"/size":0,"/vaddr":6442872880,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":347588,"/size":60,"/vaddr":6442798532,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":649712,"/size":0,"/vaddr":6443100656,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@_EEA"}
+{"/rva":565504,"/size":0,"/vaddr":6443016448,"@id":"??_C@_1CG@LALAFHAF@?$AAr?$AAo?$AAp?$AAg?$AAa?$AAd?$AAg?$AAe?$AAt?$AAd?$AAe?$AAt?$AAe?$AAc?$AAt@"}
+{"/rva":565952,"/size":0,"/vaddr":6443016896,"@id":"??_C@_1EO@NAILCNAM@?$AAa?$AAl?$AAl?$AAo?$AAw?$AAt?$AAh?$AAr?$AAe?$AAa?$AAd?$AAs?$AAo?$AAp?$AAt@"}
+{"/rva":424080,"/size":0,"/vaddr":6442875024,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":336848,"/size":112,"/vaddr":6442787792,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/rva":337704,"/size":48,"/vaddr":6442788648,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":649760,"/size":0,"/vaddr":6443100704,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@_EEA"}
 {"/rva":517456,"/size":0,"/vaddr":6442968400,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":671864,"/size":0,"/vaddr":6443122808,"@id":"__imp_RpcRevertToSelfEx"}
 {"/rva":516512,"/size":0,"/vaddr":6442967456,"@id":"__imp_RtlGetOwnerSecurityDescriptor"}
