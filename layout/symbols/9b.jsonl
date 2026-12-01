@@ -7,7 +7,7 @@
 {"/rva":354184,"/size":0,"/vaddr":6442805128,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":89792,"/size":152,"/vaddr":6442540736,"@id":"?_Init@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/rva":411788,"/size":236,"/vaddr":6442862732,"@id":"LsapCrEncryptValue"}
-{"/rva":576368,"/size":0,"/vaddr":6443027312,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_eventing_rundown_l1_1_0_dll"}
+{"/rva":576376,"/size":0,"/vaddr":6443027320,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":481168,"/size":0,"/vaddr":6442932112,"@id":"__imp_NdrClientCall3"}
 {"/rva":481424,"/size":0,"/vaddr":6442932368,"@id":"__imp_memmove_s"}
 {"/procedure_size":34,"/rva":132799,"/size":34,"/vaddr":6442583743,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$0"}

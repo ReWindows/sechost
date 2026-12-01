@@ -9,6 +9,6 @@
 {"/rva":119354,"/size":12,"/vaddr":6442570298,"@id":"RtlVirtualUnwind"}
 {"/rva":117344,"/size":64,"/vaddr":6442568288,"@id":"ScWStrArraySize"}
 {"/procedure_size":128,"/rva":26824,"/size":128,"/vaddr":6442477768,"@id":"StringCbCopyW"}
-{"/rva":576144,"/size":0,"/vaddr":6443027088,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
+{"/rva":576152,"/size":0,"/vaddr":6443027096,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
 {"/rva":483136,"/size":0,"/vaddr":6442934080,"@id":"__imp_RtlAddMandatoryAce"}
 {"/procedure_size":34,"/rva":309975,"/size":34,"/vaddr":6442760919,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

@@ -6,6 +6,6 @@
 {"/rva":30608,"/size":320,"/vaddr":6442481552,"@id":"I_ScSendPnPMessage"}
 {"/rva":89040,"/size":100,"/vaddr":6442539984,"@id":"LsaLookupInitialize"}
 {"/rva":63280,"/size":320,"/vaddr":6442514224,"@id":"LsaQueryInformationPolicy"}
-{"/rva":576432,"/size":0,"/vaddr":6443027376,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":576440,"/size":0,"/vaddr":6443027384,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":481920,"/size":0,"/vaddr":6442932864,"@id":"__imp_VirtualFreeEx"}
 {"/procedure_size":33,"/rva":7980,"/size":33,"/vaddr":6442458924,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}

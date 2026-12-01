@@ -8,4 +8,4 @@
 {"/rva":482016,"/size":0,"/vaddr":6442932960,"@id":"__imp_GetProcessTimes"}
 {"/rva":482304,"/size":0,"/vaddr":6442933248,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":500428,"/size":0,"/vaddr":6442951372,"@id":"__real@3f800000"}
-{"/rva":576504,"/size":0,"/vaddr":6443027448,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}
+{"/rva":576512,"/size":0,"/vaddr":6443027456,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLN"}
