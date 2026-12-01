@@ -1,9 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91120,"/size":332,"@id":"??0DeviceCapabilitySids@@AEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13592,"/size":192,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362652,"/size":460,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395616,"/size":16,"@id":"?RemoveAtEnd@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397248,"/size":400,"@id":"?SetAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412336,"/size":272,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403576,"/size":144,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330216,"/size":232,"@id":"AuditpQueryGlobalSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371724,"/size":460,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404688,"/size":16,"@id":"?RemoveAtEnd@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406320,"/size":400,"@id":"?SetAt@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421408,"/size":272,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412648,"/size":144,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339288,"/size":232,"@id":"AuditpQueryGlobalSacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27072,"/size":288,"@id":"ScNotifyServiceStatusChangeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122812,"/size":36,"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState"}
