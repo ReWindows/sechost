@@ -1,0 +1,17 @@
+{"/rva":578160,"/size":0,"/vaddr":6443029104,"@id":"??_C@_1CA@OPLIMBGJ@?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn?$AAf?$AAl?$AAo?$AAw?$AAg?$AAu?$AAa?$AAr?$AAd@"}
+{"/rva":422012,"/size":168,"/vaddr":6442872956,"@id":"?CreateIsolationContainerInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
+{"/rva":33148,"/size":196,"/vaddr":6442484092,"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"}
+{"/rva":97872,"/size":416,"/vaddr":6442548816,"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"}
+{"/rva":402368,"/size":772,"/vaddr":6442853312,"@id":"?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z"}
+{"/rva":144336,"/size":176,"/vaddr":6442595280,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
+{"/rva":441996,"/size":512,"/vaddr":6442892940,"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/procedure_size":40,"/rva":456339,"/size":40,"/vaddr":6442907283,"@id":"ChangeServiceConfigA$filt$0"}
+{"/rva":301968,"/size":960,"/vaddr":6442752912,"@id":"CreateServiceW"}
+{"/rva":526872,"/size":0,"/vaddr":6442977816,"@id":"FileIoGuid"}
+{"/rva":526792,"/size":0,"/vaddr":6442977736,"@id":"LegalAttributeChar"}
+{"/rva":360496,"/size":160,"/vaddr":6442811440,"@id":"LsaRemoveAccountRights"}
+{"/rva":307360,"/size":112,"/vaddr":6442758304,"@id":"ReparseServiceConfig"}
+{"/rva":622224,"/size":0,"/vaddr":6443073168,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":517784,"/size":0,"/vaddr":6442968728,"@id":"__imp_RtlGetNativeSystemInformation"}
+{"/rva":517800,"/size":0,"/vaddr":6442968744,"@id":"__imp_RtlInterlockedSetBitRun"}
+{"/rva":516984,"/size":0,"/vaddr":6442967928,"@id":"__imp_RtlUnicodeStringToAnsiString"}

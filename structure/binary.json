@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "ntdll.dll"
+  ],
+  "file": "sechost.dll",
+  "machine": "0x8664",
+  "pdb_age": 1,
+  "pdb_guid": "247299BBA09E02830EB8911DC0C493D7",
+  "pdb_name": "sechost.pdb",
+  "sha256": "eead46552df250325a75563143e9bbe1692a4d6e1855f4676944a464089d2d51",
+  "timestamp": "287615355"
+}

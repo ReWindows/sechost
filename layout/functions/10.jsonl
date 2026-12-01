@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":174720,"/size":48,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347364,"/size":256,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352496,"/size":112,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447216,"/size":148,"@id":"?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456259,"/size":34,"@id":"AuditEnumerateSubCategories$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97176,"/size":52,"@id":"BaseSetLastNTError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377056,"/size":112,"@id":"CredProfileLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377856,"/size":272,"@id":"CredReadDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309904,"/size":38,"@id":"DeferredUnregisterCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103004,"/size":104,"@id":"LsaLookupClientDeleteSidCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326848,"/size":304,"@id":"ProcessTraceAddBufferToBufferStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304720,"/size":832,"@id":"QueryLocalUserServiceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167796,"/size":52,"@id":"RtlStringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168852,"/size":236,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456237,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}

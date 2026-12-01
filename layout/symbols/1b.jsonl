@@ -1,0 +1,14 @@
+{"/procedure_size":103,"/rva":329848,"/size":103,"/vaddr":6442780792,"@id":"<lambda_862b95b178171895cfc783a16a16bd62>::operator()"}
+{"/rva":417152,"/size":156,"/vaddr":6442868096,"@id":"??$ActivateInstance@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@YAJPEAUHSTRING__@@PEAPEAUIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@1@@Z"}
+{"/rva":5996,"/size":160,"/vaddr":6442456940,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapperByVal@$07@@@Z"}
+{"/rva":577184,"/size":0,"/vaddr":6443028128,"@id":"??_C@_1BI@HJMCFPEC@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA1?$AA?$CJ@"}
+{"/rva":580224,"/size":0,"/vaddr":6443031168,"@id":"??_C@_1DO@PCPABAGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAu?$AAl?$AAt@"}
+{"/rva":585312,"/size":0,"/vaddr":6443036256,"@id":"??_C@_1FI@LAFAHNHD@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAg?$AAr?$AAe?$AAa?$AAt?$AAe@"}
+{"/rva":420608,"/size":76,"/vaddr":6442871552,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
+{"/rva":338760,"/size":420,"/vaddr":6442789704,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAU_EVENT_TRACE_PROPERTIES@@KPEAU_TRACE_LOGFILE_HEADER@@@Z"}
+{"/rva":583440,"/size":0,"/vaddr":6443034384,"@id":"?RuntimeClass_Windows_ApplicationModel_Core_RestrictedAppContainer@@3QBGB"}
+{"/rva":388644,"/size":136,"/vaddr":6442839588,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
+{"/rva":648112,"/size":0,"/vaddr":6443099056,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
+{"/rva":353924,"/size":484,"/vaddr":6442804868,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/rva":526824,"/size":0,"/vaddr":6442977768,"@id":"DiskIoGuid"}
+{"/rva":170463,"/size":18,"/vaddr":6442621407,"@id":"__imp_load_NdrClientCall2"}
