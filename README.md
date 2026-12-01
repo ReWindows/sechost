@@ -3,7 +3,7 @@
 What `sechost` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-22 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+23 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -65,3 +65,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `1680161778-108DB7C112C54B2499C71D4D7BA6E681-1` | Windows 10.0.14393.5850 | 3 |
 | `1691002410-C3CCA8A4990D4599BA34B3931D3C5470-1` | Windows 10.0.14393.6167 | 3 |
 | `1702958580-5E83A8E239A5486098351E8FF97D663B-1` | Windows 10.0.14393.6614 | 3 |
+| `1705982638-E101297BF43A4A0CA0204C28B3E7376D-1` | Windows 10.0.14393.6709 | 3 |
