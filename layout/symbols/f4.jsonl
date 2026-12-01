@@ -1,11 +1,11 @@
-{"/rva":537248,"/size":0,"/vaddr":6442988192,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":579464,"/size":0,"/vaddr":6443030408,"@id":"??_C@_1BC@EMKNCMLN@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs@"}
+{"/rva":533152,"/size":0,"/vaddr":6442984096,"@id":"??_C@_1BC@DENFCPFO@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":575368,"/size":0,"/vaddr":6443026312,"@id":"??_C@_1BC@EMKNCMLN@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs@"}
 {"/rva":119760,"/size":240,"/vaddr":6442570704,"@id":"?EtwpRemovePlaybackEngineBufferReference@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":117892,"/size":620,"/vaddr":6442568836,"@id":"?ScNotifyServiceStatusChangeLight@@YAKPEAUSC_HANDLE__@@KPEAU_SERVICE_NOTIFY_2W@@@Z"}
 {"/rva":181252,"/size":112,"/vaddr":6442632196,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
-{"/rva":614120,"/size":0,"/vaddr":6443065064,"@id":"Feature_Servicing_ProcessTraceZeroFillPartialReads__descriptor"}
-{"/rva":520424,"/size":0,"/vaddr":6442971368,"@id":"__imp_IsValidSecurityDescriptor"}
-{"/rva":521032,"/size":0,"/vaddr":6442971976,"@id":"__imp_RtlFreeUnicodeString"}
+{"/rva":609968,"/size":0,"/vaddr":6443060912,"@id":"Feature_Servicing_ProcessTraceZeroFillPartialReads__descriptor"}
+{"/rva":516328,"/size":0,"/vaddr":6442967272,"@id":"__imp_IsValidSecurityDescriptor"}
+{"/rva":516936,"/size":0,"/vaddr":6442967880,"@id":"__imp_RtlFreeUnicodeString"}
 {"/rva":172418,"/size":18,"/vaddr":6442623362,"@id":"__imp_load_BCryptOpenAlgorithmProvider"}
 {"/procedure_size":25,"/rva":130544,"/size":25,"/vaddr":6442581488,"@id":"`dynamic initializer for 'EtwpGlobalBufferReferenceTable''"}
-{"/rva":437304,"/size":144,"/vaddr":6442888248,"@id":"wil_details_IsEnabledFallback"}
+{"/rva":435928,"/size":144,"/vaddr":6442886872,"@id":"wil_details_IsEnabledFallback"}
