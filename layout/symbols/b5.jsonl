@@ -7,7 +7,7 @@
 {"/rva":441848,"/size":560,"/vaddr":6442892792,"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
 {"/procedure_size":40,"/rva":297887,"/size":40,"/vaddr":6442748831,"@id":"ChangeServiceConfigA$filt$0"}
 {"/rva":301456,"/size":1075,"/vaddr":6442752400,"@id":"CreateServiceW"}
-{"/rva":530184,"/size":0,"/vaddr":6442981128,"@id":"FileIoGuid"}
+{"/rva":530520,"/size":0,"/vaddr":6442981464,"@id":"FileIoGuid"}
 {"/rva":559240,"/size":0,"/vaddr":6443010184,"@id":"LegalAttributeChar"}
 {"/rva":345856,"/size":132,"/vaddr":6442796800,"@id":"LsaRemoveAccountRights"}
 {"/rva":306192,"/size":91,"/vaddr":6442757136,"@id":"ReparseServiceConfig"}

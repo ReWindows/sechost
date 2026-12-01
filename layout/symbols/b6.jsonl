@@ -4,7 +4,7 @@
 {"/rva":61444,"/size":48,"/vaddr":6442512388,"@id":"?EtwpHeapPop@@YAXPEAU_TRACE_STREAM_HEAP@@@Z"}
 {"/rva":66360,"/size":0,"/vaddr":6442517304,"@id":"?_ClearList@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
 {"/rva":28836,"/size":0,"/vaddr":6442479780,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
-{"/rva":530280,"/size":0,"/vaddr":6442981224,"@id":"DbgPrintGuid"}
+{"/rva":530472,"/size":0,"/vaddr":6442981416,"@id":"DbgPrintGuid"}
 {"/rva":349120,"/size":520,"/vaddr":6442800064,"@id":"LsaQuerySecret_Old"}
 {"/rva":608600,"/size":0,"/vaddr":6443059544,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":506888,"/size":0,"/vaddr":6442957832,"@id":"__imp_RtlDecompressBufferEx"}

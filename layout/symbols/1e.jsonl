@@ -10,7 +10,7 @@
 {"/rva":347312,"/size":274,"/vaddr":6442798256,"@id":"LsaSetInformationPolicy"}
 {"/rva":353416,"/size":93,"/vaddr":6442804360,"@id":"LspUpdatePrivateData"}
 {"/rva":97731,"/size":12,"/vaddr":6442548675,"@id":"RpcBindingBind"}
-{"/rva":530536,"/size":0,"/vaddr":6442981480,"@id":"SplitIoGuid"}
+{"/rva":530600,"/size":0,"/vaddr":6442981544,"@id":"SplitIoGuid"}
 {"/rva":505752,"/size":0,"/vaddr":6442956696,"@id":"__imp_CreateThreadpoolTimer"}
 {"/rva":504800,"/size":0,"/vaddr":6442955744,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":504864,"/size":0,"/vaddr":6442955808,"@id":"__imp_GetFullPathNameW"}

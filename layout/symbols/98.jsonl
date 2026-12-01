@@ -6,7 +6,7 @@
 {"/rva":43756,"/size":0,"/vaddr":6442494700,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
 {"/procedure_size":40,"/rva":64268,"/size":40,"/vaddr":6442515212,"@id":"EtwpPacketToGuid"}
 {"/rva":25232,"/size":12,"/vaddr":6442476176,"@id":"FreeTransientObjectSecurityDescriptor"}
-{"/rva":530568,"/size":0,"/vaddr":6442981512,"@id":"HypervisorTraceGuid"}
+{"/rva":530360,"/size":0,"/vaddr":6442981304,"@id":"HypervisorTraceGuid"}
 {"/procedure_size":45,"/rva":353872,"/size":45,"/vaddr":6442804816,"@id":"PSECURITY_SOURCE_NAME_bind_XFG"}
 {"/rva":435236,"/size":116,"/vaddr":6442886180,"@id":"ScAddWStrToWStrArray"}
 {"/procedure_size":529,"/rva":86484,"/size":529,"/vaddr":6442537428,"@id":"ScNotifyServiceStatusChangeLight"}

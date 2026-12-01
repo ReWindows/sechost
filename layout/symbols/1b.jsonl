@@ -9,7 +9,7 @@
 {"/rva":375936,"/size":136,"/vaddr":6442826880,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
 {"/rva":431216,"/size":112,"/vaddr":6442882160,"@id":"?get_Size@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAI@Z"}
 {"/rva":341764,"/size":492,"/vaddr":6442792708,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
-{"/rva":530136,"/size":0,"/vaddr":6442981080,"@id":"DiskIoGuid"}
+{"/rva":530296,"/size":0,"/vaddr":6442981240,"@id":"DiskIoGuid"}
 {"/procedure_size":137,"/rva":32052,"/size":137,"/vaddr":6442482996,"@id":"EtwpValidateTraceProperties"}
 {"/rva":659880,"/size":0,"/vaddr":6443110824,"@id":"__imp_RoTransformError"}
 {"/rva":97995,"/size":18,"/vaddr":6442548939,"@id":"__imp_load_NdrClientCall2"}
