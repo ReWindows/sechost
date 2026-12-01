@@ -1,13 +1,13 @@
-{"/rva":544396,"/size":0,"/vaddr":6442995340,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
-{"/rva":511144,"/size":0,"/vaddr":6442962088,"@id":"??_C@_1CA@NDPDKCGP@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAC?$AAB?$AAC?$AA?$AA@"}
-{"/rva":559328,"/size":0,"/vaddr":6443010272,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAi?$AAe?$AAs?$AAB?$AAy?$AAN?$AAa?$AAm?$AAe?$AAA?$AAs@"}
-{"/rva":183744,"/size":80,"/vaddr":6442634688,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":186128,"/size":80,"/vaddr":6442637072,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/rva":544268,"/size":0,"/vaddr":6442995212,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
+{"/rva":511072,"/size":0,"/vaddr":6442962016,"@id":"??_C@_1CA@NDPDKCGP@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAC?$AAB?$AAC?$AA?$AA@"}
+{"/rva":559200,"/size":0,"/vaddr":6443010144,"@id":"??_C@_1EI@HBBKFKEL@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAi?$AAe?$AAs?$AAB?$AAy?$AAN?$AAa?$AAm?$AAe?$AAA?$AAs@"}
+{"/rva":182880,"/size":80,"/vaddr":6442633824,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":185264,"/size":80,"/vaddr":6442636208,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":624592,"/size":0,"/vaddr":6443075536,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
-{"/rva":345424,"/size":16,"/vaddr":6442796368,"@id":"LsaLookupSids2"}
-{"/rva":508672,"/size":0,"/vaddr":6442959616,"@id":"NullGuid"}
-{"/rva":493792,"/size":0,"/vaddr":6442944736,"@id":"__imp_GetFileAttributesExW"}
-{"/rva":493128,"/size":0,"/vaddr":6442944072,"@id":"__imp_RpcRevertToSelf"}
-{"/rva":495720,"/size":0,"/vaddr":6442946664,"@id":"__imp_RtlInterlockedClearBitRun"}
-{"/rva":493544,"/size":0,"/vaddr":6442944488,"@id":"__imp_memset"}
-{"/procedure_size":25,"/rva":418384,"/size":25,"/vaddr":6442869328,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate::Invoke"}
+{"/rva":344560,"/size":16,"/vaddr":6442795504,"@id":"LsaLookupSids2"}
+{"/rva":508624,"/size":0,"/vaddr":6442959568,"@id":"NullGuid"}
+{"/rva":493744,"/size":0,"/vaddr":6442944688,"@id":"__imp_GetFileAttributesExW"}
+{"/rva":493080,"/size":0,"/vaddr":6442944024,"@id":"__imp_RpcRevertToSelf"}
+{"/rva":495672,"/size":0,"/vaddr":6442946616,"@id":"__imp_RtlInterlockedClearBitRun"}
+{"/rva":493496,"/size":0,"/vaddr":6442944440,"@id":"__imp_memset"}
+{"/procedure_size":25,"/rva":417520,"/size":25,"/vaddr":6442868464,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate::Invoke"}

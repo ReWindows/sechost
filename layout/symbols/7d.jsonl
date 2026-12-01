@@ -1,7 +1,6 @@
-{"/rva":360416,"/size":0,"/vaddr":6442811360,"@id":"?MultiByteToWideChar@WARBIRD_DELAY_LOAD@@YAHIKPEBDHPEAGH@Z"}
-{"/rva":326432,"/size":461,"/vaddr":6442777376,"@id":"?ScCommonNotifyCallback@@YAXPEAU_SCC_NOTIFY_BLOCK@@@Z"}
-{"/rva":366656,"/size":252,"/vaddr":6442817600,"@id":"?assign@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"}
+{"/rva":325568,"/size":461,"/vaddr":6442776512,"@id":"?ScCommonNotifyCallback@@YAXPEAU_SCC_NOTIFY_BLOCK@@@Z"}
+{"/rva":365792,"/size":252,"/vaddr":6442816736,"@id":"?assign@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"}
 {"/rva":112992,"/size":16,"/vaddr":6442563936,"@id":"?getType@XmlText@@UEAA?AW4_XML_TYPE@@XZ"}
-{"/rva":494480,"/size":0,"/vaddr":6442945424,"@id":"__imp_AcquireSRWLockExclusive"}
+{"/rva":494432,"/size":0,"/vaddr":6442945376,"@id":"__imp_AcquireSRWLockExclusive"}
 {"/rva":130446,"/size":0,"/vaddr":6442581390,"@id":"__tailMerge_api_ms_win_core_winrt_error_l1_1_0_dll"}
-{"/rva":493632,"/size":0,"/vaddr":6442944576,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":493584,"/size":0,"/vaddr":6442944528,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}

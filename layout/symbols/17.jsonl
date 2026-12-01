@@ -1,6 +1,6 @@
-{"/rva":407704,"/size":40,"/vaddr":6442858648,"@id":"??1?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAA@XZ"}
+{"/rva":406840,"/size":40,"/vaddr":6442857784,"@id":"??1?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAA@XZ"}
 {"/rva":106336,"/size":240,"/vaddr":6442557280,"@id":"LsaLookupManageSidNameMapping"}
 {"/procedure_size":63,"/rva":10172,"/size":63,"/vaddr":6442461116,"@id":"RtlStringLengthWorkerW"}
-{"/procedure_size":28,"/rva":142552,"/size":28,"/vaddr":6442593496,"@id":"StartServiceW$filt$0"}
+{"/procedure_size":28,"/rva":141688,"/size":28,"/vaddr":6442592632,"@id":"StartServiceW$filt$0"}
 {"/rva":101888,"/size":496,"/vaddr":6442552832,"@id":"WaitServiceState"}
-{"/rva":493160,"/size":0,"/vaddr":6442944104,"@id":"__imp_RpcBindingSetAuthInfoExW"}
+{"/rva":493112,"/size":0,"/vaddr":6442944056,"@id":"__imp_RpcBindingSetAuthInfoExW"}

@@ -1,9 +1,9 @@
-{"/rva":419104,"/size":16,"/vaddr":6442870048,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":387200,"/size":88,"/vaddr":6442838144,"@id":"?erase@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@@Z"}
-{"/rva":139084,"/size":1024,"/vaddr":6442590028,"@id":"LsapEncryptUnicodeStringAes"}
+{"/rva":418240,"/size":16,"/vaddr":6442869184,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":386336,"/size":88,"/vaddr":6442837280,"@id":"?erase@?$list@U?$pair@$$CB_KK@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@@Z"}
+{"/rva":138244,"/size":1012,"/vaddr":6442589188,"@id":"LsapEncryptUnicodeStringAes"}
 {"/rva":619520,"/size":0,"/vaddr":6443070464,"@id":"SidLookupDomOrRootDomRelative"}
-{"/rva":494472,"/size":0,"/vaddr":6442945416,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":494752,"/size":0,"/vaddr":6442945696,"@id":"__imp_GetSecurityDescriptorDacl"}
-{"/rva":495776,"/size":0,"/vaddr":6442946720,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
+{"/rva":494424,"/size":0,"/vaddr":6442945368,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":494704,"/size":0,"/vaddr":6442945648,"@id":"__imp_GetSecurityDescriptorDacl"}
+{"/rva":495728,"/size":0,"/vaddr":6442946672,"@id":"__imp_RtlxUnicodeStringToAnsiSize"}
 {"/rva":623136,"/size":0,"/vaddr":6443074080,"@id":"g_fNoSupportForIdp"}
 {"/procedure_size":213,"/rva":42988,"/size":213,"/vaddr":6442493932,"@id":"wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize"}

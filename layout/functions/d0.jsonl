@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":183392,"/size":172,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409332,"/size":92,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00UIWeakReferenceSource@@U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182528,"/size":172,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408468,"/size":92,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00UIWeakReferenceSource@@U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104712,"/size":600,"@id":"?EtwpAddFileStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340416,"/size":68,"@id":"?EtwpDecompressBuffer@@YAKPEAU_TRACELOG_CONTEXT@@PEAEK1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339552,"/size":68,"@id":"?EtwpDecompressBuffer@@YAKPEAU_TRACELOG_CONTEXT@@PEAEK1KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64288,"/size":1118,"@id":"?EtwpProcessTraceLog@@YAKPEAPEAU_TRACELOG_CONTEXT@@K_J1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42116,"/size":115,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388860,"/size":16,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422400,"/size":168,"@id":"DeleteIsolationContainer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323848,"/size":219,"@id":"HandleDeviceInstanceEvents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311448,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387996,"/size":16,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421536,"/size":168,"@id":"DeleteIsolationContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322984,"/size":219,"@id":"HandleDeviceInstanceEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310584,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}

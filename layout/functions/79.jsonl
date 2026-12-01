@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":401680,"/size":160,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400816,"/size":160,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36084,"/size":96,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433372,"/size":424,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333280,"/size":1568,"@id":"ControlTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357728,"/size":227,"@id":"CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432508,"/size":424,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332416,"/size":1568,"@id":"ControlTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356864,"/size":227,"@id":"CredWriteDomainCredentialsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132888,"/size":258,"@id":"LsaRetrievePrivateDataAes"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":373548,"/size":76,"@id":"??0Capability@@QEAA@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372684,"/size":76,"@id":"??0Capability@@QEAA@AEBV0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34592,"/size":68,"@id":"?Destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34776,"/size":144,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380956,"/size":128,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386536,"/size":72,"@id":"?clear@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315207,"/size":28,"@id":"ChangeServiceConfig2A$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380092,"/size":128,"@id":"?_Check_size@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385672,"/size":72,"@id":"?clear@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314343,"/size":28,"@id":"ChangeServiceConfig2A$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115648,"/size":5,"@id":"EtwpMapEventToEventTraceAdapter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207184,"/size":60,"@id":"LocalGetStringForCondition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141860,"/size":28,"@id":"OpenServiceW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206320,"/size":60,"@id":"LocalGetStringForCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140996,"/size":28,"@id":"OpenServiceW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103460,"/size":215,"@id":"ResolveCfgmgr32Imports"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130609,"/size":18,"@id":"__imp_load_DeleteAppContainerProfile"}

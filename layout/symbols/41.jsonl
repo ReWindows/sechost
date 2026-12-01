@@ -1,12 +1,10 @@
 {"/rva":443688,"/size":0,"/vaddr":6442894632,"@id":"??_7XmlProcInst@@6B@"}
-{"/rva":544168,"/size":0,"/vaddr":6442995112,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC?$AA?$AA@"}
-{"/rva":548584,"/size":0,"/vaddr":6442999528,"@id":"??_C@_1BE@BICDJNGE@?$AA?2?$AAW?$AAm?$AAi?$AAG?$AAu?$AAi?$AAd?$AA?2?$AA?$AA@"}
-{"/rva":409008,"/size":0,"/vaddr":6442859952,"@id":"??_EWeakReferenceImpl@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":140752,"/size":16,"/vaddr":6442591696,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
-{"/rva":360416,"/size":0,"/vaddr":6442811360,"@id":"?BitBlt@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@HHHH0HHK@Z"}
-{"/rva":360416,"/size":0,"/vaddr":6442811360,"@id":"?LocaleNameToLCID@WARBIRD_DELAY_LOAD@@YAKPEBGK@Z"}
+{"/rva":544040,"/size":0,"/vaddr":6442994984,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC?$AA?$AA@"}
+{"/rva":548456,"/size":0,"/vaddr":6442999400,"@id":"??_C@_1BE@BICDJNGE@?$AA?2?$AAW?$AAm?$AAi?$AAG?$AAu?$AAi?$AAd?$AA?2?$AA?$AA@"}
+{"/rva":408144,"/size":0,"/vaddr":6442859088,"@id":"??_EWeakReferenceImpl@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":139888,"/size":16,"/vaddr":6442590832,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
 {"/procedure_size":71,"/rva":59476,"/size":71,"/vaddr":6442510420,"@id":"EtwpGetComparableEventTimeStamp"}
 {"/rva":25488,"/size":704,"/vaddr":6442476432,"@id":"LookupSidInTable"}
 {"/rva":129638,"/size":12,"/vaddr":6442580582,"@id":"NtTerminateProcess"}
-{"/rva":494120,"/size":0,"/vaddr":6442945064,"@id":"__imp_CreateProcessAsUserW"}
+{"/rva":494072,"/size":0,"/vaddr":6442945016,"@id":"__imp_CreateProcessAsUserW"}
 {"/rva":612552,"/size":0,"/vaddr":6443063496,"@id":"__security_cookie_complement"}

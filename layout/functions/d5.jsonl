@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":126584,"/size":52,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186668,"/size":44,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353658,"/size":28,"@id":"CredDeleteA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185804,"/size":44,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352794,"/size":28,"@id":"CredDeleteA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121228,"/size":192,"@id":"CredpMarshalChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193140,"/size":264,"@id":"GtbpAllocateLeafAndNodes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203600,"/size":64,"@id":"IsLegalAttributeChar2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187916,"/size":152,"@id":"LsaLookupClientCacheEntryAlreadyExists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192276,"/size":264,"@id":"GtbpAllocateLeafAndNodes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202736,"/size":64,"@id":"IsLegalAttributeChar2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187052,"/size":152,"@id":"LsaLookupClientCacheEntryAlreadyExists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133999,"/size":28,"@id":"LsapSetSecretAes$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129156,"/size":296,"@id":"__DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141956,"/size":28,"@id":"`ScProcessServiceHandleClose'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141092,"/size":28,"@id":"`ScProcessServiceHandleClose'::`1'::filt$1"}
