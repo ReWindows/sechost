@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99576,"/size":505,"@id":"<lambda_395b8c38dee70e6dfe044506095802dc>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99608,"/size":505,"@id":"<lambda_395b8c38dee70e6dfe044506095802dc>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113360,"/size":16,"@id":"?MulDiv@WARBIRD_DELAY_LOAD@@YAHHHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50696,"/size":501,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319776,"/size":620,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135328,"/size":28,"@id":"CredProfileLoadedEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112188,"/size":196,"@id":"LsapCreateBindingHandleForLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135780,"/size":28,"@id":"QueryServiceConfigA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319808,"/size":620,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135360,"/size":28,"@id":"CredProfileLoadedEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112220,"/size":196,"@id":"LsapCreateBindingHandleForLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135812,"/size":28,"@id":"QueryServiceConfigA$filt$0"}

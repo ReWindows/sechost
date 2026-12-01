@@ -3,12 +3,13 @@
 {"/rva":531488,"/size":0,"/vaddr":6442982432,"@id":"??_C@_1BK@HBPLAKCM@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AAs?$AAv?$AAc?$AAc?$AAt?$AAl?$AA?$AA@"}
 {"/rva":540448,"/size":0,"/vaddr":6442991392,"@id":"??_C@_1BO@JJEBCPAG@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAR?$AAo?$AAo?$AAt?$AA?$AA@"}
 {"/rva":506504,"/size":0,"/vaddr":6442957448,"@id":"??_C@_1CC@OAGDEENH@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
-{"/rva":400624,"/size":64,"/vaddr":6442851568,"@id":"??_G?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":410536,"/size":16,"/vaddr":6442861480,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":78640,"/size":60,"/vaddr":6442529584,"@id":"?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z"}
-{"/rva":429048,"/size":148,"/vaddr":6442879992,"@id":"?construct@XmlDocument@@SAPEAV1@XZ"}
-{"/rva":100960,"/size":0,"/vaddr":6442551904,"@id":"?wil_details_SetEnabledAndHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
-{"/rva":344880,"/size":93,"/vaddr":6442795824,"@id":"AuditSetSystemPolicy"}
+{"/rva":400672,"/size":64,"/vaddr":6442851616,"@id":"??_G?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":352912,"/size":0,"/vaddr":6442803856,"@id":"?DeleteDC@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@@Z"}
+{"/rva":410584,"/size":16,"/vaddr":6442861528,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":78672,"/size":60,"/vaddr":6442529616,"@id":"?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z"}
+{"/rva":429096,"/size":148,"/vaddr":6442880040,"@id":"?construct@XmlDocument@@SAPEAV1@XZ"}
+{"/rva":100992,"/size":0,"/vaddr":6442551936,"@id":"?wil_details_SetEnabledAndHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/rva":344928,"/size":93,"/vaddr":6442795872,"@id":"AuditSetSystemPolicy"}
 {"/rva":482424,"/size":0,"/vaddr":6442933368,"@id":"__imp_EtwpGetCpuSpeed"}
 {"/rva":481992,"/size":0,"/vaddr":6442932936,"@id":"__imp_RtlDeleteCriticalSection"}
-{"/procedure_size":533,"/rva":87600,"/size":533,"/vaddr":6442538544,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > >::operator[]"}
+{"/procedure_size":533,"/rva":87632,"/size":533,"/vaddr":6442538576,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > >::operator[]"}
