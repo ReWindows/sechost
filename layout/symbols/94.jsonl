@@ -1,6 +1,6 @@
-{"/rva":201928,"/size":261,"/vaddr":6442652872,"@id":"AuditpSetGlobalSacl"}
+{"/rva":201336,"/size":261,"/vaddr":6442652280,"@id":"AuditpSetGlobalSacl"}
 {"/rva":310576,"/size":0,"/vaddr":6442761520,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":217744,"/size":0,"/vaddr":6442668688,"@id":"__imp_GetDriveTypeW"}
 {"/rva":219448,"/size":0,"/vaddr":6442670392,"@id":"__imp_NtQueryPerformanceCounter"}
 {"/rva":218896,"/size":0,"/vaddr":6442669840,"@id":"__imp_RtlInitializeCriticalSectionEx"}
-{"/rva":330248,"/size":0,"/vaddr":6442781192,"@id":"ext-ms-win-advapi32-eventingcontroller-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":330240,"/size":0,"/vaddr":6442781184,"@id":"ext-ms-win-advapi32-eventingcontroller-l1-1-0_NULL_THUNK_DATA_DLB"}

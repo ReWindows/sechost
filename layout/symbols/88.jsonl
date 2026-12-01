@@ -1,9 +1,9 @@
 {"/rva":307300,"/size":0,"/vaddr":6442758244,"@id":"??_C@_15JDJLNJLN@?$AAO?$AAA?$AA?$AA@"}
 {"/rva":356064,"/size":0,"/vaddr":6442807008,"@id":"EtwpEventCallbackList"}
-{"/rva":49052,"/size":164,"/vaddr":6442499996,"@id":"EtwpFreeTraceHandle"}
-{"/rva":69968,"/size":0,"/vaddr":6442520912,"@id":"I_ScBroadcastServiceControlMessage"}
-{"/procedure_size":203,"/rva":79212,"/size":203,"/vaddr":6442530156,"@id":"RegisterServiceCtrlHandlerHelp"}
-{"/rva":10500,"/size":76,"/vaddr":6442461444,"@id":"ScAStrArraySize"}
+{"/rva":49084,"/size":164,"/vaddr":6442500028,"@id":"EtwpFreeTraceHandle"}
+{"/rva":69984,"/size":0,"/vaddr":6442520928,"@id":"I_ScBroadcastServiceControlMessage"}
+{"/procedure_size":203,"/rva":79228,"/size":203,"/vaddr":6442530172,"@id":"RegisterServiceCtrlHandlerHelp"}
+{"/rva":10532,"/size":76,"/vaddr":6442461476,"@id":"ScAStrArraySize"}
 {"/rva":218080,"/size":0,"/vaddr":6442669024,"@id":"__imp_OpenProcessToken"}
 {"/rva":227568,"/size":0,"/vaddr":6442678512,"@id":"__sz_ext_ms_win_advapi32_eventingcontroller_l1_1_0_dll"}
 {"/rva":356496,"/size":0,"/vaddr":6442807440,"@id":"g_IdpCacheLock"}

@@ -1,7 +1,7 @@
 {"/rva":308256,"/size":0,"/vaddr":6442759200,"@id":"??_C@_1CO@JBEJANPM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
-{"/rva":6544,"/size":0,"/vaddr":6442457488,"@id":"AuditFree"}
-{"/rva":18168,"/size":264,"/vaddr":6442469112,"@id":"LocalGetSidForString"}
-{"/rva":192144,"/size":105,"/vaddr":6442643088,"@id":"LsaAddAccountRights"}
+{"/rva":6528,"/size":0,"/vaddr":6442457472,"@id":"AuditFree"}
+{"/rva":18200,"/size":264,"/vaddr":6442469144,"@id":"LocalGetSidForString"}
+{"/rva":192048,"/size":105,"/vaddr":6442642992,"@id":"LsaAddAccountRights"}
 {"/rva":218544,"/size":0,"/vaddr":6442669488,"@id":"__imp_InitializeSecurityDescriptor"}
 {"/rva":217736,"/size":0,"/vaddr":6442668680,"@id":"__imp_ReadFile"}
 {"/rva":218920,"/size":0,"/vaddr":6442669864,"@id":"__imp_RtlCreateSecurityDescriptor"}

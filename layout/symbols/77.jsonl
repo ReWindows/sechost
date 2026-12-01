@@ -1,5 +1,5 @@
 {"/rva":307240,"/size":0,"/vaddr":6442758184,"@id":"??_C@_15PGDIHAAE@?$AAF?$AAR?$AA?$AA@"}
-{"/rva":40752,"/size":612,"/vaddr":6442491696,"@id":"EtwpCheckForEnoughFreeSpace"}
-{"/rva":12528,"/size":576,"/vaddr":6442463472,"@id":"LsaICLookupSids"}
-{"/procedure_size":28,"/rva":108730,"/size":28,"/vaddr":6442559674,"@id":"LsaLookupManageSidNameMapping$filt$0"}
-{"/rva":198848,"/size":108,"/vaddr":6442649792,"@id":"LsarOpenPolicy3"}
+{"/rva":40784,"/size":612,"/vaddr":6442491728,"@id":"EtwpCheckForEnoughFreeSpace"}
+{"/rva":12560,"/size":576,"/vaddr":6442463504,"@id":"LsaICLookupSids"}
+{"/procedure_size":28,"/rva":108746,"/size":28,"/vaddr":6442559690,"@id":"LsaLookupManageSidNameMapping$filt$0"}
+{"/rva":198256,"/size":108,"/vaddr":6442649200,"@id":"LsarOpenPolicy3"}

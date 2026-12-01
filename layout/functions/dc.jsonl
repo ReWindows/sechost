@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87264,"/size":116,"@id":"?ScWaitForStart@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166483,"/size":28,"@id":"ControlServiceExA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65632,"/size":364,"@id":"EtwpCleanupTraceLog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177248,"/size":352,"@id":"EventAccessQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109967,"/size":28,"@id":"OpenSCManagerA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198524,"/size":268,"@id":"QueryFeatureOverride"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107270,"/size":14,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87280,"/size":116,"@id":"?ScWaitForStart@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166387,"/size":28,"@id":"ControlServiceExA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65664,"/size":364,"@id":"EtwpCleanupTraceLog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177152,"/size":352,"@id":"EventAccessQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109983,"/size":28,"@id":"OpenSCManagerA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214868,"/size":259,"@id":"QueryFeatureOverride"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107286,"/size":14,"@id":"wcscmp"}

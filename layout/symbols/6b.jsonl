@@ -1,8 +1,8 @@
-{"/procedure_size":28,"/rva":167659,"/size":28,"/vaddr":6442618603,"@id":"DeleteService$filt$0"}
-{"/rva":32640,"/size":144,"/vaddr":6442483584,"@id":"LsaLookupGetDomainInfo"}
-{"/procedure_size":28,"/rva":110029,"/size":28,"/vaddr":6442560973,"@id":"OpenSCManagerW$filt$0"}
-{"/procedure_size":67,"/rva":87388,"/size":67,"/vaddr":6442538332,"@id":"StringCchCopyW"}
+{"/procedure_size":28,"/rva":167563,"/size":28,"/vaddr":6442618507,"@id":"DeleteService$filt$0"}
+{"/rva":32672,"/size":144,"/vaddr":6442483616,"@id":"LsaLookupGetDomainInfo"}
+{"/procedure_size":28,"/rva":110045,"/size":28,"/vaddr":6442560989,"@id":"OpenSCManagerW$filt$0"}
+{"/procedure_size":67,"/rva":87404,"/size":67,"/vaddr":6442538348,"@id":"StringCchCopyW"}
 {"/rva":358496,"/size":0,"/vaddr":6442809440,"@id":"WellKnownSidPrefixes"}
 {"/rva":336672,"/size":0,"/vaddr":6442787616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":357928,"/size":0,"/vaddr":6442808872,"@id":"__hmod__ext_ms_win_advapi32_eventingcontroller_l1_1_0_dll"}
-{"/rva":106912,"/size":128,"/vaddr":6442557856,"@id":"__tailMerge_CRYPTBASE_dll"}
+{"/rva":106928,"/size":128,"/vaddr":6442557872,"@id":"__tailMerge_CRYPTBASE_dll"}

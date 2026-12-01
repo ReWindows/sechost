@@ -1,6 +1,6 @@
 {"/rva":356096,"/size":0,"/vaddr":6442807040,"@id":"?SccCritsec@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/procedure_size":537,"/rva":72300,"/size":537,"/vaddr":6442523244,"@id":"ScCheckServiceSids"}
+{"/procedure_size":537,"/rva":72316,"/size":537,"/vaddr":6442523260,"@id":"ScCheckServiceSids"}
 {"/rva":221560,"/size":0,"/vaddr":6442672504,"@id":"SystemTraceControlGuid"}
 {"/rva":218968,"/size":0,"/vaddr":6442669912,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
 {"/rva":219560,"/size":0,"/vaddr":6442670504,"@id":"__imp_RtlGUIDFromString"}
-{"/rva":107632,"/size":80,"/vaddr":6442558576,"@id":"_alloca_probe"}
+{"/rva":107648,"/size":80,"/vaddr":6442558592,"@id":"_alloca_probe"}

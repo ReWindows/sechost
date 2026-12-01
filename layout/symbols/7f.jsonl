@@ -1,8 +1,8 @@
 {"/rva":308816,"/size":0,"/vaddr":6442759760,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":18432,"/size":144,"/vaddr":6442469376,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/procedure_size":34,"/rva":167507,"/size":34,"/vaddr":6442618451,"@id":"CreateServiceA$filt$0"}
-{"/rva":13592,"/size":96,"/vaddr":6442464536,"@id":"LsapVerifyReturnedNames"}
-{"/rva":83984,"/size":80,"/vaddr":6442534928,"@id":"QueryServiceStatus"}
+{"/rva":18464,"/size":144,"/vaddr":6442469408,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
+{"/procedure_size":34,"/rva":167411,"/size":34,"/vaddr":6442618355,"@id":"CreateServiceA$filt$0"}
+{"/rva":13624,"/size":96,"/vaddr":6442464568,"@id":"LsapVerifyReturnedNames"}
+{"/rva":84000,"/size":80,"/vaddr":6442534944,"@id":"QueryServiceStatus"}
 {"/rva":219704,"/size":0,"/vaddr":6442670648,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
 {"/rva":358112,"/size":0,"/vaddr":6442809056,"@id":"gDomainSidLookup"}
 {"/rva":358320,"/size":0,"/vaddr":6442809264,"@id":"gbDnsDomainSidCached"}
