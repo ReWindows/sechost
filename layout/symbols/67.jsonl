@@ -1,12 +1,12 @@
 {"/rva":487512,"/size":0,"/vaddr":6442938456,"@id":"??_C@_0BA@COKNPACC@I_RpcSNCHOption@"}
 {"/rva":487720,"/size":0,"/vaddr":6442938664,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs@"}
-{"/rva":131280,"/size":16,"/vaddr":6442582224,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":409944,"/size":64,"/vaddr":6442860888,"@id":"?IsValidIdChar@@YAHG@Z"}
-{"/rva":370576,"/size":0,"/vaddr":6442821520,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":131296,"/size":16,"/vaddr":6442582240,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":409960,"/size":64,"/vaddr":6442860904,"@id":"?IsValidIdChar@@YAHG@Z"}
+{"/rva":370592,"/size":0,"/vaddr":6442821536,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/rva":68480,"/size":76,"/vaddr":6442519424,"@id":"CredpConvertStringSize"}
-{"/rva":179280,"/size":488,"/vaddr":6442630224,"@id":"LookupAccountSidLocalA"}
-{"/rva":182304,"/size":160,"/vaddr":6442633248,"@id":"LsaLookupClientGrowTranslatedSidsList"}
-{"/procedure_size":39,"/rva":400228,"/size":39,"/vaddr":6442851172,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate>::InternalRelease"}
+{"/rva":179296,"/size":488,"/vaddr":6442630240,"@id":"LookupAccountSidLocalA"}
+{"/rva":182320,"/size":160,"/vaddr":6442633264,"@id":"LsaLookupClientGrowTranslatedSidsList"}
+{"/procedure_size":39,"/rva":400244,"/size":39,"/vaddr":6442851188,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate>::InternalRelease"}
 {"/rva":98192,"/size":576,"/vaddr":6442549136,"@id":"QuerySecurityDescriptorValue"}
 {"/rva":570760,"/size":0,"/vaddr":6443021704,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_winrt_l1_1_0_dll"}
 {"/rva":476496,"/size":0,"/vaddr":6442927440,"@id":"__imp__i64tow_s"}

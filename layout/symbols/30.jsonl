@@ -1,11 +1,11 @@
 {"/rva":490192,"/size":0,"/vaddr":6442941136,"@id":"??_C@_1CG@CCEHAMNI@?$AAc?$AAo?$AAd?$AAe?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AAg?$AAu@"}
-{"/rva":391216,"/size":56,"/vaddr":6442842160,"@id":"??_GWeakReferenceImpl@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":351400,"/size":0,"/vaddr":6442802344,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":418864,"/size":16,"/vaddr":6442869808,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"}
+{"/rva":391232,"/size":56,"/vaddr":6442842176,"@id":"??_GWeakReferenceImpl@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":351416,"/size":0,"/vaddr":6442802360,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":418880,"/size":16,"/vaddr":6442869824,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"}
 {"/procedure_size":150,"/rva":29296,"/size":150,"/vaddr":6442480240,"@id":"DeviceNotifyEventCallback"}
 {"/procedure_size":105,"/rva":26960,"/size":105,"/vaddr":6442477904,"@id":"I_ScOpenServiceStatusHandle"}
 {"/rva":86580,"/size":364,"/vaddr":6442537524,"@id":"LsaInternalClientLookupNames"}
-{"/rva":123204,"/size":372,"/vaddr":6442574148,"@id":"LsaQuerySecretAes"}
+{"/rva":123208,"/size":372,"/vaddr":6442574152,"@id":"LsaQuerySecretAes"}
 {"/rva":606432,"/size":0,"/vaddr":6443057376,"@id":"RootDomSidBuf"}
 {"/rva":477368,"/size":0,"/vaddr":6442928312,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":476160,"/size":0,"/vaddr":6442927104,"@id":"__imp_UuidEqual"}

@@ -1,10 +1,10 @@
-{"/rva":380952,"/size":264,"/vaddr":6442831896,"@id":"?IsAllAppPackagesSid@Capability@@QEBA_NXZ"}
-{"/rva":346880,"/size":152,"/vaddr":6442797824,"@id":"?LoadPredefinedIsolationManifest@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
-{"/rva":400800,"/size":0,"/vaddr":6442851744,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":370456,"/size":0,"/vaddr":6442821400,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
+{"/rva":380968,"/size":264,"/vaddr":6442831912,"@id":"?IsAllAppPackagesSid@Capability@@QEBA_NXZ"}
+{"/rva":346896,"/size":152,"/vaddr":6442797840,"@id":"?LoadPredefinedIsolationManifest@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
+{"/rva":400816,"/size":0,"/vaddr":6442851760,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":370472,"/size":0,"/vaddr":6442821416,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
 {"/rva":105920,"/size":16,"/vaddr":6442556864,"@id":"?getType@XmlAttr@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":607072,"/size":0,"/vaddr":6443058016,"@id":"?s_singleton@DeviceCapabilitySids@@0PEAV1@EA"}
-{"/rva":342784,"/size":247,"/vaddr":6442793728,"@id":"CredWriteDomainCredentialsW"}
+{"/rva":342800,"/size":247,"/vaddr":6442793744,"@id":"CredWriteDomainCredentialsW"}
 {"/rva":526896,"/size":0,"/vaddr":6442977840,"@id":"ImageLoadGuid"}
 {"/rva":476904,"/size":0,"/vaddr":6442927848,"@id":"__imp_CloseHandle"}
 {"/rva":477872,"/size":0,"/vaddr":6442928816,"@id":"__imp_GetSidSubAuthority"}
