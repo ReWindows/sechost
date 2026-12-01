@@ -6,5 +6,5 @@
 {"/rva":305296,"/size":0,"/vaddr":6442756240,"@id":"I_ScBroadcastServiceControlMessage"}
 {"/rva":430004,"/size":52,"/vaddr":6442880948,"@id":"ScAStrArraySize"}
 {"/rva":513648,"/size":0,"/vaddr":6442964592,"@id":"__imp_OpenProcessToken"}
-{"/rva":645944,"/size":0,"/vaddr":6443096888,"@id":"g_IdpCacheLock"}
+{"/rva":645912,"/size":0,"/vaddr":6443096856,"@id":"g_IdpCacheLock"}
 {"/procedure_size":21,"/rva":322332,"/size":21,"/vaddr":6442773276,"@id":"tlx::_UndoSolo<<lambda_c59a96b993772167b34450c775417165> >::~_UndoSolo<<lambda_c59a96b993772167b34450c775417165> >"}

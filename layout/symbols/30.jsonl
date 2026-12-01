@@ -5,7 +5,7 @@
 {"/procedure_size":177,"/rva":140592,"/size":177,"/vaddr":6442591536,"@id":"DeviceNotifyEventCallback"}
 {"/rva":99388,"/size":404,"/vaddr":6442550332,"@id":"LsaInternalClientLookupNames"}
 {"/rva":364156,"/size":384,"/vaddr":6442815100,"@id":"LsaQuerySecretAes"}
-{"/rva":645632,"/size":0,"/vaddr":6443096576,"@id":"RootDomSidBuf"}
+{"/rva":645600,"/size":0,"/vaddr":6443096544,"@id":"RootDomSidBuf"}
 {"/rva":513800,"/size":0,"/vaddr":6442964744,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":663728,"/size":0,"/vaddr":6443114672,"@id":"__imp_UuidEqual"}
 {"/rva":513136,"/size":0,"/vaddr":6442964080,"@id":"__imp__wcsicmp"}

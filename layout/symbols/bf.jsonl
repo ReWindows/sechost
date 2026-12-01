@@ -10,6 +10,6 @@
 {"/rva":448352,"/size":16,"/vaddr":6442899296,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":150816,"/size":172,"/vaddr":6442601760,"@id":"I_ScUnregisterDeviceNotification"}
 {"/rva":524792,"/size":0,"/vaddr":6442975736,"@id":"IptGuid"}
-{"/rva":645408,"/size":0,"/vaddr":6443096352,"@id":"LpacServicesManagementCapabilitySid"}
+{"/rva":645376,"/size":0,"/vaddr":6443096320,"@id":"LpacServicesManagementCapabilitySid"}
 {"/procedure_size":34,"/rva":454883,"/size":34,"/vaddr":6442905827,"@id":"`ScGetNotifyThread'::`1'::filt$0"}
 {"/procedure_size":12,"/rva":455824,"/size":12,"/vaddr":6442906768,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

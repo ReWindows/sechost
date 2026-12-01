@@ -8,7 +8,7 @@
 {"/rva":185676,"/size":520,"/vaddr":6442636620,"@id":"LsaLookupClientFindTranslationsBySidInCache"}
 {"/rva":363984,"/size":172,"/vaddr":6442814928,"@id":"LsaQuerySecret"}
 {"/rva":295316,"/size":44,"/vaddr":6442746260,"@id":"RtlULongLongMult"}
-{"/rva":634952,"/size":0,"/vaddr":6443085896,"@id":"SizeofRootDomSidBuf"}
+{"/rva":634936,"/size":0,"/vaddr":6443085880,"@id":"SizeofRootDomSidBuf"}
 {"/rva":663824,"/size":0,"/vaddr":6443114768,"@id":"__imp_RpcBindingSetOption"}
 {"/rva":172120,"/size":18,"/vaddr":6442623064,"@id":"__imp_load_DeriveAppContainerSidFromAppContainerName"}
 {"/procedure_size":25,"/rva":320840,"/size":25,"/vaddr":6442771784,"@id":"tlx::make_undo<<lambda_c59a96b993772167b34450c775417165> >"}

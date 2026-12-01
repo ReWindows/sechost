@@ -11,5 +11,5 @@
 {"/rva":524696,"/size":0,"/vaddr":6442975640,"@id":"UmsEventGuid"}
 {"/rva":514120,"/size":0,"/vaddr":6442965064,"@id":"__imp_GetSystemDirectoryW"}
 {"/rva":514496,"/size":0,"/vaddr":6442965440,"@id":"__imp_RtlCopySid"}
-{"/rva":645912,"/size":0,"/vaddr":6443096856,"@id":"g_fUpdatingIdpCache"}
-{"/rva":645296,"/size":0,"/vaddr":6443096240,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
+{"/rva":645880,"/size":0,"/vaddr":6443096824,"@id":"g_fUpdatingIdpCache"}
+{"/rva":645264,"/size":0,"/vaddr":6443096208,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}

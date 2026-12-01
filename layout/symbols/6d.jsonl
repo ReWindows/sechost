@@ -6,8 +6,8 @@
 {"/rva":386828,"/size":0,"/vaddr":6442837772,"@id":"?Reset@?$SP@EV?$SP_MEM@E@@@@QEAAXXZ"}
 {"/rva":181316,"/size":60,"/vaddr":6442632260,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
 {"/rva":337524,"/size":60,"/vaddr":6442788468,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_173703484@@@details@wil@@QEAA_NXZ"}
-{"/rva":644464,"/size":0,"/vaddr":6443095408,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEX_EEA"}
-{"/rva":644496,"/size":0,"/vaddr":6443095440,"@id":"?s_threadFailureCallbacks@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
+{"/rva":644432,"/size":0,"/vaddr":6443095376,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEX_EEA"}
+{"/rva":644464,"/size":0,"/vaddr":6443095408,"@id":"?s_threadFailureCallbacks@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
 {"/rva":375904,"/size":256,"/vaddr":6442826848,"@id":"CredFindBestCredentialA"}
 {"/procedure_size":34,"/rva":454691,"/size":34,"/vaddr":6442905635,"@id":"CredReadDomainCredentialsW$filt$0"}
 {"/rva":381008,"/size":176,"/vaddr":6442831952,"@id":"CredUnmarshalCredentialA"}

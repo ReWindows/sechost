@@ -3,6 +3,6 @@
 {"/rva":309308,"/size":468,"/vaddr":6442760252,"@id":"?ScCreateDispatchTableA@@YAKPEBU_SERVICE_TABLE_ENTRYA@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
 {"/rva":137456,"/size":1528,"/vaddr":6442588400,"@id":"?ScNotifyServiceStatusChange@@YAKPEAUSC_HANDLE__@@HKPEAU_SERVICE_NOTIFY_2W@@@Z"}
 {"/rva":408008,"/size":112,"/vaddr":6442858952,"@id":"?erase@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@Z"}
-{"/rva":644448,"/size":0,"/vaddr":6443095392,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":644416,"/size":0,"/vaddr":6443095360,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":170982,"/size":12,"/vaddr":6442621926,"@id":"GetCurrentThreadId"}
-{"/rva":645344,"/size":0,"/vaddr":6443096288,"@id":"g_wil_details_pfnFeatureLoggingHook"}
+{"/rva":645312,"/size":0,"/vaddr":6443096256,"@id":"g_wil_details_pfnFeatureLoggingHook"}

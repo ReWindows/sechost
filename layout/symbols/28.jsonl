@@ -4,9 +4,9 @@
 {"/rva":420336,"/size":64,"/vaddr":6442871280,"@id":"??_GFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
 {"/rva":426136,"/size":40,"/vaddr":6442877080,"@id":"?LogIfFailedMaxAttempts@@YAXKKJPEBG@Z"}
 {"/rva":407724,"/size":124,"/vaddr":6442858668,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
-{"/rva":644316,"/size":0,"/vaddr":6443095260,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":644284,"/size":0,"/vaddr":6443095228,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":373632,"/size":112,"/vaddr":6442824576,"@id":"AuditQuerySystemPolicy"}
 {"/procedure_size":103,"/rva":152816,"/size":103,"/vaddr":6442603760,"@id":"ScWaitServiceStateCallback"}
 {"/rva":663624,"/size":0,"/vaddr":6443114568,"@id":"__imp_UuidToStringW"}
 {"/rva":171993,"/size":0,"/vaddr":6442622937,"@id":"__tailMerge_userenv_dll"}
-{"/rva":645936,"/size":0,"/vaddr":6443096880,"@id":"g_hkeyIdpRoot"}
+{"/rva":645904,"/size":0,"/vaddr":6443096848,"@id":"g_hkeyIdpRoot"}

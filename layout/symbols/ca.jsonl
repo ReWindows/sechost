@@ -14,4 +14,4 @@
 {"/procedure_size":18,"/rva":454803,"/size":18,"/vaddr":6442905747,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":513464,"/size":0,"/vaddr":6442964408,"@id":"__imp_LoadLibraryExW"}
 {"/rva":663840,"/size":0,"/vaddr":6443114784,"@id":"__imp_RpcSsDestroyClientContext"}
-{"/rva":645336,"/size":0,"/vaddr":6443096280,"@id":"g_wil_details_pfnNtQueryWnfStateData"}
+{"/rva":645304,"/size":0,"/vaddr":6443096248,"@id":"g_wil_details_pfnNtQueryWnfStateData"}

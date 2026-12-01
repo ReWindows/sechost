@@ -6,7 +6,7 @@
 {"/procedure_size":34,"/rva":454883,"/size":34,"/vaddr":6442905827,"@id":"DeleteService$filt$0"}
 {"/rva":98096,"/size":160,"/vaddr":6442549040,"@id":"LsaLookupGetDomainInfo"}
 {"/procedure_size":34,"/rva":452640,"/size":34,"/vaddr":6442903584,"@id":"OpenSCManagerW$filt$0"}
-{"/rva":644608,"/size":0,"/vaddr":6443095552,"@id":"WellKnownSidPrefixes"}
+{"/rva":644576,"/size":0,"/vaddr":6443095520,"@id":"WellKnownSidPrefixes"}
 {"/rva":170256,"/size":68,"/vaddr":6442621200,"@id":"_DllMainCRTStartup"}
 {"/rva":618128,"/size":0,"/vaddr":6443069072,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":514224,"/size":0,"/vaddr":6442965168,"@id":"__imp_IsWow64Process2"}

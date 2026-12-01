@@ -8,4 +8,4 @@
 {"/rva":664056,"/size":0,"/vaddr":6443115000,"@id":"__imp_BCryptGenRandom"}
 {"/rva":169256,"/size":40,"/vaddr":6442620200,"@id":"__raise_securityfailure"}
 {"/procedure_size":89,"/rva":154064,"/size":89,"/vaddr":6442605008,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
-{"/rva":645104,"/size":0,"/vaddr":6443096048,"@id":"gbDomainSidCached"}
+{"/rva":645072,"/size":0,"/vaddr":6443096016,"@id":"gbDomainSidCached"}

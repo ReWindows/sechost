@@ -6,7 +6,7 @@
 {"/rva":180000,"/size":44,"/vaddr":6442630944,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
 {"/rva":579296,"/size":0,"/vaddr":6443030240,"@id":"?RuntimeClass_Windows_ApplicationModel_Core_CoreApplication@@3QBGB"}
 {"/rva":448272,"/size":0,"/vaddr":6442899216,"@id":"?getName@XmlAttr@@UEAAPEBGXZ"}
-{"/rva":644416,"/size":0,"/vaddr":6443095360,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
+{"/rva":644384,"/size":0,"/vaddr":6443095328,"@id":"?s_processLocalData@?1??WilInitialize_Result@wil@@YAXW4WilInitializeCommand@2@@Z@4PAEA"}
 {"/rva":160512,"/size":0,"/vaddr":6442611456,"@id":"AuditFree"}
 {"/rva":451432,"/size":171,"/vaddr":6442902376,"@id":"CopyString"}
 {"/rva":86640,"/size":352,"/vaddr":6442537584,"@id":"LocalGetSidForString"}
