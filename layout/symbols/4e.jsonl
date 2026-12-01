@@ -1,11 +1,11 @@
 {"/rva":499088,"/size":0,"/vaddr":6442950032,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5?$AA?$AA@"}
 {"/rva":546496,"/size":0,"/vaddr":6442997440,"@id":"??_C@_1BK@COLILJM@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAA?$AAp?$AAp?$AAe?$AAn?$AAd?$AA?$AA@"}
-{"/rva":404072,"/size":348,"/vaddr":6442855016,"@id":"?CreateAcProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/rva":335360,"/size":252,"/vaddr":6442786304,"@id":"?EtwpDecompressStreamBuffer@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":335724,"/size":100,"/vaddr":6442786668,"@id":"?EtwpIncrementLoggerFile@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
+{"/rva":404168,"/size":348,"/vaddr":6442855112,"@id":"?CreateAcProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/rva":335392,"/size":252,"/vaddr":6442786336,"@id":"?EtwpDecompressStreamBuffer@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/rva":335756,"/size":100,"/vaddr":6442786700,"@id":"?EtwpIncrementLoggerFile@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
 {"/rva":501328,"/size":0,"/vaddr":6442952272,"@id":"?RuntimeClass_Windows_Foundation_Private_Component2@@3QBGB"}
-{"/rva":380732,"/size":124,"/vaddr":6442831676,"@id":"?clear@?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAAXXZ"}
+{"/rva":380764,"/size":124,"/vaddr":6442831708,"@id":"?clear@?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAAXXZ"}
 {"/rva":80960,"/size":28,"/vaddr":6442531904,"@id":"CloseTrace"}
 {"/rva":45600,"/size":144,"/vaddr":6442496544,"@id":"QueryServiceStatusEx"}
 {"/rva":635152,"/size":0,"/vaddr":6443086096,"@id":"__imp_GetCapabilitySidsEx"}
-{"/rva":132908,"/size":12,"/vaddr":6442583852,"@id":"memmove"}
+{"/rva":132938,"/size":12,"/vaddr":6442583882,"@id":"memmove"}

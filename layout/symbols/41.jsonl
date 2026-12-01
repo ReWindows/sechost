@@ -1,10 +1,10 @@
 {"/rva":439592,"/size":0,"/vaddr":6442890536,"@id":"??_7XmlProcInst@@6B@"}
 {"/rva":531832,"/size":0,"/vaddr":6442982776,"@id":"??_C@_15LPAGGDJI@?$AAL?$AAC?$AA?$AA@"}
 {"/rva":536136,"/size":0,"/vaddr":6442987080,"@id":"??_C@_1BE@BICDJNGE@?$AA?2?$AAW?$AAm?$AAi?$AAG?$AAu?$AAi?$AAd?$AA?2?$AA?$AA@"}
-{"/rva":403328,"/size":0,"/vaddr":6442854272,"@id":"??_EWeakReferenceImpl@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":133376,"/size":16,"/vaddr":6442584320,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
+{"/rva":403360,"/size":0,"/vaddr":6442854304,"@id":"??_EWeakReferenceImpl@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":133408,"/size":16,"/vaddr":6442584352,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
 {"/procedure_size":71,"/rva":60148,"/size":71,"/vaddr":6442511092,"@id":"EtwpGetComparableEventTimeStamp"}
 {"/rva":25504,"/size":704,"/vaddr":6442476448,"@id":"LookupSidInTable"}
-{"/rva":130438,"/size":12,"/vaddr":6442581382,"@id":"NtTerminateProcess"}
+{"/rva":130374,"/size":12,"/vaddr":6442581318,"@id":"NtTerminateProcess"}
 {"/rva":484928,"/size":0,"/vaddr":6442935872,"@id":"__imp_CreateProcessAsUserW"}
 {"/rva":600264,"/size":0,"/vaddr":6443051208,"@id":"__security_cookie_complement"}

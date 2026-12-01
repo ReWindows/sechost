@@ -3,11 +3,11 @@
 {"/rva":546080,"/size":0,"/vaddr":6442997024,"@id":"??_C@_1BE@LEFFEHKC@?$AAi?$AAs?$AAo?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":534432,"/size":0,"/vaddr":6442985376,"@id":"??_C@_1M@OEKLHGCN@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ?$AA?$AA@"}
 {"/rva":54940,"/size":0,"/vaddr":6442505884,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":133440,"/size":16,"/vaddr":6442584384,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/rva":178832,"/size":140,"/vaddr":6442629776,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
-{"/rva":132784,"/size":0,"/vaddr":6442583728,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
-{"/rva":190904,"/size":180,"/vaddr":6442641848,"@id":"GtbpGetSubTreeOfElement"}
-{"/procedure_size":28,"/rva":135596,"/size":28,"/vaddr":6442586540,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/rva":133472,"/size":16,"/vaddr":6442584416,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/rva":178864,"/size":140,"/vaddr":6442629808,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
+{"/rva":132720,"/size":0,"/vaddr":6442583664,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
+{"/rva":190936,"/size":180,"/vaddr":6442641880,"@id":"GtbpGetSubTreeOfElement"}
+{"/procedure_size":28,"/rva":135628,"/size":28,"/vaddr":6442586572,"@id":"LsaEnumerateAccountRights$filt$0"}
 {"/rva":485624,"/size":0,"/vaddr":6442936568,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":485232,"/size":0,"/vaddr":6442936176,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":606827,"/size":0,"/vaddr":6443057771,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}

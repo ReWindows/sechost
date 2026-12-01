@@ -1,8 +1,8 @@
 {"/rva":535896,"/size":0,"/vaddr":6442986840,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger?$AA@"}
-{"/rva":380528,"/size":100,"/vaddr":6442831472,"@id":"?_Tidy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAXXZ"}
-{"/rva":434256,"/size":40,"/vaddr":6442885200,"@id":"?release@ObjBase@@UEAAXXZ"}
-{"/procedure_size":28,"/rva":346928,"/size":28,"/vaddr":6442797872,"@id":"AuditSetSecurity$filt$0"}
-{"/rva":197112,"/size":120,"/vaddr":6442648056,"@id":"GetFlags"}
+{"/rva":380560,"/size":100,"/vaddr":6442831504,"@id":"?_Tidy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAXXZ"}
+{"/rva":434528,"/size":40,"/vaddr":6442885472,"@id":"?release@ObjBase@@UEAAXXZ"}
+{"/procedure_size":28,"/rva":346960,"/size":28,"/vaddr":6442797904,"@id":"AuditSetSecurity$filt$0"}
+{"/rva":197144,"/size":120,"/vaddr":6442648088,"@id":"GetFlags"}
 {"/rva":485056,"/size":0,"/vaddr":6442936000,"@id":"__imp_GetCurrentProcess"}
 {"/rva":485008,"/size":0,"/vaddr":6442935952,"@id":"__imp_GetThreadPriority"}
 {"/rva":485504,"/size":0,"/vaddr":6442936448,"@id":"__imp_SetThreadpoolTimer"}

@@ -1,11 +1,11 @@
 {"/rva":550720,"/size":0,"/vaddr":6443001664,"@id":"??_C@_1FE@EBNAHJCA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAi?$AAn?$AAg?$AA?5?$AAt?$AAa?$AAg?$AA?5?$AAt?$AAo?$AA?5?$AAm?$AAa?$AAt?$AAc?$AAh?$AA?5?$AAo?$AAp@"}
 {"/rva":536696,"/size":0,"/vaddr":6442987640,"@id":"??_C@_1M@LILKJADD@?$AAa?$AAu?$AAd?$AAi?$AAt?$AA?$AA@"}
-{"/rva":429504,"/size":0,"/vaddr":6442880448,"@id":"??_EXmlDocument@@UEAAPEAXI@Z"}
-{"/rva":113824,"/size":16,"/vaddr":6442564768,"@id":"?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/rva":429776,"/size":0,"/vaddr":6442880720,"@id":"??_EXmlDocument@@UEAAPEAXI@Z"}
+{"/rva":113760,"/size":16,"/vaddr":6442564704,"@id":"?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":611524,"/size":0,"/vaddr":6443062468,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":194208,"/size":104,"/vaddr":6442645152,"@id":"ConvertStringSDToSDRootDomainW"}
+{"/rva":194240,"/size":104,"/vaddr":6442645184,"@id":"ConvertStringSDToSDRootDomainW"}
 {"/procedure_size":507,"/rva":104808,"/size":507,"/vaddr":6442555752,"@id":"EtwpAddFileStream"}
-{"/procedure_size":413,"/rva":324704,"/size":413,"/vaddr":6442775648,"@id":"EtwpDoEventRecordCallbacks"}
-{"/rva":116048,"/size":80,"/vaddr":6442566992,"@id":"RegisterServiceCtrlHandlerA"}
+{"/procedure_size":413,"/rva":324736,"/size":413,"/vaddr":6442775680,"@id":"EtwpDoEventRecordCallbacks"}
+{"/rva":115984,"/size":80,"/vaddr":6442566928,"@id":"RegisterServiceCtrlHandlerA"}
 {"/rva":96448,"/size":40,"/vaddr":6442547392,"@id":"ReleaseIdentityProviderEnumContext"}
 {"/rva":485016,"/size":0,"/vaddr":6442935960,"@id":"__imp_TerminateThread"}

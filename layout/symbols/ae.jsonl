@@ -3,10 +3,10 @@
 {"/rva":495124,"/size":0,"/vaddr":6442946068,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":536492,"/size":0,"/vaddr":6442987436,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2?$AA?$AA@"}
 {"/rva":498168,"/size":0,"/vaddr":6442949112,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT?$AA?$AA@"}
-{"/rva":383244,"/size":228,"/vaddr":6442834188,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
-{"/procedure_size":28,"/rva":133926,"/size":28,"/vaddr":6442584870,"@id":"LsaLookupClose$filt$0"}
-{"/rva":119848,"/size":340,"/vaddr":6442570792,"@id":"LsapRetrievePrivateData2"}
+{"/rva":383276,"/size":228,"/vaddr":6442834220,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
+{"/procedure_size":28,"/rva":133958,"/size":28,"/vaddr":6442584902,"@id":"LsaLookupClose$filt$0"}
+{"/rva":119784,"/size":340,"/vaddr":6442570728,"@id":"LsapRetrievePrivateData2"}
 {"/rva":4448,"/size":20,"/vaddr":6442455392,"@id":"QueryAllTracesW"}
-{"/procedure_size":28,"/rva":134090,"/size":28,"/vaddr":6442585034,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
-{"/rva":181792,"/size":156,"/vaddr":6442632736,"@id":"wil_details_NtQueryWnfStateData"}
+{"/procedure_size":28,"/rva":134122,"/size":28,"/vaddr":6442585066,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
+{"/rva":181824,"/size":156,"/vaddr":6442632768,"@id":"wil_details_NtQueryWnfStateData"}
 {"/rva":576648,"/size":0,"/vaddr":6443027592,"@id":"USERENV_NULL_THUNK_DATA_DLN"}

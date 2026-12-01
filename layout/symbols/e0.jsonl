@@ -1,11 +1,11 @@
 {"/rva":439688,"/size":0,"/vaddr":6442890632,"@id":"??_7XmlText@@6B@"}
 {"/rva":532052,"/size":0,"/vaddr":6442982996,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL?$AA?$AA@"}
 {"/rva":497088,"/size":0,"/vaddr":6442948032,"@id":"??_C@_1CI@ONNLFMCD@?$AAs?$AAt?$AAa?$AAn?$AAd?$AAa?$AAr?$AAd?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":133360,"/size":16,"/vaddr":6442584304,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
-{"/rva":412408,"/size":0,"/vaddr":6442863352,"@id":"?InternalRelease@?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":133392,"/size":16,"/vaddr":6442584336,"@id":"?AddRef@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAKXZ"}
+{"/rva":412568,"/size":0,"/vaddr":6442863512,"@id":"?InternalRelease@?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":43140,"/size":48,"/vaddr":6442494084,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":344768,"/size":253,"/vaddr":6442795712,"@id":"AuditEnumerateCategories"}
+{"/rva":344800,"/size":253,"/vaddr":6442795744,"@id":"AuditEnumerateCategories"}
 {"/rva":30496,"/size":1096,"/vaddr":6442481440,"@id":"LookupAccountSidInternal"}
 {"/rva":485472,"/size":0,"/vaddr":6442936416,"@id":"__imp_CloseThreadpoolTimer"}
-{"/rva":130396,"/size":29,"/vaddr":6442581340,"@id":"atexit"}
+{"/rva":130332,"/size":29,"/vaddr":6442581276,"@id":"atexit"}
 {"/procedure_size":77,"/rva":94180,"/size":77,"/vaddr":6442545124,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>"}

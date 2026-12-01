@@ -1,9 +1,9 @@
 {"/rva":482592,"/size":0,"/vaddr":6442933536,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6BIWeakReferenceSource@@@"}
-{"/rva":383472,"/size":1680,"/vaddr":6442834416,"@id":"?ParseIsolationConfigCapabilityElement@@YAHPEAVXmlNode@@_NPEA_KPEAVCapability@@@Z"}
-{"/rva":377328,"/size":0,"/vaddr":6442828272,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@0_K@Z"}
-{"/rva":382968,"/size":156,"/vaddr":6442833912,"@id":"?swap@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXAEAV12@@Z"}
+{"/rva":383504,"/size":1680,"/vaddr":6442834448,"@id":"?ParseIsolationConfigCapabilityElement@@YAHPEAVXmlNode@@_NPEA_KPEAVCapability@@@Z"}
+{"/rva":377360,"/size":0,"/vaddr":6442828304,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@0_K@Z"}
+{"/rva":383000,"/size":156,"/vaddr":6442833944,"@id":"?swap@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXAEAV12@@Z"}
 {"/rva":530864,"/size":0,"/vaddr":6442981808,"@id":"DpcGuid"}
-{"/procedure_size":28,"/rva":340230,"/size":28,"/vaddr":6442791174,"@id":"LsaICLookupSidsWithCreds$filt$0"}
+{"/procedure_size":28,"/rva":340262,"/size":28,"/vaddr":6442791206,"@id":"LsaICLookupSidsWithCreds$filt$0"}
 {"/rva":109056,"/size":112,"/vaddr":6442560000,"@id":"LsaLookupNames2"}
-{"/procedure_size":28,"/rva":340517,"/size":28,"/vaddr":6442791461,"@id":"LsaSetInformationPolicy$filt$0"}
+{"/procedure_size":28,"/rva":340549,"/size":28,"/vaddr":6442791493,"@id":"LsaSetInformationPolicy$filt$0"}
 {"/rva":577776,"/size":0,"/vaddr":6443028720,"@id":"ext-ms-win-security-chambers-l1-1-0_NULL_THUNK_DATA_DLB"}
