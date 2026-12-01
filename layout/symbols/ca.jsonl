@@ -1,6 +1,6 @@
-{"/rva":89520,"/size":300,"/vaddr":6442540464,"@id":"CredMarshalCredentialW"}
-{"/rva":164960,"/size":149,"/vaddr":6442615904,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/rva":173472,"/size":240,"/vaddr":6442624416,"@id":"RemoveTraceCallback"}
+{"/rva":89504,"/size":300,"/vaddr":6442540448,"@id":"CredMarshalCredentialW"}
+{"/rva":164944,"/size":149,"/vaddr":6442615888,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/rva":173456,"/size":240,"/vaddr":6442624400,"@id":"RemoveTraceCallback"}
 {"/rva":257328,"/size":0,"/vaddr":6442708272,"@id":"__imp_LoadLibraryExW"}
 {"/rva":256592,"/size":0,"/vaddr":6442707536,"@id":"__imp_RpcSsDestroyClientContext"}
 {"/rva":257376,"/size":0,"/vaddr":6442708320,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

@@ -1,6 +1,6 @@
 {"/rva":266144,"/size":0,"/vaddr":6442717088,"@id":"??_C@_1BG@ILPAMDME@?$AA?$EA?$AAR?$AAE?$AAS?$AAO?$AAU?$AAR?$AAC?$AAE?$AA?4?$AA?$AA@"}
-{"/rva":14144,"/size":592,"/vaddr":6442465088,"@id":"EtwpAdvanceToNewEventEx"}
-{"/procedure_size":28,"/rva":188843,"/size":28,"/vaddr":6442639787,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/rva":189872,"/size":271,"/vaddr":6442640816,"@id":"LsaStorePrivateData_Old"}
-{"/procedure_size":70,"/rva":70900,"/size":70,"/vaddr":6442521844,"@id":"StringCbCopyW#1"}
-{"/procedure_size":28,"/rva":106679,"/size":28,"/vaddr":6442557623,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}
+{"/rva":14128,"/size":592,"/vaddr":6442465072,"@id":"EtwpAdvanceToNewEventEx"}
+{"/procedure_size":28,"/rva":188811,"/size":28,"/vaddr":6442639755,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/rva":189840,"/size":271,"/vaddr":6442640784,"@id":"LsaStorePrivateData_Old"}
+{"/procedure_size":70,"/rva":70884,"/size":70,"/vaddr":6442521828,"@id":"StringCbCopyW#1"}
+{"/procedure_size":28,"/rva":106663,"/size":28,"/vaddr":6442557607,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}

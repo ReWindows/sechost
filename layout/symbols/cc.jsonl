@@ -1,6 +1,6 @@
 {"/rva":300516,"/size":0,"/vaddr":6442751460,"@id":"??_C@_15JKLEPB@?$AAT?$AAS?$AA?$AA@"}
-{"/rva":193856,"/size":257,"/vaddr":6442644800,"@id":"AuditSetSecurity"}
-{"/procedure_size":28,"/rva":107690,"/size":28,"/vaddr":6442558634,"@id":"GetServiceDisplayNameW$filt$0"}
-{"/rva":43072,"/size":384,"/vaddr":6442494016,"@id":"LocalGetAceCount"}
+{"/rva":193824,"/size":257,"/vaddr":6442644768,"@id":"AuditSetSecurity"}
+{"/procedure_size":28,"/rva":107674,"/size":28,"/vaddr":6442558618,"@id":"GetServiceDisplayNameW$filt$0"}
+{"/rva":43056,"/size":384,"/vaddr":6442494000,"@id":"LocalGetAceCount"}
 {"/rva":300800,"/size":0,"/vaddr":6442751744,"@id":"NotEncodedAttributeChar"}
 {"/rva":256760,"/size":0,"/vaddr":6442707704,"@id":"__imp_UuidCreate"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193424,"/size":141,"@id":"AuditQuerySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105327,"/size":45,"@id":"EtwpDoEventCallbacks$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39904,"/size":864,"@id":"InitializeSidLookupTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103610,"/size":12,"@id":"RtlVirtualUnwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101700,"/size":64,"@id":"ScWStrArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55524,"/size":132,"@id":"StringCbCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170216,"/size":28,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193392,"/size":141,"@id":"AuditQuerySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105311,"/size":45,"@id":"EtwpDoEventCallbacks$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":864,"@id":"InitializeSidLookupTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103594,"/size":12,"@id":"RtlVirtualUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101684,"/size":64,"@id":"ScWStrArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55508,"/size":132,"@id":"StringCbCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170200,"/size":28,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

@@ -1,7 +1,7 @@
-{"/procedure_size":28,"/rva":164923,"/size":28,"/vaddr":6442615867,"@id":"DeleteService$filt$0"}
-{"/rva":44688,"/size":144,"/vaddr":6442495632,"@id":"LsaLookupGetDomainInfo"}
-{"/procedure_size":28,"/rva":107079,"/size":28,"/vaddr":6442558023,"@id":"OpenSCManagerW$filt$0"}
-{"/procedure_size":67,"/rva":75364,"/size":67,"/vaddr":6442526308,"@id":"StringCchCopyW"}
+{"/procedure_size":28,"/rva":164907,"/size":28,"/vaddr":6442615851,"@id":"DeleteService$filt$0"}
+{"/rva":44672,"/size":144,"/vaddr":6442495616,"@id":"LsaLookupGetDomainInfo"}
+{"/procedure_size":28,"/rva":107063,"/size":28,"/vaddr":6442558007,"@id":"OpenSCManagerW$filt$0"}
+{"/procedure_size":67,"/rva":75348,"/size":67,"/vaddr":6442526292,"@id":"StringCchCopyW"}
 {"/rva":350304,"/size":0,"/vaddr":6442801248,"@id":"WellKnownSidPrefixes"}
-{"/rva":328456,"/size":0,"/vaddr":6442779400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":104224,"/size":128,"/vaddr":6442555168,"@id":"__tailMerge_CRYPTBASE_dll"}
+{"/rva":328408,"/size":0,"/vaddr":6442779352,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":104208,"/size":128,"/vaddr":6442555152,"@id":"__tailMerge_CRYPTBASE_dll"}
