@@ -4,11 +4,11 @@
 {"/rva":429080,"/size":168,"/vaddr":6442880024,"@id":"?Make@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@SAJPEAV?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@2345@PEAPEAV12345@@Z"}
 {"/rva":32168,"/size":0,"/vaddr":6442483112,"@id":"?ScCheckServiceSids@@YAKXZ"}
 {"/rva":28272,"/size":72,"/vaddr":6442479216,"@id":"?_Hash_seq@std@@YA_KPEBE_K@Z"}
-{"/rva":94400,"/size":176,"/vaddr":6442545344,"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"}
-{"/rva":641184,"/size":0,"/vaddr":6443092128,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@_EEA"}
+{"/rva":94400,"/size":16,"/vaddr":6442545344,"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"}
+{"/rva":645280,"/size":0,"/vaddr":6443096224,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@_EEA"}
 {"/rva":88672,"/size":96,"/vaddr":6442539616,"@id":"I_ScPnPGetServiceName"}
 {"/rva":324944,"/size":256,"/vaddr":6442775888,"@id":"OpenTraceFromBufferStream"}
-{"/rva":615108,"/size":0,"/vaddr":6443066052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
-{"/rva":512088,"/size":0,"/vaddr":6442963032,"@id":"__imp_RtlQueryWnfStateData"}
-{"/rva":640184,"/size":0,"/vaddr":6443091128,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
-{"/rva":640140,"/size":0,"/vaddr":6443091084,"@id":"gbLookupTableInitialized"}
+{"/rva":615876,"/size":0,"/vaddr":6443066820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":512648,"/size":0,"/vaddr":6442963592,"@id":"__imp_RtlQueryWnfStateData"}
+{"/rva":644280,"/size":0,"/vaddr":6443095224,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
+{"/rva":644236,"/size":0,"/vaddr":6443095180,"@id":"gbLookupTableInitialized"}

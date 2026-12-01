@@ -185,6 +185,9 @@ pub struct TRACELOG_CONTEXT { _opaque: [u8; 0] }
 pub struct TRACE_STREAM_CONTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct WARBIRD_DELAY_LOAD { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Windows_Foundation { _opaque: [u8; 0] }
 
 #[repr(C)]

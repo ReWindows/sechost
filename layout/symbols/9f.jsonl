@@ -1,12 +1,12 @@
 {"/rva":319476,"/size":160,"/vaddr":6442770420,"@id":"??$_FindFirst@U_FindFirstFind@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@U_GUID@@@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEBA?AU_FindFirstFind@01@AEBU_GUID@@@Z"}
 {"/rva":414800,"/size":180,"/vaddr":6442865744,"@id":"??$_VectorReplaceAll@U?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IVector_impl@PEAUHSTRING__@@$00@123@IPEAPEAUHSTRING__@@@Z"}
 {"/rva":320160,"/size":772,"/vaddr":6442771104,"@id":"??$string_to_guid@PEAG@tlx@@YAPEAGPEAU_GUID@@AEBQEAG@Z"}
-{"/rva":552860,"/size":0,"/vaddr":6443003804,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL@"}
+{"/rva":553692,"/size":0,"/vaddr":6443004636,"@id":"??_C@_15CMDJKAGL@?$AAM?$AAL@"}
 {"/rva":58968,"/size":0,"/vaddr":6442509912,"@id":"?EtwpFreeBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":426736,"/size":0,"/vaddr":6442877680,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAPEAUHSTRING__@@@Z"}
 {"/rva":428212,"/size":168,"/vaddr":6442879156,"@id":"?IndexOfInternal@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@AEAAJPEAPEAUHSTRING__@@IPEAU6@PEAIPEAE@Z"}
 {"/rva":452976,"/size":208,"/vaddr":6442903920,"@id":"?output@XmlProcInst@@UEAAHP6AHPEBG@Z@Z"}
 {"/procedure_size":26,"/rva":331379,"/size":26,"/vaddr":6442782323,"@id":"TraceSetInformation$fin$1"}
-{"/rva":511200,"/size":0,"/vaddr":6442962144,"@id":"__imp_DecodePointer"}
-{"/rva":511944,"/size":0,"/vaddr":6442962888,"@id":"__imp_RtlCapabilityCheck"}
+{"/rva":511760,"/size":0,"/vaddr":6442962704,"@id":"__imp_DecodePointer"}
+{"/rva":512504,"/size":0,"/vaddr":6442963448,"@id":"__imp_RtlCapabilityCheck"}
 {"/rva":97217,"/size":18,"/vaddr":6442548161,"@id":"__imp_load_NdrClientCall3"}

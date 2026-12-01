@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":418168,"/size":40,"@id":"?AddOne@HStringReference@Wrappers@WRL@Microsoft@@CAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452512,"/size":208,"@id":"?output@XmlAttr@@UEAAHP6AHPEBG@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359088,"/size":112,"@id":"AuditSetGlobalSaclW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374240,"/size":1748,"@id":"CredpUnmarshalandDecodeStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374240,"/size":368,"@id":"CredpUnmarshalandDecodeStringEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315184,"/size":32,"@id":"I_ScRpcBindW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174320,"/size":16,"@id":"LsaLookupClientGenericTable2Allocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440804,"/size":68,"@id":"LsapCrUnicodeToClearValue"}
