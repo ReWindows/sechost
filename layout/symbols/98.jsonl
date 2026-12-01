@@ -1,16 +1,16 @@
-{"/rva":340712,"/size":216,"/vaddr":6442791656,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
+{"/rva":340536,"/size":216,"/vaddr":6442791480,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
 {"/rva":462000,"/size":0,"/vaddr":6442912944,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
 {"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"??_C@_1CC@GODOEOOO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAM?$AAa?$AAk?$AAe?$AAV?$AAe?$AAc?$AAt?$AAo@"}
 {"/rva":500064,"/size":0,"/vaddr":6442951008,"@id":"??_C@_1CE@GMGHJOGN@?$AA?2?$AA?2?$AA?4?$AA?2?$AAW?$AAM?$AAI?$AAD?$AAa?$AAt?$AAa?$AAD?$AAe?$AAv?$AAi@"}
-{"/rva":305208,"/size":568,"/vaddr":6442756152,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":302272,"/size":72,"/vaddr":6442753216,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":305032,"/size":568,"/vaddr":6442755976,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":302096,"/size":72,"/vaddr":6442753040,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":77900,"/size":0,"/vaddr":6442528844,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
-{"/procedure_size":38,"/rva":94136,"/size":38,"/vaddr":6442545080,"@id":"EtwpPacketToGuid"}
+{"/procedure_size":38,"/rva":94384,"/size":38,"/vaddr":6442545328,"@id":"EtwpPacketToGuid"}
 {"/rva":50448,"/size":12,"/vaddr":6442501392,"@id":"FreeTransientObjectSecurityDescriptor"}
 {"/rva":494704,"/size":0,"/vaddr":6442945648,"@id":"HypervisorTraceGuid"}
-{"/rva":383060,"/size":124,"/vaddr":6442834004,"@id":"ScAddWStrToWStrArray"}
+{"/rva":382884,"/size":124,"/vaddr":6442833828,"@id":"ScAddWStrToWStrArray"}
 {"/procedure_size":499,"/rva":65228,"/size":499,"/vaddr":6442516172,"@id":"ScNotifyServiceStatusChangeLight"}
-{"/rva":547312,"/size":0,"/vaddr":6442998256,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":547264,"/size":0,"/vaddr":6442998208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":447760,"/size":0,"/vaddr":6442898704,"@id":"__imp__errno"}
 {"/procedure_size":219,"/rva":42976,"/size":219,"/vaddr":6442493920,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::assign"}
-{"/rva":539448,"/size":0,"/vaddr":6442990392,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":539400,"/size":0,"/vaddr":6442990344,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}

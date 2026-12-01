@@ -2,9 +2,9 @@
 {"/rva":500496,"/size":0,"/vaddr":6442951440,"@id":"??_C@_1FC@MNBJNKPF@?$AAL?$AAs?$AAa?$AAr?$AAp?$AAc?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAA?$AAl?$AAl@"}
 {"/rva":514064,"/size":0,"/vaddr":6442965008,"@id":"??_C@_1FG@EIFBJJDA@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAc?$AAl?$AAo?$AAs?$AAi?$AAn@"}
 {"/rva":498360,"/size":0,"/vaddr":6442949304,"@id":"??_C@_1M@DNOAINIG@?$AA?$CF?$AAl?$AAs?$AA?0?$AA?5@"}
-{"/rva":375584,"/size":80,"/vaddr":6442826528,"@id":"?MoveNext@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAE@Z"}
-{"/rva":375840,"/size":0,"/vaddr":6442826784,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":375408,"/size":80,"/vaddr":6442826352,"@id":"?MoveNext@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAE@Z"}
+{"/rva":375664,"/size":0,"/vaddr":6442826608,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":70924,"/size":0,"/vaddr":6442521868,"@id":"?ScProcessServiceHandleClose@@YAKPEAPEAUSC_HANDLE__@@PEAH@Z"}
-{"/rva":391964,"/size":284,"/vaddr":6442842908,"@id":"?processBuffer@XmlStreamProcessor@@QEAAHPEBGK@Z"}
+{"/rva":391788,"/size":284,"/vaddr":6442842732,"@id":"?processBuffer@XmlStreamProcessor@@QEAAHPEBGK@Z"}
 {"/rva":495120,"/size":0,"/vaddr":6442946064,"@id":"PageFaultGuid"}
 {"/rva":449840,"/size":0,"/vaddr":6442900784,"@id":"__imp_NtCancelIoFile"}

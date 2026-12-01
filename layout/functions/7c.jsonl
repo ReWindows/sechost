@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358768,"/size":160,"@id":"??ADeviceCapabilitySids@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366240,"/size":112,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286572,"/size":228,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115706,"/size":28,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277856,"/size":1056,"@id":"CreateServiceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162256,"/size":336,"@id":"LookupAccountNameLocalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282656,"/size":153,"@id":"QueryServiceObjectSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109920,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358592,"/size":160,"@id":"??ADeviceCapabilitySids@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366064,"/size":112,"@id":"??_E?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286396,"/size":228,"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117658,"/size":28,"@id":"AuditComputeEffectivePolicyBySid$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277680,"/size":1056,"@id":"CreateServiceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162080,"/size":336,"@id":"LookupAccountNameLocalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282480,"/size":153,"@id":"QueryServiceObjectSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111872,"/size":36,"@id":"__security_check_cookie"}

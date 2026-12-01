@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":365740,"/size":92,"@id":"<lambda_fa64469882e503b6cffad8318f3c52cd>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97712,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115152,"/size":16,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332072,"/size":2540,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365564,"/size":92,"@id":"<lambda_fa64469882e503b6cffad8318f3c52cd>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99664,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117104,"/size":16,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331896,"/size":2540,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47920,"/size":215,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281545,"/size":28,"@id":"QueryLocalUserServiceName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281369,"/size":28,"@id":"QueryLocalUserServiceName$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7416,"/size":352,"@id":"SecpReferenceIdpCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109956,"/size":44,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111908,"/size":44,"@id":"__raise_securityfailure"}

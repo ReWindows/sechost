@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":312334,"/size":28,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312158,"/size":28,"@id":"AuditEnumeratePerUserPolicy$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21432,"/size":44,"@id":"IsValueSizeFixed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165772,"/size":368,"@id":"LsaLookupClientInitializeSidCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366448,"/size":89,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165596,"/size":368,"@id":"LsaLookupClientInitializeSidCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366272,"/size":89,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
