@@ -11,4 +11,4 @@
 {"/procedure_size":34,"/rva":134224,"/size":34,"/vaddr":6442585168,"@id":"LsaOpenPolicy$filt$1"}
 {"/rva":482784,"/size":0,"/vaddr":6442933728,"@id":"__imp_BCryptDestroyKey"}
 {"/rva":481936,"/size":0,"/vaddr":6442932880,"@id":"__imp_VirtualAllocEx"}
-{"/rva":577608,"/size":0,"/vaddr":6443028552,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":577616,"/size":0,"/vaddr":6443028560,"@id":"api-ms-win-security-base-private-l1-1-1_NULL_THUNK_DATA_DLB"}

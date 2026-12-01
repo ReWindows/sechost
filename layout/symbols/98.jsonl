@@ -13,4 +13,4 @@
 {"/rva":585364,"/size":0,"/vaddr":6443036308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":481296,"/size":0,"/vaddr":6442932240,"@id":"__imp__errno"}
 {"/procedure_size":170,"/rva":91452,"/size":170,"/vaddr":6442542396,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::assign"}
-{"/rva":577480,"/size":0,"/vaddr":6443028424,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":577488,"/size":0,"/vaddr":6443028432,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}

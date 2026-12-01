@@ -4,7 +4,7 @@
 {"/procedure_size":1162,"/rva":14096,"/size":1162,"/vaddr":6442465040,"@id":"EtwpLoadEventTrigger"}
 {"/rva":119366,"/size":12,"/vaddr":6442570310,"@id":"RtlUnhandledExceptionFilter"}
 {"/procedure_size":481,"/rva":27396,"/size":481,"/vaddr":6442478340,"@id":"ScNotifyServiceStatusChange"}
-{"/rva":576336,"/size":0,"/vaddr":6443027280,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_identity_l1_2_0_dll"}
+{"/rva":576344,"/size":0,"/vaddr":6443027288,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_identity_l1_2_0_dll"}
 {"/rva":483104,"/size":0,"/vaddr":6442934048,"@id":"__imp_NtOpenProcessTokenEx"}
 {"/rva":482416,"/size":0,"/vaddr":6442933360,"@id":"__imp_ReleaseSRWLockShared"}
 {"/rva":482896,"/size":0,"/vaddr":6442933840,"@id":"__imp_RtlInitializeSid"}
