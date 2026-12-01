@@ -1,11 +1,11 @@
 {"/rva":499248,"/size":0,"/vaddr":6442950192,"@id":"??_C@_0M@NMJHHMC@WilError_02?$AA@"}
 {"/rva":489360,"/size":0,"/vaddr":6442940304,"@id":"??_C@_1CG@KBIJJJCD@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAo?$AAr?$AA?$AA@"}
-{"/rva":402656,"/size":0,"/vaddr":6442853600,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":412976,"/size":160,"/vaddr":6442863920,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":402688,"/size":0,"/vaddr":6442853632,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":413136,"/size":160,"/vaddr":6442864080,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":69088,"/size":0,"/vaddr":6442520032,"@id":"?RegisterServiceCtrlHandlerHelp@@YAPEAUSERVICE_STATUS_HANDLE__@@PEBGT_HANDLER_FUNCTION_TYPE@@PEAXK@Z"}
-{"/procedure_size":28,"/rva":135726,"/size":28,"/vaddr":6442586670,"@id":"LsaICLookupNames$filt$1"}
+{"/procedure_size":28,"/rva":135758,"/size":28,"/vaddr":6442586702,"@id":"LsaICLookupNames$filt$1"}
 {"/rva":101200,"/size":0,"/vaddr":6442552144,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_unbind"}
 {"/rva":484632,"/size":0,"/vaddr":6442935576,"@id":"__imp_GetFullPathNameA"}
 {"/rva":485176,"/size":0,"/vaddr":6442936120,"@id":"__imp_RegQueryValueExA"}
 {"/rva":484040,"/size":0,"/vaddr":6442934984,"@id":"__imp_RpcServerUseProtseqW"}
-{"/rva":131952,"/size":12,"/vaddr":6442582896,"@id":"_purecall"}
+{"/rva":131888,"/size":12,"/vaddr":6442582832,"@id":"_purecall"}

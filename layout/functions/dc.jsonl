@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":409824,"/size":448,"@id":"?GetMany@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413344,"/size":104,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409920,"/size":448,"@id":"?GetMany@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJIIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413504,"/size":104,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49060,"/size":222,"@id":"?ScWaitForStart@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311155,"/size":28,"@id":"ControlServiceExA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329872,"/size":528,"@id":"EventAccessQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311187,"/size":28,"@id":"ControlServiceExA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329904,"/size":528,"@id":"EventAccessQuery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108704,"/size":16,"@id":"I_RegisterSvchostNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134360,"/size":28,"@id":"OpenSCManagerA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132932,"/size":12,"@id":"wcscmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183124,"/size":728,"@id":"wil_details_StagingConfig_Load"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134392,"/size":28,"@id":"OpenSCManagerA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132962,"/size":14,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183156,"/size":728,"@id":"wil_details_StagingConfig_Load"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113632,"/size":5,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}

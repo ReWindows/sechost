@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":406280,"/size":500,"@id":"?CreateRacProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176640,"/size":16,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406376,"/size":500,"@id":"?CreateRacProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176672,"/size":16,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35744,"/size":172,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412784,"/size":96,"@id":"?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113808,"/size":16,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412944,"/size":96,"@id":"?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113744,"/size":16,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107760,"/size":144,"@id":"I_ScUnregisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323139,"/size":28,"@id":"`ScGetNotifyThread'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323171,"/size":28,"@id":"`ScGetNotifyThread'::`1'::filt$0"}

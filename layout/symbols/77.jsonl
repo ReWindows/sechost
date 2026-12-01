@@ -5,5 +5,5 @@
 {"/rva":612056,"/size":0,"/vaddr":6443063000,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/procedure_size":672,"/rva":79836,"/size":672,"/vaddr":6442530780,"@id":"EtwpCheckForEnoughFreeSpace"}
 {"/rva":110720,"/size":576,"/vaddr":6442561664,"@id":"LsaICLookupSids"}
-{"/procedure_size":28,"/rva":135182,"/size":28,"/vaddr":6442586126,"@id":"LsaLookupManageSidNameMapping$filt$0"}
+{"/procedure_size":28,"/rva":135214,"/size":28,"/vaddr":6442586158,"@id":"LsaLookupManageSidNameMapping$filt$0"}
 {"/rva":576664,"/size":0,"/vaddr":6443027608,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLN"}

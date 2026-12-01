@@ -1,13 +1,13 @@
-{"/rva":400340,"/size":224,"/vaddr":6442851284,"@id":"??$_VectorGetMany@U?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IVector_impl@PEAUHSTRING__@@$00@123@IIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/rva":400372,"/size":224,"/vaddr":6442851316,"@id":"??$_VectorGetMany@U?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IVector_impl@PEAUHSTRING__@@$00@123@IIPEAPEAUHSTRING__@@PEAI@Z"}
 {"/rva":532020,"/size":0,"/vaddr":6442982964,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU?$AA?$AA@"}
 {"/rva":531808,"/size":0,"/vaddr":6442982752,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP?$AA?$AA@"}
 {"/rva":545344,"/size":0,"/vaddr":6442996288,"@id":"??_C@_19OEJGHIEG@?$AAn?$AAo?$AAn?$AAe?$AA?$AA@"}
 {"/rva":80816,"/size":0,"/vaddr":6442531760,"@id":"?ScLowerThreadPriorityAndResume@@YAKPEAXPEAU_INTERNAL_DISPATCH_ENTRY@@@Z"}
 {"/rva":612184,"/size":0,"/vaddr":6443063128,"@id":"?g_wil_details_recordFeatureUsage@@3P6AXIW4wil_details_ServiceReportingKind@@IPEATwil_details_FeaturePropertyCache@@PEAUwil_details_RecordUsageResult@@@ZEA"}
-{"/rva":118312,"/size":528,"/vaddr":6442569256,"@id":"CredpConvertOneCredential"}
+{"/rva":118248,"/size":528,"/vaddr":6442569192,"@id":"CredpConvertOneCredential"}
 {"/rva":584936,"/size":0,"/vaddr":6443035880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l2-1-0"}
 {"/rva":485304,"/size":0,"/vaddr":6442936248,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":485960,"/size":0,"/vaddr":6442936904,"@id":"__imp_RtlAddAuditAccessAceEx"}
 {"/rva":485072,"/size":0,"/vaddr":6442936016,"@id":"__imp_SetThreadPriority"}
 {"/rva":484344,"/size":0,"/vaddr":6442935288,"@id":"__imp_wcsncmp"}
-{"/procedure_size":45,"/rva":360848,"/size":45,"/vaddr":6442811792,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
+{"/procedure_size":45,"/rva":360880,"/size":45,"/vaddr":6442811824,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}

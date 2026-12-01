@@ -4,13 +4,13 @@
 {"/rva":85024,"/size":0,"/vaddr":6442535968,"@id":"?EtwpMapEventToEventRecord@@YAKPEAU_TRACELOG_CONTEXT@@PEAXPEAU_ETW_EVENT_INFO@@KPEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":32640,"/size":128,"/vaddr":6442483584,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z"}
 {"/rva":612608,"/size":0,"/vaddr":6443063552,"@id":"?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA"}
-{"/rva":184804,"/size":112,"/vaddr":6442635748,"@id":"LsaLookupClientFindCacheEntryByName"}
+{"/rva":184836,"/size":112,"/vaddr":6442635780,"@id":"LsaLookupClientFindCacheEntryByName"}
 {"/procedure_size":987,"/rva":98816,"/size":987,"/vaddr":6442549760,"@id":"ScInitOnceSQMServiceList"}
 {"/rva":549248,"/size":0,"/vaddr":6443000192,"@id":"_GUID_00000037_0000_0000_c000_000000000046"}
 {"/rva":484936,"/size":0,"/vaddr":6442935880,"@id":"__imp_InitializeProcThreadAttributeList"}
 {"/rva":486296,"/size":0,"/vaddr":6442937240,"@id":"__imp_LdrQueryModuleServiceTags"}
 {"/rva":484096,"/size":0,"/vaddr":6442935040,"@id":"__imp_RpcStringBindingComposeW"}
 {"/rva":486392,"/size":0,"/vaddr":6442937336,"@id":"__imp_RtlSetLastWin32Error"}
-{"/rva":130606,"/size":139,"/vaddr":6442581550,"@id":"__imp_load_SystemFunction028"}
+{"/rva":130542,"/size":139,"/vaddr":6442581486,"@id":"__imp_load_SystemFunction028"}
 {"/rva":612240,"/size":0,"/vaddr":6443063184,"@id":"g_pfnResultLoggingCallback"}
 {"/rva":485104,"/size":0,"/vaddr":6442936048,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

@@ -1,10 +1,10 @@
 {"/rva":483488,"/size":0,"/vaddr":6442934432,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@@"}
 {"/rva":546816,"/size":0,"/vaddr":6442997760,"@id":"??_C@_1DO@PCPABAGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAu?$AAl?$AAt?$AAs?$AA?$CI?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAA?$AAs?$AAy?$AAn?$AAc?$AA2?$AA?$CJ?$AA?$AA@"}
-{"/rva":402656,"/size":64,"/vaddr":6442853600,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":410512,"/size":0,"/vaddr":6442861456,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":358552,"/size":256,"/vaddr":6442809496,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/rva":402688,"/size":64,"/vaddr":6442853632,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":410608,"/size":0,"/vaddr":6442861552,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":358584,"/size":256,"/vaddr":6442809528,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/rva":93828,"/size":0,"/vaddr":6442544772,"@id":"?_Init@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/rva":352912,"/size":128,"/vaddr":6442803856,"@id":"CredIsProtectedA"}
-{"/rva":200176,"/size":76,"/vaddr":6442651120,"@id":"LocalGetReferencedTokenTypesForCondition"}
-{"/rva":344196,"/size":176,"/vaddr":6442795140,"@id":"LsapFallBackIsAllowed"}
+{"/rva":352944,"/size":128,"/vaddr":6442803888,"@id":"CredIsProtectedA"}
+{"/rva":200208,"/size":76,"/vaddr":6442651152,"@id":"LocalGetReferencedTokenTypesForCondition"}
+{"/rva":344228,"/size":176,"/vaddr":6442795172,"@id":"LsapFallBackIsAllowed"}
 {"/rva":484288,"/size":0,"/vaddr":6442935232,"@id":"__imp_wcsrchr"}

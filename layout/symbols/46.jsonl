@@ -3,7 +3,7 @@
 {"/rva":545824,"/size":0,"/vaddr":6442996768,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl?$AA?$AA@"}
 {"/rva":78884,"/size":0,"/vaddr":6442529828,"@id":"?EtwpPacketToGuid@@YAPEBU_GUID@@PEAU_WMI_TRACE_PACKET@@@Z"}
 {"/rva":55816,"/size":0,"/vaddr":6442506760,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
-{"/rva":178468,"/size":28,"/vaddr":6442629412,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/rva":178500,"/size":28,"/vaddr":6442629444,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":612040,"/size":0,"/vaddr":6443062984,"@id":"AnyPackageSid"}
-{"/procedure_size":28,"/rva":134196,"/size":28,"/vaddr":6442585140,"@id":"I_ScSendPnPMessage$filt$0"}
-{"/rva":125136,"/size":688,"/vaddr":6442576080,"@id":"ScCreateAndSetSD"}
+{"/procedure_size":28,"/rva":134228,"/size":28,"/vaddr":6442585172,"@id":"I_ScSendPnPMessage$filt$0"}
+{"/rva":125072,"/size":688,"/vaddr":6442576016,"@id":"ScCreateAndSetSD"}
