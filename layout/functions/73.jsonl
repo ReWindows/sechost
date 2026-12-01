@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57472,"/size":280,"@id":"ControlServiceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104774,"/size":28,"@id":"CredWriteW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77000,"/size":812,"@id":"EtwpSetupRealTimeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141296,"/size":152,"@id":"LsaLookupClientGrowTranslatedNamesList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77312,"/size":280,"@id":"ControlServiceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105285,"/size":28,"@id":"CredWriteW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22632,"/size":812,"@id":"EtwpSetupRealTimeContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141552,"/size":152,"@id":"LsaLookupClientGrowTranslatedNamesList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105059,"/size":28,"@id":"LsaOpenPolicy$filt$1"}

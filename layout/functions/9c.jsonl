@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7852,"/size":76,"@id":"CredpNtStatusToWinStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183136,"/size":103,"@id":"LsaDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91332,"/size":232,"@id":"LsapDuplicateSecretName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4368,"/size":96,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107253,"/size":42,"@id":"TraceSetInformation$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27688,"/size":76,"@id":"CredpNtStatusToWinStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183392,"/size":103,"@id":"LsaDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91524,"/size":232,"@id":"LsapDuplicateSecretName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":96,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107476,"/size":42,"@id":"TraceSetInformation$fin$0"}

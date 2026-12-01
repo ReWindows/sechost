@@ -1,6 +1,6 @@
-{"/rva":288848,"/size":0,"/vaddr":6442739792,"@id":"??_C@_0ED@LMBGCJEI@SYSTEM?2CurrentControlSet?2Service@"}
-{"/rva":329264,"/size":0,"/vaddr":6442780208,"@id":"?g_SccPendingCallbackListHead@@3U_SCC_PENDING_CALLBACK_LIST_HEAD@@A"}
-{"/rva":179620,"/size":152,"/vaddr":6442630564,"@id":"EtwpInitializeCompression"}
-{"/rva":248384,"/size":0,"/vaddr":6442699328,"@id":"__imp_AllocateAndInitializeSid"}
-{"/rva":248944,"/size":0,"/vaddr":6442699888,"@id":"__imp_RtlGetGroupSecurityDescriptor"}
-{"/rva":248952,"/size":0,"/vaddr":6442699896,"@id":"__imp__vsnwprintf"}
+{"/rva":293536,"/size":0,"/vaddr":6442744480,"@id":"??_C@_0ED@LMBGCJEI@SYSTEM?2CurrentControlSet?2Service@"}
+{"/rva":333360,"/size":0,"/vaddr":6442784304,"@id":"?g_SccPendingCallbackListHead@@3U_SCC_PENDING_CALLBACK_LIST_HEAD@@A"}
+{"/rva":179876,"/size":152,"/vaddr":6442630820,"@id":"EtwpInitializeCompression"}
+{"/rva":251440,"/size":0,"/vaddr":6442702384,"@id":"__imp_AllocateAndInitializeSid"}
+{"/rva":252000,"/size":0,"/vaddr":6442702944,"@id":"__imp_RtlGetGroupSecurityDescriptor"}
+{"/rva":252008,"/size":0,"/vaddr":6442702952,"@id":"__imp__vsnwprintf"}

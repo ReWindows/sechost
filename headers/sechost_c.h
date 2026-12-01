@@ -18,9 +18,12 @@ extern "C" {
 #  define WINDISSECT_C_STANDARD __STDC_VERSION__
 #endif
 
-// Export: CredReadW (ABI unverified)
 // Export: RegisterServiceCtrlHandlerExA (ABI unverified)
 // Export: NotifyServiceStatusChangeA (ABI unverified)
+// Export: CredReadW (ABI unverified)
+// Export: CloseTrace (ABI unverified)
+// Export: ProcessTrace (ABI unverified)
+// Export: LsaOpenPolicy (ABI unverified)
 // Export: CredWriteW (ABI unverified)
 // Export: CredpConvertCredential (ABI unverified)
 // Export: CredProfileLoadedEx (ABI unverified)
@@ -29,7 +32,6 @@ extern "C" {
 // Export: LsaLookupSids (ABI unverified)
 // Export: LsaICLookupSids (ABI unverified)
 // Export: LsaClose (ABI unverified)
-// Export: LsaOpenPolicy (ABI unverified)
 // Export: CredpConvertOneCredentialSize (ABI unverified)
 // Export: ConvertStringSecurityDescriptorToSecurityDescriptorW (ABI unverified)
 // Export: ConvertSecurityDescriptorToStringSecurityDescriptorW (ABI unverified)
@@ -80,8 +82,6 @@ extern "C" {
 // Export: StartServiceA (ABI unverified)
 // Export: ChangeServiceConfigW (ABI unverified)
 // Export: ControlService (ABI unverified)
-// Export: CloseTrace (ABI unverified)
-// Export: ProcessTrace (ABI unverified)
 // Export: GetIdentityProviderInfoByGUID (ABI unverified)
 // Export: ReleaseIdentityProviderEnumContext (ABI unverified)
 // Export: EnumerateIdentityProviders (ABI unverified)

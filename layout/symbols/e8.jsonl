@@ -1,5 +1,5 @@
-{"/rva":96700,"/size":532,"/vaddr":6442547644,"@id":"GetAppUserSID"}
-{"/rva":22368,"/size":280,"/vaddr":6442473312,"@id":"LocalConvertSidToStringSidW"}
-{"/procedure_size":28,"/rva":166265,"/size":28,"/vaddr":6442617209,"@id":"QueryServiceObjectSecurity$filt$0"}
-{"/rva":181972,"/size":136,"/vaddr":6442632916,"@id":"StringCchCatW"}
-{"/rva":248928,"/size":0,"/vaddr":6442699872,"@id":"__imp_RtlSubAuthorityCountSid"}
+{"/rva":96892,"/size":532,"/vaddr":6442547836,"@id":"GetAppUserSID"}
+{"/rva":42208,"/size":280,"/vaddr":6442493152,"@id":"LocalConvertSidToStringSidW"}
+{"/procedure_size":28,"/rva":166521,"/size":28,"/vaddr":6442617465,"@id":"QueryServiceObjectSecurity$filt$0"}
+{"/rva":182228,"/size":136,"/vaddr":6442633172,"@id":"StringCchCatW"}
+{"/rva":251984,"/size":0,"/vaddr":6442702928,"@id":"__imp_RtlSubAuthorityCountSid"}
