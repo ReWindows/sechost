@@ -1,10 +1,10 @@
 {"/rva":495728,"/size":0,"/vaddr":6442946672,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
 {"/rva":547840,"/size":0,"/vaddr":6442998784,"@id":"??_C@_1GE@LMKLFLDP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
-{"/rva":395272,"/size":304,"/vaddr":6442846216,"@id":"?CreateIsolatedProcessToken@@YAJPEAU_ISOLATION_CONTAINER@@PEAPEAX@Z"}
-{"/rva":398588,"/size":244,"/vaddr":6442849532,"@id":"?GenerateStringCapabilityVector@@YAJPEAU_ISOLATION_CONTAINER@@AEAV?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@@Z"}
-{"/rva":354200,"/size":0,"/vaddr":6442805144,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerPrivate@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":395512,"/size":304,"/vaddr":6442846456,"@id":"?CreateIsolatedProcessToken@@YAJPEAU_ISOLATION_CONTAINER@@PEAPEAX@Z"}
+{"/rva":398828,"/size":244,"/vaddr":6442849772,"@id":"?GenerateStringCapabilityVector@@YAJPEAU_ISOLATION_CONTAINER@@AEAV?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@@Z"}
+{"/rva":354440,"/size":0,"/vaddr":6442805384,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerPrivate@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":611108,"/size":0,"/vaddr":6443062052,"@id":"?g_allApplicationPackagesPolicy@@3KA"}
-{"/rva":417204,"/size":1812,"/vaddr":6442868148,"@id":"?parsePassive@XmlTagPair@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
-{"/rva":611352,"/size":0,"/vaddr":6443062296,"@id":"Feature_250007869__private_reporting"}
+{"/rva":417444,"/size":1812,"/vaddr":6442868388,"@id":"?parsePassive@XmlTagPair@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
+{"/rva":611976,"/size":0,"/vaddr":6443062920,"@id":"Feature_250007869__private_reporting"}
 {"/rva":634904,"/size":0,"/vaddr":6443085848,"@id":"__imp_SystemFunction040"}
-{"/rva":118900,"/size":16,"/vaddr":6442569844,"@id":"_decode_pointer"}
+{"/rva":119172,"/size":16,"/vaddr":6442570116,"@id":"_decode_pointer"}
