@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":80612,"/size":92,"@id":"EtwpCalculateMaxStreams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153648,"/size":56,"@id":"LocalGetStringForCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159562,"/size":28,"@id":"ChangeServiceConfig2A$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80708,"/size":92,"@id":"EtwpCalculateMaxStreams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153744,"/size":56,"@id":"LocalGetStringForCondition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98384,"/size":28,"@id":"OpenServiceW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7472,"/size":215,"@id":"ResolveCfgmgr32Imports"}

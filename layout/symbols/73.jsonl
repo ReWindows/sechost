@@ -1,5 +1,6 @@
 {"/rva":287952,"/size":0,"/vaddr":6442738896,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
 {"/rva":24592,"/size":288,"/vaddr":6442475536,"@id":"ControlServiceExW"}
-{"/rva":83384,"/size":804,"/vaddr":6442534328,"@id":"EtwpSetupRealTimeContext"}
-{"/rva":137936,"/size":148,"/vaddr":6442588880,"@id":"LsaLookupClientGrowTranslatedNamesList"}
+{"/procedure_size":28,"/rva":99034,"/size":28,"/vaddr":6442549978,"@id":"CredWriteW$filt$0"}
+{"/rva":83480,"/size":804,"/vaddr":6442534424,"@id":"EtwpSetupRealTimeContext"}
+{"/rva":138032,"/size":148,"/vaddr":6442588976,"@id":"LsaLookupClientGrowTranslatedNamesList"}
 {"/rva":248176,"/size":0,"/vaddr":6442699120,"@id":"__imp_VirtualAllocEx"}

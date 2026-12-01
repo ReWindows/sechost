@@ -1,3 +1,4 @@
-{"/rva":22112,"/size":544,"/vaddr":6442473056,"@id":"?ScConvertOffsets64@@YAHW4SC_API_NUMBER@@PEAUSC_HANDLE__@@KKPEAEKPEAK33PEAX3@Z"}
+{"/rva":22112,"/size":0,"/vaddr":6442473056,"@id":"?ScConvertOffsets64@@YAHW4SC_API_NUMBER@@PEAUSC_HANDLE__@@KKPEAEKPEAK33PEAX3@Z"}
 {"/rva":35200,"/size":288,"/vaddr":6442486144,"@id":"CredEnumerateW"}
-{"/rva":60312,"/size":408,"/vaddr":6442511256,"@id":"RtlStringCbPrintfExW"}
+{"/rva":60312,"/size":264,"/vaddr":6442511256,"@id":"RtlStringCbPrintfExW"}
+{"/procedure_size":69,"/rva":175992,"/size":69,"/vaddr":6442626936,"@id":"StringCopyWorkerA"}

@@ -1,4 +1,5 @@
 {"/rva":289320,"/size":0,"/vaddr":6442740264,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger?$AA@"}
-{"/rva":147208,"/size":112,"/vaddr":6442598152,"@id":"GetFlags"}
+{"/procedure_size":28,"/rva":191841,"/size":28,"/vaddr":6442642785,"@id":"AuditSetSecurity$filt$0"}
+{"/rva":147304,"/size":112,"/vaddr":6442598248,"@id":"GetFlags"}
 {"/rva":248264,"/size":0,"/vaddr":6442699208,"@id":"__imp_GetCurrentProcess"}
 {"/rva":248216,"/size":0,"/vaddr":6442699160,"@id":"__imp_GetThreadPriority"}

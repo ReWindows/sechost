@@ -2,5 +2,7 @@
 {"/rva":251060,"/size":0,"/vaddr":6442702004,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":289868,"/size":0,"/vaddr":6442740812,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2?$AA?$AA@"}
 {"/rva":257024,"/size":0,"/vaddr":6442707968,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT?$AA?$AA@"}
-{"/rva":89904,"/size":336,"/vaddr":6442540848,"@id":"LsapRetrievePrivateData2"}
+{"/procedure_size":28,"/rva":99342,"/size":28,"/vaddr":6442550286,"@id":"LsaLookupClose$filt$0"}
+{"/rva":90000,"/size":336,"/vaddr":6442540944,"@id":"LsapRetrievePrivateData2"}
 {"/rva":31616,"/size":32,"/vaddr":6442482560,"@id":"QueryAllTracesW"}
+{"/procedure_size":28,"/rva":98188,"/size":28,"/vaddr":6442549132,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}

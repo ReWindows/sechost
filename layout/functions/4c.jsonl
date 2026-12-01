@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":185476,"/size":252,"@id":"LsapCreateBindingHandleForLookup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96931,"/size":12,"@id":"__imp_load_SystemFunction041"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95632,"/size":328,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196525,"/size":28,"@id":"CredRestoreCredentials$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187835,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185572,"/size":252,"@id":"LsapCreateBindingHandleForLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97027,"/size":12,"@id":"__imp_load_SystemFunction041"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95728,"/size":328,"@id":"__report_gsfailure"}

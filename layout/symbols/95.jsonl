@@ -1,4 +1,5 @@
-{"/rva":88160,"/size":0,"/vaddr":6442539104,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
+{"/rva":88256,"/size":0,"/vaddr":6442539200,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
+{"/procedure_size":28,"/rva":195523,"/size":28,"/vaddr":6442646467,"@id":"CredReadByTokenHandle$filt$0"}
 {"/rva":32400,"/size":160,"/vaddr":6442483344,"@id":"CredWriteW"}
-{"/rva":150360,"/size":3288,"/vaddr":6442601304,"@id":"LocalGetRelativeAttributeForString"}
-{"/rva":135584,"/size":40,"/vaddr":6442586528,"@id":"LsaLookupClientAllocateMemory"}
+{"/rva":150456,"/size":3288,"/vaddr":6442601400,"@id":"LocalGetRelativeAttributeForString"}
+{"/rva":135680,"/size":40,"/vaddr":6442586624,"@id":"LsaLookupClientAllocateMemory"}

@@ -1,7 +1,8 @@
 {"/rva":288880,"/size":0,"/vaddr":6442739824,"@id":"??_C@_0GO@MAJNGFIH@?$FLSC?9CLIENT?$FN?5?$CB?$CB?5Service?5timeout?3?5@"}
-{"/rva":197472,"/size":336,"/vaddr":6442648416,"@id":"CredProtectA"}
+{"/rva":197568,"/size":336,"/vaddr":6442648512,"@id":"CredProtectA"}
 {"/rva":35528,"/size":376,"/vaddr":6442486472,"@id":"LsapLookupSids"}
-{"/rva":145360,"/size":340,"/vaddr":6442596304,"@id":"SddlAddProcessTrustLabelAce"}
-{"/rva":175744,"/size":72,"/vaddr":6442626688,"@id":"StringCchCopyA"}
+{"/procedure_size":189,"/rva":30496,"/size":189,"/vaddr":6442481440,"@id":"ScNotifyServiceStatusChangeApc"}
+{"/rva":145456,"/size":340,"/vaddr":6442596400,"@id":"SddlAddProcessTrustLabelAce"}
+{"/rva":175840,"/size":72,"/vaddr":6442626784,"@id":"StringCchCopyA"}
 {"/rva":249544,"/size":0,"/vaddr":6442700488,"@id":"__imp_NtQueryInformationFile"}
 {"/rva":352272,"/size":0,"/vaddr":6442803216,"@id":"__imp_SystemFunction041"}

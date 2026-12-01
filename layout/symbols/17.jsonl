@@ -1,3 +1,5 @@
 {"/rva":60720,"/size":232,"/vaddr":6442511664,"@id":"LsaLookupManageSidNameMapping"}
+{"/procedure_size":63,"/rva":59332,"/size":63,"/vaddr":6442510276,"@id":"RtlStringLengthWorkerW"}
+{"/procedure_size":28,"/rva":97820,"/size":28,"/vaddr":6442548764,"@id":"StartServiceW$filt$0"}
 {"/rva":8352,"/size":496,"/vaddr":6442459296,"@id":"WaitServiceState"}
 {"/rva":247552,"/size":0,"/vaddr":6442698496,"@id":"__imp_RpcBindingSetAuthInfoExW"}

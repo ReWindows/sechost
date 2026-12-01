@@ -4,4 +4,4 @@
 {"/rva":9696,"/size":84,"/vaddr":6442460640,"@id":"StartServiceW"}
 {"/rva":248152,"/size":0,"/vaddr":6442699096,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":249024,"/size":0,"/vaddr":6442699968,"@id":"__imp_NtQueryInformationProcess"}
-{"/rva":96586,"/size":134,"/vaddr":6442547530,"@id":"__imp_load_GetCapabilitySidsEx"}
+{"/rva":96682,"/size":134,"/vaddr":6442547626,"@id":"__imp_load_GetCapabilitySidsEx"}

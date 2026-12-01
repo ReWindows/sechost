@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21592,"/size":520,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168856,"/size":608,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21592,"/size":517,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168952,"/size":608,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98978,"/size":28,"@id":"CredProfileLoadedEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61684,"/size":456,"@id":"EtwpStopLogger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85432,"/size":200,"@id":"LsapCreateBindingHandleForLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85528,"/size":200,"@id":"LsapCreateBindingHandleForLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164297,"/size":28,"@id":"QueryServiceConfigA$filt$0"}

@@ -1,2 +1,4 @@
 {"/rva":286288,"/size":0,"/vaddr":6442737232,"@id":"DpcGuid"}
-{"/rva":185088,"/size":112,"/vaddr":6442636032,"@id":"LsaLookupNames2"}
+{"/procedure_size":28,"/rva":185138,"/size":28,"/vaddr":6442636082,"@id":"LsaICLookupSidsWithCreds$filt$0"}
+{"/rva":185184,"/size":112,"/vaddr":6442636128,"@id":"LsaLookupNames2"}
+{"/procedure_size":28,"/rva":185541,"/size":28,"/vaddr":6442636485,"@id":"LsaSetInformationPolicy$filt$0"}
