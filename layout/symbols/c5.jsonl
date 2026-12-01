@@ -1,11 +1,11 @@
 {"/rva":527816,"/size":0,"/vaddr":6442978760,"@id":"??_C@_15FCNJEDMF@?$AAG?$AAX?$AA?$AA@"}
 {"/rva":527752,"/size":0,"/vaddr":6442978696,"@id":"??_C@_15KGPFOBLH@?$AAC?$AAR?$AA?$AA@"}
 {"/rva":485312,"/size":0,"/vaddr":6442936256,"@id":"??_C@_1CC@EJCOHNJL@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAR?$AAp?$AAc?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
-{"/rva":104788,"/size":108,"/vaddr":6442555732,"@id":"?ScRemoveDispatchEntry@@YAKPEAUSC_HANDLE__@@PEAPEAX1@Z"}
-{"/rva":103120,"/size":80,"/vaddr":6442554064,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
-{"/rva":426388,"/size":128,"/vaddr":6442877332,"@id":"?popMode@XmlParserState@@QEAAXXZ"}
-{"/procedure_size":455,"/rva":60200,"/size":455,"/vaddr":6442511144,"@id":"EtwpLookupNextBufferIndex"}
-{"/rva":180144,"/size":240,"/vaddr":6442631088,"@id":"GetIdentityProviderInfoByName"}
-{"/procedure_size":28,"/rva":337559,"/size":28,"/vaddr":6442788503,"@id":"LsaDelete$filt$0"}
+{"/rva":107348,"/size":108,"/vaddr":6442558292,"@id":"?ScRemoveDispatchEntry@@YAKPEAUSC_HANDLE__@@PEAPEAX1@Z"}
+{"/rva":105680,"/size":80,"/vaddr":6442556624,"@id":"?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"}
+{"/rva":425860,"/size":128,"/vaddr":6442876804,"@id":"?popMode@XmlParserState@@QEAAXXZ"}
+{"/procedure_size":459,"/rva":61584,"/size":459,"/vaddr":6442512528,"@id":"EtwpLookupNextBufferIndex"}
+{"/rva":179616,"/size":240,"/vaddr":6442630560,"@id":"GetIdentityProviderInfoByName"}
+{"/procedure_size":28,"/rva":337031,"/size":28,"/vaddr":6442787975,"@id":"LsaDelete$filt$0"}
 {"/rva":479888,"/size":0,"/vaddr":6442930832,"@id":"__imp_RpcAsyncInitializeHandle"}
 {"/rva":481384,"/size":0,"/vaddr":6442932328,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}

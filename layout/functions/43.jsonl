@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":78600,"/size":136,"@id":"?EtwpFreeTraceContextWithLock@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63876,"/size":23,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356200,"/size":248,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379540,"/size":96,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344781,"/size":28,"@id":"AuditQuerySecurity$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83600,"/size":128,"@id":"?EtwpFreeTraceContextWithLock@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65684,"/size":23,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355672,"/size":248,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379012,"/size":96,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344253,"/size":28,"@id":"AuditQuerySecurity$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10432,"/size":284,"@id":"ConvertSidToStringSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132584,"/size":28,"@id":"CredEnumerateW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116112,"/size":312,"@id":"CredpConvertOneCredentialSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135144,"/size":28,"@id":"CredEnumerateW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118672,"/size":312,"@id":"CredpConvertOneCredentialSize"}

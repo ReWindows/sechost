@@ -1,8 +1,8 @@
 {"/rva":493776,"/size":0,"/vaddr":6442944720,"@id":"??_C@_1GA@HDKOBHDM@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":413568,"/size":96,"/vaddr":6442864512,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
-{"/rva":119408,"/size":476,"/vaddr":6442570352,"@id":"CredpEncodeSecretEx"}
-{"/procedure_size":105,"/rva":59020,"/size":105,"/vaddr":6442509964,"@id":"EtwpFreeBuffer"}
+{"/rva":413040,"/size":96,"/vaddr":6442863984,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
+{"/rva":121968,"/size":476,"/vaddr":6442572912,"@id":"CredpEncodeSecretEx"}
+{"/procedure_size":105,"/rva":60236,"/size":105,"/vaddr":6442511180,"@id":"EtwpFreeBuffer"}
 {"/rva":595656,"/size":0,"/vaddr":6443046600,"@id":"SddlSidLookupCritical"}
-{"/procedure_size":181,"/rva":396116,"/size":181,"/vaddr":6442847060,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_b3918e991161c8caa0299c7fe5f8102e>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}
+{"/procedure_size":181,"/rva":395588,"/size":181,"/vaddr":6442846532,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_b3918e991161c8caa0299c7fe5f8102e>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}
 {"/rva":485048,"/size":0,"/vaddr":6442935992,"@id":"__guard_iat_table"}
-{"/rva":129582,"/size":18,"/vaddr":6442580526,"@id":"__imp_load_SystemFunction005"}
+{"/rva":132142,"/size":18,"/vaddr":6442583086,"@id":"__imp_load_SystemFunction005"}

@@ -3,12 +3,12 @@
 {"/rva":531488,"/size":0,"/vaddr":6442982432,"@id":"??_C@_1BK@HBPLAKCM@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AAs?$AAv?$AAc?$AAc?$AAt?$AAl?$AA?$AA@"}
 {"/rva":540448,"/size":0,"/vaddr":6442991392,"@id":"??_C@_1BO@JJEBCPAG@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAR?$AAo?$AAo?$AAt?$AA?$AA@"}
 {"/rva":506504,"/size":0,"/vaddr":6442957448,"@id":"??_C@_1CC@OAGDEENH@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf?$AA?$AA@"}
-{"/rva":401104,"/size":64,"/vaddr":6442852048,"@id":"??_G?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":353344,"/size":0,"/vaddr":6442804288,"@id":"?DeleteDC@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@@Z"}
-{"/rva":76308,"/size":60,"/vaddr":6442527252,"@id":"?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z"}
-{"/rva":429288,"/size":148,"/vaddr":6442880232,"@id":"?construct@XmlDocument@@SAPEAV1@XZ"}
-{"/rva":98464,"/size":0,"/vaddr":6442549408,"@id":"?wil_details_SetEnabledAndHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
-{"/rva":345360,"/size":93,"/vaddr":6442796304,"@id":"AuditSetSystemPolicy"}
+{"/rva":400576,"/size":64,"/vaddr":6442851520,"@id":"??_G?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":352816,"/size":0,"/vaddr":6442803760,"@id":"?DeleteDC@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@@Z"}
+{"/rva":78624,"/size":60,"/vaddr":6442529568,"@id":"?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z"}
+{"/rva":428760,"/size":148,"/vaddr":6442879704,"@id":"?construct@XmlDocument@@SAPEAV1@XZ"}
+{"/rva":100944,"/size":0,"/vaddr":6442551888,"@id":"?wil_details_SetEnabledAndHasNotificationStateCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/rva":344832,"/size":93,"/vaddr":6442795776,"@id":"AuditSetSystemPolicy"}
 {"/rva":482424,"/size":0,"/vaddr":6442933368,"@id":"__imp_EtwpGetCpuSpeed"}
 {"/rva":481992,"/size":0,"/vaddr":6442932936,"@id":"__imp_RtlDeleteCriticalSection"}
-{"/procedure_size":533,"/rva":85104,"/size":533,"/vaddr":6442536048,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > >::operator[]"}
+{"/procedure_size":533,"/rva":87584,"/size":533,"/vaddr":6442538528,"@id":"std::unordered_map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > >::operator[]"}
