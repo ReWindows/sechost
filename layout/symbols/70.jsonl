@@ -1,0 +1,14 @@
+{"/rva":455240,"/size":0,"/vaddr":6442906184,"@id":"??_C@_17PNHKLAKC@?$AAd?$AAe?$AAp@"}
+{"/rva":461048,"/size":0,"/vaddr":6442911992,"@id":"??_C@_1CC@EOPECBIH@?$AAN?$AAT?$AA?5?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?5?$AAL?$AAo?$AAg?$AAg?$AAe@"}
+{"/rva":460840,"/size":0,"/vaddr":6442911784,"@id":"??_C@_1O@MOOFDCBA@?$AAn?$AAt?$AAs?$AAv?$AAc?$AAs@"}
+{"/rva":321200,"/size":0,"/vaddr":6442772144,"@id":"?Attach@?$SP@KV?$SP_MEM@K@@@@QEAAXPEAK@Z"}
+{"/rva":76692,"/size":0,"/vaddr":6442527636,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
+{"/rva":157712,"/size":68,"/vaddr":6442608656,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":345672,"/size":88,"/vaddr":6442796616,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@0_K@Z"}
+{"/rva":58224,"/size":224,"/vaddr":6442509168,"@id":"I_ScValidatePnPService"}
+{"/procedure_size":28,"/rva":305271,"/size":28,"/vaddr":6442756215,"@id":"LsaRemoveAccountRights$filt$0"}
+{"/rva":281888,"/size":160,"/vaddr":6442732832,"@id":"QueryUserServiceNameForContext"}
+{"/procedure_size":32,"/rva":116416,"/size":32,"/vaddr":6442567360,"@id":"SetServiceStatus$filt$0"}
+{"/rva":449024,"/size":0,"/vaddr":6442899968,"@id":"__imp_EventRegister"}
+{"/rva":449920,"/size":0,"/vaddr":6442900864,"@id":"__imp_NtSetIntervalProfile"}
+{"/rva":450024,"/size":0,"/vaddr":6442900968,"@id":"__imp_RtlGetCurrentServiceSessionId"}

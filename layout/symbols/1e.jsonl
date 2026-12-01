@@ -1,0 +1,15 @@
+{"/rva":47648,"/size":0,"/vaddr":6442498592,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBG@Z"}
+{"/rva":508296,"/size":0,"/vaddr":6442959240,"@id":"??_C@_1DC@PPAFKDJK@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi@"}
+{"/rva":371504,"/size":128,"/vaddr":6442822448,"@id":"?GetIids@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/rva":114256,"/size":0,"/vaddr":6442565200,"@id":"?GetTrustLevel@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/procedure_size":28,"/rva":315971,"/size":28,"/vaddr":6442766915,"@id":"CredGetTargetInfoA$filt$0"}
+{"/rva":53692,"/size":484,"/vaddr":6442504636,"@id":"FormatSecurityDescriptor"}
+{"/procedure_size":28,"/rva":115504,"/size":28,"/vaddr":6442566448,"@id":"GetServiceKeyNameW$filt$0"}
+{"/rva":306528,"/size":229,"/vaddr":6442757472,"@id":"LsaSetInformationPolicy"}
+{"/rva":310756,"/size":80,"/vaddr":6442761700,"@id":"LspUpdatePrivateData"}
+{"/rva":111714,"/size":12,"/vaddr":6442562658,"@id":"RpcBindingBind"}
+{"/rva":493840,"/size":0,"/vaddr":6442944784,"@id":"SplitIoGuid"}
+{"/rva":448064,"/size":0,"/vaddr":6442899008,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":448128,"/size":0,"/vaddr":6442899072,"@id":"__imp_GetFullPathNameW"}
+{"/rva":111468,"/size":44,"/vaddr":6442562412,"@id":"_onexit"}
+{"/rva":448264,"/size":0,"/vaddr":6442899208,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}
