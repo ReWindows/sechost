@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362720,"/size":96,"@id":"AuditQuerySystemPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11120,"/size":983,"@id":"sub_00002B70"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80464,"/size":38,"@id":"sub_00013A50"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130360,"/size":698,"@id":"sub_0001FD38"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315596,"/size":112,"@id":"sub_0004D0CC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358128,"/size":442,"@id":"sub_000576F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400320,"/size":109,"@id":"sub_00061BC0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400436,"/size":60,"@id":"sub_00061C34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320388,"/size":123,"@id":"<lambda_db02232a6d3420840c8be9f15f7be5c5>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415352,"/size":40,"@id":"?LogIfFailedMaxAttempts@@YAXKKJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396752,"/size":124,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362736,"/size":112,"@id":"AuditQuerySystemPolicy"}

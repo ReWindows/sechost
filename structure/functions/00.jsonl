@@ -1,7 +1,8 @@
 {"@id":"AuditQueryGlobalSaclW","symbol_ids":["AuditQueryGlobalSaclW"]}
 {"@id":"BuildSecurityDescriptorForSharingAccess","symbol_ids":["BuildSecurityDescriptorForSharingAccess"]}
+{"@id":"I_ScQueryServiceTagInfo","symbol_ids":["I_ScQueryServiceTagInfo"]}
+{"@id":"LsaLookupClientInsertCacheEntry","symbol_ids":["LsaLookupClientInsertCacheEntry"]}
 {"@id":"QueryAllTracesA","symbol_ids":["QueryAllTracesA"]}
-{"@id":"sub_00032410","symbol_ids":["sub_00032410"]}
-{"@id":"sub_0004F3FC","symbol_ids":["sub_0004F3FC"]}
-{"@id":"sub_00060D2C","symbol_ids":["sub_00060D2C"]}
-{"@id":"sub_0006C5C2","symbol_ids":["sub_0006C5C2"]}
+{"@id":"SecpLoadIdpCache","symbol_ids":["SecpLoadIdpCache"]}
+{"@id":"__imp_load_UuidCreate","symbol_ids":["__imp_load_UuidCreate"]}
+{"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0","symbol_ids":["`ScCloseServiceChannelHandle'::`1'::filt$0"]}

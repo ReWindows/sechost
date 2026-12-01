@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":339712,"/size":846,"@id":"EventAccessQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162432,"/size":10,"@id":"I_RegisterSvchostNotificationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152240,"/size":48,"@id":"sub_000252B0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176656,"/size":6,"@id":"sub_0002B210"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291720,"/size":448,"@id":"sub_00047388"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389136,"/size":290,"@id":"sub_0005F010"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415056,"/size":86,"@id":"sub_00065550"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99792,"/size":352,"@id":"?ScWaitForStart@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444808,"/size":34,"@id":"ControlServiceExA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339728,"/size":864,"@id":"EventAccessQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162432,"/size":32,"@id":"I_RegisterSvchostNotificationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441363,"/size":13,"@id":"wcscmp"}

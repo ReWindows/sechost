@@ -1,3 +1,8 @@
-{"/procedure_size":410,"/rva":375216,"/size":410,"/vaddr":6442826160,"@id":"CredParseUserNameWithType"}
-{"/procedure_size":1195,"/rva":9412,"/size":1195,"/vaddr":6442460356,"@id":"sub_000024C4"}
-{"/procedure_size":318,"/rva":26920,"/size":318,"/vaddr":6442477864,"@id":"sub_00006928"}
+{"/rva":179504,"/size":40,"/vaddr":6442630448,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/rva":508092,"/size":0,"/vaddr":6442959036,"@id":"??_C@_15OEMMNBIC@?$AA0?$AAx@"}
+{"/rva":436368,"/size":0,"/vaddr":6442887312,"@id":"??_EXmlAttr@@UEAAPEAXI@Z"}
+{"/rva":11120,"/size":992,"/vaddr":6442462064,"@id":"?EtwpLoadEventTrigger@@YAJPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@_K2@Z"}
+{"/rva":395608,"/size":128,"/vaddr":6442846552,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
+{"/rva":150848,"/size":44,"/vaddr":6442601792,"@id":"?_End@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@_K@Z"}
+{"/rva":375232,"/size":416,"/vaddr":6442826176,"@id":"CredParseUserNameWithType"}
+{"/procedure_size":25,"/rva":317680,"/size":25,"/vaddr":6442768624,"@id":"tlx::make_undo<<lambda_cbdbf93a0616b8bd5b0f80d9759b0220> >"}

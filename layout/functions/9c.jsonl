@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":201872,"/size":57,"@id":"IsArrayType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350432,"/size":123,"@id":"LsaDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307072,"/size":118,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80864,"/size":244,"@id":"sub_00013BE0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310992,"/size":166,"@id":"sub_0004BED0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359428,"/size":257,"@id":"sub_00057C04"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403156,"/size":47,"@id":"sub_000626D4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427392,"/size":48,"@id":"sub_00068580"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428068,"/size":239,"@id":"sub_00068824"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316320,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439312,"/size":16,"@id":"?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118068,"/size":84,"@id":"CredpNtStatusToWinStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201872,"/size":72,"@id":"IsArrayType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350448,"/size":144,"@id":"LsaDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357644,"/size":296,"@id":"LsapDuplicateSecretName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307072,"/size":128,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444452,"/size":26,"@id":"TraceSetInformation$fin$0"}

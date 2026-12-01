@@ -1,6 +1,11 @@
-{"/procedure_size":218,"/rva":155828,"/size":218,"/vaddr":6442606772,"@id":"sub_000260B4"}
-{"/procedure_size":122,"/rva":177652,"/size":122,"/vaddr":6442628596,"@id":"sub_0002B5F4"}
-{"/procedure_size":104,"/rva":187572,"/size":104,"/vaddr":6442638516,"@id":"sub_0002DCB4"}
-{"/procedure_size":169,"/rva":311164,"/size":169,"/vaddr":6442762108,"@id":"sub_0004BF7C"}
-{"/rva":437936,"/size":6,"/vaddr":6442888880,"@id":"sub_0006AEB0"}
-{"/procedure_size":34,"/rva":444036,"/size":34,"/vaddr":6442894980,"@id":"sub_0006C684"}
+{"/rva":4812,"/size":112,"/vaddr":6442455756,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@@Z"}
+{"/rva":516952,"/size":0,"/vaddr":6442967896,"@id":"??_C@_0M@CNNOBMIJ@sechost?4dll@"}
+{"/rva":520304,"/size":0,"/vaddr":6442971248,"@id":"??_C@_15HNHIJDOI@?$AAK?$AAW@"}
+{"/rva":571504,"/size":0,"/vaddr":6443022448,"@id":"??_C@_1FC@DNIAKPDG@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAl?$AAe?$AAs?$AAs?$AA?9?$AAt@"}
+{"/rva":570912,"/size":0,"/vaddr":6443021856,"@id":"??_C@_1KC@EIKMLLLK@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAv?$AAa?$AAl?$AAi?$AAd?$AA?5@"}
+{"/rva":624560,"/size":0,"/vaddr":6443075504,"@id":"?g_SccRemoteNotifyCompletedList@@3U_SCC_SERVER_NOTIFY_LIST@@A"}
+{"/rva":635928,"/size":0,"/vaddr":6443086872,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
+{"/rva":504384,"/size":0,"/vaddr":6442955328,"@id":"__imp_RtlAddAccessAllowedAce"}
+{"/rva":176891,"/size":139,"/vaddr":6442627835,"@id":"__imp_load_EtwLogHeapRundown"}
+{"/rva":441840,"/size":32,"/vaddr":6442892784,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":637176,"/size":0,"/vaddr":6443088120,"@id":"partOfExe"}

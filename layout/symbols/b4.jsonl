@@ -1,8 +1,3 @@
-{"/rva":8976,"/size":43,"/vaddr":6442459920,"@id":"sub_00002310"}
-{"/procedure_size":89,"/rva":33796,"/size":89,"/vaddr":6442484740,"@id":"sub_00008404"}
-{"/rva":174726,"/size":6,"/vaddr":6442625670,"@id":"sub_0002AA86"}
-{"/procedure_size":21,"/rva":319136,"/size":21,"/vaddr":6442770080,"@id":"sub_0004DEA0"}
-{"/procedure_size":206,"/rva":328116,"/size":206,"/vaddr":6442779060,"@id":"sub_000501B4"}
-{"/procedure_size":182,"/rva":397564,"/size":182,"/vaddr":6442848508,"@id":"sub_000610FC"}
-{"/procedure_size":122,"/rva":403212,"/size":122,"/vaddr":6442854156,"@id":"sub_0006270C"}
-{"/procedure_size":52,"/rva":403592,"/size":52,"/vaddr":6442854536,"@id":"sub_00062888"}
+{"/rva":419084,"/size":120,"/vaddr":6442870028,"@id":"?LogUiRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":186756,"/size":120,"/vaddr":6442637700,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
+{"/rva":332832,"/size":128,"/vaddr":6442783776,"@id":"EtwQueryRealtimeConsumer"}

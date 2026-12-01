@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301392,"/size":100,"@id":"GetServiceProcessToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106604,"/size":406,"@id":"sub_0001A06C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148224,"/size":863,"@id":"sub_00024300"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396100,"/size":233,"@id":"sub_00060B44"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179216,"/size":44,"@id":"??0last_error_context@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378688,"/size":56,"@id":"?Compare@@YA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308688,"/size":496,"@id":"?ScClientCanonicalizeServerName@@YAKPEBGPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434488,"/size":320,"@id":"?postBuffer@XmlInputBuffer@@QEAAHPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207604,"/size":308,"@id":"CreatePerUserSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301392,"/size":112,"@id":"GetServiceProcessToken"}

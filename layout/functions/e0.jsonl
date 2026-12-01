@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":332912,"/size":112,"@id":"#ordinal1000"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361168,"/size":304,"@id":"AuditEnumerateCategories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181120,"/size":107,"@id":"sub_0002C380"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422552,"/size":48,"@id":"sub_00067298"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332832,"/size":128,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187952,"/size":56,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361184,"/size":320,"@id":"AuditEnumerateCategories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108080,"/size":1280,"@id":"LookupAccountSidInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174528,"/size":29,"@id":"atexit"}

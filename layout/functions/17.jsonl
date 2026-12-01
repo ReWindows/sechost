@@ -1,9 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":158352,"/size":300,"@id":"LsaLookupManageSidNameMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126256,"/size":602,"@id":"WaitServiceState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5592,"/size":147,"@id":"sub_000015D8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75584,"/size":1153,"@id":"sub_00012740"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150848,"/size":23,"@id":"sub_00024D40"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186516,"/size":69,"@id":"sub_0002D894"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318696,"/size":109,"@id":"sub_0004DCE8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427248,"/size":89,"@id":"sub_000684F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435720,"/size":99,"@id":"sub_0006A608"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158352,"/size":320,"@id":"LsaLookupManageSidNameMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132320,"/size":65,"@id":"RtlStringLengthWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444132,"/size":34,"@id":"StartServiceW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126256,"/size":608,"@id":"WaitServiceState"}

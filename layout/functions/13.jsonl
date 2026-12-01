@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96144,"/size":342,"@id":"I_ScSendPnPMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157312,"/size":247,"@id":"LsaQueryInformationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91344,"/size":136,"@id":"sub_000164D0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126864,"/size":652,"@id":"sub_0001EF90"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158280,"/size":63,"@id":"sub_00026A48"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437488,"/size":9,"@id":"sub_0006ACF0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444680,"/size":18,"@id":"sub_0006C908"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417992,"/size":120,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96144,"/size":352,"@id":"I_ScSendPnPMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124988,"/size":192,"@id":"LsaLookupInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157312,"/size":256,"@id":"LsaQueryInformationPolicy"}

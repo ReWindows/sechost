@@ -1,5 +1,5 @@
-{"/procedure_size":115,"/rva":198080,"/size":115,"/vaddr":6442649024,"@id":"ConvertSDToStringSDRootDomainW"}
-{"/procedure_size":37,"/rva":292608,"/size":37,"/vaddr":6442743552,"@id":"sub_00047700"}
-{"/procedure_size":106,"/rva":316320,"/size":106,"/vaddr":6442767264,"@id":"sub_0004D3A0"}
-{"/procedure_size":89,"/rva":360004,"/size":89,"/vaddr":6442810948,"@id":"sub_00057E44"}
-{"/procedure_size":34,"/rva":443152,"/size":34,"/vaddr":6442894096,"@id":"sub_0006C310"}
+{"/rva":427724,"/size":44,"/vaddr":6442878668,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
+{"/rva":387220,"/size":1660,"/vaddr":6442838164,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
+{"/rva":324676,"/size":264,"/vaddr":6442775620,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/rva":198080,"/size":128,"/vaddr":6442649024,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/rva":574128,"/size":0,"/vaddr":6443025072,"@id":"_TraceLoggingMetadata"}

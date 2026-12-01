@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":309664,"/size":205,"@id":"sub_0004B9A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328736,"/size":156,"@id":"sub_00050420"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402572,"/size":121,"@id":"sub_0006248C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403692,"/size":92,"@id":"sub_000628EC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438256,"/size":101,"@id":"sub_0006AFF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338420,"/size":103,"@id":"<lambda_862b95b178171895cfc783a16a16bd62>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5948,"/size":160,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@3AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapperByVal@$07@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409680,"/size":76,"@id":"?CanCastTo@?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@IEAAJAEBU_GUID@@PEAPEAXPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344312,"/size":444,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAU_EVENT_TRACE_PROPERTIES@@KPEAU_TRACE_LOGFILE_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377748,"/size":136,"@id":"?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_KG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332344,"/size":488,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175375,"/size":18,"@id":"__imp_load_NdrClientCall2"}

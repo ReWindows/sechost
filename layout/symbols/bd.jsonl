@@ -1,7 +1,8 @@
-{"/procedure_size":1667,"/rva":66080,"/size":1667,"/vaddr":6442517024,"@id":"GetOperandValue"}
-{"/procedure_size":126,"/rva":151972,"/size":126,"/vaddr":6442602916,"@id":"sub_000251A4"}
-{"/rva":159008,"/size":60,"/vaddr":6442609952,"@id":"sub_00026D20"}
-{"/procedure_size":39,"/rva":320752,"/size":39,"/vaddr":6442771696,"@id":"sub_0004E4F0"}
-{"/procedure_size":40,"/rva":329864,"/size":40,"/vaddr":6442780808,"@id":"sub_00050888"}
-{"/rva":330780,"/size":63,"/vaddr":6442781724,"@id":"sub_00050C1C"}
-{"/rva":415776,"/size":9,"/vaddr":6442866720,"@id":"sub_00065820"}
+{"/rva":516340,"/size":0,"/vaddr":6442967284,"@id":"??_C@_05OILEHMGB@LogHr@"}
+{"/rva":563704,"/size":0,"/vaddr":6443014648,"@id":"??_C@_1BG@JOMFBJGL@?$AAS?$AAt?$AAy?$AAl?$AAe?$AAs?$AAh?$AAe?$AAe?$AAt@"}
+{"/rva":321208,"/size":76,"/vaddr":6442772152,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
+{"/rva":66080,"/size":1676,"/vaddr":6442517024,"@id":"GetOperandValue"}
+{"/procedure_size":34,"/rva":445380,"/size":34,"/vaddr":6442896324,"@id":"LsaQuerySecret_Old$filt$0"}
+{"/rva":608668,"/size":0,"/vaddr":6443059612,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":655664,"/size":0,"/vaddr":6443106608,"@id":"__imp_RpcSsGetContextBinding"}
+{"/procedure_size":21,"/rva":338056,"/size":21,"/vaddr":6442789000,"@id":"tlx::_UndoSolo<<lambda_089337a360e01ae66147e22954d130f5> >::~_UndoSolo<<lambda_089337a360e01ae66147e22954d130f5> >"}

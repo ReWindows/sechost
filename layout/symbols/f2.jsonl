@@ -1,4 +1,13 @@
-{"/procedure_size":336,"/rva":361600,"/size":336,"/vaddr":6442812544,"@id":"AuditLookupCategoryNameW"}
-{"/procedure_size":105,"/rva":292896,"/size":105,"/vaddr":6442743840,"@id":"CapabilityCheckForSingleSessionSku"}
-{"/procedure_size":27,"/rva":400612,"/size":27,"/vaddr":6442851556,"@id":"sub_00061CE4"}
-{"/procedure_size":78,"/rva":403340,"/size":78,"/vaddr":6442854284,"@id":"sub_0006278C"}
+{"/rva":453368,"/size":0,"/vaddr":6442904312,"@id":"??_7?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@6B@"}
+{"/rva":516832,"/size":0,"/vaddr":6442967776,"@id":"??_C@_0BJ@JLKDKHFJ@WilFailureNotifyWatchers@"}
+{"/rva":564240,"/size":0,"/vaddr":6443015184,"@id":"??_C@_17KOANDCPN@?$AAa?$AAc?$AAg@"}
+{"/rva":562280,"/size":0,"/vaddr":6443013224,"@id":"??_C@_19HHIIBINK@?$AAn?$AAa?$AAm?$AAe@"}
+{"/rva":516560,"/size":0,"/vaddr":6442967504,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
+{"/rva":329736,"/size":48,"/vaddr":6442780680,"@id":"?_AllocBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAPEAU?$_HashBucket@U?$pair@$$CBU_GUID@@U1@@utl@@@2@_K@Z"}
+{"/rva":396116,"/size":240,"/vaddr":6442847060,"@id":"?_Reallocate@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAX_K@Z"}
+{"/rva":361616,"/size":352,"/vaddr":6442812560,"@id":"AuditLookupCategoryNameW"}
+{"/rva":292896,"/size":112,"/vaddr":6442743840,"@id":"CapabilityCheckForSingleSessionSku"}
+{"/rva":196996,"/size":848,"/vaddr":6442647940,"@id":"RtlInsertElementGenericTable2"}
+{"/rva":502480,"/size":0,"/vaddr":6442953424,"@id":"__imp_strrchr"}
+{"/rva":572712,"/size":0,"/vaddr":6443023656,"@id":"__real@4024000000000000"}
+{"/rva":505048,"/size":0,"/vaddr":6442955992,"@id":"ntdll_NULL_THUNK_DATA"}

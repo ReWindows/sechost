@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363040,"/size":306,"@id":"AuditSetSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294208,"/size":228,"@id":"SetLocalRpcServerInterfaceSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29164,"/size":25,"@id":"sub_000071EC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145236,"/size":202,"@id":"sub_00023754"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155004,"/size":312,"@id":"sub_00025D7C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188008,"/size":37,"@id":"sub_0002DE68"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376464,"/size":174,"@id":"sub_0005BE90"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390796,"/size":30,"@id":"sub_0005F68C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180112,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363056,"/size":320,"@id":"AuditSetSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444252,"/size":34,"@id":"GetServiceDisplayNameW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294208,"/size":240,"@id":"SetLocalRpcServerInterfaceSecurity"}

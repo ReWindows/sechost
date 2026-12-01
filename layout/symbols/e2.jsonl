@@ -1,4 +1,7 @@
-{"/procedure_size":965,"/rva":13440,"/size":965,"/vaddr":6442464384,"@id":"sub_00003480"}
-{"/procedure_size":116,"/rva":84552,"/size":116,"/vaddr":6442535496,"@id":"sub_00014A48"}
-{"/procedure_size":243,"/rva":186044,"/size":243,"/vaddr":6442636988,"@id":"sub_0002D6BC"}
-{"/procedure_size":31,"/rva":400684,"/size":31,"/vaddr":6442851628,"@id":"sub_00061D2C"}
+{"/rva":454048,"/size":0,"/vaddr":6442904992,"@id":"??_7XmlComment@@6B@"}
+{"/rva":564952,"/size":0,"/vaddr":6443015896,"@id":"??_C@_1CG@BJBKDPAD@?$AAr?$AAo?$AAp?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AAd?$AAe?$AAt?$AAe?$AAc?$AAt@"}
+{"/rva":345160,"/size":788,"/vaddr":6442796104,"@id":"?EtwpProcessBufferStreamTrace@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
+{"/rva":378428,"/size":0,"/vaddr":6442829372,"@id":"?InternalRelease@?$ComPtr@UIMarshal@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":635984,"/size":0,"/vaddr":6443086928,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
+{"/procedure_size":34,"/rva":444848,"/size":34,"/vaddr":6442895792,"@id":"AuditSetSystemPolicy$filt$0"}
+{"/rva":504104,"/size":0,"/vaddr":6442955048,"@id":"__imp_RtlEqualPrefixSid"}

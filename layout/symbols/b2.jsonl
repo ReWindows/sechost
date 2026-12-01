@@ -1,7 +1,9 @@
-{"/procedure_size":275,"/rva":147940,"/size":275,"/vaddr":6442598884,"@id":"sub_000241E4"}
-{"/procedure_size":119,"/rva":176208,"/size":119,"/vaddr":6442627152,"@id":"sub_0002B050"}
-{"/procedure_size":94,"/rva":187852,"/size":94,"/vaddr":6442638796,"@id":"sub_0002DDCC"}
-{"/procedure_size":753,"/rva":391432,"/size":753,"/vaddr":6442842376,"@id":"sub_0005F908"}
-{"/procedure_size":61,"/rva":427640,"/size":61,"/vaddr":6442878584,"@id":"sub_00068678"}
-{"/rva":435280,"/size":22,"/vaddr":6442886224,"@id":"sub_0006A450"}
-{"/procedure_size":40,"/rva":445204,"/size":40,"/vaddr":6442896148,"@id":"sub_0006CB14"}
+{"/rva":564592,"/size":0,"/vaddr":6443015536,"@id":"??_C@_1EO@LLAFPCEC@?$AAe?$AAn?$AAf?$AAo?$AAr?$AAc?$AAe?$AAs?$AAi?$AAg?$AAn?$AAi?$AAn?$AAg?$AAl@"}
+{"/rva":154472,"/size":240,"/vaddr":6442605416,"@id":"?EtwpFreeTraceHandle@@YAK_K@Z"}
+{"/rva":416724,"/size":44,"/vaddr":6442867668,"@id":"?SafeUnknownDecrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
+{"/rva":331288,"/size":252,"/vaddr":6442782232,"@id":"?_Rehash@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA_NE@Z"}
+{"/rva":169004,"/size":52,"/vaddr":6442619948,"@id":"?_Xout_of_range@std@@YAXPEBD@Z"}
+{"/rva":636040,"/size":0,"/vaddr":6443086984,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
+{"/rva":352344,"/size":168,"/vaddr":6442803288,"@id":"LsapCreateNullTerminatedString"}
+{"/procedure_size":34,"/rva":442546,"/size":34,"/vaddr":6442893490,"@id":"OpenSCManagerW$filt$1"}
+{"/rva":570324,"/size":0,"/vaddr":6443021268,"@id":"__DefaultResolveDelayLoadedAPIFlags"}

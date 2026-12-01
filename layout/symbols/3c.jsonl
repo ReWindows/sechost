@@ -1,8 +1,4 @@
-{"/procedure_size":124,"/rva":145444,"/size":124,"/vaddr":6442596388,"@id":"sub_00023824"}
-{"/procedure_size":23,"/rva":172888,"/size":23,"/vaddr":6442623832,"@id":"sub_0002A358"}
-{"/procedure_size":287,"/rva":357628,"/size":287,"/vaddr":6442808572,"@id":"sub_000574FC"}
-{"/procedure_size":46,"/rva":375820,"/size":46,"/vaddr":6442826764,"@id":"sub_0005BC0C"}
-{"/procedure_size":134,"/rva":395036,"/size":134,"/vaddr":6442845980,"@id":"sub_0006071C"}
-{"/procedure_size":68,"/rva":400092,"/size":68,"/vaddr":6442851036,"@id":"sub_00061ADC"}
-{"/procedure_size":96,"/rva":439184,"/size":96,"/vaddr":6442890128,"@id":"sub_0006B390"}
-{"/procedure_size":34,"/rva":442850,"/size":34,"/vaddr":6442893794,"@id":"sub_0006C1E2"}
+{"/rva":319348,"/size":48,"/vaddr":6442770292,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
+{"/rva":416816,"/size":44,"/vaddr":6442867760,"@id":"?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":437672,"/size":152,"/vaddr":6442888616,"@id":"?construct@XmlTagPair@@SAPEAV1@PEAG@Z"}
+{"/rva":359960,"/size":60,"/vaddr":6442810904,"@id":"CredrWriteDomainCredentials"}

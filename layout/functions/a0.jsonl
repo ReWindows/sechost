@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128480,"/size":227,"@id":"EnumerateIdentityProviders"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63728,"/size":19,"@id":"GetOperatorIndexByToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342496,"/size":11,"@id":"StopTraceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159232,"/size":3191,"@id":"TraceSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132320,"/size":59,"@id":"sub_000204E0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190348,"/size":152,"@id":"sub_0002E78C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319052,"/size":21,"@id":"sub_0004DE4C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409148,"/size":67,"@id":"sub_00063E3C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7500,"/size":416,"@id":"??$Write@U?$_tlgWrapSz@G@@U1@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@33333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436752,"/size":64,"@id":"??_EXmlText@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180660,"/size":40,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150892,"/size":360,"@id":"?EtwpCleanupRealTimeState@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128480,"/size":236,"@id":"EnumerateIdentityProviders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63728,"/size":40,"@id":"GetOperatorIndexByToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342512,"/size":32,"@id":"StopTraceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159232,"/size":3200,"@id":"TraceSetInformation"}

@@ -1,4 +1,7 @@
-{"/procedure_size":105,"/rva":134096,"/size":105,"/vaddr":6442585040,"@id":"ControlService"}
-{"/procedure_size":123,"/rva":320256,"/size":123,"/vaddr":6442771200,"@id":"sub_0004E300"}
-{"/procedure_size":68,"/rva":409664,"/size":68,"/vaddr":6442860608,"@id":"sub_00064040"}
-{"/procedure_size":34,"/rva":443386,"/size":34,"/vaddr":6442894330,"@id":"sub_0006C3FA"}
+{"/rva":563080,"/size":0,"/vaddr":6443014024,"@id":"??_C@_1CM@LEMGHGDD@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAE?$AAl?$AAe?$AAm?$AAe@"}
+{"/rva":436688,"/size":64,"/vaddr":6442887632,"@id":"??_GXmlTagPair@@UEAAPEAXI@Z"}
+{"/rva":187456,"/size":28,"/vaddr":6442638400,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":527320,"/size":0,"/vaddr":6442978264,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":134096,"/size":112,"/vaddr":6442585040,"@id":"ControlService"}
+{"/rva":504456,"/size":0,"/vaddr":6442955400,"@id":"__imp_RtlCheckTokenMembership"}
+{"/rva":502704,"/size":0,"/vaddr":6442953648,"@id":"__imp__initterm"}

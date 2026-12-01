@@ -1,2 +1,9 @@
-{"/procedure_size":60,"/rva":25712,"/size":60,"/vaddr":6442476656,"@id":"sub_00006470"}
-{"/rva":186416,"/size":76,"/vaddr":6442637360,"@id":"sub_0002D830"}
+{"/rva":378644,"/size":44,"/vaddr":6442829588,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/rva":517280,"/size":0,"/vaddr":6442968224,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":313264,"/size":120,"/vaddr":6442764208,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/rva":635952,"/size":0,"/vaddr":6443086896,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
+{"/rva":176668,"/size":0,"/vaddr":6442627612,"@id":"IsEtwLogHeapRundownPresent"}
+{"/procedure_size":37,"/rva":292608,"/size":37,"/vaddr":6442743552,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/rva":174750,"/size":12,"/vaddr":6442625694,"@id":"WaitForSingleObject"}
+{"/rva":608528,"/size":0,"/vaddr":6443059472,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":503152,"/size":0,"/vaddr":6442954096,"@id":"__imp_GetCurrentThread"}

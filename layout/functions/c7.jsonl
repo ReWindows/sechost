@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":114240,"/size":1600,"@id":"sub_0001BE40"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181316,"/size":705,"@id":"sub_0002C444"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325664,"/size":233,"@id":"sub_0004F820"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352016,"/size":305,"@id":"sub_00055F10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327396,"/size":140,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416148,"/size":484,"@id":"?RestrictTokenIfElevated@@YAJPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174678,"/size":12,"@id":"CloseHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91488,"/size":326,"@id":"HandleDeviceInterfaceEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442626,"/size":34,"@id":"I_ScValidatePnPService$filt$0"}

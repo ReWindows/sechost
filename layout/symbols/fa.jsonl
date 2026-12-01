@@ -1,6 +1,7 @@
-{"/procedure_size":61,"/rva":12112,"/size":61,"/vaddr":6442463056,"@id":"sub_00002F50"}
-{"/procedure_size":200,"/rva":327908,"/size":200,"/vaddr":6442778852,"@id":"sub_000500E4"}
-{"/procedure_size":1375,"/rva":428700,"/size":1375,"/vaddr":6442879644,"@id":"sub_00068A9C"}
-{"/procedure_size":112,"/rva":434352,"/size":112,"/vaddr":6442885296,"@id":"sub_0006A0B0"}
-{"/rva":437952,"/size":6,"/vaddr":6442888896,"@id":"sub_0006AEC0"}
-{"/procedure_size":40,"/rva":445124,"/size":40,"/vaddr":6442896068,"@id":"sub_0006CAC4"}
+{"/rva":570568,"/size":0,"/vaddr":6443021512,"@id":"??_C@_0DO@MEAMCLPB@Microsoft?5LSAD?5encryption?5key?5A@"}
+{"/rva":12112,"/size":80,"/vaddr":6442463056,"@id":"??_U@YAPEAX_KUzerofill_t@@@Z"}
+{"/rva":325904,"/size":56,"/vaddr":6442776848,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/rva":130204,"/size":156,"/vaddr":6442581148,"@id":"?ScGetDispatchEntry@@YAKPEAPEAU_INTERNAL_DISPATCH_ENTRY@@PEAG@Z"}
+{"/rva":435480,"/size":68,"/vaddr":6442886424,"@id":"?setCur@XmlParserState@@QEAAXPEAVXmlNode@@@Z"}
+{"/rva":174702,"/size":12,"/vaddr":6442625646,"@id":"HeapAlloc"}
+{"/procedure_size":34,"/rva":442960,"/size":34,"/vaddr":6442893904,"@id":"QueryServiceConfig2W$filt$0"}

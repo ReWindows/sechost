@@ -1,5 +1,9 @@
-{"/procedure_size":34,"/rva":25672,"/size":34,"/vaddr":6442476616,"@id":"sub_00006448"}
-{"/procedure_size":103,"/rva":338736,"/size":103,"/vaddr":6442789680,"@id":"sub_00052B30"}
-{"/procedure_size":166,"/rva":390892,"/size":166,"/vaddr":6442841836,"@id":"sub_0005F6EC"}
-{"/procedure_size":159,"/rva":411080,"/size":159,"/vaddr":6442862024,"@id":"sub_000645C8"}
-{"/procedure_size":212,"/rva":440448,"/size":212,"/vaddr":6442891392,"@id":"sub_0006B880"}
+{"/rva":436012,"/size":56,"/vaddr":6442886956,"@id":"??1XmlNodeSet@@EEAA@XZ"}
+{"/rva":91052,"/size":88,"/vaddr":6442541996,"@id":"?EtwpFixupLoggerStrings@@YAXPEAU_WMI_LOGGER_INFORMATION@@@Z"}
+{"/rva":419544,"/size":224,"/vaddr":6442870488,"@id":"?ScFreeTriggerInfo@@YAXPEAPEAU_SERVICE_TRIGGER_INFO@@@Z"}
+{"/rva":396024,"/size":0,"/vaddr":6442846968,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@0_K@Z"}
+{"/rva":437120,"/size":100,"/vaddr":6442888064,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNodeSet@@@Z"}
+{"/rva":509160,"/size":0,"/vaddr":6442960104,"@id":"ModBoundGuid"}
+{"/rva":502760,"/size":0,"/vaddr":6442953704,"@id":"__imp_OutputDebugStringW"}
+{"/procedure_size":16,"/rva":170160,"/size":16,"/vaddr":6442621104,"@id":"tlx::make_undo<<lambda_fecc74ac59a942a665e6d8ac6a25ab36> >"}
+{"/procedure_size":95,"/rva":8864,"/size":95,"/vaddr":6442459808,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

@@ -1,8 +1,5 @@
 {"@id":"AuditQueryPerUserPolicy","symbol_ids":["AuditQueryPerUserPolicy"]}
+{"@id":"CredpConvertCredentials","symbol_ids":["CredpConvertCredentials"]}
 {"@id":"DecodeAttributeName","symbol_ids":["DecodeAttributeName"]}
 {"@id":"LocalRpcBindingCreateWithSecurity","symbol_ids":["LocalRpcBindingCreateWithSecurity"]}
-{"@id":"sub_0002939C","symbol_ids":["sub_0002939C"]}
-{"@id":"sub_000294CC","symbol_ids":["sub_000294CC"]}
-{"@id":"sub_00051040","symbol_ids":["sub_00051040"]}
-{"@id":"sub_0005276C","symbol_ids":["sub_0005276C"]}
-{"@id":"sub_0006C1BA","symbol_ids":["sub_0006C1BA"]}
+{"@id":"LsapCreateNullTerminatedServerName","symbol_ids":["LsapCreateNullTerminatedServerName"]}

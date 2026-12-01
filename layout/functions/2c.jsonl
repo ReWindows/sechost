@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96752,"/size":23,"@id":"I_QueryTagInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306800,"/size":144,"@id":"QueryServiceDynamicInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118152,"/size":326,"@id":"sub_0001CD88"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174068,"/size":257,"@id":"sub_0002A7F4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195496,"/size":555,"@id":"sub_0002FBA8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332080,"/size":23,"@id":"sub_00051130"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338260,"/size":132,"@id":"sub_00052954"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400984,"/size":212,"@id":"??A?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAAAEAEAEB_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136136,"/size":240,"@id":"?EtwpValidateTraceProperties@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAKPEAPEAU_EVENT_FILTER_DESCRIPTOR@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418520,"/size":108,"@id":"?LogDeleteContainerError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183376,"/size":804,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7W4FailureFlags@2@PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328736,"/size":164,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187440,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63768,"/size":432,"@id":"GetOperatorIndexByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96752,"/size":112,"@id":"I_QueryTagInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306800,"/size":160,"@id":"QueryServiceDynamicInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124368,"/size":200,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
