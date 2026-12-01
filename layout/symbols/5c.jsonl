@@ -1,9 +1,9 @@
 {"/rva":127664,"/size":20,"/vaddr":6442578608,"@id":"??0?$TraceLoggingActivity@$1?g_hEtwUmDiagnosticProvider@@3QEBU_tlgProvider_t@@EB$0BA@$04U_TlgReflectorTag_Param0IsHProvider@@@@QEAA@XZ"}
-{"/rva":531416,"/size":0,"/vaddr":6442982360,"@id":"??_C@_1CG@DCACNGF@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAM?$AAu?$AAt?$AAe?$AAx@"}
-{"/rva":583816,"/size":0,"/vaddr":6443034760,"@id":"??_C@_1DC@GBBBEHPH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAO?$AAp?$AAe?$AAn?$AAP?$AAr?$AAo?$AAc?$AAe@"}
+{"/rva":531576,"/size":0,"/vaddr":6442982520,"@id":"??_C@_1CG@DCACNGF@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAM?$AAu?$AAt?$AAe?$AAx@"}
+{"/rva":584088,"/size":0,"/vaddr":6443035032,"@id":"??_C@_1DC@GBBBEHPH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAO?$AAp?$AAe?$AAn?$AAP?$AAr?$AAo?$AAc?$AAe@"}
 {"/rva":59076,"/size":76,"/vaddr":6442510020,"@id":"?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z"}
-{"/rva":453432,"/size":124,"/vaddr":6442904376,"@id":"?construct@XmlDocument@@SAPEAV1@XZ"}
+{"/rva":452056,"/size":124,"/vaddr":6442903000,"@id":"?construct@XmlDocument@@SAPEAV1@XZ"}
 {"/rva":652088,"/size":0,"/vaddr":6443103032,"@id":"?g_moduleFailureReportFlags@wil@@3W4WilFailureReportFlags@@A"}
-{"/rva":379760,"/size":80,"/vaddr":6442830704,"@id":"AuditSetSystemPolicy"}
-{"/rva":521184,"/size":0,"/vaddr":6442972128,"@id":"__imp_EtwpGetCpuSpeed"}
-{"/rva":520752,"/size":0,"/vaddr":6442971696,"@id":"__imp_RtlDeleteCriticalSection"}
+{"/rva":378384,"/size":80,"/vaddr":6442829328,"@id":"AuditSetSystemPolicy"}
+{"/rva":521336,"/size":0,"/vaddr":6442972280,"@id":"__imp_EtwpGetCpuSpeed"}
+{"/rva":520904,"/size":0,"/vaddr":6442971848,"@id":"__imp_RtlDeleteCriticalSection"}

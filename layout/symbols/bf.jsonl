@@ -1,15 +1,15 @@
 {"/rva":11008,"/size":32,"/vaddr":6442461952,"@id":"??0_TRACE_STREAM_CONTEXT@@QEAA@XZ"}
-{"/rva":580008,"/size":0,"/vaddr":6443030952,"@id":"??_C@_1BO@JJEBCPAG@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAR?$AAo?$AAo?$AAt@"}
-{"/rva":443472,"/size":64,"/vaddr":6442894416,"@id":"??_GXmlParserState@@MEAAPEAXI@Z"}
-{"/rva":443536,"/size":56,"/vaddr":6442894480,"@id":"??_GXmlStreamProcessor@@MEAAPEAXI@Z"}
-{"/rva":428768,"/size":548,"/vaddr":6442879712,"@id":"?CreateRacProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/rva":580280,"/size":0,"/vaddr":6443031224,"@id":"??_C@_1BO@JJEBCPAG@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAR?$AAo?$AAo?$AAt@"}
+{"/rva":442096,"/size":64,"/vaddr":6442893040,"@id":"??_GXmlParserState@@MEAAPEAXI@Z"}
+{"/rva":442160,"/size":56,"/vaddr":6442893104,"@id":"??_GXmlStreamProcessor@@MEAAPEAXI@Z"}
+{"/rva":427392,"/size":548,"/vaddr":6442878336,"@id":"?CreateRacProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":175024,"/size":20,"/vaddr":6442625968,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/rva":342648,"/size":200,"/vaddr":6442793592,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/rva":431664,"/size":96,"/vaddr":6442882608,"@id":"?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
+{"/rva":430288,"/size":96,"/vaddr":6442881232,"@id":"?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z"}
 {"/rva":640912,"/size":0,"/vaddr":6443091856,"@id":"?g_SccNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/rva":453840,"/size":16,"/vaddr":6442904784,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/rva":452464,"/size":16,"/vaddr":6442903408,"@id":"?getType@XmlDocument@@UEAA?AW4_XML_TYPE@@XZ"}
 {"/rva":146544,"/size":172,"/vaddr":6442597488,"@id":"I_ScUnregisterDeviceNotification"}
-{"/rva":530712,"/size":0,"/vaddr":6442981656,"@id":"IptGuid"}
-{"/rva":653432,"/size":0,"/vaddr":6443104376,"@id":"LpacServicesManagementCapabilitySid"}
-{"/procedure_size":34,"/rva":460379,"/size":34,"/vaddr":6442911323,"@id":"`ScGetNotifyThread'::`1'::filt$0"}
-{"/procedure_size":12,"/rva":461264,"/size":12,"/vaddr":6442912208,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}
+{"/rva":530872,"/size":0,"/vaddr":6442981816,"@id":"IptGuid"}
+{"/rva":653448,"/size":0,"/vaddr":6443104392,"@id":"LpacServicesManagementCapabilitySid"}
+{"/procedure_size":34,"/rva":459003,"/size":34,"/vaddr":6442909947,"@id":"`ScGetNotifyThread'::`1'::filt$0"}
+{"/procedure_size":12,"/rva":459888,"/size":12,"/vaddr":6442910832,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

@@ -1,6 +1,6 @@
-{"/rva":588920,"/size":0,"/vaddr":6443039864,"@id":"??_C@_1DA@FFJPCCBA@?$AAc?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?5?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn@"}
-{"/rva":355612,"/size":316,"/vaddr":6442806556,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
-{"/rva":378704,"/size":112,"/vaddr":6442829648,"@id":"AuditQueryGlobalSaclW"}
+{"/rva":589192,"/size":0,"/vaddr":6443040136,"@id":"??_C@_1DA@FFJPCCBA@?$AAc?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?5?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn@"}
+{"/rva":354244,"/size":316,"/vaddr":6442805188,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/rva":377328,"/size":112,"/vaddr":6442828272,"@id":"AuditQueryGlobalSaclW"}
 {"/rva":154448,"/size":32,"/vaddr":6442605392,"@id":"BuildSecurityDescriptorForSharingAccess"}
 {"/rva":51520,"/size":736,"/vaddr":6442502464,"@id":"I_ScQueryServiceTagInfo"}
 {"/rva":186320,"/size":444,"/vaddr":6442637264,"@id":"LsaLookupClientInsertCacheEntry"}
@@ -9,8 +9,8 @@
 {"/rva":182452,"/size":552,"/vaddr":6442633396,"@id":"SecpLoadIdpCache"}
 {"/rva":651856,"/size":0,"/vaddr":6443102800,"@id":"__hmod__api_ms_win_core_winrt_l1_1_0_dll"}
 {"/rva":676376,"/size":0,"/vaddr":6443127320,"@id":"__imp_BCryptDecrypt"}
-{"/rva":521136,"/size":0,"/vaddr":6442972080,"@id":"__imp_EtwEnumerateProcessRegGuids"}
-{"/rva":519584,"/size":0,"/vaddr":6442970528,"@id":"__imp_OpenThreadToken"}
+{"/rva":521288,"/size":0,"/vaddr":6442972232,"@id":"__imp_EtwEnumerateProcessRegGuids"}
+{"/rva":519728,"/size":0,"/vaddr":6442970672,"@id":"__imp_OpenThreadToken"}
 {"/rva":170413,"/size":18,"/vaddr":6442621357,"@id":"__imp_load_UuidCreate"}
-{"/procedure_size":34,"/rva":458296,"/size":34,"/vaddr":6442909240,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":456920,"/size":34,"/vaddr":6442907864,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
 {"/rva":676192,"/size":0,"/vaddr":6443127136,"@id":"USERENV_NULL_THUNK_DATA_DLA"}
