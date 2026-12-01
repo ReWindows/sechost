@@ -1,0 +1,11 @@
+{"/procedure_size":28,"/rva":201100,"/size":28,"/vaddr":6442652044,"@id":"AuditEnumerateSubCategories$filt$0"}
+{"/rva":50080,"/size":36,"/vaddr":6442501024,"@id":"BaseSetLastNTError"}
+{"/rva":205680,"/size":75,"/vaddr":6442656624,"@id":"CredProfileLoaded"}
+{"/rva":206496,"/size":283,"/vaddr":6442657440,"@id":"CredReadDomainCredentialsA"}
+{"/procedure_size":53,"/rva":12160,"/size":53,"/vaddr":6442463104,"@id":"DeferredUnregisterCallback"}
+{"/rva":184224,"/size":1148,"/vaddr":6442635168,"@id":"EtwpGetLogicalDiskRecord"}
+{"/rva":80528,"/size":88,"/vaddr":6442531472,"@id":"LsaLookupClientDeleteSidCache"}
+{"/rva":24704,"/size":704,"/vaddr":6442475648,"@id":"QueryLocalUserServiceName"}
+{"/rva":214720,"/size":0,"/vaddr":6442665664,"@id":"__imp_DbgPrintEx"}
+{"/rva":214376,"/size":0,"/vaddr":6442665320,"@id":"__imp_IsWow64Process"}
+{"/rva":298904,"/size":0,"/vaddr":6442749848,"@id":"__pfnDliFailureHook2"}

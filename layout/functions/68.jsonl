@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":204064,"/size":284,"@id":"CredEnumerateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208384,"/size":112,"@id":"CredMarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52244,"/size":604,"@id":"GetNormalizedObjectPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196848,"/size":514,"@id":"LsaICLookupSidsWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80420,"/size":108,"@id":"LsaLookupClientInitializeSidCacheLock"}

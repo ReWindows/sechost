@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":203818,"/size":28,"@id":"CredBackupCredentials$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99500,"/size":112,"@id":"GetCurrentProcessAppUserSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44080,"/size":1100,"@id":"LocalpConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147592,"/size":88,"@id":"LsaLookupClientFreeTranslatedSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148148,"/size":72,"@id":"LsaLookupClientInitializeReferencedDomains"}

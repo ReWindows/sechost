@@ -1,0 +1,12 @@
+{"/rva":298824,"/size":0,"/vaddr":6442749768,"@id":"??_C@_1O@CJFJGHLH@?$AAl?$AAs?$AAa?$AAr?$AAp?$AAc?$AA?$AA@"}
+{"/rva":18404,"/size":0,"/vaddr":6442469348,"@id":"?ScDispatcherLoop@@YAXPEAPEAX@Z"}
+{"/rva":30780,"/size":88,"/vaddr":6442481724,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/rva":183648,"/size":196,"/vaddr":6442634592,"@id":"EtwpDeliverEventsLostEvent"}
+{"/rva":76380,"/size":44,"/vaddr":6442527324,"@id":"EtwpHeapDestroy"}
+{"/rva":75196,"/size":140,"/vaddr":6442526140,"@id":"EtwpHeapPush"}
+{"/rva":188928,"/size":408,"/vaddr":6442639872,"@id":"EtwpHeapRunDown"}
+{"/rva":149144,"/size":196,"/vaddr":6442600088,"@id":"LsaLookupClientIsWellKnownSid"}
+{"/rva":198684,"/size":319,"/vaddr":6442649628,"@id":"LsaRetrievePrivateData_Old"}
+{"/rva":5496,"/size":144,"/vaddr":6442456440,"@id":"LsapStorePrivateData2"}
+{"/procedure_size":28,"/rva":110136,"/size":28,"/vaddr":6442561080,"@id":"QueryServiceStatusEx$filt$0"}
+{"/rva":108656,"/size":32,"/vaddr":6442559600,"@id":"_guard_dispatch_icall_nop"}
