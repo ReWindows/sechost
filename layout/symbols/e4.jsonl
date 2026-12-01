@@ -4,8 +4,8 @@
 {"/rva":161392,"/size":80,"/vaddr":6442612336,"@id":"CredpDecodeCredential"}
 {"/rva":81764,"/size":76,"/vaddr":6442532708,"@id":"LocalConvertStringSidToSid"}
 {"/rva":166920,"/size":120,"/vaddr":6442617864,"@id":"RtlStringCbCatW"}
-{"/rva":659752,"/size":0,"/vaddr":6443110696,"@id":"__imp_RpcServerInqCallAttributesA"}
-{"/rva":509816,"/size":0,"/vaddr":6442960760,"@id":"__imp__onexit"}
+{"/rva":663848,"/size":0,"/vaddr":6443114792,"@id":"__imp_RpcServerInqCallAttributesA"}
+{"/rva":510920,"/size":0,"/vaddr":6442961864,"@id":"__imp__onexit"}
 {"/rva":172417,"/size":139,"/vaddr":6442623361,"@id":"__imp_load_RoActivateInstance"}
-{"/rva":509904,"/size":0,"/vaddr":6442960848,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":510096,"/size":0,"/vaddr":6442961040,"@id":"api-ms-win-core-io-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":511008,"/size":0,"/vaddr":6442961952,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":511200,"/size":0,"/vaddr":6442962144,"@id":"api-ms-win-core-io-l1-1-0_NULL_THUNK_DATA"}

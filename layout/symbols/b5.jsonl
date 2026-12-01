@@ -1,4 +1,4 @@
-{"/rva":571184,"/size":0,"/vaddr":6443022128,"@id":"??_C@_1CA@OPLIMBGJ@?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn?$AAf?$AAl?$AAo?$AAw?$AAg?$AAu?$AAa?$AAr?$AAd@"}
+{"/rva":572960,"/size":0,"/vaddr":6443023904,"@id":"??_C@_1CA@OPLIMBGJ@?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn?$AAf?$AAl?$AAo?$AAw?$AAg?$AAu?$AAa?$AAr?$AAd@"}
 {"/rva":417468,"/size":168,"/vaddr":6442868412,"@id":"?CreateIsolationContainerInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
 {"/rva":36440,"/size":196,"/vaddr":6442487384,"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"}
 {"/rva":100800,"/size":416,"/vaddr":6442551744,"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"}
@@ -7,11 +7,11 @@
 {"/rva":436124,"/size":512,"/vaddr":6442887068,"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
 {"/procedure_size":40,"/rva":450467,"/size":40,"/vaddr":6442901411,"@id":"ChangeServiceConfigA$filt$0"}
 {"/rva":302896,"/size":960,"/vaddr":6442753840,"@id":"CreateServiceW"}
-{"/rva":520952,"/size":0,"/vaddr":6442971896,"@id":"FileIoGuid"}
-{"/rva":520872,"/size":0,"/vaddr":6442971816,"@id":"LegalAttributeChar"}
+{"/rva":522056,"/size":0,"/vaddr":6442973000,"@id":"FileIoGuid"}
+{"/rva":521976,"/size":0,"/vaddr":6442972920,"@id":"LegalAttributeChar"}
 {"/rva":355952,"/size":160,"/vaddr":6442806896,"@id":"LsaRemoveAccountRights"}
 {"/rva":308288,"/size":112,"/vaddr":6442759232,"@id":"ReparseServiceConfig"}
-{"/rva":614704,"/size":0,"/vaddr":6443065648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
-{"/rva":511928,"/size":0,"/vaddr":6442962872,"@id":"__imp_RtlGetNativeSystemInformation"}
-{"/rva":511944,"/size":0,"/vaddr":6442962888,"@id":"__imp_RtlInterlockedSetBitRun"}
-{"/rva":511128,"/size":0,"/vaddr":6442962072,"@id":"__imp_RtlUnicodeStringToAnsiString"}
+{"/rva":616368,"/size":0,"/vaddr":6443067312,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":513032,"/size":0,"/vaddr":6442963976,"@id":"__imp_RtlGetNativeSystemInformation"}
+{"/rva":513048,"/size":0,"/vaddr":6442963992,"@id":"__imp_RtlInterlockedSetBitRun"}
+{"/rva":512232,"/size":0,"/vaddr":6442963176,"@id":"__imp_RtlUnicodeStringToAnsiString"}

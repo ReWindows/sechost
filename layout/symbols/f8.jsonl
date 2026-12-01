@@ -1,5 +1,5 @@
 {"/rva":147512,"/size":0,"/vaddr":6442598456,"@id":"??$_Fill@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@std@@V12@@std@@YAXPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@0@0AEBV10@@Z"}
-{"/rva":520432,"/size":0,"/vaddr":6442971376,"@id":"??_C@_1HE@EPADLGDB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":521536,"/size":0,"/vaddr":6442972480,"@id":"??_C@_1HE@EPADLGDB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":154576,"/size":296,"/vaddr":6442605520,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@K@Z"}
 {"/rva":34864,"/size":320,"/vaddr":6442485808,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":404556,"/size":124,"/vaddr":6442855500,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
@@ -7,5 +7,5 @@
 {"/rva":185316,"/size":168,"/vaddr":6442636260,"@id":"LsaLookupClientFindCacheEntryBySid"}
 {"/rva":186352,"/size":112,"/vaddr":6442637296,"@id":"LsaLookupClientGenericTable2Compare"}
 {"/rva":326992,"/size":32,"/vaddr":6442777936,"@id":"OpenTraceFromRealTimeLogger"}
-{"/rva":510064,"/size":0,"/vaddr":6442961008,"@id":"__imp_LocalFree"}
-{"/rva":510728,"/size":0,"/vaddr":6442961672,"@id":"__imp_Sleep"}
+{"/rva":511168,"/size":0,"/vaddr":6442962112,"@id":"__imp_LocalFree"}
+{"/rva":511832,"/size":0,"/vaddr":6442962776,"@id":"__imp_Sleep"}
