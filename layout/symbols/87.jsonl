@@ -1,11 +1,11 @@
-{"/rva":410308,"/size":288,"/vaddr":6442861252,"@id":"??$_Insert@AEBU?$pair@$$CB_KE@std@@U_Nil@2@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@_N@1@AEBU?$pair@$$CB_KE@1@U_Nil@1@@Z"}
+{"/rva":410724,"/size":288,"/vaddr":6442861668,"@id":"??$_Insert@AEBU?$pair@$$CB_KE@std@@U_Nil@2@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@_N@1@AEBU?$pair@$$CB_KE@1@U_Nil@1@@Z"}
 {"/rva":155340,"/size":32,"/vaddr":6442606284,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":175060,"/size":132,"/vaddr":6442626004,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":465632,"/size":0,"/vaddr":6442916576,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@@"}
 {"/rva":525072,"/size":0,"/vaddr":6442976016,"@id":"??_C@_1BE@EKOFFKD@?$AAM?$AAe?$AAm?$AAb?$AAe?$AAr?$AA_?$AAo?$AAf@"}
 {"/rva":574008,"/size":0,"/vaddr":6443024952,"@id":"??_C@_1CC@LGONCKAH@?$AAc?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAf?$AAl?$AAo?$AAw?$AAg?$AAu?$AAa?$AAr@"}
 {"/rva":644424,"/size":0,"/vaddr":6443095368,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
-{"/procedure_size":34,"/rva":455533,"/size":34,"/vaddr":6442906477,"@id":"LsaStorePrivateData_Old$filt$0"}
+{"/procedure_size":34,"/rva":455949,"/size":34,"/vaddr":6442906893,"@id":"LsaStorePrivateData_Old$filt$0"}
 {"/rva":515264,"/size":0,"/vaddr":6442966208,"@id":"__imp_NtAllocateVirtualMemoryEx"}
 {"/rva":171187,"/size":18,"/vaddr":6442622131,"@id":"__imp_load_I_RpcExceptionFilter"}
-{"/procedure_size":81,"/rva":452336,"/size":81,"/vaddr":6442903280,"@id":"`EtwpDoBufferCallback'::`1'::filt$0"}
+{"/procedure_size":81,"/rva":452752,"/size":81,"/vaddr":6442903696,"@id":"`EtwpDoBufferCallback'::`1'::filt$0"}

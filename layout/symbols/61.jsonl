@@ -3,7 +3,7 @@
 {"/rva":176484,"/size":268,"/vaddr":6442627428,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
 {"/rva":111968,"/size":256,"/vaddr":6442562912,"@id":"CredReadW"}
 {"/rva":170886,"/size":12,"/vaddr":6442621830,"@id":"RtlUnhandledExceptionFilter"}
-{"/rva":606680,"/size":0,"/vaddr":6443057624,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_identity_l1_2_0_dll"}
+{"/rva":606712,"/size":0,"/vaddr":6443057656,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_identity_l1_2_0_dll"}
 {"/rva":514824,"/size":0,"/vaddr":6442965768,"@id":"__imp_NtOpenProcessTokenEx"}
 {"/rva":513920,"/size":0,"/vaddr":6442964864,"@id":"__imp_ReleaseSRWLockShared"}
 {"/rva":514616,"/size":0,"/vaddr":6442965560,"@id":"__imp_RtlInitializeSid"}

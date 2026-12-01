@@ -1,11 +1,11 @@
 {"/rva":164128,"/size":104,"/vaddr":6442615072,"@id":"??$ReportFailure_HrMsg@$02@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
 {"/rva":579152,"/size":0,"/vaddr":6443030096,"@id":"??_C@_1EA@OFJHOIGH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi@"}
 {"/rva":179496,"/size":192,"/vaddr":6442630440,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/rva":373856,"/size":96,"/vaddr":6442824800,"@id":"AuditSetPerUserPolicy"}
-{"/procedure_size":34,"/rva":454883,"/size":34,"/vaddr":6442905827,"@id":"CredWriteA$filt$0"}
+{"/rva":374272,"/size":96,"/vaddr":6442825216,"@id":"AuditSetPerUserPolicy"}
+{"/procedure_size":34,"/rva":455299,"/size":34,"/vaddr":6442906243,"@id":"CredWriteA$filt$0"}
 {"/rva":644548,"/size":0,"/vaddr":6443095492,"@id":"LsaLookupClientSidCacheEnabled"}
 {"/rva":65408,"/size":412,"/vaddr":6442516352,"@id":"SetServiceStatus"}
-{"/rva":618208,"/size":0,"/vaddr":6443069152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":618280,"/size":0,"/vaddr":6443069224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":515352,"/size":0,"/vaddr":6442966296,"@id":"__imp_NtSetEvent"}
 {"/rva":515032,"/size":0,"/vaddr":6442965976,"@id":"__imp_RtlAcquireSRWLockShared"}
 {"/rva":172621,"/size":0,"/vaddr":6442623565,"@id":"__tailMerge_api_ms_win_security_base_private_l1_1_1_dll"}

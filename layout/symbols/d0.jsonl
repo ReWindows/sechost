@@ -2,12 +2,12 @@
 {"/rva":526000,"/size":0,"/vaddr":6442976944,"@id":"??_C@_0BB@JGGOGLEG@0123456789ABCDEF@"}
 {"/rva":530992,"/size":0,"/vaddr":6442981936,"@id":"??_C@_1M@OEKLHGCN@?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
 {"/rva":12848,"/size":624,"/vaddr":6442463792,"@id":"?EtwpAddFileStream@@YAKPEAU_TRACE_STREAM_HEAP@@PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":356720,"/size":80,"/vaddr":6442807664,"@id":"?EtwpDecompressBuffer@@YAKPEAU_TRACELOG_CONTEXT@@PEAEK1KPEAK@Z"}
+{"/rva":357136,"/size":80,"/vaddr":6442808080,"@id":"?EtwpDecompressBuffer@@YAKPEAU_TRACELOG_CONTEXT@@PEAEK1KPEAK@Z"}
 {"/rva":14208,"/size":1916,"/vaddr":6442465152,"@id":"?EtwpProcessTraceLog@@YAKPEAPEAU_TRACELOG_CONTEXT@@K_J1@Z"}
 {"/rva":181240,"/size":76,"/vaddr":6442632184,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":168424,"/size":60,"/vaddr":6442619368,"@id":"?_Xlength_error@std@@YAXPEBD@Z"}
 {"/rva":511536,"/size":0,"/vaddr":6442962480,"@id":"?s_xmlElementTypes@TelemetryHelper@IsolationPolicy@@0PAPEBGA"}
-{"/rva":427968,"/size":500,"/vaddr":6442878912,"@id":"DeleteIsolationContainer"}
+{"/rva":428384,"/size":500,"/vaddr":6442879328,"@id":"DeleteIsolationContainer"}
 {"/procedure_size":220,"/rva":311068,"/size":220,"/vaddr":6442762012,"@id":"HandleDeviceInstanceEvents"}
 {"/procedure_size":185,"/rva":295124,"/size":185,"/vaddr":6442746068,"@id":"RtlStringExHandleOtherFlagsW"}
 {"/rva":171415,"/size":18,"/vaddr":6442622359,"@id":"__imp_load_RpcBindingSetAuthInfoExW"}

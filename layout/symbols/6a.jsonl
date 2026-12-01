@@ -1,10 +1,10 @@
 {"/rva":165316,"/size":120,"/vaddr":6442616260,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/rva":389572,"/size":44,"/vaddr":6442840516,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/rva":389988,"/size":44,"/vaddr":6442840932,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
 {"/rva":527792,"/size":0,"/vaddr":6442978736,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":316724,"/size":120,"/vaddr":6442767668,"@id":"?ScInitializeNotify@@YAKXZ"}
 {"/rva":644152,"/size":0,"/vaddr":6443095096,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
 {"/rva":172924,"/size":0,"/vaddr":6442623868,"@id":"IsEtwLogHeapRundownPresent"}
 {"/procedure_size":37,"/rva":295080,"/size":37,"/vaddr":6442746024,"@id":"RtlStringExHandleFillBehindNullW"}
 {"/rva":171006,"/size":12,"/vaddr":6442621950,"@id":"WaitForSingleObject"}
-{"/rva":618088,"/size":0,"/vaddr":6443069032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":618160,"/size":0,"/vaddr":6443069104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":513688,"/size":0,"/vaddr":6442964632,"@id":"__imp_GetCurrentThread"}

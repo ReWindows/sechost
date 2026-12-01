@@ -197,6 +197,7 @@ extern "C" {
 // Export: QueryAllTracesA (ABI unverified)
 // Export: StartTraceA (ABI unverified)
 // Export: StopTraceW (ABI unverified)
+// Export: TraceConfigureLastBranchRecord (ABI unverified)
 // Export: TraceSetInformation (ABI unverified)
 // Export: LsaAddAccountRights (ABI unverified)
 // Export: LsaEnumerateAccountRights (ABI unverified)

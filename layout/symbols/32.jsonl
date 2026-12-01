@@ -3,10 +3,10 @@
 {"/rva":150400,"/size":232,"/vaddr":6442601344,"@id":"?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z"}
 {"/rva":335048,"/size":48,"/vaddr":6442785992,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/rva":537920,"/size":0,"/vaddr":6442988864,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_3@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/procedure_size":34,"/rva":452512,"/size":34,"/vaddr":6442903456,"@id":"CloseServiceHandle$filt$0"}
-{"/rva":374928,"/size":384,"/vaddr":6442825872,"@id":"CredBackupCredentials"}
+{"/procedure_size":34,"/rva":452928,"/size":34,"/vaddr":6442903872,"@id":"CloseServiceHandle$filt$0"}
+{"/rva":375344,"/size":384,"/vaddr":6442826288,"@id":"CredBackupCredentials"}
 {"/rva":305040,"/size":128,"/vaddr":6442755984,"@id":"GetSharedServiceDirectory"}
-{"/procedure_size":34,"/rva":455335,"/size":34,"/vaddr":6442906279,"@id":"QueryServiceConfigA$filt$1"}
+{"/procedure_size":34,"/rva":455751,"/size":34,"/vaddr":6442906695,"@id":"QueryServiceConfigA$filt$1"}
 {"/rva":57600,"/size":464,"/vaddr":6442508544,"@id":"QueryUserServiceName"}
 {"/rva":170850,"/size":12,"/vaddr":6442621794,"@id":"RtlCaptureContext"}
 {"/rva":194688,"/size":624,"/vaddr":6442645632,"@id":"SddlAddAccessFilterAce"}

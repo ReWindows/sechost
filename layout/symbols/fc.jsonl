@@ -3,10 +3,10 @@
 {"/rva":530640,"/size":0,"/vaddr":6442981584,"@id":"??_C@_15JCPNBDBO@?$AAS?$AAW@"}
 {"/rva":572144,"/size":0,"/vaddr":6443023088,"@id":"??_C@_1CI@IBJFBAMH@?$AAc?$AAo?$AAn?$AAs?$AAu?$AAm?$AAe?$AAs?$AA?2?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi@"}
 {"/rva":28944,"/size":476,"/vaddr":6442479888,"@id":"?EtwpGetNextEvent@@YAEPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@PEAKPEAU_ETW_EVENT_INFO@@@Z"}
-{"/rva":405500,"/size":424,"/vaddr":6442856444,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
+{"/rva":405916,"/size":424,"/vaddr":6442856860,"@id":"?GetPackageCapabilitySid@IsolationContainer@@AEBA_NPEAPEAX@Z"}
 {"/rva":537888,"/size":0,"/vaddr":6442988832,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_FOR_SRUM@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":447312,"/size":256,"/vaddr":6442898256,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
-{"/rva":438456,"/size":140,"/vaddr":6442889400,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
-{"/rva":374352,"/size":244,"/vaddr":6442825296,"@id":"AuditpQueryGlobalSacl"}
+{"/rva":447728,"/size":256,"/vaddr":6442898672,"@id":"?addContents@XmlTagPair@@UEAAHPEAVXmlNode@@@Z"}
+{"/rva":438872,"/size":140,"/vaddr":6442889816,"@id":"?construct@XmlInputBuffer@@SAPEAV1@XZ"}
+{"/rva":374768,"/size":244,"/vaddr":6442825712,"@id":"AuditpQueryGlobalSacl"}
 {"/procedure_size":350,"/rva":125392,"/size":350,"/vaddr":6442576336,"@id":"ScNotifyServiceStatusChangeCallback"}
 {"/rva":663928,"/size":0,"/vaddr":6443114872,"@id":"__imp_CoWaitForMultipleHandles"}

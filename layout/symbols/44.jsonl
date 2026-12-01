@@ -4,7 +4,9 @@
 {"/rva":51488,"/size":708,"/vaddr":6442502432,"@id":"?EtwpCheckForEnoughFreeSpace@@YAKPEBGKKKK@Z"}
 {"/rva":22816,"/size":444,"/vaddr":6442473760,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":29488,"/size":368,"/vaddr":6442480432,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
-{"/rva":386656,"/size":0,"/vaddr":6442837600,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
+{"/rva":387072,"/size":0,"/vaddr":6442838016,"@id":"?SetBkMode@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@H@Z"}
+{"/rva":630784,"/size":0,"/vaddr":6443081728,"@id":"?g_FuncAddress@WARBIRD@@3PAPEAXA"}
+{"/rva":387072,"/size":0,"/vaddr":6442838016,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
 {"/rva":514888,"/size":0,"/vaddr":6442965832,"@id":"__imp_NtOpenKey"}
 {"/rva":514976,"/size":0,"/vaddr":6442965920,"@id":"__imp_NtSetInformationThread"}
 {"/rva":526224,"/size":0,"/vaddr":6442977168,"@id":"__sz_USERENV_dll"}

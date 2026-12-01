@@ -1,11 +1,12 @@
 {"/rva":524156,"/size":0,"/vaddr":6442975100,"@id":"??_C@_13HADIAKP@?$AAS@"}
 {"/rva":572336,"/size":0,"/vaddr":6443023280,"@id":"??_C@_1BA@NMADCPAH@?$AAv?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl@"}
 {"/rva":575568,"/size":0,"/vaddr":6443026512,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3@"}
-{"/rva":373440,"/size":192,"/vaddr":6442824384,"@id":"AuditQuerySecurity"}
+{"/rva":387024,"/size":0,"/vaddr":6442837968,"@id":"?GetDesktopWindow@WARBIRD_DELAY_LOAD@@YAPEAUHWND__@@XZ"}
+{"/rva":373856,"/size":192,"/vaddr":6442824800,"@id":"AuditQuerySecurity"}
 {"/rva":77216,"/size":960,"/vaddr":6442528160,"@id":"InitializeSidLookupTable"}
 {"/rva":645368,"/size":0,"/vaddr":6443096312,"@id":"LocalSystemSid"}
 {"/rva":170874,"/size":12,"/vaddr":6442621818,"@id":"RtlVirtualUnwind"}
-{"/rva":430172,"/size":64,"/vaddr":6442881116,"@id":"ScWStrArraySize"}
+{"/rva":430588,"/size":64,"/vaddr":6442881532,"@id":"ScWStrArraySize"}
 {"/rva":644016,"/size":0,"/vaddr":6443094960,"@id":"__hmod__bcrypt_dll"}
 {"/rva":514856,"/size":0,"/vaddr":6442965800,"@id":"__imp_RtlAddMandatoryAce"}
-{"/procedure_size":34,"/rva":454883,"/size":34,"/vaddr":6442905827,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":455299,"/size":34,"/vaddr":6442906243,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
