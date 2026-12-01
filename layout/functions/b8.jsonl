@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":169228,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341092,"/size":92,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169820,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343652,"/size":92,"@id":"?reserve@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68300,"/size":488,"@id":"GetAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118542,"/size":12,"@id":"GetProcessHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118846,"/size":12,"@id":"GetProcessHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47392,"/size":680,"@id":"I_ScRegisterDeviceNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326120,"/size":34,"@id":"LsaStorePrivateData_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118922,"/size":139,"@id":"__imp_load_WindowsCreateString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328680,"/size":34,"@id":"LsaStorePrivateData_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119226,"/size":139,"@id":"__imp_load_WindowsCreateString"}
