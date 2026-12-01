@@ -1,10 +1,10 @@
-{"/rva":541984,"/size":0,"/vaddr":6442992928,"@id":"??_C@_0DE@OEHGAPKG@STL?5Recoverable?5Exception?5?9?5std@"}
-{"/rva":528980,"/size":0,"/vaddr":6442979924,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD@"}
-{"/rva":531960,"/size":0,"/vaddr":6442982904,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd@"}
-{"/rva":337032,"/size":295,"/vaddr":6442787976,"@id":"AuditpSetGlobalSacl"}
-{"/rva":545712,"/size":0,"/vaddr":6442996656,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":479288,"/size":0,"/vaddr":6442930232,"@id":"__imp_NtQueryPerformanceCounter"}
-{"/rva":479160,"/size":0,"/vaddr":6442930104,"@id":"__imp_RtlGetPersistedStateLocation"}
-{"/rva":478840,"/size":0,"/vaddr":6442929784,"@id":"__imp_RtlInitializeCriticalSectionEx"}
+{"/rva":546432,"/size":0,"/vaddr":6442997376,"@id":"??_C@_0DE@OEHGAPKG@STL?5Recoverable?5Exception?5?9?5std@"}
+{"/rva":533364,"/size":0,"/vaddr":6442984308,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD@"}
+{"/rva":536384,"/size":0,"/vaddr":6442987328,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd@"}
+{"/rva":339816,"/size":295,"/vaddr":6442790760,"@id":"AuditpSetGlobalSacl"}
+{"/rva":550160,"/size":0,"/vaddr":6443001104,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":483544,"/size":0,"/vaddr":6442934488,"@id":"__imp_NtQueryPerformanceCounter"}
+{"/rva":483416,"/size":0,"/vaddr":6442934360,"@id":"__imp_RtlGetPersistedStateLocation"}
+{"/rva":483096,"/size":0,"/vaddr":6442934040,"@id":"__imp_RtlInitializeCriticalSectionEx"}
 {"/procedure_size":12,"/rva":5056,"/size":12,"/vaddr":6442456000,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
-{"/rva":478176,"/size":0,"/vaddr":6442929120,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":482432,"/size":0,"/vaddr":6442933376,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

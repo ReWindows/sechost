@@ -1,12 +1,13 @@
-{"/rva":380888,"/size":64,"/vaddr":6442831832,"@id":"??1Capability@@QEAA@XZ"}
-{"/rva":541600,"/size":0,"/vaddr":6442992544,"@id":"??_C@_1BE@EJFILJEF@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr@"}
-{"/rva":176960,"/size":48,"/vaddr":6442627904,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/rva":306336,"/size":172,"/vaddr":6442757280,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
-{"/rva":419520,"/size":32,"/vaddr":6442870464,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
-{"/rva":190436,"/size":260,"/vaddr":6442641380,"@id":"LocalGetStringForSid"}
-{"/rva":299600,"/size":1082,"/vaddr":6442750544,"@id":"QueryServiceConfig2A"}
-{"/procedure_size":211,"/rva":384784,"/size":211,"/vaddr":6442835728,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_4cfa93e23b0209351033db97acb88f76>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}
-{"/rva":580588,"/size":0,"/vaddr":6443031532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
-{"/rva":477328,"/size":0,"/vaddr":6442928272,"@id":"__imp_DebugBreak"}
-{"/rva":478136,"/size":0,"/vaddr":6442929080,"@id":"__imp_WaitForMultipleObjectsEx"}
-{"/rva":602728,"/size":0,"/vaddr":6443053672,"@id":"g_header_init_InitializeResultHeader"}
+{"/rva":383672,"/size":64,"/vaddr":6442834616,"@id":"??1Capability@@QEAA@XZ"}
+{"/rva":546048,"/size":0,"/vaddr":6442996992,"@id":"??_C@_1BE@EJFILJEF@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr@"}
+{"/rva":177760,"/size":48,"/vaddr":6442628704,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/rva":309120,"/size":172,"/vaddr":6442760064,"@id":"?ScApcNotifyCallback@@YAXPEAX00@Z"}
+{"/rva":422304,"/size":32,"/vaddr":6442873248,"@id":"?append@XmlListNode@@QEAAHPEAV1@@Z"}
+{"/rva":191236,"/size":260,"/vaddr":6442642180,"@id":"LocalGetStringForSid"}
+{"/rva":302384,"/size":1082,"/vaddr":6442753328,"@id":"QueryServiceConfig2A"}
+{"/procedure_size":211,"/rva":387568,"/size":211,"/vaddr":6442838512,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_4cfa93e23b0209351033db97acb88f76>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}
+{"/rva":585244,"/size":0,"/vaddr":6443036188,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":536672,"/size":0,"/vaddr":6442987616,"@id":"__WIL_WNF_WIL_MACHINE_FEATURE_STORE"}
+{"/rva":481584,"/size":0,"/vaddr":6442932528,"@id":"__imp_DebugBreak"}
+{"/rva":482392,"/size":0,"/vaddr":6442933336,"@id":"__imp_WaitForMultipleObjectsEx"}
+{"/rva":606824,"/size":0,"/vaddr":6443057768,"@id":"g_header_init_InitializeResultHeader"}
