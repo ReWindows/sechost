@@ -1,8 +1,8 @@
 {"/rva":528676,"/size":0,"/vaddr":6442979620,"@id":"??_C@_15NHJLDDPA@?$AAT?$AAX@"}
 {"/rva":570744,"/size":0,"/vaddr":6443021688,"@id":"??_C@_1BG@OGPAPHDJ@?$AAp?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn@"}
-{"/rva":372064,"/size":224,"/vaddr":6442823008,"@id":"CredGetTargetInfoA"}
+{"/rva":372112,"/size":224,"/vaddr":6442823056,"@id":"CredGetTargetInfoA"}
 {"/rva":138096,"/size":564,"/vaddr":6442589040,"@id":"LsaOpenPolicy"}
-{"/procedure_size":34,"/rva":448250,"/size":34,"/vaddr":6442899194,"@id":"QueryUserServiceName$filt$0"}
+{"/procedure_size":34,"/rva":448298,"/size":34,"/vaddr":6442899242,"@id":"QueryUserServiceName$filt$0"}
 {"/rva":510640,"/size":0,"/vaddr":6442961584,"@id":"__imp_wcscmp"}
 {"/rva":172568,"/size":0,"/vaddr":6442623512,"@id":"__tailMerge_api_ms_win_appmodel_identity_l1_2_0_dll"}
 {"/rva":172967,"/size":0,"/vaddr":6442623911,"@id":"__tailMerge_ext_ms_win_security_chambers_l1_1_0_dll"}

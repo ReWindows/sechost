@@ -1,9 +1,9 @@
 {"/rva":174652,"/size":124,"/vaddr":6442625596,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
-{"/rva":407056,"/size":36,"/vaddr":6442858000,"@id":"??1?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAA@XZ"}
+{"/rva":407104,"/size":36,"/vaddr":6442858048,"@id":"??1?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAA@XZ"}
 {"/rva":644696,"/size":0,"/vaddr":6443095640,"@id":"?g_pszAppName@@3REBGEB"}
 {"/rva":516176,"/size":0,"/vaddr":6442967120,"@id":"EventTraceGuid"}
 {"/rva":151632,"/size":204,"/vaddr":6442602576,"@id":"GetServiceKeyNameW"}
 {"/rva":122112,"/size":128,"/vaddr":6442573056,"@id":"OpenServiceW"}
-{"/rva":326480,"/size":512,"/vaddr":6442777424,"@id":"OpenTraceFromFile"}
+{"/rva":326528,"/size":512,"/vaddr":6442777472,"@id":"OpenTraceFromFile"}
 {"/rva":663744,"/size":0,"/vaddr":6443114688,"@id":"__imp_RpcSmDestroyClientContext"}
 {"/procedure_size":68,"/rva":134432,"/size":68,"/vaddr":6442585376,"@id":"`dynamic atexit destructor for 'PredefinedIsolationManifests::m_singleton''"}

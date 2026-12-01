@@ -1,6 +1,6 @@
 {"/rva":9260,"/size":1172,"/vaddr":6442460204,"@id":"?EtwpSetupRealTimeContext@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/rva":45312,"/size":124,"/vaddr":6442496256,"@id":"?EtwpUpdateLogger@@YAKPEAU_WMI_LOGGER_INFORMATION@@KPEAU_EVENT_FILTER_DESCRIPTOR@@@Z"}
-{"/rva":616408,"/size":0,"/vaddr":6443067352,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":616520,"/size":0,"/vaddr":6443067464,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":663720,"/size":0,"/vaddr":6443114664,"@id":"__imp_RpcAsyncCancelCall"}
 {"/rva":512664,"/size":0,"/vaddr":6442963608,"@id":"__imp_RtlCapabilityCheckForSingleSessionSku"}
 {"/rva":511672,"/size":0,"/vaddr":6442962616,"@id":"__imp_SetEvent"}

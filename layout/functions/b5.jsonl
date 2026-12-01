@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":417468,"/size":168,"@id":"?CreateIsolationContainerInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417516,"/size":168,"@id":"?CreateIsolationContainerInternal@@YAJPEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36440,"/size":196,"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100800,"/size":416,"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397824,"/size":772,"@id":"?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397872,"/size":772,"@id":"?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147632,"/size":176,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436124,"/size":512,"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450467,"/size":40,"@id":"ChangeServiceConfigA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302896,"/size":960,"@id":"CreateServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355952,"/size":160,"@id":"LsaRemoveAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308288,"/size":112,"@id":"ReparseServiceConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436172,"/size":512,"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450515,"/size":40,"@id":"ChangeServiceConfigA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302944,"/size":960,"@id":"CreateServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356000,"/size":160,"@id":"LsaRemoveAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308336,"/size":112,"@id":"ReparseServiceConfig"}

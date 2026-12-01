@@ -1,9 +1,9 @@
-{"/rva":342784,"/size":48,"/vaddr":6442793728,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":342832,"/size":48,"/vaddr":6442793776,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":570664,"/size":0,"/vaddr":6443021608,"@id":"??_C@_1BC@MEJFNJJE@?$AAs?$AAe?$AAl?$AAe?$AAc?$AAt?$AAo?$AAr@"}
-{"/rva":404076,"/size":188,"/vaddr":6442855020,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
-{"/rva":325812,"/size":36,"/vaddr":6442776756,"@id":"?hex_to_u4@tlx@@YAII@Z"}
-{"/rva":365848,"/size":60,"/vaddr":6442816792,"@id":"CredrGetTargetInfo"}
-{"/rva":188308,"/size":400,"/vaddr":6442639252,"@id":"LsaLookupClientUpdateCacheNames"}
+{"/rva":404124,"/size":188,"/vaddr":6442855068,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
+{"/rva":325860,"/size":36,"/vaddr":6442776804,"@id":"?hex_to_u4@tlx@@YAII@Z"}
+{"/rva":365896,"/size":60,"/vaddr":6442816840,"@id":"CredrGetTargetInfo"}
+{"/rva":188356,"/size":400,"/vaddr":6442639300,"@id":"LsaLookupClientUpdateCacheNames"}
 {"/rva":134608,"/size":32,"/vaddr":6442585552,"@id":"LsaLookupFreeMemory"}
 {"/rva":171139,"/size":18,"/vaddr":6442622083,"@id":"__imp_load_RpcBindingCreateW"}
 {"/procedure_size":100,"/rva":151296,"/size":100,"/vaddr":6442602240,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

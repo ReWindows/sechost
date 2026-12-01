@@ -1,8 +1,8 @@
 {"/rva":528572,"/size":0,"/vaddr":6442979516,"@id":"??_C@_15GBPBABGA@?$AAO?$AAL@"}
-{"/procedure_size":34,"/rva":450387,"/size":34,"/vaddr":6442901331,"@id":"ControlServiceExA$filt$0"}
+{"/procedure_size":34,"/rva":450435,"/size":34,"/vaddr":6442901379,"@id":"ControlServiceExA$filt$0"}
 {"/rva":160672,"/size":0,"/vaddr":6442611616,"@id":"CredFree"}
-{"/rva":332048,"/size":816,"/vaddr":6442782992,"@id":"EventAccessQuery"}
+{"/rva":332096,"/size":816,"/vaddr":6442783040,"@id":"EventAccessQuery"}
 {"/rva":160736,"/size":32,"/vaddr":6442611680,"@id":"I_RegisterSvchostNotificationCallback"}
 {"/rva":578528,"/size":0,"/vaddr":6443029472,"@id":"_GUID_07e1dc01_18ba_596a_b745_79f9cde44ccc"}
 {"/rva":510688,"/size":0,"/vaddr":6442961632,"@id":"__imp_strstr"}
-{"/rva":447187,"/size":13,"/vaddr":6442898131,"@id":"wcscmp"}
+{"/rva":447235,"/size":13,"/vaddr":6442898179,"@id":"wcscmp"}
