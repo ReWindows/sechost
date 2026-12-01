@@ -2,15 +2,15 @@
 {"/rva":524032,"/size":0,"/vaddr":6442974976,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP@"}
 {"/rva":544320,"/size":0,"/vaddr":6442995264,"@id":"??_C@_19LCAMPGPM@?$AA?$DM?$AA?$CB?$AA?9?$AA?9@"}
 {"/rva":537648,"/size":0,"/vaddr":6442988592,"@id":"??_C@_1BO@FMGJDMCA@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAg?$AAr?$AAo?$AAu?$AAp@"}
-{"/rva":401048,"/size":32,"/vaddr":6442851992,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
-{"/rva":92156,"/size":0,"/vaddr":6442543100,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":404800,"/size":128,"/vaddr":6442855744,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/rva":340240,"/size":294,"/vaddr":6442791184,"@id":"CredReadByTokenHandle"}
-{"/procedure_size":34,"/rva":127984,"/size":34,"/vaddr":6442578928,"@id":"LsaOpenPolicy$filt$0"}
+{"/rva":401096,"/size":32,"/vaddr":6442852040,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
+{"/rva":92204,"/size":0,"/vaddr":6442543148,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":404848,"/size":128,"/vaddr":6442855792,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/rva":340288,"/size":294,"/vaddr":6442791232,"@id":"CredReadByTokenHandle"}
+{"/procedure_size":34,"/rva":128032,"/size":34,"/vaddr":6442578976,"@id":"LsaOpenPolicy$filt$0"}
 {"/rva":7760,"/size":32,"/vaddr":6442458704,"@id":"RegisterServiceCtrlHandlerW"}
 {"/rva":477208,"/size":0,"/vaddr":6442928152,"@id":"__guard_eh_cont_table"}
 {"/rva":475976,"/size":0,"/vaddr":6442926920,"@id":"__imp_GetSecurityDescriptorSacl"}
 {"/rva":476992,"/size":0,"/vaddr":6442927936,"@id":"__imp_RtlAnsiStringToUnicodeString"}
-{"/procedure_size":34,"/rva":127690,"/size":34,"/vaddr":6442578634,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
-{"/procedure_size":105,"/rva":85724,"/size":105,"/vaddr":6442536668,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::lower_bound"}
+{"/procedure_size":34,"/rva":127738,"/size":34,"/vaddr":6442578682,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/procedure_size":105,"/rva":85772,"/size":105,"/vaddr":6442536716,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::lower_bound"}
 {"/rva":475048,"/size":0,"/vaddr":6442925992,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
