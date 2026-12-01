@@ -1,15 +1,12 @@
-{"/rva":576544,"/size":0,"/vaddr":6443027488,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
-{"/rva":533608,"/size":0,"/vaddr":6442984552,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":58344,"/size":444,"/vaddr":6442509288,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":176364,"/size":96,"/vaddr":6442627308,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/rva":387692,"/size":0,"/vaddr":6442838636,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
-{"/rva":649384,"/size":0,"/vaddr":6443100328,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
-{"/rva":189832,"/size":172,"/vaddr":6442640776,"@id":"GtbpGetSubTreeOfElement"}
-{"/procedure_size":34,"/rva":455596,"/size":34,"/vaddr":6442906540,"@id":"LsaEnumerateAccountRights$filt$0"}
-{"/rva":516816,"/size":0,"/vaddr":6442967760,"@id":"__imp_GetSidSubAuthorityCount"}
-{"/rva":516472,"/size":0,"/vaddr":6442967416,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":517896,"/size":0,"/vaddr":6442968840,"@id":"__imp_RtlAllocateAndInitializeSid"}
-{"/rva":170061,"/size":18,"/vaddr":6442621005,"@id":"__imp_load_RpcBindingSetOption"}
-{"/rva":646712,"/size":0,"/vaddr":6443097656,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
-{"/procedure_size":21,"/rva":320832,"/size":21,"/vaddr":6442771776,"@id":"tlx::_UndoSolo<<lambda_bce4c172d12c2d8c6ac6cd75bf2736e2> >::~_UndoSolo<<lambda_bce4c172d12c2d8c6ac6cd75bf2736e2> >"}
-{"/rva":611488,"/size":0,"/vaddr":6443062432,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}
+{"/rva":514416,"/size":0,"/vaddr":6442965360,"@id":"??_C@_0CE@JIIFHNCK@STL?5Exception?5?9?5std?3?3_Xout_of_r@"}
+{"/rva":519480,"/size":0,"/vaddr":6442970424,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":34404,"/size":684,"/vaddr":6442485348,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":376036,"/size":0,"/vaddr":6442826980,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
+{"/rva":196028,"/size":172,"/vaddr":6442646972,"@id":"GtbpGetSubTreeOfElement"}
+{"/procedure_size":34,"/rva":444880,"/size":34,"/vaddr":6442895824,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/rva":502744,"/size":0,"/vaddr":6442953688,"@id":"__imp_GetSidSubAuthorityCount"}
+{"/rva":502352,"/size":0,"/vaddr":6442953296,"@id":"__imp_ReleaseSemaphore"}
+{"/rva":503816,"/size":0,"/vaddr":6442954760,"@id":"__imp_RtlAllocateAndInitializeSid"}
+{"/rva":175213,"/size":18,"/vaddr":6442626157,"@id":"__imp_load_RpcBindingSetOption"}
+{"/rva":630209,"/size":0,"/vaddr":6443081153,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
+{"/rva":595880,"/size":0,"/vaddr":6443046824,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}

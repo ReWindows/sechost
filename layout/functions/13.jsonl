@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356480,"/size":308,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLoc03@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429548,"/size":120,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83520,"/size":352,"@id":"I_ScSendPnPMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104840,"/size":180,"@id":"LsaLookupInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144608,"/size":364,"@id":"LsaQueryInformationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418024,"/size":120,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96144,"/size":352,"@id":"I_ScSendPnPMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124988,"/size":192,"@id":"LsaLookupInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157312,"/size":256,"@id":"LsaQueryInformationPolicy"}

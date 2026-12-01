@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319376,"/size":60,"@id":"??$_tlgWriteActivityAutoStop@$0BA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87632,"/size":480,"@id":"?ScClientBindToLocalMachineUsingAlpc@@YAKPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307948,"/size":468,"@id":"?ScCreateDispatchTableA@@YAKPEBU_SERVICE_TABLE_ENTRYA@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132304,"/size":1528,"@id":"?ScNotifyServiceStatusChange@@YAKPEAUSC_HANDLE__@@HKPEAU_SERVICE_NOTIFY_2W@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408872,"/size":112,"@id":"?erase@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169574,"/size":12,"@id":"GetCurrentThreadId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317624,"/size":60,"@id":"??$_tlgWriteActivityAutoStop@$0BA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100144,"/size":476,"@id":"?ScClientBindToLocalMachineUsingAlpc@@YAKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305880,"/size":476,"@id":"?ScCreateDispatchTableA@@YAKPEBU_SERVICE_TABLE_ENTRYA@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143124,"/size":1368,"@id":"?ScNotifyServiceStatusChange@@YAKPEAUSC_HANDLE__@@HKPEAU_SERVICE_NOTIFY_2W@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397080,"/size":112,"@id":"?erase@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174726,"/size":12,"@id":"GetCurrentThreadId"}

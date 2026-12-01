@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":352580,"/size":40,"@id":"??1?$unique_lock@Vmutex@utl@@@utl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323752,"/size":376,"@id":"?EtwpCopyLogfileInfoFromOptions@@YAKPEAU_TRACELOG_CONTEXT@@PEBUETW_OPEN_TRACE_OPTIONS@@PEBG2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413688,"/size":76,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337740,"/size":52,"@id":"?zInternalRelatedId@?$_TlgActivityBase@V?$TraceLoggingActivity@$1?g_hEtwUmDiagnosticProvider@@3QEBU_tlgProvider_t@@EB$0BA@$04U_TlgReflectorTag_Param0IsHProvider@@@@$0BA@$04@@QEBAPEBU_GUID@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389776,"/size":332,"@id":"GetEmbeddedContainerIsolationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172268,"/size":18,"@id":"__imp_load_BCryptSetProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169953,"/size":18,"@id":"__imp_load_RpcBindingBind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342996,"/size":40,"@id":"??1?$unique_lock@Vmutex@utl@@@utl@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321608,"/size":368,"@id":"?EtwpCopyLogfileInfoFromOptions@@YAKPEAU_TRACELOG_CONTEXT@@PEBUETW_OPEN_TRACE_OPTIONS@@PEBG2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401964,"/size":76,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378128,"/size":332,"@id":"GetEmbeddedContainerIsolationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177420,"/size":18,"@id":"__imp_load_BCryptSetProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175105,"/size":18,"@id":"__imp_load_RpcBindingBind"}

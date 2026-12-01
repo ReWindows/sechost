@@ -2,9 +2,8 @@
 {"@id":"?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z","symbol_ids":["?EtwpCopyLogHeader@@YAXPEAU_TRACE_LOGFILE_HEADER@@PEAXKPEAPEAG@Z"]}
 {"@id":"?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z","symbol_ids":["?EtwpDoEventCallbacks@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@@Z"]}
 {"@id":"?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z","symbol_ids":["?GetConsumesCapabilities@IsolationContainer@@QEBA_N_KPEAPEAU_SID_AND_ATTRIBUTES@@PEAKPEA_N@Z"]}
-{"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z","symbol_ids":["?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"]}
 {"@id":"?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z","symbol_ids":["?parsePassive@XmlComment@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"]}
-{"@id":"ChangeServiceConfigA$filt$0","symbol_ids":["ChangeServiceConfigA$filt$0","ChangeServiceConfigW$filt$0"]}
+{"@id":"ChangeServiceConfigA$filt$0","symbol_ids":["ChangeServiceConfigA$filt$0"]}
 {"@id":"CreateServiceW","symbol_ids":["CreateServiceW"]}
 {"@id":"LsaRemoveAccountRights","symbol_ids":["LsaRemoveAccountRights"]}
 {"@id":"ReparseServiceConfig","symbol_ids":["ReparseServiceConfig"]}

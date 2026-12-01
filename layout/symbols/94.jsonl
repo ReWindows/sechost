@@ -1,12 +1,14 @@
-{"/procedure_size":103,"/rva":345464,"/size":103,"/vaddr":6442796408,"@id":"<lambda_fecc74ac59a942a665e6d8ac6a25ab36>::operator()"}
-{"/rva":576584,"/size":0,"/vaddr":6443027528,"@id":"??_C@_0DE@OEHGAPKG@STL?5Recoverable?5Exception?5?9?5std@"}
-{"/rva":533444,"/size":0,"/vaddr":6442984388,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD@"}
-{"/rva":534056,"/size":0,"/vaddr":6442985000,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd@"}
-{"/rva":648400,"/size":0,"/vaddr":6443099344,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA"}
-{"/rva":375460,"/size":332,"/vaddr":6442826404,"@id":"AuditpSetGlobalSacl"}
-{"/rva":650240,"/size":0,"/vaddr":6443101184,"@id":"HotPatchSpareGlobals"}
-{"/rva":583924,"/size":0,"/vaddr":6443034868,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":517808,"/size":0,"/vaddr":6442968752,"@id":"__imp_NtQueryPerformanceCounter"}
-{"/rva":517656,"/size":0,"/vaddr":6442968600,"@id":"__imp_RtlGetPersistedStateLocation"}
-{"/rva":517320,"/size":0,"/vaddr":6442968264,"@id":"__imp_RtlInitializeCriticalSectionEx"}
-{"/rva":516576,"/size":0,"/vaddr":6442967520,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/procedure_size":103,"/rva":338896,"/size":103,"/vaddr":6442789840,"@id":"<lambda_fecc74ac59a942a665e6d8ac6a25ab36>::operator()"}
+{"/procedure_size":12,"/rva":318524,"/size":12,"/vaddr":6442769468,"@id":"<lambda_ffcf65062e366d93c40b4fa18467543c>::<lambda_ffcf65062e366d93c40b4fa18467543c>"}
+{"/rva":561200,"/size":0,"/vaddr":6443012144,"@id":"??_C@_0DE@OEHGAPKG@STL?5Recoverable?5Exception?5?9?5std@"}
+{"/rva":519316,"/size":0,"/vaddr":6442970260,"@id":"??_C@_15HCBMMKJC@?$AAI?$AAD@"}
+{"/rva":519928,"/size":0,"/vaddr":6442970872,"@id":"??_C@_1CO@DHKJLKOM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAN?$AAa?$AAm?$AAe?$AAd@"}
+{"/rva":631912,"/size":0,"/vaddr":6443082856,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA"}
+{"/rva":363732,"/size":332,"/vaddr":6442814676,"@id":"AuditpSetGlobalSacl"}
+{"/rva":633568,"/size":0,"/vaddr":6443084512,"@id":"HotPatchSpareGlobals"}
+{"/rva":568548,"/size":0,"/vaddr":6443019492,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":503736,"/size":0,"/vaddr":6442954680,"@id":"__imp_NtQueryPerformanceCounter"}
+{"/rva":503584,"/size":0,"/vaddr":6442954528,"@id":"__imp_RtlGetPersistedStateLocation"}
+{"/rva":503248,"/size":0,"/vaddr":6442954192,"@id":"__imp_RtlInitializeCriticalSectionEx"}
+{"/procedure_size":12,"/rva":9104,"/size":12,"/vaddr":6442460048,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/rva":502504,"/size":0,"/vaddr":6442953448,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

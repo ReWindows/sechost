@@ -1,11 +1,9 @@
-{"/rva":167056,"/size":120,"/vaddr":6442618000,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/rva":390436,"/size":44,"/vaddr":6442841380,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
-{"/rva":530304,"/size":0,"/vaddr":6442981248,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":315364,"/size":120,"/vaddr":6442766308,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/rva":648344,"/size":0,"/vaddr":6443099288,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
-{"/rva":171516,"/size":0,"/vaddr":6442622460,"@id":"IsEtwLogHeapRundownPresent"}
-{"/procedure_size":37,"/rva":293720,"/size":37,"/vaddr":6442744664,"@id":"RtlStringExHandleFillBehindNullW"}
-{"/rva":169598,"/size":12,"/vaddr":6442620542,"@id":"WaitForSingleObject"}
-{"/rva":622240,"/size":0,"/vaddr":6443073184,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
-{"/rva":516192,"/size":0,"/vaddr":6442967136,"@id":"__imp_GetCurrentThread"}
-{"/procedure_size":16,"/rva":166220,"/size":16,"/vaddr":6442617164,"@id":"tlx::make_undo<<lambda_d3d5d1af523ed0e48087af762421aa57> >"}
+{"/rva":378676,"/size":44,"/vaddr":6442829620,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/rva":516176,"/size":0,"/vaddr":6442967120,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
+{"/rva":313312,"/size":120,"/vaddr":6442764256,"@id":"?ScInitializeNotify@@YAKXZ"}
+{"/rva":631856,"/size":0,"/vaddr":6443082800,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
+{"/rva":176668,"/size":0,"/vaddr":6442627612,"@id":"IsEtwLogHeapRundownPresent"}
+{"/procedure_size":37,"/rva":292668,"/size":37,"/vaddr":6442743612,"@id":"RtlStringExHandleFillBehindNullW"}
+{"/rva":174750,"/size":12,"/vaddr":6442625694,"@id":"WaitForSingleObject"}
+{"/rva":606640,"/size":0,"/vaddr":6443057584,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":502048,"/size":0,"/vaddr":6442952992,"@id":"__imp_GetCurrentThread"}

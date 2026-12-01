@@ -2,7 +2,7 @@
 {"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z","symbol_ids":["?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"]}
 {"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
 {"@id":"?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ","symbol_ids":["?retrieveDocument@XmlStreamProcessor@@QEAAPEAVXmlDocument@@XZ"]}
-{"@id":"AuditEnumerateSubCategories$filt$0","symbol_ids":["AuditEnumerateSubCategories$filt$0","ControlServiceExA$filt$0","CredRestoreCredentials$filt$0","GetServiceDirectory$filt$0","GetSharedServiceDirectory$filt$0","I_ScBroadcastServiceControlMessage$filt$0","LsaCreateSecret$filt$0","LsaICOpenPolicyWithCreds$filt$0","LsaOpenSecret$filt$0","LsaQuerySecretAes$filt$0","LsaRemoveAccountRights$filt$0","LspUpdatePrivateData$filt$0","QueryServiceObjectSecurity$filt$0","ScSendSynchronousPowerMessage$filt$0","`I_ScSetServiceBitsW'::`1'::filt$0"]}
+{"@id":"AuditEnumerateSubCategories$filt$0","symbol_ids":["AuditEnumerateSubCategories$filt$0"]}
 {"@id":"BaseSetLastNTError","symbol_ids":["BaseSetLastNTError"]}
 {"@id":"CredProfileLoaded","symbol_ids":["CredProfileLoaded"]}
 {"@id":"CredReadDomainCredentialsA","symbol_ids":["CredReadDomainCredentialsA"]}

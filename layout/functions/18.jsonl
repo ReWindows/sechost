@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":318032,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374192,"/size":112,"@id":"AuditQueryPerUserPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109808,"/size":320,"@id":"CredpConvertCredentials"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194768,"/size":528,"@id":"DecodeAttributeName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294592,"/size":432,"@id":"LocalRpcBindingCreateWithSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136164,"/size":140,"@id":"LsapCreateNullTerminatedServerName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362464,"/size":112,"@id":"AuditQueryPerUserPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118152,"/size":344,"@id":"CredpConvertCredentials"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200224,"/size":512,"@id":"DecodeAttributeName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293552,"/size":432,"@id":"LocalRpcBindingCreateWithSecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146172,"/size":148,"@id":"LsapCreateNullTerminatedServerName"}

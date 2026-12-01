@@ -1,4 +1,5 @@
-{"/rva":540628,"/size":0,"/vaddr":6442991572,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd@"}
-{"/rva":162920,"/size":0,"/vaddr":6442613864,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@_K@Z"}
-{"/procedure_size":34,"/rva":455788,"/size":34,"/vaddr":6442906732,"@id":"CredProfileLoaded$filt$0"}
-{"/procedure_size":45,"/rva":453181,"/size":45,"/vaddr":6442904125,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}
+{"/rva":526364,"/size":0,"/vaddr":6442977308,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd@"}
+{"/rva":75584,"/size":1168,"/vaddr":6442526528,"@id":"?EtwpAddBufferToStream@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":153280,"/size":0,"/vaddr":6442604224,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@_K@Z"}
+{"/procedure_size":34,"/rva":444920,"/size":34,"/vaddr":6442895864,"@id":"CredProfileLoaded$filt$0"}
+{"/procedure_size":36,"/rva":442068,"/size":36,"/vaddr":6442893012,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}
