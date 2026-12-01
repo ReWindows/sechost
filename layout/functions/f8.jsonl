@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151232,"/size":296,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":320,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409996,"/size":124,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409980,"/size":124,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184180,"/size":168,"@id":"LsaLookupClientFindCacheEntryBySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185216,"/size":112,"@id":"LsaLookupClientGenericTable2Compare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338960,"/size":32,"@id":"OpenTraceFromRealTimeLogger"}

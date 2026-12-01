@@ -4,8 +4,8 @@
 {"/rva":521856,"/size":0,"/vaddr":6442972800,"@id":"??_C@_1DO@EIIFEDGL@?$AAC?$AAi?$AAr?$AAc?$AAu?$AAl?$AAa?$AAr?$AA?5?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl@"}
 {"/rva":152312,"/size":792,"/vaddr":6442603256,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
 {"/rva":331232,"/size":140,"/vaddr":6442782176,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":427860,"/size":456,"/vaddr":6442878804,"@id":"?RestrictTokenIfElevated@@YAJPEAXPEAPEAX@Z"}
+{"/rva":427844,"/size":456,"/vaddr":6442878788,"@id":"?RestrictTokenIfElevated@@YAJPEAXPEAPEAX@Z"}
 {"/rva":169558,"/size":12,"/vaddr":6442620502,"@id":"CloseHandle"}
 {"/procedure_size":330,"/rva":80368,"/size":330,"/vaddr":6442531312,"@id":"HandleDeviceInterfaceEvents"}
-{"/procedure_size":34,"/rva":456610,"/size":34,"/vaddr":6442907554,"@id":"I_ScValidatePnPService$filt$0"}
-{"/rva":649328,"/size":0,"/vaddr":6443100272,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}
+{"/procedure_size":34,"/rva":456594,"/size":34,"/vaddr":6442907538,"@id":"I_ScValidatePnPService$filt$0"}
+{"/rva":649424,"/size":0,"/vaddr":6443100368,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}

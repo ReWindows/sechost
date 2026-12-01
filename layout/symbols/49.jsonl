@@ -1,9 +1,9 @@
 {"/procedure_size":9,"/rva":172368,"/size":9,"/vaddr":6442623312,"@id":"<lambda_8ec8e57f4b031f008e7ad1e1d9567ab2>::<lambda_invoker_cdecl>"}
-{"/rva":575744,"/size":0,"/vaddr":6443026688,"@id":"??_C@_0BJ@NDLOPGCH@NtQuerySystemInformation@"}
+{"/rva":575728,"/size":0,"/vaddr":6443026672,"@id":"??_C@_0BJ@NDLOPGCH@NtQuerySystemInformation@"}
 {"/rva":527408,"/size":0,"/vaddr":6442978352,"@id":"??_C@_15PEJIGKFD@?$AA?$DN?$AA?$DN@"}
-{"/rva":427712,"/size":96,"/vaddr":6442878656,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":427696,"/size":96,"/vaddr":6442878640,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":336420,"/size":236,"/vaddr":6442787364,"@id":"?_SetCapacity@?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@AEAA_N_K@Z"}
-{"/rva":649224,"/size":0,"/vaddr":6443100168,"@id":"?g_SccClientProcessGuid@@3U_GUID@@A"}
+{"/rva":649320,"/size":0,"/vaddr":6443100264,"@id":"?g_SccClientProcessGuid@@3U_GUID@@A"}
 {"/rva":637168,"/size":0,"/vaddr":6443088112,"@id":"?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
 {"/rva":122608,"/size":168,"/vaddr":6442573552,"@id":"PLSA_LOOKPR_SERVER_NAME_bind"}
 {"/rva":466736,"/size":0,"/vaddr":6442917680,"@id":"WellKnownSidStringPrefixes"}

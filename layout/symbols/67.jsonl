@@ -1,11 +1,11 @@
-{"/rva":387536,"/size":96,"/vaddr":6442838480,"@id":"??4?$SP@PEAGV?$SP_MEM@PEAG@@@@QEAAAEAV0@V?$CTypeWrapper@PEAPEAG@@@Z"}
+{"/rva":387520,"/size":96,"/vaddr":6442838464,"@id":"??4?$SP@PEAGV?$SP_MEM@PEAG@@@@QEAAAEAV0@V?$CTypeWrapper@PEAPEAG@@@Z"}
 {"/rva":528368,"/size":0,"/vaddr":6442979312,"@id":"??_C@_0BA@COKNPACC@I_RpcSNCHOption@"}
 {"/rva":521232,"/size":0,"/vaddr":6442972176,"@id":"??_C@_1BE@OCEKOCCF@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$CF?$AAw?$AAs@"}
-{"/rva":421488,"/size":16,"/vaddr":6442872432,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":421472,"/size":16,"/vaddr":6442872416,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":356136,"/size":64,"/vaddr":6442807080,"@id":"?EtwpGetFreeBuffer@@YAPEAU_WMI_BUFFER_HEADER@@PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":440584,"/size":68,"/vaddr":6442891528,"@id":"?IsValidIdChar@@YAHG@Z"}
+{"/rva":440568,"/size":68,"/vaddr":6442891512,"@id":"?IsValidIdChar@@YAHG@Z"}
 {"/rva":331516,"/size":164,"/vaddr":6442782460,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
-{"/rva":407860,"/size":0,"/vaddr":6442858804,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":407844,"/size":0,"/vaddr":6442858788,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/rva":112496,"/size":192,"/vaddr":6442563440,"@id":"CredpConvertStringSize"}
 {"/rva":96528,"/size":576,"/vaddr":6442547472,"@id":"LookupAccountSidLocalA"}
 {"/rva":185360,"/size":160,"/vaddr":6442636304,"@id":"LsaLookupClientGrowTranslatedSidsList"}

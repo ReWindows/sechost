@@ -1,8 +1,8 @@
 {"/rva":167088,"/size":120,"/vaddr":6442618032,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/rva":390548,"/size":44,"/vaddr":6442841492,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
+{"/rva":390532,"/size":44,"/vaddr":6442841476,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@AEBV01@@Z"}
 {"/rva":530320,"/size":0,"/vaddr":6442981264,"@id":"??_C@_1BC@ECHBKFHH@?$AAS?$AA?9?$AA1?$AA?9?$AA2?$AA?9?$AA0?$AA?$AA@"}
 {"/rva":315396,"/size":120,"/vaddr":6442766340,"@id":"?ScInitializeNotify@@YAKXZ"}
-{"/rva":648248,"/size":0,"/vaddr":6443099192,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
+{"/rva":648344,"/size":0,"/vaddr":6443099288,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
 {"/rva":171548,"/size":0,"/vaddr":6442622492,"@id":"IsEtwLogHeapRundownPresent"}
 {"/procedure_size":37,"/rva":293752,"/size":37,"/vaddr":6442744696,"@id":"RtlStringExHandleFillBehindNullW"}
 {"/rva":169630,"/size":12,"/vaddr":6442620574,"@id":"WaitForSingleObject"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344968,"/size":132,"@id":"<lambda_2b29f7573f494d7ec67cb75ee897d296>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81412,"/size":140,"@id":"?EtwpRegOpenKey@@YAJPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417748,"/size":188,"@id":"?Lookup@DeviceCapabilitySids@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417732,"/size":188,"@id":"?Lookup@DeviceCapabilitySids@@SA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBV23@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178452,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181480,"/size":44,"@id":"?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380672,"/size":496,"@id":"CredMarshalCredentialW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380656,"/size":496,"@id":"CredMarshalCredentialW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304176,"/size":176,"@id":"I_ScRegisterPreshutdownRestart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341440,"/size":464,"@id":"RemoveTraceCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457116,"/size":18,"@id":"__DllMainCRTStartup$filt$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457100,"/size":18,"@id":"__DllMainCRTStartup$filt$4"}

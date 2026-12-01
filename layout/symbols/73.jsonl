@@ -1,11 +1,11 @@
-{"/rva":388016,"/size":56,"/vaddr":6442838960,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
+{"/rva":388000,"/size":56,"/vaddr":6442838944,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
 {"/rva":465968,"/size":0,"/vaddr":6442916912,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@12@@"}
 {"/rva":527384,"/size":0,"/vaddr":6442978328,"@id":"??_C@_1BG@IAIKOKIO@?$AAN?$AAo?$AAt?$AA_?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs@"}
-{"/rva":579600,"/size":0,"/vaddr":6443030544,"@id":"??_C@_1GI@GGBJOIEE@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA7?$AA8?$AA7?$AA4?$AA4?$AA8@"}
+{"/rva":579584,"/size":0,"/vaddr":6443030528,"@id":"??_C@_1GI@GGBJOIEE@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA7?$AA8?$AA7?$AA4?$AA4?$AA8@"}
 {"/rva":144304,"/size":336,"/vaddr":6442595248,"@id":"ControlServiceExW"}
-{"/procedure_size":34,"/rva":455824,"/size":34,"/vaddr":6442906768,"@id":"CredWriteW$filt$0"}
+{"/procedure_size":34,"/rva":455808,"/size":34,"/vaddr":6442906752,"@id":"CredWriteW$filt$0"}
 {"/rva":185520,"/size":156,"/vaddr":6442636464,"@id":"LsaLookupClientGrowTranslatedNamesList"}
-{"/procedure_size":34,"/rva":456408,"/size":34,"/vaddr":6442907352,"@id":"LsaOpenPolicy$filt$1"}
+{"/procedure_size":34,"/rva":456392,"/size":34,"/vaddr":6442907336,"@id":"LsaOpenPolicy$filt$1"}
 {"/rva":317632,"/size":96,"/vaddr":6442768576,"@id":"RNotifyServiceStatusChange"}
 {"/rva":668136,"/size":0,"/vaddr":6443119080,"@id":"__imp_BCryptDestroyKey"}
 {"/rva":516056,"/size":0,"/vaddr":6442967000,"@id":"__imp_VirtualAllocEx"}

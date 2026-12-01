@@ -1,11 +1,11 @@
 {"/procedure_size":12,"/rva":320312,"/size":12,"/vaddr":6442771256,"@id":"<lambda_bce4c172d12c2d8c6ac6cd75bf2736e2>::<lambda_bce4c172d12c2d8c6ac6cd75bf2736e2>"}
-{"/rva":585856,"/size":0,"/vaddr":6443036800,"@id":"??_C@_1FC@CJBINLDF@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAl?$AAe?$AAs?$AAs?$AA?9?$AAt@"}
+{"/rva":585936,"/size":0,"/vaddr":6443036880,"@id":"??_C@_1FC@CJBINLDF@?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAl?$AAe?$AAs?$AAs?$AA?9?$AAt@"}
 {"/rva":527528,"/size":0,"/vaddr":6442978472,"@id":"??_C@_1O@FCCEHFMB@?$AAA?$AAn?$AAy?$AA_?$AAo?$AAf@"}
-{"/rva":427020,"/size":52,"/vaddr":6442877964,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
-{"/rva":415940,"/size":84,"/vaddr":6442866884,"@id":"?erase@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@2@0@Z"}
-{"/rva":441504,"/size":1388,"/vaddr":6442892448,"@id":"?parsePassive@XmlAttr@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/rva":427004,"/size":52,"/vaddr":6442877948,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
+{"/rva":415924,"/size":84,"/vaddr":6442866868,"@id":"?erase@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@2@0@Z"}
+{"/rva":441488,"/size":1388,"/vaddr":6442892432,"@id":"?parsePassive@XmlAttr@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
 {"/rva":181156,"/size":84,"/vaddr":6442632100,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/procedure_size":34,"/rva":456924,"/size":34,"/vaddr":6442907868,"@id":"LsaICLookupSids$filt$1"}
-{"/procedure_size":34,"/rva":455356,"/size":34,"/vaddr":6442906300,"@id":"LsaInternalClientLookupNames$filt$0"}
+{"/procedure_size":34,"/rva":456908,"/size":34,"/vaddr":6442907852,"@id":"LsaICLookupSids$filt$1"}
+{"/procedure_size":34,"/rva":455340,"/size":34,"/vaddr":6442906284,"@id":"LsaInternalClientLookupNames$filt$0"}
 {"/rva":134656,"/size":0,"/vaddr":6442585600,"@id":"SVCCTL_HANDLEA_unbind"}
 {"/rva":622212,"/size":0,"/vaddr":6443073156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
