@@ -5,5 +5,5 @@
 {"/rva":49412,"/size":588,"/vaddr":6442500356,"@id":"GetNormalizedObjectPath"}
 {"/rva":184080,"/size":514,"/vaddr":6442635024,"@id":"LsaICLookupSidsWithCreds"}
 {"/rva":79172,"/size":108,"/vaddr":6442530116,"@id":"LsaLookupClientInitializeSidCacheLock"}
-{"/rva":203828,"/size":612,"/vaddr":6442654772,"@id":"LsapCrDecryptDataWithAES"}
+{"/rva":203644,"/size":612,"/vaddr":6442654588,"@id":"LsapCrDecryptDataWithAES"}
 {"/rva":348312,"/size":0,"/vaddr":6442799256,"@id":"g_hIdpCacheChangeEvent"}
