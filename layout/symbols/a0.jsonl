@@ -5,6 +5,6 @@
 {"/rva":94108,"/size":44,"/vaddr":6442545052,"@id":"GetOperatorIndexByToken"}
 {"/rva":99328,"/size":32,"/vaddr":6442550272,"@id":"StopTraceW"}
 {"/rva":98672,"/size":352,"/vaddr":6442549616,"@id":"TraceSetInformation"}
-{"/rva":328344,"/size":0,"/vaddr":6442779288,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
+{"/rva":328568,"/size":0,"/vaddr":6442779512,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
 {"/rva":257640,"/size":0,"/vaddr":6442708584,"@id":"__imp_ReleaseSRWLockExclusive"}
 {"/rva":258112,"/size":0,"/vaddr":6442709056,"@id":"bcrypt_NULL_THUNK_DATA"}
