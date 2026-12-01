@@ -1,7 +1,9 @@
-{"/rva":87404,"/size":0,"/vaddr":6442538348,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/procedure_size":28,"/rva":194835,"/size":28,"/vaddr":6442645779,"@id":"LsaQuerySecretAes$filt$0"}
-{"/rva":96604,"/size":292,"/vaddr":6442547548,"@id":"LsapIsLocalServerName"}
-{"/rva":105524,"/size":32,"/vaddr":6442556468,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":336256,"/size":0,"/vaddr":6442787200,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":336716,"/size":0,"/vaddr":6442787660,"@id":"__NULL_IMPORT_DESCRIPTOR"}
-{"/rva":218392,"/size":0,"/vaddr":6442669336,"@id":"__imp_GetNativeSystemInfo"}
+{"/rva":298432,"/size":0,"/vaddr":6442749376,"@id":"??_C@_1BO@BCLLMMIN@?$AAU?$AAn?$AAm?$AAo?$AAv?$AAa?$AAb?$AAl?$AAe?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
+{"/rva":297768,"/size":0,"/vaddr":6442748712,"@id":"??_C@_1CA@LBPGPGAH@?$AAI?$AAn?$AAU?$AAs?$AAe?$AAM?$AAF?$AAT?$AAR?$AAe?$AAc?$AAo?$AAr?$AAd?$AAs?$AA?$AA@"}
+{"/rva":296968,"/size":0,"/vaddr":6442747912,"@id":"??_C@_1CE@IBICONME@?$AAA?$AAl?$AAi?$AAg?$AAn?$AAm?$AAe?$AAn?$AAt?$AAC?$AAl?$AAu?$AAs?$AAt?$AAe?$AAr?$AAs?$AA?$AA@"}
+{"/rva":27784,"/size":0,"/vaddr":6442478728,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/rva":9320,"/size":280,"/vaddr":6442460264,"@id":"LsapIsLocalServerName"}
+{"/rva":106580,"/size":32,"/vaddr":6442557524,"@id":"_DllMainCRTStartupForGS2"}
+{"/rva":325128,"/size":0,"/vaddr":6442776072,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":325588,"/size":0,"/vaddr":6442776532,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":214296,"/size":0,"/vaddr":6442665240,"@id":"__imp_GetNativeSystemInfo"}

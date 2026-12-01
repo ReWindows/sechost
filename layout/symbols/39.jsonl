@@ -1,8 +1,8 @@
-{"/rva":86224,"/size":0,"/vaddr":6442537168,"@id":"?ScSQMServiceList@@YAXPEBGK@Z"}
-{"/rva":41656,"/size":128,"/vaddr":6442492600,"@id":"EtwpCopyPropertiesToInfo"}
-{"/rva":62032,"/size":144,"/vaddr":6442512976,"@id":"EtwpDoEventCallbacks"}
-{"/rva":335836,"/size":0,"/vaddr":6442786780,"@id":"RegisterTraceGuidsA"}
-{"/procedure_size":1552,"/rva":79440,"/size":1552,"/vaddr":6442530384,"@id":"ScDispatcherLoop"}
-{"/rva":219144,"/size":0,"/vaddr":6442670088,"@id":"__imp_NtOpenProcessToken"}
-{"/rva":218152,"/size":0,"/vaddr":6442669096,"@id":"__imp_RegEnumKeyExW"}
-{"/rva":219616,"/size":0,"/vaddr":6442670560,"@id":"__imp_RtlValidRelativeSecurityDescriptor"}
+{"/rva":27304,"/size":356,"/vaddr":6442478248,"@id":"?ScSQMServiceList@@YAXPEBGK@Z"}
+{"/rva":54512,"/size":128,"/vaddr":6442505456,"@id":"EtwpCopyPropertiesToInfo"}
+{"/rva":68688,"/size":144,"/vaddr":6442519632,"@id":"EtwpDoEventCallbacks"}
+{"/rva":324708,"/size":0,"/vaddr":6442775652,"@id":"RegisterTraceGuidsA"}
+{"/procedure_size":1575,"/rva":18404,"/size":1575,"/vaddr":6442469348,"@id":"ScDispatcherLoop"}
+{"/rva":214664,"/size":0,"/vaddr":6442665608,"@id":"__imp_NtOpenProcessToken"}
+{"/rva":214048,"/size":0,"/vaddr":6442664992,"@id":"__imp_RegEnumKeyExW"}
+{"/rva":215384,"/size":0,"/vaddr":6442666328,"@id":"__imp_RtlValidRelativeSecurityDescriptor"}

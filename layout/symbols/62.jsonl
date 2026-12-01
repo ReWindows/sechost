@@ -1,7 +1,7 @@
-{"/rva":221020,"/size":0,"/vaddr":6442671964,"@id":"??_C@_13BNMMGIII@?$AAO?$AA?$AA@"}
-{"/rva":91232,"/size":368,"/vaddr":6442542176,"@id":"ChangeServiceConfigW"}
-{"/rva":7416,"/size":108,"/vaddr":6442458360,"@id":"LsapCreatePrivateHandleFromString"}
-{"/rva":83216,"/size":96,"/vaddr":6442534160,"@id":"StartServiceW"}
-{"/rva":217920,"/size":0,"/vaddr":6442668864,"@id":"__imp_GetModuleHandleExW"}
-{"/rva":218760,"/size":0,"/vaddr":6442669704,"@id":"__imp_NtQueryInformationProcess"}
-{"/rva":106736,"/size":32,"/vaddr":6442557680,"@id":"__imp_load_GetCapabilitySidsEx"}
+{"/rva":222032,"/size":0,"/vaddr":6442672976,"@id":"??_C@_13BNMMGIII@?$AAO?$AA?$AA@"}
+{"/rva":85376,"/size":384,"/vaddr":6442536320,"@id":"ChangeServiceConfigW"}
+{"/rva":5188,"/size":108,"/vaddr":6442456132,"@id":"LsapCreatePrivateHandleFromString"}
+{"/rva":25888,"/size":96,"/vaddr":6442476832,"@id":"StartServiceW"}
+{"/rva":213808,"/size":0,"/vaddr":6442664752,"@id":"__imp_GetModuleHandleExW"}
+{"/rva":214792,"/size":0,"/vaddr":6442665736,"@id":"__imp_NtQueryInformationProcess"}
+{"/rva":107792,"/size":32,"/vaddr":6442558736,"@id":"__imp_load_GetCapabilitySidsEx"}

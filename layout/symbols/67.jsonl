@@ -1,6 +1,6 @@
-{"/rva":17336,"/size":76,"/vaddr":6442468280,"@id":"CredpConvertStringSize"}
-{"/rva":141968,"/size":416,"/vaddr":6442592912,"@id":"LookupAccountSidLocalA"}
-{"/rva":144784,"/size":156,"/vaddr":6442595728,"@id":"LsaLookupClientGrowTranslatedSidsList"}
-{"/rva":35544,"/size":552,"/vaddr":6442486488,"@id":"QuerySecurityDescriptorValue"}
-{"/rva":218408,"/size":0,"/vaddr":6442669352,"@id":"__imp_GetSystemFirmwareTable"}
-{"/rva":217472,"/size":0,"/vaddr":6442668416,"@id":"__imp__i64tow_s"}
+{"/rva":10944,"/size":76,"/vaddr":6442461888,"@id":"CredpConvertStringSize"}
+{"/rva":145056,"/size":416,"/vaddr":6442596000,"@id":"LookupAccountSidLocalA"}
+{"/rva":147992,"/size":156,"/vaddr":6442598936,"@id":"LsaLookupClientGrowTranslatedSidsList"}
+{"/rva":50116,"/size":556,"/vaddr":6442501060,"@id":"QuerySecurityDescriptorValue"}
+{"/rva":214312,"/size":0,"/vaddr":6442665256,"@id":"__imp_GetSystemFirmwareTable"}
+{"/rva":213464,"/size":0,"/vaddr":6442664408,"@id":"__imp__i64tow_s"}

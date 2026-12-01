@@ -1,6 +1,6 @@
-{"/rva":308872,"/size":0,"/vaddr":6442759816,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger?$AA@"}
-{"/procedure_size":28,"/rva":200911,"/size":28,"/vaddr":6442651855,"@id":"AuditSetSecurity$filt$0"}
-{"/rva":189916,"/size":156,"/vaddr":6442640860,"@id":"EtwpGetSvchostGroupByService"}
-{"/rva":153892,"/size":120,"/vaddr":6442604836,"@id":"GetFlags"}
-{"/rva":218064,"/size":0,"/vaddr":6442669008,"@id":"__imp_GetCurrentProcess"}
-{"/rva":218096,"/size":0,"/vaddr":6442669040,"@id":"__imp_GetThreadPriority"}
+{"/rva":295864,"/size":0,"/vaddr":6442746808,"@id":"??_C@_0BB@LJEBCFFB@NT?5Kernel?5Logger?$AA@"}
+{"/procedure_size":28,"/rva":202767,"/size":28,"/vaddr":6442653711,"@id":"AuditSetSecurity$filt$0"}
+{"/rva":86700,"/size":164,"/vaddr":6442537644,"@id":"EtwpGetSvchostGroupByService"}
+{"/rva":156996,"/size":120,"/vaddr":6442607940,"@id":"GetFlags"}
+{"/rva":213896,"/size":0,"/vaddr":6442664840,"@id":"__imp_GetCurrentProcess"}
+{"/rva":213976,"/size":0,"/vaddr":6442664920,"@id":"__imp_GetThreadPriority"}
