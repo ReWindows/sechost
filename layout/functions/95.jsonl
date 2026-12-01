@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":86704,"/size":122,"@id":"?I_ScSetServiceBitsW@@YAHPEAUSERVICE_STATUS_HANDLE__@@KHHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195315,"/size":28,"@id":"CredReadByTokenHandle$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":160,"@id":"CredWriteW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154092,"/size":3108,"@id":"LocalGetRelativeAttributeForString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139608,"/size":44,"@id":"LsaLookupClientAllocateMemory"}

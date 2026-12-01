@@ -1,0 +1,58 @@
+# sechost
+
+What `sechost` looks like in every Windows build since Windows 10: its classes,
+functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
+
+13 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+`windows.json` lists every Windows build and the binary it shipped.
+
+Commits follow build numbers, not release dates. Windows 10 kept getting updates after
+Windows 11 began, so a 2025 Windows 10 binary can sit before a 2021 Windows 11 one, and
+neighbouring commits can be different Windows versions: compare two specific binaries
+rather than reading a big diff between neighbours as one update.
+
+Unofficial: not affiliated with or endorsed by Microsoft. This is analysis output only;
+no Microsoft binaries or PDBs are stored here.
+
+## Read it
+
+- `headers/`: recovered C++ class headers.
+- `rust/`: generated Rust bindings.
+- `structure/`: everything Windissect knows, without addresses, one record per line.
+  This is the part to diff.
+- `layout/`: the addresses, by record.
+
+## Compare two binaries
+
+```sh
+git diff bin-<old key> bin-<new key> -- structure headers
+```
+
+The full IR of each binary, with the evidence behind every claim, is attached to the
+release of the same name. Without it, rebuild everything but the evidence from the repo:
+
+```sh
+windissect rewindows join . --without-build --out ir.json
+windissect diff old.json ir.json --markdown-out changes.md
+```
+
+Binaries and PDBs come from Microsoft's symbol server, found through
+[Winbindex](https://winbindex.m417z.com) by m417z.
+
+## Binaries
+
+| binary | first shipped in | analysis |
+| --- | --- | ---: |
+| `1436498088-B910F372176A48B4897119A747BCDEEC-1` | Windows 10.0.10240.0 | 3 |
+| `1594192388-5B22B626F99D405DBB2DD45D40A43039-1` | Windows 10.0.10240.18638 | 3 |
+| `1638587107-D919EBE9BDC542A9961FBADAF9E2F96F-1` | Windows 10.0.10240.19145 | 3 |
+| `1641360036-C6ACB0A0D4F345519614FA8B33E071C9-1` | Windows 10.0.10240.19177 | 3 |
+| `1646197229-4ED6C198B3EC443EACE99034BD39AFD4-1` | Windows 10.0.10240.19235 | 3 |
+| `1680158064-25CDABB828BD4787BE58E4ACB016D34D-1` | Windows 10.0.10240.19869 | 3 |
+| `1702963246-3FF682D7959E4D6DBB45FCBFFB3DEB85-1` | Windows 10.0.10240.20402 | 3 |
+| `1707975462-578416EBC09C4B63A5DCE41C10F0D103-1` | Windows 10.0.10240.20526 | 3 |
+| `1717731002-625D853824F9440DB3DF153B6062E533-1` | Windows 10.0.10240.20680 | 3 |
+| `1726720479-16C58962D5C84663BA01C0570A6CB6B0-1` | Windows 10.0.10240.20796 | 3 |
+| `1446172338-B7357F1799A54F23875BE43685C746D6-1` | Windows 10.0.10586.0 | 3 |
+| `1519887519-1310EBFD569349B187EF7A85C7E17053-1` | Windows 10.0.10586.1478 | 3 |
+| `1468635772-30CA1E056912444989DB781BE1F7AE5C-1` | Windows 10.0.14393.0 | 3 |

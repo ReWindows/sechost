@@ -1,0 +1,2 @@
+{"@id":"__imp_NtOpenKey","confidence":"certain","coverage":"auto","exported":false,"id":"__imp_NtOpenKey","is_code":false,"kind":"c-func","library":false,"mangled":"__imp_NtOpenKey","provenance":"pdb","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"__imp_NtSetInformationThread","confidence":"certain","coverage":"auto","exported":false,"id":"__imp_NtSetInformationThread","is_code":false,"kind":"c-func","library":false,"mangled":"__imp_NtSetInformationThread","provenance":"pdb","sig":{"is_const":false,"params":[],"parse_ok":false}}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":64936,"/size":1554,"@id":"?ScDispatcherLoop@@YAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76440,"/size":88,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179240,"/size":192,"@id":"EtwpDeliverEventsLostEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52056,"/size":44,"@id":"EtwpHeapDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49368,"/size":140,"@id":"EtwpHeapPush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143192,"/size":196,"@id":"LsaLookupClientIsWellKnownSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187148,"/size":319,"@id":"LsaRetrievePrivateData_Old"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189028,"/size":144,"@id":"LsapStorePrivateData2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104702,"/size":28,"@id":"QueryServiceStatusEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101648,"/size":128,"@id":"__tailMerge_ext_ms_win_eventing_rundown_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102816,"/size":32,"@id":"_guard_dispatch_icall_nop"}

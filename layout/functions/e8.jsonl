@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":95276,"/size":532,"@id":"GetAppUserSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22368,"/size":280,"@id":"LocalConvertSidToStringSidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166857,"/size":28,"@id":"QueryServiceObjectSecurity$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182564,"/size":136,"@id":"StringCchCatW"}

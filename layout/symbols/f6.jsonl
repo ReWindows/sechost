@@ -1,0 +1,9 @@
+{"/procedure_size":28,"/rva":162938,"/size":28,"/vaddr":6442613882,"@id":"ChangeServiceConfig2A$filt$0"}
+{"/rva":51664,"/size":96,"/vaddr":6442502608,"@id":"EtwpCalculateMaxStreams"}
+{"/rva":157200,"/size":60,"/vaddr":6442608144,"@id":"LocalGetStringForCondition"}
+{"/procedure_size":28,"/rva":105062,"/size":28,"/vaddr":6442556006,"@id":"OpenServiceW$filt$0"}
+{"/procedure_size":215,"/rva":58004,"/size":215,"/vaddr":6442508948,"@id":"ResolveCfgmgr32Imports"}
+{"/rva":315688,"/size":0,"/vaddr":6442766632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":247080,"/size":0,"/vaddr":6442698024,"@id":"__imp_RpcBindingFromStringBindingW"}
+{"/rva":248528,"/size":0,"/vaddr":6442699472,"@id":"__imp_RtlAddAuditAccessObjectAce"}
+{"/rva":205360,"/size":0,"/vaddr":6442656304,"@id":"g_LsapBindingHandleSecurity"}

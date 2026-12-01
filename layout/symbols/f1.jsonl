@@ -1,0 +1,9 @@
+{"/rva":190928,"/size":141,"/vaddr":6442641872,"@id":"AuditQuerySecurity"}
+{"/procedure_size":45,"/rva":103999,"/size":45,"/vaddr":6442554943,"@id":"EtwpDoEventCallbacks$filt$1"}
+{"/rva":19696,"/size":864,"/vaddr":6442470640,"@id":"InitializeSidLookupTable"}
+{"/rva":338160,"/size":0,"/vaddr":6442789104,"@id":"LocalSystemSid"}
+{"/rva":101578,"/size":12,"/vaddr":6442552522,"@id":"RtlVirtualUnwind"}
+{"/rva":99668,"/size":64,"/vaddr":6442550612,"@id":"ScWStrArraySize"}
+{"/rva":37588,"/size":132,"/vaddr":6442488532,"@id":"StringCbCopyW"}
+{"/rva":248792,"/size":0,"/vaddr":6442699736,"@id":"__imp_RtlAddMandatoryAce"}
+{"/procedure_size":28,"/rva":170536,"/size":28,"/vaddr":6442621480,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

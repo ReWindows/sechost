@@ -1,0 +1,11 @@
+{"/rva":284960,"/size":0,"/vaddr":6442735904,"@id":"CritSecGuid"}
+{"/rva":185920,"/size":209,"/vaddr":6442636864,"@id":"LsaCreateSecret"}
+{"/rva":27104,"/size":96,"/vaddr":6442478048,"@id":"LsaLookupClose"}
+{"/procedure_size":28,"/rva":188040,"/size":28,"/vaddr":6442638984,"@id":"LsaSetSecret_Old$filt$1"}
+{"/rva":50944,"/size":448,"/vaddr":6442501888,"@id":"OpenTraceW"}
+{"/rva":247680,"/size":0,"/vaddr":6442698624,"@id":"__imp_GetProcessHeap"}
+{"/rva":247224,"/size":0,"/vaddr":6442698168,"@id":"__imp_NdrClientCall2"}
+{"/rva":248520,"/size":0,"/vaddr":6442699464,"@id":"__imp_NlsMbCodePageTag"}
+{"/rva":248512,"/size":0,"/vaddr":6442699456,"@id":"__imp_RtlSubAuthoritySid"}
+{"/rva":247384,"/size":0,"/vaddr":6442698328,"@id":"__imp_wcsstr"}
+{"/rva":247792,"/size":0,"/vaddr":6442698736,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
