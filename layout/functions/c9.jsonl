@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111248,"/size":192,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357228,"/size":408,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24908,"/size":212,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203472,"/size":224,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395704,"/size":2360,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187644,"/size":56,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368896,"/size":172,"@id":"LsaStorePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372276,"/size":256,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449312,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111216,"/size":192,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357004,"/size":408,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24876,"/size":212,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203440,"/size":224,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395496,"/size":2360,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187612,"/size":56,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368688,"/size":172,"@id":"LsaStorePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372068,"/size":256,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447840,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

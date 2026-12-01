@@ -40,6 +40,22 @@ inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f
     return function_ptr(self, p0, p1, p2, p3, p4);
 }
 
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_3_GetUnmarshalClass(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
@@ -88,70 +104,6 @@ inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f
     return function_ptr(self, p0);
 }
 
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_1_abi_equivalent(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_2_abi_equivalent(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
-}
-
-// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncActionCompletedHandler_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Windows__Foundation__IAsyncActionCompletedHandler_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_3_GetUnmarshalClass_2(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
@@ -197,6 +149,150 @@ inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_1_abi_equivalent(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_2_abi_equivalent(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_3_GetUnmarshalClass_3(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2, p3, p4, p5);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_4_GetMarshalSizeMax_3(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0, p1, p2, p3, p4, p5);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_5_MarshalInterface_3(void* self, void* p0, const void* p1, void* p2, std::uint32_t p3, void* p4, std::uint32_t p5) {
+    using Fn = std::int32_t (*)(void*, void*, const void*, void*, std::uint32_t, void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2, p3, p4, p5);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_6_UnmarshalInterface_3(void* self, void* p0, const void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_7_ReleaseMarshalData_3(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_8_DisconnectObject_3(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_4_abi_equivalent_2(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_1_abi_equivalent(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_2_abi_equivalent(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_4_abi_equivalent_2(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncActionCompletedHandler_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Windows__Foundation__IAsyncActionCompletedHandler_vslot_4_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0);
 }
 
@@ -277,102 +373,6 @@ inline void wistd____function____func_class__lambda_8db0ce862824541f40dfb767113f
     using Fn = std::int32_t (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationM_57adc348af3cfabc_vslot_4_abi_equivalent_2(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_3_GetUnmarshalClass_3(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
-    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0, p1, p2, p3, p4, p5);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_4_GetMarshalSizeMax_3(void* self, const void* p0, void* p1, std::uint32_t p2, void* p3, std::uint32_t p4, void* p5) {
-    using Fn = std::int32_t (*)(void*, const void*, void*, std::uint32_t, void*, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0, p1, p2, p3, p4, p5);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_5_MarshalInterface_3(void* self, void* p0, const void* p1, void* p2, std::uint32_t p3, void* p4, std::uint32_t p5) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*, std::uint32_t, void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
-    return function_ptr(self, p0, p1, p2, p3, p4, p5);
-}
-
-// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_6_UnmarshalInterface_3(void* self, void* p0, const void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_7_ReleaseMarshalData_3(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
-    return function_ptr(self, p0);
-}
-
-// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_7c4e18b56119dd06_vslot_8_DisconnectObject_3(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
-    return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_0_QueryInterface_2(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_1_abi_equivalent(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_2_abi_equivalent(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
-}
-
-// Slot 4; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Windows__Foundation__IAsyncOperationCompletedHandler_class_Windows__Application_eff8eb4c9e8aef50_vslot_4_abi_equivalent_2(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0);
 }
 

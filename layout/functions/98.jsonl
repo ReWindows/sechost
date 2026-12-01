@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":187776,"/size":184,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362204,"/size":548,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360456,"/size":92,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358940,"/size":384,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147048,"/size":292,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422288,"/size":116,"@id":"ScAddWStrToWStrArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187744,"/size":184,"@id":"??0?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361988,"/size":556,"@id":"?EtwpBuildEventTableCompressedBufferingMode@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360240,"/size":92,"@id":"?EtwpCleanupCompression@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358716,"/size":388,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147016,"/size":292,"@id":"?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422080,"/size":116,"@id":"ScAddWStrToWStrArray"}

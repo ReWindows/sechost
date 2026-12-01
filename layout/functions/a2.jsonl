@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":145744,"/size":100,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421776,"/size":96,"@id":"?LogDeleteIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116768,"/size":112,"@id":"CredProfileLoadedEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157132,"/size":84,"@id":"CredrRead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124432,"/size":108,"@id":"WinSvcInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425856,"/size":116,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353264,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145712,"/size":100,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421568,"/size":96,"@id":"?LogDeleteIsolationContainerSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116736,"/size":112,"@id":"CredProfileLoadedEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157100,"/size":84,"@id":"CredrRead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124400,"/size":108,"@id":"WinSvcInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353036,"/size":160,"@id":"wil_details_MapReportingKind"}

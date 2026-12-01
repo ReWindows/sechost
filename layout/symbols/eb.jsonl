@@ -1,8 +1,8 @@
-{"/procedure_size":102,"/rva":334180,"/size":102,"/vaddr":6442785124,"@id":"<lambda_bf330aebf44c5fe947a0b7f4e67232f0>::operator()"}
-{"/rva":322260,"/size":156,"/vaddr":6442773204,"@id":"?ScClientBindToServerUsingNamedPipes@@YAKPEAGPEAPEAX@Z"}
+{"/procedure_size":102,"/rva":334004,"/size":102,"/vaddr":6442784948,"@id":"<lambda_bf330aebf44c5fe947a0b7f4e67232f0>::operator()"}
+{"/rva":322084,"/size":156,"/vaddr":6442773028,"@id":"?ScClientBindToServerUsingNamedPipes@@YAKPEAGPEAPEAX@Z"}
 {"/rva":577960,"/size":0,"/vaddr":6443028904,"@id":"?_tlgEvent@?3???$_tlgWriteActivityAutoStop@$0BA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z@4U<unnamed-type-_tlgEvent>@?3???$_tlgWriteActivityAutoStop@$0BA@$04@@YAX01@Z@B"}
-{"/procedure_size":40,"/rva":448622,"/size":40,"/vaddr":6442899566,"@id":"CreateServiceW$filt$2"}
-{"/rva":212012,"/size":624,"/vaddr":6442662956,"@id":"LsaLookupClientUpdateCacheUsingNames"}
-{"/rva":425468,"/size":56,"/vaddr":6442876412,"@id":"LsapCrFreeMemoryValue"}
+{"/procedure_size":40,"/rva":447150,"/size":40,"/vaddr":6442898094,"@id":"CreateServiceW$filt$2"}
+{"/rva":211980,"/size":624,"/vaddr":6442662924,"@id":"LsaLookupClientUpdateCacheUsingNames"}
+{"/rva":425196,"/size":56,"/vaddr":6442876140,"@id":"LsapCrFreeMemoryValue"}
 {"/rva":509688,"/size":0,"/vaddr":6442960632,"@id":"__imp_RtlCaptureContext"}
 {"/rva":508376,"/size":0,"/vaddr":6442959320,"@id":"__imp_SleepConditionVariableSRW"}

@@ -1,14 +1,14 @@
-{"/rva":526648,"/size":0,"/vaddr":6442977592,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
-{"/rva":24408,"/size":500,"/vaddr":6442475352,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":201136,"/size":96,"/vaddr":6442652080,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/rva":175888,"/size":0,"/vaddr":6442626832,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
+{"/rva":526632,"/size":0,"/vaddr":6442977576,"@id":"??_C@_1BC@CNNNAONL@?$AAS?$AAI?$AAD?$AA?$CI?$AA?$CF?$AAl?$AAs?$AA?$CJ@"}
+{"/rva":24376,"/size":500,"/vaddr":6442475320,"@id":"?EtwpBuildEventTable@@YAKPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":201104,"/size":96,"/vaddr":6442652048,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
+{"/rva":175856,"/size":0,"/vaddr":6442626800,"@id":"?Reset@?$SP@KV?$SP_MEM@K@@@@QEAAXXZ"}
 {"/rva":641104,"/size":0,"/vaddr":6443092048,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
-{"/rva":214084,"/size":148,"/vaddr":6442665028,"@id":"GtbpGetSubTreeOfElement"}
-{"/procedure_size":34,"/rva":448416,"/size":34,"/vaddr":6442899360,"@id":"LsaEnumerateAccountRights$filt$0"}
+{"/rva":214052,"/size":148,"/vaddr":6442664996,"@id":"GtbpGetSubTreeOfElement"}
+{"/procedure_size":34,"/rva":446944,"/size":34,"/vaddr":6442897888,"@id":"LsaEnumerateAccountRights$filt$0"}
 {"/rva":508744,"/size":0,"/vaddr":6442959688,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":508176,"/size":0,"/vaddr":6442959120,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":509656,"/size":0,"/vaddr":6442960600,"@id":"__imp_RtlAllocateAndInitializeSid"}
-{"/rva":194621,"/size":18,"/vaddr":6442645565,"@id":"__imp_load_RpcBindingSetOption"}
+{"/rva":194589,"/size":18,"/vaddr":6442645533,"@id":"__imp_load_RpcBindingSetOption"}
 {"/rva":638401,"/size":0,"/vaddr":6443089345,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
-{"/procedure_size":25,"/rva":331704,"/size":25,"/vaddr":6442782648,"@id":"tlx::make_undo<<lambda_ba5aa8e28826567d0dd89e198b7afd35> >"}
-{"/rva":602712,"/size":0,"/vaddr":6443053656,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":25,"/rva":331528,"/size":25,"/vaddr":6442782472,"@id":"tlx::make_undo<<lambda_ba5aa8e28826567d0dd89e198b7afd35> >"}
+{"/rva":602504,"/size":0,"/vaddr":6443053448,"@id":"bcrypt_NULL_THUNK_DATA_DLN"}

@@ -1,6 +1,6 @@
-{"/rva":339008,"/size":300,"/vaddr":6442789952,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/rva":360212,"/size":144,"/vaddr":6442811156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ProcessTraceZeroFillPartialReads@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":178608,"/size":536,"/vaddr":6442629552,"@id":"EventAccessControl"}
+{"/rva":338836,"/size":300,"/vaddr":6442789780,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/rva":359996,"/size":144,"/vaddr":6442810940,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ProcessTraceZeroFillPartialReads@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":178576,"/size":536,"/vaddr":6442629520,"@id":"EventAccessControl"}
 {"/rva":509528,"/size":0,"/vaddr":6442960472,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":34,"/rva":447426,"/size":34,"/vaddr":6442898370,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/rva":604528,"/size":0,"/vaddr":6443055472,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":34,"/rva":445954,"/size":34,"/vaddr":6442896898,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/rva":604320,"/size":0,"/vaddr":6443055264,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

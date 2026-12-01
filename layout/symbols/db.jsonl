@@ -1,13 +1,13 @@
-{"/rva":197356,"/size":688,"/vaddr":6442648300,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/rva":187112,"/size":236,"/vaddr":6442638056,"@id":"??$_Insert@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@@Z"}
-{"/rva":526992,"/size":0,"/vaddr":6442977936,"@id":"??_C@_1CO@HMLGKNBE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAJ?$AAo?$AAb?$AAO?$AAb?$AAj@"}
-{"/rva":175780,"/size":108,"/vaddr":6442626724,"@id":"?LogCreateNormalProcessError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/rva":389652,"/size":276,"/vaddr":6442840596,"@id":"?ParseIsolationManifest@@YAJPEBU_UNICODE_STRING@@PEAVIsolationConfig@@PEAH@Z"}
-{"/rva":323872,"/size":220,"/vaddr":6442774816,"@id":"?ScClientRetrieveTCPConnectTimeoutOnceCallback@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/rva":212636,"/size":224,"/vaddr":6442663580,"@id":"LsaLookupClientUpdateCacheUsingSids"}
-{"/rva":141568,"/size":44,"/vaddr":6442592512,"@id":"SVCCTL_HANDLEW_unbind"}
-{"/rva":124824,"/size":104,"/vaddr":6442575768,"@id":"SddlBaseInitialize"}
-{"/rva":519048,"/size":0,"/vaddr":6442969992,"@id":"UdpIpGuid"}
-{"/rva":522160,"/size":0,"/vaddr":6442973104,"@id":"__sz_ext_ms_win_security_chambers_l1_1_0_dll"}
-{"/procedure_size":25,"/rva":130000,"/size":25,"/vaddr":6442580944,"@id":"`dynamic initializer for 'PredefinedIsolationManifests::m_singleton''"}
-{"/rva":601592,"/size":0,"/vaddr":6443052536,"@id":"wil_details_CppFeature_Descriptors3_start_marker"}
+{"/rva":197324,"/size":688,"/vaddr":6442648268,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
+{"/rva":187080,"/size":236,"/vaddr":6442638024,"@id":"??$_Insert@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@@Z"}
+{"/rva":526976,"/size":0,"/vaddr":6442977920,"@id":"??_C@_1CO@HMLGKNBE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAJ?$AAo?$AAb?$AAO?$AAb?$AAj@"}
+{"/rva":175748,"/size":108,"/vaddr":6442626692,"@id":"?LogCreateNormalProcessError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/rva":389444,"/size":276,"/vaddr":6442840388,"@id":"?ParseIsolationManifest@@YAJPEBU_UNICODE_STRING@@PEAVIsolationConfig@@PEAH@Z"}
+{"/rva":323696,"/size":220,"/vaddr":6442774640,"@id":"?ScClientRetrieveTCPConnectTimeoutOnceCallback@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/rva":212604,"/size":224,"/vaddr":6442663548,"@id":"LsaLookupClientUpdateCacheUsingSids"}
+{"/rva":141536,"/size":44,"/vaddr":6442592480,"@id":"SVCCTL_HANDLEW_unbind"}
+{"/rva":124792,"/size":104,"/vaddr":6442575736,"@id":"SddlBaseInitialize"}
+{"/rva":519032,"/size":0,"/vaddr":6442969976,"@id":"UdpIpGuid"}
+{"/rva":522144,"/size":0,"/vaddr":6442973088,"@id":"__sz_ext_ms_win_security_chambers_l1_1_0_dll"}
+{"/procedure_size":25,"/rva":129968,"/size":25,"/vaddr":6442580912,"@id":"`dynamic initializer for 'PredefinedIsolationManifests::m_singleton''"}
+{"/rva":601440,"/size":0,"/vaddr":6443052384,"@id":"wil_details_CppFeature_Descriptors3_start_marker"}

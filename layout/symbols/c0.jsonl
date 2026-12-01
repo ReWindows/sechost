@@ -1,7 +1,7 @@
-{"/procedure_size":122,"/rva":333708,"/size":122,"/vaddr":6442784652,"@id":"<lambda_8bb0b8637fe992789734bc0930e1290c>::operator()"}
-{"/rva":533556,"/size":0,"/vaddr":6442984500,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd@"}
-{"/rva":518880,"/size":0,"/vaddr":6442969824,"@id":"??_C@_1DC@DBOCMLEK@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe@"}
-{"/rva":100128,"/size":1184,"/vaddr":6442551072,"@id":"?EtwpAddBufferToStream@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
-{"/rva":152168,"/size":0,"/vaddr":6442603112,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@_K@Z"}
-{"/procedure_size":34,"/rva":448456,"/size":34,"/vaddr":6442899400,"@id":"CredProfileLoaded$filt$0"}
-{"/procedure_size":36,"/rva":445604,"/size":36,"/vaddr":6442896548,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}
+{"/procedure_size":122,"/rva":333532,"/size":122,"/vaddr":6442784476,"@id":"<lambda_8bb0b8637fe992789734bc0930e1290c>::operator()"}
+{"/rva":533540,"/size":0,"/vaddr":6442984484,"@id":"??_C@_15KNBIKKIN@?$AA?$CF?$AAd@"}
+{"/rva":518864,"/size":0,"/vaddr":6442969808,"@id":"??_C@_1DC@DBOCMLEK@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb?$AAe@"}
+{"/rva":100096,"/size":1184,"/vaddr":6442551040,"@id":"?EtwpAddBufferToStream@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":152136,"/size":0,"/vaddr":6442603080,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@_K@Z"}
+{"/procedure_size":34,"/rva":446984,"/size":34,"/vaddr":6442897928,"@id":"CredProfileLoaded$filt$0"}
+{"/procedure_size":36,"/rva":444132,"/size":36,"/vaddr":6442895076,"@id":"`EtwpDoEventTraceCallbacks'::`1'::filt$1"}
