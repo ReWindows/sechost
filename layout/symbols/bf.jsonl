@@ -1,7 +1,7 @@
 {"/rva":294904,"/size":0,"/vaddr":6442745848,"@id":"??_C@_15NAFBOLGP@?$AAS?$AAD?$AA?$AA@"}
 {"/rva":337424,"/size":0,"/vaddr":6442788368,"@id":"?g_SccNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/rva":62240,"/size":144,"/vaddr":6442513184,"@id":"I_ScUnregisterDeviceNotification"}
+{"/rva":63424,"/size":144,"/vaddr":6442514368,"@id":"I_ScUnregisterDeviceNotification"}
 {"/rva":295520,"/size":0,"/vaddr":6442746464,"@id":"IptGuid"}
 {"/rva":348120,"/size":0,"/vaddr":6442799064,"@id":"LpacServicesManagementCapabilitySid"}
-{"/procedure_size":388,"/rva":37920,"/size":388,"/vaddr":6442488864,"@id":"ScSendResponseReceiveControls"}
-{"/procedure_size":28,"/rva":162755,"/size":28,"/vaddr":6442613699,"@id":"`ScGetNotifyThread'::`1'::filt$0"}
+{"/procedure_size":388,"/rva":39104,"/size":388,"/vaddr":6442490048,"@id":"ScSendResponseReceiveControls"}
+{"/procedure_size":28,"/rva":162515,"/size":28,"/vaddr":6442613459,"@id":"`ScGetNotifyThread'::`1'::filt$0"}

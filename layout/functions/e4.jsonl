@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48940,"/size":323,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54944,"/size":192,"@id":"CredpConvertCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62400,"/size":64,"@id":"CredpDecodeCredential"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125332,"/size":52,"@id":"LocalConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50124,"/size":323,"@id":"?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56128,"/size":192,"@id":"CredpConvertCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63584,"/size":64,"@id":"CredpDecodeCredential"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125092,"/size":52,"@id":"LocalConvertStringSidToSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25948,"/size":120,"@id":"RtlStringCbCatW"}

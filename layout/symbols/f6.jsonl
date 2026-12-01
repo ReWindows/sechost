@@ -1,10 +1,10 @@
-{"/procedure_size":28,"/rva":147719,"/size":28,"/vaddr":6442598663,"@id":"ChangeServiceConfig2A$filt$0"}
-{"/procedure_size":151,"/rva":64584,"/size":151,"/vaddr":6442515528,"@id":"EtwpCalculateMaxStreams"}
-{"/procedure_size":5,"/rva":165088,"/size":5,"/vaddr":6442616032,"@id":"EtwpMapEventToEventTraceAdapter"}
-{"/rva":140016,"/size":56,"/vaddr":6442590960,"@id":"LocalGetStringForCondition"}
-{"/procedure_size":28,"/rva":77604,"/size":28,"/vaddr":6442528548,"@id":"OpenServiceW$filt$0"}
+{"/procedure_size":28,"/rva":147479,"/size":28,"/vaddr":6442598423,"@id":"ChangeServiceConfig2A$filt$0"}
+{"/procedure_size":151,"/rva":65768,"/size":151,"/vaddr":6442516712,"@id":"EtwpCalculateMaxStreams"}
+{"/procedure_size":5,"/rva":164848,"/size":5,"/vaddr":6442615792,"@id":"EtwpMapEventToEventTraceAdapter"}
+{"/rva":139776,"/size":56,"/vaddr":6442590720,"@id":"LocalGetStringForCondition"}
+{"/procedure_size":28,"/rva":79380,"/size":28,"/vaddr":6442530324,"@id":"OpenServiceW$filt$0"}
 {"/procedure_size":203,"/rva":7160,"/size":203,"/vaddr":6442458104,"@id":"ResolveCfgmgr32Imports"}
-{"/rva":325324,"/size":0,"/vaddr":6442776268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":325148,"/size":0,"/vaddr":6442776092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":255808,"/size":0,"/vaddr":6442706752,"@id":"__imp_RpcBindingFromStringBindingW"}
 {"/rva":257296,"/size":0,"/vaddr":6442708240,"@id":"__imp_RtlAddAuditAccessObjectAce"}
 {"/rva":213504,"/size":0,"/vaddr":6442664448,"@id":"g_LsapBindingHandleSecurity"}

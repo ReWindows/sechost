@@ -1,6 +1,6 @@
 {"/rva":347712,"/size":0,"/vaddr":6442798656,"@id":"?g_hSCManager@@3PEAUSC_HANDLE__@@EA"}
-{"/rva":129096,"/size":60,"/vaddr":6442580040,"@id":"GetDigitFromChar"}
-{"/procedure_size":28,"/rva":76872,"/size":28,"/vaddr":6442527816,"@id":"LsaInternalClientLookupSids$filt$0"}
+{"/rva":128856,"/size":60,"/vaddr":6442579800,"@id":"GetDigitFromChar"}
+{"/procedure_size":28,"/rva":78648,"/size":28,"/vaddr":6442529592,"@id":"LsaInternalClientLookupSids$filt$0"}
 {"/rva":23900,"/size":0,"/vaddr":6442474844,"@id":"LsapLookupVerifyReturnedNames"}
-{"/rva":64096,"/size":488,"/vaddr":6442515040,"@id":"ProcessTrace"}
+{"/rva":65280,"/size":488,"/vaddr":6442516224,"@id":"ProcessTrace"}
 {"/rva":258160,"/size":0,"/vaddr":6442709104,"@id":"__imp_RtlUnicodeToMultiByteSize"}
