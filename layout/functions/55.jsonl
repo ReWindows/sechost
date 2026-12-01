@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":318380,"/size":52,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405980,"/size":188,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332080,"/size":40,"@id":"?hex_to_u4@tlx@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368240,"/size":60,"@id":"CredrGetTargetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192216,"/size":400,"@id":"LsaLookupClientUpdateCacheNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173939,"/size":18,"@id":"__imp_load_RpcBindingCreateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318412,"/size":52,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406044,"/size":188,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332144,"/size":40,"@id":"?hex_to_u4@tlx@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368304,"/size":60,"@id":"CredrGetTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192248,"/size":400,"@id":"LsaLookupClientUpdateCacheNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173971,"/size":18,"@id":"__imp_load_RpcBindingCreateW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8688,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

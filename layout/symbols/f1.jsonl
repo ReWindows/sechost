@@ -1,13 +1,12 @@
-{"/rva":521796,"/size":0,"/vaddr":6442972740,"@id":"??_C@_13HADIAKP@?$AAS@"}
-{"/rva":571216,"/size":0,"/vaddr":6443022160,"@id":"??_C@_1BA@NMADCPAH@?$AAv?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl@"}
-{"/rva":574368,"/size":0,"/vaddr":6443025312,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3@"}
-{"/rva":384176,"/size":0,"/vaddr":6442835120,"@id":"?GetDesktopWindow@WARBIRD_DELAY_LOAD@@YAPEAUHWND__@@XZ"}
-{"/rva":370944,"/size":192,"/vaddr":6442821888,"@id":"AuditQuerySecurity"}
-{"/rva":71696,"/size":960,"/vaddr":6442522640,"@id":"InitializeSidLookupTable"}
-{"/rva":645640,"/size":0,"/vaddr":6443096584,"@id":"LocalSystemSid"}
-{"/rva":173482,"/size":12,"/vaddr":6442624426,"@id":"RtlVirtualUnwind"}
-{"/rva":427880,"/size":64,"/vaddr":6442878824,"@id":"ScWStrArraySize"}
-{"/rva":644016,"/size":0,"/vaddr":6443094960,"@id":"__hmod__bcrypt_dll"}
-{"/rva":512736,"/size":0,"/vaddr":6442963680,"@id":"__imp_RtlAddMandatoryAce"}
-{"/procedure_size":34,"/rva":453288,"/size":34,"/vaddr":6442904232,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
-{"/procedure_size":21,"/rva":317800,"/size":21,"/vaddr":6442768744,"@id":"tlx::_UndoSolo<<lambda_0fcfb4aa159c527b624b1639b168d5c5> >::~_UndoSolo<<lambda_0fcfb4aa159c527b624b1639b168d5c5> >"}
+{"/rva":525908,"/size":0,"/vaddr":6442976852,"@id":"??_C@_13HADIAKP@?$AAS@"}
+{"/rva":575328,"/size":0,"/vaddr":6443026272,"@id":"??_C@_1BA@NMADCPAH@?$AAv?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl@"}
+{"/rva":578480,"/size":0,"/vaddr":6443029424,"@id":"??_C@_1GG@HKMHOMLN@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA2?$AA1?$AA5?$AA4?$AA3@"}
+{"/rva":371008,"/size":192,"/vaddr":6442821952,"@id":"AuditQuerySecurity"}
+{"/rva":71728,"/size":960,"/vaddr":6442522672,"@id":"InitializeSidLookupTable"}
+{"/rva":649752,"/size":0,"/vaddr":6443100696,"@id":"LocalSystemSid"}
+{"/rva":173514,"/size":12,"/vaddr":6442624458,"@id":"RtlVirtualUnwind"}
+{"/rva":427944,"/size":64,"/vaddr":6442878888,"@id":"ScWStrArraySize"}
+{"/rva":648112,"/size":0,"/vaddr":6443099056,"@id":"__hmod__bcrypt_dll"}
+{"/rva":516832,"/size":0,"/vaddr":6442967776,"@id":"__imp_RtlAddMandatoryAce"}
+{"/procedure_size":34,"/rva":454680,"/size":34,"/vaddr":6442905624,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}
+{"/procedure_size":21,"/rva":317832,"/size":21,"/vaddr":6442768776,"@id":"tlx::_UndoSolo<<lambda_0fcfb4aa159c527b624b1639b168d5c5> >::~_UndoSolo<<lambda_0fcfb4aa159c527b624b1639b168d5c5> >"}

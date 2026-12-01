@@ -1,16 +1,16 @@
-{"/rva":144156,"/size":36,"/vaddr":6442595100,"@id":"??0?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA@XZ"}
-{"/rva":173240,"/size":0,"/vaddr":6442624184,"@id":"??3@YAXPEAX@Z"}
-{"/rva":524668,"/size":0,"/vaddr":6442975612,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":573384,"/size":0,"/vaddr":6443024328,"@id":"??_C@_1BE@KOJKMIGC@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAc?$AAf?$AAg@"}
-{"/rva":577712,"/size":0,"/vaddr":6443028656,"@id":"??_C@_1IM@FDAEEEEH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
-{"/rva":645344,"/size":0,"/vaddr":6443096288,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_26_05_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_05_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":644928,"/size":0,"/vaddr":6443095872,"@id":"?m_singleton@PredefinedIsolationManifests@@0V1@A"}
-{"/rva":447728,"/size":176,"/vaddr":6442898672,"@id":"?shallowCopy@XmlProcInst@@UEAAPEAVXmlNode@@XZ"}
-{"/rva":116448,"/size":336,"/vaddr":6442567392,"@id":"CredpConvertString"}
-{"/rva":522640,"/size":0,"/vaddr":6442973584,"@id":"ThreadGuid"}
-{"/rva":511336,"/size":0,"/vaddr":6442962280,"@id":"__imp_GetProcAddress"}
-{"/rva":512368,"/size":0,"/vaddr":6442963312,"@id":"__imp_RtlInitAnsiString"}
-{"/rva":667832,"/size":0,"/vaddr":6443118776,"@id":"__imp_UuidIsNil"}
-{"/rva":175356,"/size":139,"/vaddr":6442626300,"@id":"__imp_load_CreateAppContainerToken"}
-{"/procedure_size":4,"/rva":453968,"/size":4,"/vaddr":6442904912,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''"}
-{"/rva":668016,"/size":0,"/vaddr":6443118960,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLA"}
+{"/rva":144188,"/size":36,"/vaddr":6442595132,"@id":"??0?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@IEAA@XZ"}
+{"/rva":173272,"/size":0,"/vaddr":6442624216,"@id":"??3@YAXPEAX@Z"}
+{"/rva":528780,"/size":0,"/vaddr":6442979724,"@id":"??_C@_00CNPNBAHC@@"}
+{"/rva":577496,"/size":0,"/vaddr":6443028440,"@id":"??_C@_1BE@KOJKMIGC@?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAc?$AAf?$AAg@"}
+{"/rva":581824,"/size":0,"/vaddr":6443032768,"@id":"??_C@_1IM@FDAEEEEH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
+{"/rva":649456,"/size":0,"/vaddr":6443100400,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_26_05_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_05_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":649024,"/size":0,"/vaddr":6443099968,"@id":"?m_singleton@PredefinedIsolationManifests@@0V1@A"}
+{"/rva":449120,"/size":176,"/vaddr":6442900064,"@id":"?shallowCopy@XmlProcInst@@UEAAPEAVXmlNode@@XZ"}
+{"/rva":116480,"/size":336,"/vaddr":6442567424,"@id":"CredpConvertString"}
+{"/rva":526752,"/size":0,"/vaddr":6442977696,"@id":"ThreadGuid"}
+{"/rva":515488,"/size":0,"/vaddr":6442966432,"@id":"__imp_GetProcAddress"}
+{"/rva":516464,"/size":0,"/vaddr":6442967408,"@id":"__imp_RtlInitAnsiString"}
+{"/rva":671928,"/size":0,"/vaddr":6443122872,"@id":"__imp_UuidIsNil"}
+{"/rva":175388,"/size":139,"/vaddr":6442626332,"@id":"__imp_load_CreateAppContainerToken"}
+{"/procedure_size":4,"/rva":455360,"/size":4,"/vaddr":6442906304,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceLock''"}
+{"/rva":672112,"/size":0,"/vaddr":6443123056,"@id":"api-ms-win-appmodel-identity-l1-2-0_NULL_THUNK_DATA_DLA"}
