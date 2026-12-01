@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7288,"/size":169,"@id":"?EtwpFreeTraceContextWithLock@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21684,"/size":24,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350696,"/size":256,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372716,"/size":96,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335936,"/size":34,"@id":"AuditQuerySecurity$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353464,"/size":256,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375484,"/size":96,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338704,"/size":34,"@id":"AuditQuerySecurity$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61632,"/size":320,"@id":"ConvertSidToStringSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133720,"/size":34,"@id":"CredEnumerateW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134504,"/size":34,"@id":"CredEnumerateW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68224,"/size":256,"@id":"CredpConvertOneCredentialSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121556,"/size":96,"@id":"Feature_PPLEnforcement__private_ReportDeviceUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305504,"/size":224,"@id":"SVCCTL_HANDLEW_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308272,"/size":224,"@id":"SVCCTL_HANDLEW_bind"}

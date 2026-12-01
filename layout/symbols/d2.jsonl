@@ -1,20 +1,20 @@
-{"/rva":383784,"/size":168,"/vaddr":6442834728,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$00@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":384128,"/size":176,"/vaddr":6442835072,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":529128,"/size":0,"/vaddr":6442980072,"@id":"??_C@_15CFBLIDLO@?$AAK?$AAX@"}
-{"/rva":542424,"/size":0,"/vaddr":6442993368,"@id":"??_C@_1CI@PAGAOGD@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi@"}
-{"/rva":533696,"/size":0,"/vaddr":6442984640,"@id":"??_C@_1EK@PENFFGPM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
-{"/rva":546480,"/size":0,"/vaddr":6442997424,"@id":"??_C@_1EO@HDEACDNC@?$AAm?$AAu?$AAl?$AAt?$AAi?$AAp?$AAl?$AAe?$AA?5?$AAa?$AAt?$AAt?$AAr?$AAi?$AAb@"}
+{"/rva":386552,"/size":168,"/vaddr":6442837496,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$00@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":386896,"/size":176,"/vaddr":6442837840,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":533256,"/size":0,"/vaddr":6442984200,"@id":"??_C@_15CFBLIDLO@?$AAK?$AAX@"}
+{"/rva":546616,"/size":0,"/vaddr":6442997560,"@id":"??_C@_1CI@PAGAOGD@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi@"}
+{"/rva":537888,"/size":0,"/vaddr":6442988832,"@id":"??_C@_1EK@PENFFGPM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
+{"/rva":550576,"/size":0,"/vaddr":6443001520,"@id":"??_C@_1EO@HDEACDNC@?$AAm?$AAu?$AAl?$AAt?$AAi?$AAp?$AAl?$AAe?$AA?5?$AAa?$AAt?$AAt?$AAr?$AAi?$AAb@"}
 {"/rva":18892,"/size":100,"/vaddr":6442469836,"@id":"?EtwpDoBufferCallback@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":105872,"/size":0,"/vaddr":6442556816,"@id":"?getContents@XmlDocument@@UEAAPEAVXmlNodeSet@@XZ"}
-{"/rva":290024,"/size":392,"/vaddr":6442740968,"@id":"IsTokenUserGrantedCapability"}
-{"/rva":528128,"/size":0,"/vaddr":6442979072,"@id":"LbrGuid"}
+{"/rva":292792,"/size":392,"/vaddr":6442743736,"@id":"IsTokenUserGrantedCapability"}
+{"/rva":532256,"/size":0,"/vaddr":6442983200,"@id":"LbrGuid"}
 {"/rva":98080,"/size":44,"/vaddr":6442549024,"@id":"LsaLookupClientFreeMemory"}
 {"/procedure_size":61,"/rva":58528,"/size":61,"/vaddr":6442509472,"@id":"ScServiceChangeNotificationCallback"}
-{"/rva":630880,"/size":0,"/vaddr":6443081824,"@id":"__imp_CoGetApartmentType"}
-{"/rva":630832,"/size":0,"/vaddr":6443081776,"@id":"__imp_DeriveAppContainerSidFromAppContainerName"}
-{"/rva":477080,"/size":0,"/vaddr":6442928024,"@id":"__imp_I_RpcExceptionFilter"}
+{"/rva":634976,"/size":0,"/vaddr":6443085920,"@id":"__imp_CoGetApartmentType"}
+{"/rva":634928,"/size":0,"/vaddr":6443085872,"@id":"__imp_DeriveAppContainerSidFromAppContainerName"}
+{"/rva":481176,"/size":0,"/vaddr":6442932120,"@id":"__imp_I_RpcExceptionFilter"}
 {"/rva":119498,"/size":0,"/vaddr":6442570442,"@id":"__tailMerge_cryptbase_dll"}
-{"/procedure_size":96,"/rva":390896,"/size":96,"/vaddr":6442841840,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
-{"/procedure_size":32,"/rva":400304,"/size":32,"/vaddr":6442851248,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::Invoke"}
-{"/rva":528320,"/size":0,"/vaddr":6442979264,"@id":"g_LsapLocalSystemSid"}
-{"/rva":477616,"/size":0,"/vaddr":6442928560,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}
+{"/procedure_size":96,"/rva":393664,"/size":96,"/vaddr":6442844608,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer *>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer *> >'::`2'::FTMEventDelegate::`scalar deleting destructor'"}
+{"/procedure_size":32,"/rva":403072,"/size":32,"/vaddr":6442854016,"@id":"`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate::Invoke"}
+{"/rva":532448,"/size":0,"/vaddr":6442983392,"@id":"g_LsapLocalSystemSid"}
+{"/rva":481712,"/size":0,"/vaddr":6442932656,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

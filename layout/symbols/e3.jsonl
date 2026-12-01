@@ -1,13 +1,13 @@
-{"/rva":125116,"/size":20,"/vaddr":6442576060,"@id":"??$assign_null_to_opt_param@PEBG@wil@@YAXPEAPEBG@Z"}
-{"/rva":488420,"/size":0,"/vaddr":6442939364,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
-{"/rva":491440,"/size":0,"/vaddr":6442942384,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
+{"/rva":125792,"/size":20,"/vaddr":6442576736,"@id":"??$assign_null_to_opt_param@PEBG@wil@@YAXPEAPEBG@Z"}
+{"/rva":492516,"/size":0,"/vaddr":6442943460,"@id":"??_C@_15OHIPBLFN@?$AAS?$AAA@"}
+{"/rva":495536,"/size":0,"/vaddr":6442946480,"@id":"??_C@_1CA@CFBBCIJN@?$AAL?$AAS?$AAA?$AAR?$AAP?$AAC?$AA_?$AAE?$AAN?$AAD?$AAP?$AAO?$AAI?$AAN?$AAT@"}
 {"/rva":105856,"/size":0,"/vaddr":6442556800,"@id":"?GetTrustLevel@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":378472,"/size":0,"/vaddr":6442829416,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KE@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":419380,"/size":156,"/vaddr":6442870324,"@id":"?addNodeSet@XmlNodeSet@@QEAAHPEAV1@@Z"}
+{"/rva":381240,"/size":0,"/vaddr":6442832184,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KE@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":422148,"/size":156,"/vaddr":6442873092,"@id":"?addNodeSet@XmlNodeSet@@QEAAHPEAV1@@Z"}
 {"/procedure_size":210,"/rva":44560,"/size":210,"/vaddr":6442495504,"@id":"EtwpValidateLogFileMode"}
-{"/rva":123932,"/size":213,"/vaddr":6442574876,"@id":"LsaStorePrivateDataAes"}
-{"/rva":329648,"/size":336,"/vaddr":6442780592,"@id":"LsapNeutralizeNt4Emulation"}
+{"/rva":124608,"/size":213,"/vaddr":6442575552,"@id":"LsaStorePrivateDataAes"}
+{"/rva":332416,"/size":336,"/vaddr":6442783360,"@id":"LsapNeutralizeNt4Emulation"}
 {"/procedure_size":64,"/rva":7464,"/size":64,"/vaddr":6442458408,"@id":"_TRACELOG_CONTEXT::`scalar deleting destructor'"}
-{"/rva":478904,"/size":0,"/vaddr":6442929848,"@id":"__imp_RtlAddAce"}
-{"/rva":479192,"/size":0,"/vaddr":6442930136,"@id":"__imp_RtlInitializeSRWLock"}
-{"/rva":606728,"/size":0,"/vaddr":6443057672,"@id":"g_pIdpCache"}
+{"/rva":483000,"/size":0,"/vaddr":6442933944,"@id":"__imp_RtlAddAce"}
+{"/rva":483288,"/size":0,"/vaddr":6442934232,"@id":"__imp_RtlInitializeSRWLock"}
+{"/rva":610824,"/size":0,"/vaddr":6443061768,"@id":"g_pIdpCache"}
