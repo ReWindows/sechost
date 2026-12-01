@@ -1,10 +1,10 @@
 {"/rva":531824,"/size":0,"/vaddr":6442982768,"@id":"??_C@_02DPKJAMEF@?$CFd?$AA@"}
 {"/rva":492632,"/size":0,"/vaddr":6442943576,"@id":"??_C@_1DC@NABEAKCO@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAw?$AAi?$AAn?$AA3?$AA2?$AAk?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAc?$AAa?$AAl?$AAl?$AAs?$AA?$AA@"}
-{"/rva":401216,"/size":0,"/vaddr":6442852160,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":410968,"/size":0,"/vaddr":6442861912,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":401168,"/size":0,"/vaddr":6442852112,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":410920,"/size":0,"/vaddr":6442861864,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":35612,"/size":0,"/vaddr":6442486556,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/rva":418884,"/size":212,"/vaddr":6442869828,"@id":"LsapCrEncryptValue"}
-{"/rva":572608,"/size":0,"/vaddr":6443023552,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_eventing_rundown_l1_1_0_dll"}
+{"/rva":418836,"/size":212,"/vaddr":6442869780,"@id":"LsapCrEncryptValue"}
+{"/rva":572592,"/size":0,"/vaddr":6443023536,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":480016,"/size":0,"/vaddr":6442930960,"@id":"__imp_NdrClientCall3"}
 {"/rva":480264,"/size":0,"/vaddr":6442931208,"@id":"__imp_memmove_s"}
-{"/procedure_size":28,"/rva":131739,"/size":28,"/vaddr":6442582683,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":131835,"/size":28,"/vaddr":6442582779,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$0"}

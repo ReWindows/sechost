@@ -1,9 +1,9 @@
 {"/rva":32616,"/size":0,"/vaddr":6442483560,"@id":"?wil_details_FeaturePropertyCache_ReportUsageToServiceDirect@@YAHPEATwil_details_FeaturePropertyCache@@IW4wil_details_ServiceReportingKind@@I_K@Z"}
-{"/rva":347920,"/size":243,"/vaddr":6442798864,"@id":"CredGetTargetInfoA"}
-{"/rva":108464,"/size":204,"/vaddr":6442559408,"@id":"LsaOpenPolicy"}
-{"/procedure_size":28,"/rva":130982,"/size":28,"/vaddr":6442581926,"@id":"QueryUserServiceName$filt$0"}
-{"/rva":128624,"/size":18,"/vaddr":6442579568,"@id":"__imp_load_WindowsDuplicateString"}
+{"/rva":347872,"/size":243,"/vaddr":6442798816,"@id":"CredGetTargetInfoA"}
+{"/rva":108560,"/size":204,"/vaddr":6442559504,"@id":"LsaOpenPolicy"}
+{"/procedure_size":28,"/rva":131078,"/size":28,"/vaddr":6442582022,"@id":"QueryUserServiceName$filt$0"}
+{"/rva":128720,"/size":18,"/vaddr":6442579664,"@id":"__imp_load_WindowsDuplicateString"}
 {"/rva":480320,"/size":0,"/vaddr":6442931264,"@id":"__imp_wcscmp"}
-{"/rva":128865,"/size":0,"/vaddr":6442579809,"@id":"__tailMerge_api_ms_win_appmodel_identity_l1_2_0_dll"}
-{"/rva":129257,"/size":0,"/vaddr":6442580201,"@id":"__tailMerge_ext_ms_win_security_chambers_l1_1_0_dll"}
+{"/rva":128961,"/size":0,"/vaddr":6442579905,"@id":"__tailMerge_api_ms_win_appmodel_identity_l1_2_0_dll"}
+{"/rva":129353,"/size":0,"/vaddr":6442580297,"@id":"__tailMerge_ext_ms_win_security_chambers_l1_1_0_dll"}
 {"/procedure_size":169,"/rva":33024,"/size":169,"/vaddr":6442483968,"@id":"wil::Feature<__WilFeatureTraits_Feature_DeclarativeIsolation>::GetCachedFeatureEnabledState"}

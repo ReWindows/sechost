@@ -1,9 +1,9 @@
 {"/rva":529976,"/size":0,"/vaddr":6442980920,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb?$AA@"}
 {"/rva":547316,"/size":0,"/vaddr":6442998260,"@id":"??_C@_13NEIAEHFG@?$AA?$CC?$AA?$AA@"}
 {"/rva":541696,"/size":0,"/vaddr":6442992640,"@id":"??_C@_1BC@MNPNLFJF@?$AAp?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl?$AA?$AA@"}
-{"/rva":76168,"/size":0,"/vaddr":6442527112,"@id":"?EtwpPacketToGuid@@YAPEBU_GUID@@PEAU_WMI_TRACE_PACKET@@@Z"}
-{"/rva":55376,"/size":0,"/vaddr":6442506320,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
-{"/rva":178980,"/size":28,"/vaddr":6442629924,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/rva":76264,"/size":0,"/vaddr":6442527208,"@id":"?EtwpPacketToGuid@@YAPEBU_GUID@@PEAU_WMI_TRACE_PACKET@@@Z"}
+{"/rva":55472,"/size":0,"/vaddr":6442506416,"@id":"?EtwpProcessRealTimeTraces@@YAKPEAU_TRACELOG_CONTEXT@@_K1@Z"}
+{"/rva":178932,"/size":28,"/vaddr":6442629876,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":607928,"/size":0,"/vaddr":6443058872,"@id":"AnyPackageSid"}
-{"/procedure_size":28,"/rva":131156,"/size":28,"/vaddr":6442582100,"@id":"I_ScSendPnPMessage$filt$0"}
-{"/rva":122176,"/size":688,"/vaddr":6442573120,"@id":"ScCreateAndSetSD"}
+{"/procedure_size":28,"/rva":131252,"/size":28,"/vaddr":6442582196,"@id":"I_ScSendPnPMessage$filt$0"}
+{"/rva":122272,"/size":688,"/vaddr":6442573216,"@id":"ScCreateAndSetSD"}

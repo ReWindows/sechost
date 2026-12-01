@@ -1,9 +1,9 @@
 {"/rva":494104,"/size":0,"/vaddr":6442945048,"@id":"??_C@_1M@OHDLHOBP@?$AA?$AH?$AA?$AI?$AA?$AM?$AA?6?$AA?$AN?$AA?$AA@"}
 {"/rva":14288,"/size":416,"/vaddr":6442465232,"@id":"ConvertStringSidToSidW"}
-{"/rva":313728,"/size":75,"/vaddr":6442764672,"@id":"DeleteService"}
-{"/rva":123600,"/size":112,"/vaddr":6442574544,"@id":"GetServiceDirectory"}
-{"/rva":117780,"/size":124,"/vaddr":6442568724,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
+{"/rva":313680,"/size":75,"/vaddr":6442764624,"@id":"DeleteService"}
+{"/rva":123696,"/size":112,"/vaddr":6442574640,"@id":"GetServiceDirectory"}
+{"/rva":117876,"/size":124,"/vaddr":6442568820,"@id":"LsapCopyPrivateDataValueToUnicodeString"}
 {"/rva":481016,"/size":0,"/vaddr":6442931960,"@id":"__imp_RegDeleteValueW"}
 {"/rva":480968,"/size":0,"/vaddr":6442931912,"@id":"__imp_TlsAlloc"}
-{"/rva":127367,"/size":12,"/vaddr":6442578311,"@id":"_initterm_e"}
+{"/rva":127463,"/size":12,"/vaddr":6442578407,"@id":"_initterm_e"}
 {"/rva":480352,"/size":0,"/vaddr":6442931296,"@id":"api-ms-win-core-crt-l1-1-0_NULL_THUNK_DATA"}

@@ -1,9 +1,8 @@
 {"/rva":527848,"/size":0,"/vaddr":6442978792,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX?$AA?$AA@"}
-{"/rva":80160,"/size":0,"/vaddr":6442531104,"@id":"?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z"}
+{"/rva":80256,"/size":0,"/vaddr":6442531200,"@id":"?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z"}
 {"/rva":595888,"/size":0,"/vaddr":6443046832,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":127562,"/size":12,"/vaddr":6442578506,"@id":"GetLastError"}
-{"/rva":105888,"/size":48,"/vaddr":6442556832,"@id":"UnsubscribeServiceChangeNotifications"}
+{"/rva":127658,"/size":12,"/vaddr":6442578602,"@id":"GetLastError"}
+{"/rva":105984,"/size":48,"/vaddr":6442556928,"@id":"UnsubscribeServiceChangeNotifications"}
 {"/rva":480600,"/size":0,"/vaddr":6442931544,"@id":"__imp_HeapAlloc"}
 {"/rva":480648,"/size":0,"/vaddr":6442931592,"@id":"__imp_LocalReAlloc"}
 {"/rva":481320,"/size":0,"/vaddr":6442932264,"@id":"__imp_WaitForSingleObjectEx"}
-{"/procedure_size":260,"/rva":36168,"/size":260,"/vaddr":6442487112,"@id":"wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement"}

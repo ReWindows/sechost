@@ -1,9 +1,9 @@
 {"/rva":478024,"/size":0,"/vaddr":6442928968,"@id":"??_7?$RuntimeClass@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@234@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00U?$IIterable@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@12@@"}
-{"/rva":124476,"/size":0,"/vaddr":6442575420,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/rva":95504,"/size":264,"/vaddr":6442546448,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
-{"/rva":130768,"/size":16,"/vaddr":6442581712,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
+{"/rva":124572,"/size":0,"/vaddr":6442575516,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":95600,"/size":264,"/vaddr":6442546544,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
+{"/rva":130864,"/size":16,"/vaddr":6442581808,"@id":"?Release@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@WBA@EAAKXZ"}
 {"/rva":603116,"/size":0,"/vaddr":6443054060,"@id":"?g_dwScTlsIndex@@3KA"}
 {"/rva":608152,"/size":0,"/vaddr":6443059096,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/procedure_size":385,"/rva":54540,"/size":385,"/vaddr":6442505484,"@id":"EtwpBuildEventTable"}
-{"/rva":65024,"/size":64,"/vaddr":6442515968,"@id":"SVCCTL_HANDLEA_bind"}
-{"/rva":305644,"/size":356,"/vaddr":6442756588,"@id":"wil_details_RecordUsageInPropertyCache#1"}
+{"/procedure_size":385,"/rva":54636,"/size":385,"/vaddr":6442505580,"@id":"EtwpBuildEventTable"}
+{"/rva":65120,"/size":64,"/vaddr":6442516064,"@id":"SVCCTL_HANDLEA_bind"}
+{"/rva":305596,"/size":356,"/vaddr":6442756540,"@id":"wil_details_RecordUsageInPropertyCache#1"}
