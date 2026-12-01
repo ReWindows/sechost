@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":321940,"/size":44,"@id":"?Attach@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345792,"/size":72,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118518,"/size":28,"@id":"ControlServiceExW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101232,"/size":204,"@id":"LsaRetrievePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68376,"/size":105,"@id":"NotifyEventSubscriber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50896,"/size":117,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360896,"/size":181,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_f38b7ce0bd6773de2dd72b4a069cdc7c>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324100,"/size":44,"@id":"?Attach@?$SP@EV?$SP_HLOCAL@E@@@@QEAAXPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347952,"/size":72,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118870,"/size":28,"@id":"ControlServiceExW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101504,"/size":204,"@id":"LsaRetrievePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68648,"/size":105,"@id":"NotifyEventSubscriber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51168,"/size":117,"@id":"RtlStringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363056,"/size":181,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_f38b7ce0bd6773de2dd72b4a069cdc7c>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}

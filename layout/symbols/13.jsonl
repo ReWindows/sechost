@@ -1,10 +1,10 @@
-{"/rva":474724,"/size":0,"/vaddr":6442925668,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
-{"/rva":373136,"/size":0,"/vaddr":6442824080,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
-{"/rva":380336,"/size":172,"/vaddr":6442831280,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
+{"/rva":474740,"/size":0,"/vaddr":6442925684,"@id":"??_C@_13MOEPKPHB@?$AA?$DO@"}
+{"/rva":375296,"/size":0,"/vaddr":6442826240,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":382496,"/size":172,"/vaddr":6442833440,"@id":"?LogAttributeListGenerationError@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
 {"/rva":403808,"/size":0,"/vaddr":6442854752,"@id":"EtwpGuidMap"}
-{"/rva":68496,"/size":320,"/vaddr":6442519440,"@id":"I_ScSendPnPMessage"}
-{"/rva":49476,"/size":92,"/vaddr":6442500420,"@id":"LsaLookupInitialize"}
+{"/rva":68768,"/size":320,"/vaddr":6442519712,"@id":"I_ScSendPnPMessage"}
+{"/rva":49748,"/size":92,"/vaddr":6442500692,"@id":"LsaLookupInitialize"}
 {"/rva":15504,"/size":256,"/vaddr":6442466448,"@id":"LsaQueryInformationPolicy"}
-{"/rva":538352,"/size":0,"/vaddr":6442989296,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":538480,"/size":0,"/vaddr":6442989424,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":448384,"/size":0,"/vaddr":6442899328,"@id":"__imp_VirtualFreeEx"}
-{"/procedure_size":32,"/rva":97200,"/size":32,"/vaddr":6442548144,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
+{"/procedure_size":32,"/rva":97472,"/size":32,"/vaddr":6442548416,"@id":"utl::_HashTable<_GUID,utl::pair<_GUID const ,_GUID>,EtwpGuidHash,utl::equal_to<_GUID>,utl::allocator<utl::pair<_GUID const ,_GUID> >,0>::_ClearList"}
