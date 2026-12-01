@@ -1,12 +1,12 @@
-{"/rva":155080,"/size":124,"/vaddr":6442606024,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
-{"/rva":411808,"/size":0,"/vaddr":6442862752,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":423760,"/size":160,"/vaddr":6442874704,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":391580,"/size":180,"/vaddr":6442842524,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
-{"/rva":632912,"/size":0,"/vaddr":6443083856,"@id":"?g_pszAppName@@3REBGEB"}
-{"/rva":512432,"/size":0,"/vaddr":6442963376,"@id":"EventTraceGuid"}
-{"/rva":300608,"/size":192,"/vaddr":6442751552,"@id":"GetServiceKeyNameW"}
-{"/rva":38736,"/size":128,"/vaddr":6442489680,"@id":"OpenServiceW"}
-{"/rva":318592,"/size":304,"/vaddr":6442769536,"@id":"OpenTraceFromFile"}
-{"/rva":631160,"/size":0,"/vaddr":6443082104,"@id":"__hmod__api_ms_win_core_winrt_error_l1_1_0_dll"}
-{"/rva":655552,"/size":0,"/vaddr":6443106496,"@id":"__imp_RpcSmDestroyClientContext"}
-{"/procedure_size":12,"/rva":103984,"/size":12,"/vaddr":6442554928,"@id":"`dynamic atexit destructor for 'PredefinedIsolationManifests::m_singleton''"}
+{"/rva":164212,"/size":124,"/vaddr":6442615156,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/rva":422592,"/size":0,"/vaddr":6442873536,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":434544,"/size":160,"/vaddr":6442885488,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":402364,"/size":180,"/vaddr":6442853308,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
+{"/rva":645360,"/size":0,"/vaddr":6443096304,"@id":"?g_pszAppName@@3REBGEB"}
+{"/rva":526224,"/size":0,"/vaddr":6442977168,"@id":"EventTraceGuid"}
+{"/rva":309728,"/size":192,"/vaddr":6442760672,"@id":"GetServiceKeyNameW"}
+{"/rva":38880,"/size":128,"/vaddr":6442489824,"@id":"OpenServiceW"}
+{"/rva":327712,"/size":304,"/vaddr":6442778656,"@id":"OpenTraceFromFile"}
+{"/rva":643448,"/size":0,"/vaddr":6443094392,"@id":"__hmod__api_ms_win_core_winrt_error_l1_1_0_dll"}
+{"/rva":667840,"/size":0,"/vaddr":6443118784,"@id":"__imp_RpcSmDestroyClientContext"}
+{"/procedure_size":12,"/rva":113008,"/size":12,"/vaddr":6442563952,"@id":"`dynamic atexit destructor for 'PredefinedIsolationManifests::m_singleton''"}

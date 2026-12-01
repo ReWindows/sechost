@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26304,"/size":60,"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435680,"/size":64,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196628,"/size":65536,"@id":"CreateSystemCapabilitySecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300963,"/size":34,"@id":"GetSharedServiceDirectory$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341392,"/size":178,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26368,"/size":60,"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446464,"/size":64,"@id":"?eat@XmlInputBuffer@@QEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205748,"/size":65536,"@id":"CreateSystemCapabilitySecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310083,"/size":34,"@id":"GetSharedServiceDirectory$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351712,"/size":178,"@id":"LsaEnumerateAccountsWithUserRight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100843,"/size":34,"@id":"LsaRetrievePrivateDataAes$filt$0"}
