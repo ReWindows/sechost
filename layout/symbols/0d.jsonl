@@ -1,10 +1,10 @@
-{"/rva":284912,"/size":0,"/vaddr":6442735856,"@id":"ALPCGuid"}
-{"/procedure_size":34,"/rva":164325,"/size":34,"/vaddr":6442615269,"@id":"CreateServiceA$filt$1"}
+{"/rva":284928,"/size":0,"/vaddr":6442735872,"@id":"ALPCGuid"}
+{"/procedure_size":34,"/rva":164357,"/size":34,"/vaddr":6442615301,"@id":"CreateServiceA$filt$1"}
 {"/rva":48104,"/size":384,"/vaddr":6442499048,"@id":"EtwpGetNextBuffer"}
-{"/procedure_size":28,"/rva":186385,"/size":28,"/vaddr":6442637329,"@id":"LsaOpenSecret$filt$0"}
+{"/procedure_size":28,"/rva":186417,"/size":28,"/vaddr":6442637361,"@id":"LsaOpenSecret$filt$0"}
 {"/rva":70480,"/size":272,"/vaddr":6442521424,"@id":"QueryServiceConfigW"}
-{"/rva":285168,"/size":0,"/vaddr":6442736112,"@id":"RegistryGuid"}
-{"/rva":161128,"/size":128,"/vaddr":6442612072,"@id":"RtlStringCchPrintfW"}
+{"/rva":285184,"/size":0,"/vaddr":6442736128,"@id":"RegistryGuid"}
+{"/rva":161160,"/size":128,"/vaddr":6442612104,"@id":"RtlStringCchPrintfW"}
 {"/rva":249096,"/size":0,"/vaddr":6442700040,"@id":"__imp_NtQueryIntervalProfile"}
 {"/rva":249112,"/size":0,"/vaddr":6442700056,"@id":"__imp_NtTraceControl"}
 {"/rva":247976,"/size":0,"/vaddr":6442698920,"@id":"__imp_RegOpenKeyExA"}

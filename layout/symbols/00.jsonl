@@ -1,11 +1,11 @@
-{"/rva":190816,"/size":112,"/vaddr":6442641760,"@id":"AuditQueryGlobalSaclW"}
+{"/rva":190848,"/size":112,"/vaddr":6442641792,"@id":"AuditQueryGlobalSaclW"}
 {"/rva":94032,"/size":32,"/vaddr":6442544976,"@id":"BuildSecurityDescriptorForSharingAccess"}
 {"/rva":49508,"/size":28,"/vaddr":6442500452,"@id":"ETL_VER_LESS_THAN_1_3"}
 {"/rva":58316,"/size":532,"/vaddr":6442509260,"@id":"I_ScQueryServiceTagInfo"}
-{"/rva":142644,"/size":412,"/vaddr":6442593588,"@id":"LsaLookupClientInsertCacheEntry"}
-{"/rva":338105,"/size":0,"/vaddr":6442789049,"@id":"LsaLookupClientSidCacheInitialized"}
-{"/rva":176672,"/size":16,"/vaddr":6442627616,"@id":"QueryAllTracesA"}
+{"/rva":142676,"/size":412,"/vaddr":6442593620,"@id":"LsaLookupClientInsertCacheEntry"}
+{"/rva":338121,"/size":0,"/vaddr":6442789065,"@id":"LsaLookupClientSidCacheInitialized"}
+{"/rva":176704,"/size":16,"/vaddr":6442627648,"@id":"QueryAllTracesA"}
 {"/rva":79048,"/size":508,"/vaddr":6442529992,"@id":"SecpLoadIdpCache"}
 {"/rva":249120,"/size":0,"/vaddr":6442700064,"@id":"__imp_EtwEnumerateProcessRegGuids"}
 {"/rva":247928,"/size":0,"/vaddr":6442698872,"@id":"__imp_OpenThreadToken"}
-{"/procedure_size":28,"/rva":104170,"/size":28,"/vaddr":6442555114,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":104202,"/size":28,"/vaddr":6442555146,"@id":"`ScCloseServiceChannelHandle'::`1'::filt$0"}
