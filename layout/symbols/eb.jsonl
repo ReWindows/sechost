@@ -1,7 +1,2 @@
-{"/rva":308080,"/size":156,"/vaddr":6442759024,"@id":"?ScClientBindToServerUsingNamedPipes@@YAKPEAGPEAPEAX@Z"}
-{"/rva":574144,"/size":0,"/vaddr":6443025088,"@id":"?_tlgEvent@?3???$_tlgWriteActivityAutoStop@$0BA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z@4U<unnamed-type-_tlgEvent>@?3???$_tlgWriteActivityAutoStop@$0BA@$04@@YAX01@Z@B"}
-{"/procedure_size":40,"/rva":445086,"/size":40,"/vaddr":6442896030,"@id":"CreateServiceW$filt$2"}
-{"/rva":193720,"/size":692,"/vaddr":6442644664,"@id":"LsaLookupClientUpdateCacheUsingNames"}
-{"/rva":422600,"/size":56,"/vaddr":6442873544,"@id":"LsapCrFreeMemoryValue"}
-{"/rva":504976,"/size":0,"/vaddr":6442955920,"@id":"__imp_RtlCaptureContext"}
-{"/rva":503624,"/size":0,"/vaddr":6442954568,"@id":"__imp_SleepConditionVariableSRW"}
+{"/procedure_size":127,"/rva":153144,"/size":127,"/vaddr":6442604088,"@id":"sub_00025638"}
+{"/procedure_size":34,"/rva":442776,"/size":34,"/vaddr":6442893720,"@id":"sub_0006C198"}

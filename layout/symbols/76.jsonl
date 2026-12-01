@@ -1,7 +1,8 @@
-{"/rva":375680,"/size":0,"/vaddr":6442826624,"@id":"??$GetPtrAs@D@?$SP@EV?$SP_MEM@E@@@@QEBAPEADXZ"}
-{"/rva":520488,"/size":0,"/vaddr":6442971432,"@id":"??_C@_1BG@ILPAMDME@?$AA?$EA?$AAR?$AAE?$AAS?$AAO?$AAU?$AAR?$AAC?$AAE?$AA?4@"}
-{"/rva":565520,"/size":0,"/vaddr":6443016464,"@id":"??_C@_1DI@NEPLELBI@?$AAa?$AAl?$AAl?$AAo?$AAw?$AAn?$AAo?$AAn?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AAe@"}
-{"/rva":418144,"/size":108,"/vaddr":6442869088,"@id":"?LogContainerNotFoundError@TelemetryHelper@IsolationApi@@SAXPEBG@Z"}
-{"/rva":439728,"/size":224,"/vaddr":6442890672,"@id":"?syncParent@XmlAttr@@UEAAPEAVXmlNode@@PEAV2@@Z"}
-{"/rva":637512,"/size":0,"/vaddr":6443088456,"@id":"LsaLookupClientSidCacheLock"}
-{"/rva":157568,"/size":68,"/vaddr":6442608512,"@id":"RQueryUserServiceName"}
+{"/procedure_size":216,"/rva":192936,"/size":216,"/vaddr":6442643880,"@id":"sub_0002F1A8"}
+{"/procedure_size":350,"/rva":320800,"/size":350,"/vaddr":6442771744,"@id":"sub_0004E520"}
+{"/procedure_size":284,"/rva":330488,"/size":284,"/vaddr":6442781432,"@id":"sub_00050AF8"}
+{"/procedure_size":143,"/rva":357156,"/size":143,"/vaddr":6442808100,"@id":"sub_00057324"}
+{"/procedure_size":48,"/rva":360688,"/size":48,"/vaddr":6442811632,"@id":"sub_000580F0"}
+{"/procedure_size":228,"/rva":388900,"/size":228,"/vaddr":6442839844,"@id":"sub_0005EF24"}
+{"/procedure_size":160,"/rva":391264,"/size":160,"/vaddr":6442842208,"@id":"sub_0005F860"}
+{"/procedure_size":34,"/rva":442890,"/size":34,"/vaddr":6442893834,"@id":"sub_0006C20A"}

@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":406160,"/size":168,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180852,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326064,"/size":108,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433976,"/size":424,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77872,"/size":2052,"@id":"ControlTraceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367984,"/size":224,"@id":"CredWriteDomainCredentialsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354788,"/size":300,"@id":"LsaRetrievePrivateDataAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77872,"/size":2044,"@id":"ControlTraceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367936,"/size":213,"@id":"CredWriteDomainCredentialsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8360,"/size":195,"@id":"sub_000020A8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165216,"/size":93,"@id":"sub_00028560"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170160,"/size":15,"@id":"sub_000298B0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182532,"/size":251,"@id":"sub_0002C904"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398712,"/size":228,"@id":"sub_00061578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437904,"/size":5,"@id":"sub_0006AE90"}

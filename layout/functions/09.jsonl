@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6624,"/size":160,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperArray@$0BA@@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperArray@$0BA@@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179580,"/size":160,"@id":"??_G?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321204,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329144,"/size":88,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201456,"/size":32,"@id":"GetOperatorCodeAtIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155828,"/size":236,"@id":"GetStringOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196708,"/size":256,"@id":"GtbpSplitNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358624,"/size":236,"@id":"LsapSetSecretAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201488,"/size":18,"@id":"GetOperatorCodeAtIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306308,"/size":286,"@id":"sub_0004AC84"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313384,"/size":81,"@id":"sub_0004C828"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317052,"/size":203,"@id":"sub_0004D67C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400968,"/size":205,"@id":"sub_00061E48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423368,"/size":645,"@id":"sub_000675C8"}

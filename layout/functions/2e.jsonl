@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":185376,"/size":48,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404028,"/size":88,"@id":"?erase@?$list@U?$pair@$$CB_KE@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443240,"/size":34,"@id":"CredReadW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175393,"/size":18,"@id":"__imp_load_NdrAsyncClientCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441347,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18372,"/size":863,"@id":"sub_000047C4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25240,"/size":188,"@id":"sub_00006298"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124988,"/size":183,"@id":"sub_0001E83C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401568,"/size":181,"@id":"sub_000620A0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419296,"/size":14,"@id":"sub_000665E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442020,"/size":36,"@id":"sub_0006BEA4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443312,"/size":34,"@id":"sub_0006C3B0"}

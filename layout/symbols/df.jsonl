@@ -1,14 +1,7 @@
-{"/rva":520168,"/size":0,"/vaddr":6442971112,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO@"}
-{"/rva":508664,"/size":0,"/vaddr":6442959608,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
-{"/rva":395396,"/size":76,"/vaddr":6442846340,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/rva":153280,"/size":0,"/vaddr":6442604224,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@_K@Z"}
-{"/rva":403700,"/size":40,"/vaddr":6442854644,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXXZ"}
-{"/procedure_size":34,"/rva":444124,"/size":34,"/vaddr":6442895068,"@id":"ControlServiceExW$filt$0"}
-{"/rva":354496,"/size":292,"/vaddr":6442805440,"@id":"LsaRetrievePrivateData"}
-{"/procedure_size":112,"/rva":96016,"/size":112,"/vaddr":6442546960,"@id":"NotifyEventSubscriber"}
-{"/procedure_size":120,"/rva":150720,"/size":120,"/vaddr":6442601664,"@id":"RtlStringCopyWorkerW"}
-{"/rva":655904,"/size":0,"/vaddr":6443106848,"@id":"__imp_BCryptOpenAlgorithmProvider"}
-{"/rva":503696,"/size":0,"/vaddr":6442954640,"@id":"__imp_CloseThreadpoolWork"}
-{"/rva":175195,"/size":18,"/vaddr":6442626139,"@id":"__imp_load_RpcImpersonateClient"}
-{"/rva":175231,"/size":18,"/vaddr":6442626175,"@id":"__imp_load_RpcRevertToSelf"}
-{"/procedure_size":16,"/rva":170160,"/size":16,"/vaddr":6442621104,"@id":"tlx::make_undo<<lambda_089337a360e01ae66147e22954d130f5> >"}
+{"/procedure_size":283,"/rva":354448,"/size":283,"/vaddr":6442805392,"@id":"LsaRetrievePrivateData"}
+{"/procedure_size":119,"/rva":176365,"/size":119,"/vaddr":6442627309,"@id":"sub_0002B0ED"}
+{"/procedure_size":43,"/rva":310320,"/size":43,"/vaddr":6442761264,"@id":"sub_0004BC30"}
+{"/procedure_size":30,"/rva":319276,"/size":30,"/vaddr":6442770220,"@id":"sub_0004DF2C"}
+{"/procedure_size":711,"/rva":348252,"/size":711,"/vaddr":6442799196,"@id":"sub_0005505C"}
+{"/procedure_size":2331,"/rva":383336,"/size":2331,"/vaddr":6442834280,"@id":"sub_0005D968"}
+{"/procedure_size":34,"/rva":443232,"/size":34,"/vaddr":6442894176,"@id":"sub_0006C360"}

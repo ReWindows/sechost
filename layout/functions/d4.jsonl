@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":320304,"/size":123,"@id":"<lambda_cbdbf93a0616b8bd5b0f80d9759b0220>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401228,"/size":212,"@id":"??A?$unordered_map@_KKU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KK@std@@@2@@std@@QEAAAEAKAEB_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351568,"/size":272,"@id":"LsaIOpenPolicyWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143104,"/size":20,"@id":"NotifyServiceStatusChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351520,"/size":251,"@id":"LsaIOpenPolicyWithCreds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143104,"/size":13,"@id":"NotifyServiceStatusChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9072,"/size":12,"@id":"sub_00002370"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171320,"/size":226,"@id":"sub_00029D38"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174714,"/size":6,"@id":"sub_0002AA7A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187768,"/size":77,"@id":"sub_0002DD78"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188500,"/size":184,"@id":"sub_0002E054"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347436,"/size":171,"@id":"sub_00054D2C"}

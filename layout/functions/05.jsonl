@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177560,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436464,"/size":64,"@id":"??_EXmlComment@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418252,"/size":96,"@id":"?LogCreateIsolatedProcessSuccess@TelemetryHelper@IsolationApi@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324652,"/size":72,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329096,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440096,"/size":148,"@id":"?syncParent@XmlDocument@@UEAAPEAVXmlNode@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123568,"/size":32,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337940,"/size":144,"@id":"wil_details_NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308688,"/size":488,"@id":"sub_0004B5D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359824,"/size":54,"@id":"sub_00057D90"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360216,"/size":105,"@id":"sub_00057F18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406920,"/size":323,"@id":"sub_00063588"}

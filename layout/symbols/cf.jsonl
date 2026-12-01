@@ -1,15 +1,2 @@
-{"/rva":169264,"/size":204,"/vaddr":6442620208,"@id":"??$ReportFailure_Msg@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"}
-{"/rva":562460,"/size":0,"/vaddr":6443013404,"@id":"??_C@_13JGCMLPCH@?$AA1@"}
-{"/rva":572692,"/size":0,"/vaddr":6443023636,"@id":"??_C@_13NEIAEHFG@?$AA?$CC@"}
-{"/rva":517256,"/size":0,"/vaddr":6442968200,"@id":"??_C@_1BC@KJEGBOHE@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":110880,"/size":1200,"/vaddr":6442561824,"@id":"?EtwpAdvanceToNextBuffer@@YAEPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/rva":636960,"/size":0,"/vaddr":6443087904,"@id":"?g_fNotificationInitialized@@3HA"}
-{"/rva":636056,"/size":0,"/vaddr":6443087000,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDX_EEA"}
-{"/rva":117860,"/size":208,"/vaddr":6442568804,"@id":"CredpAllocStrFromStr"}
-{"/rva":94128,"/size":288,"/vaddr":6442545072,"@id":"StartServiceCtrlDispatcherW"}
-{"/rva":505096,"/size":0,"/vaddr":6442956040,"@id":"__castguard_check_failure_os_handled_fptr"}
-{"/rva":502872,"/size":0,"/vaddr":6442953816,"@id":"__imp_GetDiskFreeSpaceExW"}
-{"/rva":502640,"/size":0,"/vaddr":6442953584,"@id":"__imp_swprintf_s"}
-{"/rva":505192,"/size":0,"/vaddr":6442956136,"@id":"__xi_a"}
-{"/procedure_size":21,"/rva":318988,"/size":21,"/vaddr":6442769932,"@id":"tlx::_UndoSolo<<lambda_1004df423c42c3f60d170a8457e86a8d> >::~_UndoSolo<<lambda_1004df423c42c3f60d170a8457e86a8d> >"}
-{"/rva":597544,"/size":0,"/vaddr":6443048488,"@id":"api-ms-win-core-winrt-string-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/procedure_size":280,"/rva":94128,"/size":280,"/vaddr":6442545072,"@id":"StartServiceCtrlDispatcherW"}
+{"/procedure_size":470,"/rva":195020,"/size":470,"/vaddr":6442645964,"@id":"sub_0002F9CC"}

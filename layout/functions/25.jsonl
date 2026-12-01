@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":389904,"/size":100,"@id":"??0?$unordered_map@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@U?$hash@_K@2@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436528,"/size":64,"@id":"??_EXmlDocument@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438032,"/size":16,"@id":"?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198720,"/size":112,"@id":"ConvertStringSDToSDRootDomainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307008,"/size":112,"@id":"RegisterServiceCtrlHandlerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150240,"/size":32,"@id":"ReleaseIdentityProviderEnumContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177348,"/size":18,"@id":"__imp_load_BCryptFinishHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198752,"/size":105,"@id":"ConvertStringSDToSDRootDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306960,"/size":103,"@id":"RegisterServiceCtrlHandlerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150240,"/size":7,"@id":"ReleaseIdentityProviderEnumContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176903,"/size":119,"@id":"sub_0002B307"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376924,"/size":228,"@id":"sub_0005C05C"}

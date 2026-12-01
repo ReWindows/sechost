@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178104,"/size":688,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388948,"/size":236,"@id":"??$_Insert@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418444,"/size":108,"@id":"?LogCreateNormalProcessError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377444,"/size":256,"@id":"?ParseIsolationManifest@@YAJPEBU_UNICODE_STRING@@PEAVIsolationConfig@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309712,"/size":212,"@id":"?ScClientRetrieveTCPConnectTimeoutOnceCallback@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194412,"/size":316,"@id":"LsaLookupClientUpdateCacheUsingSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125288,"/size":104,"@id":"SddlBaseInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132464,"/size":25,"@id":"`dynamic initializer for 'PredefinedIsolationManifests::m_singleton''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131496,"/size":727,"@id":"sub_000201A8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324940,"/size":249,"@id":"sub_0004F54C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357436,"/size":184,"@id":"sub_0005743C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405196,"/size":154,"@id":"sub_00062ECC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421828,"/size":132,"@id":"sub_00066FC4"}

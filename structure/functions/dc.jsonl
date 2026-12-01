@@ -1,5 +1,7 @@
-{"@id":"?ScWaitForStart@@YAKXZ","symbol_ids":["?ScWaitForStart@@YAKXZ"]}
-{"@id":"ControlServiceExA$filt$0","symbol_ids":["ControlServiceExA$filt$0","CredRestoreCredentials$filt$0","GetServiceDirectory$filt$0","GetSharedServiceDirectory$filt$0","I_ScBroadcastServiceControlMessage$filt$0","LsaCreateSecret$filt$0","LsaOpenSecret$filt$0","LsaQuerySecretAes$filt$0","LsaRemoveAccountRights$filt$0","LspUpdatePrivateData$filt$0","QueryServiceObjectSecurity$filt$0","ScSendSynchronousPowerMessage$filt$0","`I_ScSetServiceBitsW'::`1'::filt$0"]}
 {"@id":"EventAccessQuery","symbol_ids":["EventAccessQuery"]}
 {"@id":"I_RegisterSvchostNotificationCallback","symbol_ids":["I_RegisterSvchostNotificationCallback"]}
-{"@id":"wcscmp","symbol_ids":["wcscmp"]}
+{"@id":"sub_000252B0","symbol_ids":["sub_000252B0"]}
+{"@id":"sub_0002B210","symbol_ids":["sub_0002B210"]}
+{"@id":"sub_00047388","symbol_ids":["sub_00047388"]}
+{"@id":"sub_0005F010","symbol_ids":["sub_0005F010"]}
+{"@id":"sub_00065550","symbol_ids":["sub_00065550"]}

@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177652,"/size":128,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168904,"/size":100,"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375920,"/size":12,"@id":"?MulDiv@WARBIRD_DELAY_LOAD@@YAHHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157764,"/size":516,"@id":"?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311932,"/size":680,"@id":"?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443160,"/size":34,"@id":"CredProfileLoadedEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145236,"/size":208,"@id":"LsapCreateBindingHandleForLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445338,"/size":34,"@id":"QueryServiceConfigA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329048,"/size":42,"@id":"sub_00050558"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374844,"/size":363,"@id":"sub_0005B83C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402984,"/size":58,"@id":"sub_00062628"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404068,"/size":74,"@id":"sub_00062A64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442223,"/size":34,"@id":"sub_0006BF6F"}

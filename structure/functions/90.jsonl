@@ -1,8 +1,10 @@
-{"@id":"?EtwpMapEventToEventTrace@@YAKPEAU_TRACELOG_CONTEXT@@PEAXPEAU_EVENT_TRACE@@KPEAU_WMI_BUFFER_HEADER@@@Z","symbol_ids":["?EtwpMapEventToEventTrace@@YAKPEAU_TRACELOG_CONTEXT@@PEAXPEAU_EVENT_TRACE@@KPEAU_WMI_BUFFER_HEADER@@@Z"]}
-{"@id":"?ScCreateDispatchTableW@@YAKPEBU_SERVICE_TABLE_ENTRYW@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z","symbol_ids":["?ScCreateDispatchTableW@@YAKPEBU_SERVICE_TABLE_ENTRYW@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"]}
-{"@id":"?ScSvcctrlThreadA@@YAKPEAU_THREAD_STARTUP_PARMSA@@@Z","symbol_ids":["?ScSvcctrlThreadA@@YAKPEAU_THREAD_STARTUP_PARMSA@@@Z","?ScSvcctrlThreadW@@YAKPEAU_THREAD_STARTUP_PARMSW@@@Z"]}
-{"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z","symbol_ids":["?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"]}
-{"@id":"?getType@XmlTagPair@@UEAA?AW4_XML_TYPE@@XZ","symbol_ids":["?getType@XmlTagPair@@UEAA?AW4_XML_TYPE@@XZ"]}
 {"@id":"EnableTraceEx2","symbol_ids":["EnableTraceEx2"]}
-{"@id":"LocalConvertAclToString","symbol_ids":["LocalConvertAclToString"]}
-{"@id":"LsarSetAuditPolicy","symbol_ids":["LsarSetAuditPolicy"]}
+{"@id":"sub_00023B90","symbol_ids":["sub_00023B90"]}
+{"@id":"sub_000262C4","symbol_ids":["sub_000262C4"]}
+{"@id":"sub_00028B1C","symbol_ids":["sub_00028B1C"]}
+{"@id":"sub_0002BB90","symbol_ids":["sub_0002BB90"]}
+{"@id":"sub_0002E5D0","symbol_ids":["sub_0002E5D0"]}
+{"@id":"sub_0004D234","symbol_ids":["sub_0004D234"]}
+{"@id":"sub_0004F2A0","symbol_ids":["sub_0004F2A0"]}
+{"@id":"sub_00054A58","symbol_ids":["sub_00054A58"]}
+{"@id":"sub_0006B150","symbol_ids":["sub_0006B150"]}

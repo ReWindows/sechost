@@ -1,8 +1,3 @@
-{"/rva":389796,"/size":108,"/vaddr":6442840740,"@id":"??0?$unordered_map@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@U?$hash@_K@2@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@AEBV01@@Z"}
-{"/rva":376308,"/size":64,"/vaddr":6442827252,"@id":"??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":562504,"/size":0,"/vaddr":6443013448,"@id":"??_C@_1BI@NKKDCBJB@?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAo?$AAr?$AA?5?$AAs?$AAi?$AAd@"}
-{"/rva":566768,"/size":0,"/vaddr":6443017712,"@id":"??_C@_1GO@DCPMOHIJ@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAB?$AAl?$AAo?$AAc?$AAk?$AAO?$AAn?$AAC?$AAo@"}
-{"/rva":162496,"/size":880,"/vaddr":6442613440,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
-{"/rva":503240,"/size":0,"/vaddr":6442954184,"@id":"__imp_OpenThread"}
-{"/rva":502496,"/size":0,"/vaddr":6442953440,"@id":"__imp__stricmp"}
-{"/rva":502672,"/size":0,"/vaddr":6442953616,"@id":"__imp_wcscpy_s"}
+{"/procedure_size":874,"/rva":162496,"/size":874,"/vaddr":6442613440,"@id":"BuildSecurityDescriptorForSharingAccessEx"}
+{"/procedure_size":121,"/rva":395592,"/size":121,"/vaddr":6442846536,"@id":"sub_00060948"}
+{"/procedure_size":58,"/rva":395776,"/size":58,"/vaddr":6442846720,"@id":"sub_00060A00"}

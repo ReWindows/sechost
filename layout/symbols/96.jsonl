@@ -1,8 +1,6 @@
-{"/rva":185012,"/size":32,"/vaddr":6442635956,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/rva":636100,"/size":0,"/vaddr":6443087044,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
-{"/procedure_size":34,"/rva":444880,"/size":34,"/vaddr":6442895824,"@id":"AuditLookupCategoryNameW$filt$0"}
-{"/rva":136100,"/size":36,"/vaddr":6442587044,"@id":"RCloseServiceHandle"}
-{"/rva":376112,"/size":36,"/vaddr":6442827056,"@id":"RtlULongLongAdd"}
-{"/rva":503648,"/size":0,"/vaddr":6442954592,"@id":"__imp_GetComputerNameExW"}
-{"/rva":505024,"/size":0,"/vaddr":6442955968,"@id":"__imp_RtlInitUnicodeString"}
-{"/rva":504224,"/size":0,"/vaddr":6442955168,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}
+{"/procedure_size":120,"/rva":150720,"/size":120,"/vaddr":6442601664,"@id":"sub_00024CC0"}
+{"/procedure_size":196,"/rva":310044,"/size":196,"/vaddr":6442760988,"@id":"sub_0004BB1C"}
+{"/rva":318476,"/size":11,"/vaddr":6442769420,"@id":"sub_0004DC0C"}
+{"/procedure_size":313,"/rva":407252,"/size":313,"/vaddr":6442858196,"@id":"sub_000636D4"}
+{"/procedure_size":431,"/rva":410356,"/size":431,"/vaddr":6442861300,"@id":"sub_000642F4"}
+{"/procedure_size":312,"/rva":434472,"/size":312,"/vaddr":6442885416,"@id":"sub_0006A128"}

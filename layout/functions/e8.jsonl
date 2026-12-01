@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":398524,"/size":236,"@id":"??$_Insert@AEAU?$pair@$$CB_KE@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CB_KE@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27300,"/size":24,"@id":"??0?$unordered_map@U_GUID@@U1@UEtwpGuidHash@@U?$equal_to@U_GUID@@@utl@@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@4@@utl@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413104,"/size":832,"@id":"?CreateUiRacProcess@@YAJPEAUIRestrictedAppContainer@Core@ApplicationModel@Windows@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418756,"/size":120,"@id":"?LogIsolatedProcessTokenCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132844,"/size":280,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KV?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167512,"/size":584,"@id":"GetAppUserSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4696,"/size":109,"@id":"sub_00001258"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151312,"/size":533,"@id":"sub_00024F10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174582,"/size":6,"@id":"sub_0002A9F6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179308,"/size":124,"@id":"sub_0002BC6C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415336,"/size":26,"@id":"sub_00065668"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418828,"/size":112,"@id":"sub_0006640C"}

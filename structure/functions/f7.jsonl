@@ -1,5 +1,9 @@
-{"@id":"?CreateRac@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@@Z","symbol_ids":["?CreateRac@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@@Z"]}
-{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
-{"@id":"?SetProperties@IsolationContainer@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4IsolationType@@W4ProtectionLevel@@W4FamilySharePolicy@@_K4@Z","symbol_ids":["?SetProperties@IsolationContainer@@QEAAXAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4IsolationType@@W4ProtectionLevel@@W4FamilySharePolicy@@_K4@Z"]}
 {"@id":"LsaFreeMemory","symbol_ids":["LsaFreeMemory","LsaLookupFreeMemory"]}
-{"@id":"LsapFreePrivateHandle$filt$0","symbol_ids":["LsapFreePrivateHandle$filt$0"]}
+{"@id":"sub_00001C80","symbol_ids":["sub_00001C80"]}
+{"@id":"sub_0000EA40","symbol_ids":["sub_0000EA40"]}
+{"@id":"sub_00029868","symbol_ids":["sub_00029868"]}
+{"@id":"sub_000553EC","symbol_ids":["sub_000553EC"]}
+{"@id":"sub_000685C0","symbol_ids":["sub_000685C0"]}
+{"@id":"sub_0006C270","symbol_ids":["sub_0006C270"]}
+{"@id":"sub_0006C890","symbol_ids":["sub_0006C890"]}
+{"@id":"sub_0006C9F0","symbol_ids":["sub_0006C9F0"]}

@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":179088,"/size":128,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400660,"/size":36,"@id":"??1?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153472,"/size":208,"@id":"GetServiceKeyNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125792,"/size":128,"@id":"OpenServiceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333568,"/size":560,"@id":"OpenTraceFromFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147328,"/size":12,"@id":"`dynamic atexit destructor for 'PredefinedIsolationManifests::m_singleton''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153472,"/size":197,"@id":"GetServiceKeyNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125792,"/size":122,"@id":"OpenServiceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333520,"/size":550,"@id":"OpenTraceFromFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141520,"/size":25,"@id":"sub_000228D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356388,"/size":326,"@id":"sub_00057024"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397812,"/size":225,"@id":"sub_000611F4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422608,"/size":56,"@id":"sub_000672D0"}

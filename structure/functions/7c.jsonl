@@ -1,7 +1,10 @@
-{"@id":"?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z","symbol_ids":["?ScAddRemoveCallbackPendingBlock@@YAHPEAU_SCC_NOTIFY_BLOCK@@PEAPEAU_SCC_PENDING_CALLBACK_BLOCK@@H@Z"]}
-{"@id":"?_Tidy@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAXXZ","symbol_ids":["?_Tidy@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAXXZ"]}
-{"@id":"AuditComputeEffectivePolicyBySid$filt$0","symbol_ids":["AuditComputeEffectivePolicyBySid$filt$0","AuditEnumerateCategories$filt$0","AuditEnumeratePerUserPolicy$filt$0","AuditLookupCategoryNameW$filt$0","AuditLookupSubCategoryNameW$filt$0","AuditQueryPerUserPolicy$filt$0","AuditQuerySecurity$filt$0","AuditQuerySystemPolicy$filt$0","AuditSetPerUserPolicy$filt$0","AuditSetSecurity$filt$0","AuditSetSystemPolicy$filt$0","AuditpQueryGlobalSacl$filt$0","AuditpSetGlobalSacl$filt$0","CredEnumerateA$filt$0","CredFindBestCredentialA$filt$0","CredFindBestCredentialW$filt$0","CredGetSessionTypes$filt$0","CredReadA$filt$0","CredReadDomainCredentialsA$filt$0","CredReadDomainCredentialsW$filt$0","GetServiceProcessToken$filt$0","GetSharedServiceRegistryStateKey$filt$0","I_ScRegisterPreshutdownRestart$filt$0","LsaAddAccountRights$filt$0","LsaEnumerateAccountRights$filt$0","LsaEnumerateAccountsWithUserRight$filt$0","LsaRetrievePrivateDataAes$filt$0","LsaSetInformationPolicy$filt$0","LsaStorePrivateDataAes$filt$0","LsapSetSecretAes$filt$0","QueryLocalUserServiceName$filt$0","ReparseServiceConfig$filt$0","SetServiceObjectSecurity$filt$0","StartServiceA$filt$0","`OpenSCManagerLegacy'::`1'::filt$0","`ScGetNotifyResults'::`1'::filt$0"]}
 {"@id":"CreateServiceEx","symbol_ids":["CreateServiceEx"]}
 {"@id":"LookupAccountNameLocalA","symbol_ids":["LookupAccountNameLocalA"]}
 {"@id":"QueryServiceObjectSecurity","symbol_ids":["QueryServiceObjectSecurity"]}
-{"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
+{"@id":"sub_000011A4","symbol_ids":["sub_000011A4"]}
+{"@id":"sub_0002AA1A","symbol_ids":["sub_0002AA1A"]}
+{"@id":"sub_0002B550","symbol_ids":["sub_0002B550"]}
+{"@id":"sub_0004BDD8","symbol_ids":["sub_0004BDD8"]}
+{"@id":"sub_00050388","symbol_ids":["sub_00050388"]}
+{"@id":"sub_000547F4","symbol_ids":["sub_000547F4"]}
+{"@id":"sub_00061B28","symbol_ids":["sub_00061B28"]}

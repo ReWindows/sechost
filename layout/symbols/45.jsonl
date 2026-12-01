@@ -1,7 +1,4 @@
-{"/rva":317624,"/size":60,"/vaddr":6442768568,"@id":"??$_tlgWriteActivityAutoStop@$0BA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z"}
-{"/rva":100144,"/size":476,"/vaddr":6442551088,"@id":"?ScClientBindToLocalMachineUsingAlpc@@YAKPEAPEAX@Z"}
-{"/rva":305880,"/size":476,"/vaddr":6442756824,"@id":"?ScCreateDispatchTableA@@YAKPEBU_SERVICE_TABLE_ENTRYA@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
-{"/rva":143124,"/size":1368,"/vaddr":6442594068,"@id":"?ScNotifyServiceStatusChange@@YAKPEAUSC_HANDLE__@@HKPEAU_SERVICE_NOTIFY_2W@@@Z"}
-{"/rva":397080,"/size":112,"/vaddr":6442848024,"@id":"?erase@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@Z"}
-{"/rva":636232,"/size":0,"/vaddr":6443087176,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":174726,"/size":12,"/vaddr":6442625670,"@id":"GetCurrentThreadId"}
+{"/procedure_size":207,"/rva":132628,"/size":207,"/vaddr":6442583572,"@id":"sub_00020614"}
+{"/procedure_size":224,"/rva":190116,"/size":224,"/vaddr":6442641060,"@id":"sub_0002E6A4"}
+{"/procedure_size":401,"/rva":314312,"/size":401,"/vaddr":6442765256,"@id":"sub_0004CBC8"}
+{"/procedure_size":172,"/rva":330920,"/size":172,"/vaddr":6442781864,"@id":"sub_00050CA8"}

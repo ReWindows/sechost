@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26920,"/size":324,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24912,"/size":328,"@id":"?EtwpCalculateCurrentTime@@YAXPEAT_LARGE_INTEGER@@0PEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398092,"/size":124,"@id":"?_Reserve@?$vector@VIsolationContainer@@V?$allocator@VIsolationContainer@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444608,"/size":34,"@id":"LsaICLookupNamesWithCreds$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190476,"/size":168,"@id":"LsaLookupClientFindCacheEntryBySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191536,"/size":112,"@id":"LsaLookupClientGenericTable2Compare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334128,"/size":32,"@id":"OpenTraceFromRealTimeLogger"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334080,"/size":26,"@id":"OpenTraceFromRealTimeLogger"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168548,"/size":71,"@id":"sub_00029264"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409936,"/size":412,"@id":"sub_00064150"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416708,"/size":34,"@id":"sub_00065BC4"}

@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":395396,"/size":76,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403700,"/size":40,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444124,"/size":34,"@id":"ControlServiceExW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354496,"/size":292,"@id":"LsaRetrievePrivateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96016,"/size":112,"@id":"NotifyEventSubscriber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150720,"/size":120,"@id":"RtlStringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175195,"/size":18,"@id":"__imp_load_RpcImpersonateClient"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175231,"/size":18,"@id":"__imp_load_RpcRevertToSelf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170160,"/size":16,"@id":"tlx::make_undo<<lambda_089337a360e01ae66147e22954d130f5> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354448,"/size":283,"@id":"LsaRetrievePrivateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176365,"/size":119,"@id":"sub_0002B0ED"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310320,"/size":43,"@id":"sub_0004BC30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319276,"/size":30,"@id":"sub_0004DF2C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348252,"/size":711,"@id":"sub_0005505C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383336,"/size":2331,"@id":"sub_0005D968"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443232,"/size":34,"@id":"sub_0006C360"}

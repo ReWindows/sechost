@@ -1,7 +1,4 @@
-{"/rva":563376,"/size":0,"/vaddr":6443014320,"@id":"??_C@_1BC@LIIOFJIB@?$AAD?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt@"}
-{"/rva":154388,"/size":84,"/vaddr":6442605332,"@id":"?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z"}
-{"/rva":633828,"/size":0,"/vaddr":6443084772,"@id":"?g_ScTlsIndex@@3KA"}
-{"/rva":509368,"/size":0,"/vaddr":6442960312,"@id":"HeapGuid"}
-{"/rva":105552,"/size":52,"/vaddr":6442556496,"@id":"LookupAccountNameLocalW"}
-{"/rva":357484,"/size":192,"/vaddr":6442808428,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
-{"/rva":504712,"/size":0,"/vaddr":6442955656,"@id":"__imp_EtwDeliverDataBlock"}
+{"/procedure_size":43,"/rva":105552,"/size":43,"/vaddr":6442556496,"@id":"LookupAccountNameLocalW"}
+{"/rva":24912,"/size":328,"/vaddr":6442475856,"@id":"sub_00006150"}
+{"/procedure_size":66,"/rva":321284,"/size":66,"/vaddr":6442772228,"@id":"sub_0004E704"}
+{"/procedure_size":105,"/rva":406000,"/size":105,"/vaddr":6442856944,"@id":"sub_000631F0"}

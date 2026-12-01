@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":163376,"/size":344,"@id":"AuditEnumerateSubCategories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355580,"/size":452,"@id":"LsaSetSecret_Old"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173452,"/size":140,"@id":"__report_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163376,"/size":335,"@id":"AuditEnumerateSubCategories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171056,"/size":85,"@id":"sub_00029C30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183376,"/size":798,"@id":"sub_0002CC50"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292176,"/size":424,"@id":"sub_00047550"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318564,"/size":126,"@id":"sub_0004DC64"}

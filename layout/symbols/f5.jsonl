@@ -1,18 +1,9 @@
-{"/rva":508072,"/size":0,"/vaddr":6442959016,"@id":"??_C@_13MKMNOPIJ@?$AAD@"}
-{"/rva":566128,"/size":0,"/vaddr":6443017072,"@id":"??_C@_1GK@LKMPFAMF@?$AAS?$AA?9?$AA1?$AA?9?$AA1?$AA5?$AA?9?$AA3?$AA?9?$AA3?$AA8?$AA4?$AA5?$AA2?$AA7@"}
-{"/rva":508360,"/size":0,"/vaddr":6442959304,"@id":"??_C@_1O@CPAMBBMC@?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs@"}
-{"/rva":411296,"/size":228,"/vaddr":6442862240,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/rva":347140,"/size":344,"/vaddr":6442798084,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
-{"/rva":116784,"/size":64,"/vaddr":6442567728,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
-{"/rva":375808,"/size":0,"/vaddr":6442826752,"@id":"?GetUserObjectInformationW@WARBIRD_DELAY_LOAD@@YAHPEAXH0KPEAK@Z"}
-{"/rva":636640,"/size":0,"/vaddr":6443087584,"@id":"?LpacServicesManagementCapabilityGroupSidBuffer@@3PAEA"}
-{"/rva":201252,"/size":56,"/vaddr":6442652196,"@id":"GetDigitFromChar2"}
-{"/rva":349904,"/size":208,"/vaddr":6442800848,"@id":"LsaEnumerateAccountRights"}
-{"/rva":356768,"/size":188,"/vaddr":6442807712,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
-{"/rva":152608,"/size":128,"/vaddr":6442603552,"@id":"OpenServiceA"}
-{"/rva":360672,"/size":64,"/vaddr":6442811616,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
-{"/rva":199808,"/size":224,"/vaddr":6442650752,"@id":"SddlpAnsiStringToUnicodeString"}
-{"/rva":569808,"/size":0,"/vaddr":6443020752,"@id":"_GUID_00000003_0000_0000_c000_000000000046"}
-{"/rva":503808,"/size":0,"/vaddr":6442954752,"@id":"__imp_EventUnregister"}
-{"/procedure_size":25,"/rva":317728,"/size":25,"/vaddr":6442768672,"@id":"tlx::make_undo<<lambda_db02232a6d3420840c8be9f15f7be5c5> >"}
-{"/rva":502904,"/size":0,"/vaddr":6442953848,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
+{"/procedure_size":199,"/rva":349856,"/size":199,"/vaddr":6442800800,"@id":"LsaEnumerateAccountRights"}
+{"/procedure_size":122,"/rva":152608,"/size":122,"/vaddr":6442603552,"@id":"OpenServiceA"}
+{"/procedure_size":122,"/rva":116648,"/size":122,"/vaddr":6442567592,"@id":"sub_0001C7A8"}
+{"/procedure_size":249,"/rva":307776,"/size":249,"/vaddr":6442758720,"@id":"sub_0004B240"}
+{"/procedure_size":262,"/rva":331100,"/size":262,"/vaddr":6442782044,"@id":"sub_00050D5C"}
+{"/procedure_size":403,"/rva":353468,"/size":403,"/vaddr":6442804412,"@id":"sub_000564BC"}
+{"/procedure_size":91,"/rva":389856,"/size":91,"/vaddr":6442840800,"@id":"sub_0005F2E0"}
+{"/rva":415616,"/size":9,"/vaddr":6442866560,"@id":"sub_00065780"}
+{"/rva":435972,"/size":16,"/vaddr":6442886916,"@id":"sub_0006A704"}

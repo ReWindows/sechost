@@ -1,10 +1,6 @@
-{"/rva":397412,"/size":40,"/vaddr":6442848356,"@id":"??1IsolationConfig@@QEAA@XZ"}
-{"/rva":454240,"/size":0,"/vaddr":6442905184,"@id":"??_7XmlProcInst@@6B@"}
-{"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"??_C@_15IGNKAAHD@?$AAR?$AAC@"}
-{"/rva":562368,"/size":0,"/vaddr":6443013312,"@id":"??_C@_1BG@GCOOPDOM@?$AAc?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy@"}
-{"/rva":375808,"/size":0,"/vaddr":6442826752,"@id":"?BitBlt@WARBIRD_DELAY_LOAD@@YAHPEAUHDC__@@HHHH0HHK@Z"}
-{"/rva":375808,"/size":0,"/vaddr":6442826752,"@id":"?LocaleNameToLCID@WARBIRD_DELAY_LOAD@@YAKPEBGK@Z"}
-{"/rva":46176,"/size":2144,"/vaddr":6442497120,"@id":"LookupSidInTable"}
-{"/rva":174582,"/size":12,"/vaddr":6442625526,"@id":"NtTerminateProcess"}
-{"/rva":503216,"/size":0,"/vaddr":6442954160,"@id":"__imp_CreateProcessAsUserW"}
-{"/rva":625160,"/size":0,"/vaddr":6443076104,"@id":"__security_cookie_complement"}
+{"/procedure_size":105,"/rva":5480,"/size":105,"/vaddr":6442456424,"@id":"sub_00001568"}
+{"/procedure_size":125,"/rva":132496,"/size":125,"/vaddr":6442583440,"@id":"sub_00020590"}
+{"/procedure_size":79,"/rva":163720,"/size":79,"/vaddr":6442614664,"@id":"sub_00027F88"}
+{"/procedure_size":245,"/rva":331368,"/size":245,"/vaddr":6442782312,"@id":"sub_00050E68"}
+{"/procedure_size":337,"/rva":347092,"/size":337,"/vaddr":6442798036,"@id":"sub_00054BD4"}
+{"/procedure_size":34,"/rva":445250,"/size":34,"/vaddr":6442896194,"@id":"sub_0006CB42"}
