@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":391152,"/size":56,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389760,"/size":56,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144512,"/size":336,"@id":"ControlServiceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457552,"/size":34,"@id":"CredWriteW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456160,"/size":34,"@id":"CredWriteW$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185696,"/size":156,"@id":"LsaLookupClientGrowTranslatedNamesList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458215,"/size":34,"@id":"LsaOpenPolicy$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456823,"/size":34,"@id":"LsaOpenPolicy$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317808,"/size":96,"@id":"RNotifyServiceStatusChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170745,"/size":18,"@id":"__imp_load_BCryptGenRandom"}
