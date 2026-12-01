@@ -1,13 +1,14 @@
-{"/rva":155616,"/size":36,"/vaddr":6442606560,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
-{"/rva":498232,"/size":0,"/vaddr":6442949176,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6BIAsyncActionCompletedHandler@23@@"}
-{"/rva":411936,"/size":32,"/vaddr":6442862880,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":69880,"/size":136,"/vaddr":6442520824,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
-{"/rva":100720,"/size":0,"/vaddr":6442551664,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
-{"/rva":375412,"/size":2752,"/vaddr":6442826356,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
-{"/rva":26832,"/size":0,"/vaddr":6442477776,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
-{"/procedure_size":34,"/rva":101471,"/size":34,"/vaddr":6442552415,"@id":"QueryLocalUserServiceName$filt$0"}
-{"/rva":78732,"/size":412,"/vaddr":6442529676,"@id":"SecpReferenceIdpCache"}
-{"/rva":569504,"/size":0,"/vaddr":6443020448,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
-{"/rva":95092,"/size":44,"/vaddr":6442546036,"@id":"__raise_securityfailure"}
-{"/procedure_size":12,"/rva":103856,"/size":12,"/vaddr":6442554800,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
-{"/rva":631952,"/size":0,"/vaddr":6443082896,"@id":"gbDomainSidCached"}
+{"/rva":164748,"/size":36,"/vaddr":6442615692,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
+{"/rva":511848,"/size":0,"/vaddr":6442962792,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6BIAsyncActionCompletedHandler@23@@"}
+{"/rva":422720,"/size":32,"/vaddr":6442873664,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":70024,"/size":136,"/vaddr":6442520968,"@id":"?EtwpIsXboxGameCore@@YAEXZ"}
+{"/rva":109712,"/size":0,"/vaddr":6442560656,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAPEAUHSTRING__@@@Z"}
+{"/rva":386196,"/size":2752,"/vaddr":6442837140,"@id":"?ParseIsolationConfigContainerElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/rva":26980,"/size":0,"/vaddr":6442477924,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
+{"/procedure_size":34,"/rva":110463,"/size":34,"/vaddr":6442561407,"@id":"QueryLocalUserServiceName$filt$0"}
+{"/rva":79148,"/size":412,"/vaddr":6442530092,"@id":"SecpReferenceIdpCache"}
+{"/rva":584544,"/size":0,"/vaddr":6443035488,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
+{"/rva":515656,"/size":0,"/vaddr":6442966600,"@id":"__imp_BCryptGenRandom"}
+{"/rva":95508,"/size":44,"/vaddr":6442546452,"@id":"__raise_securityfailure"}
+{"/procedure_size":12,"/rva":112848,"/size":12,"/vaddr":6442563792,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}
+{"/rva":644240,"/size":0,"/vaddr":6443095184,"@id":"gbDomainSidCached"}
