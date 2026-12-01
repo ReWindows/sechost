@@ -1,10 +1,10 @@
-{"/rva":546752,"/size":0,"/vaddr":6442997696,"@id":"??_C@_1BC@KNLDMOEJ@?$AAS?$AA?9?$AA1?$AA?9?$AA3?$AA?9?$AA0?$AA?$AA?$AA?$AA@"}
-{"/rva":408608,"/size":112,"/vaddr":6442859552,"@id":"??_G?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
-{"/rva":340128,"/size":216,"/vaddr":6442791072,"@id":"?EtwpAddSystemExtendedItems@@YAXKPEAU_EVENT_RECORD@@PEAXPEAK@Z"}
-{"/rva":418216,"/size":0,"/vaddr":6442869160,"@id":"?InternalRelease@?$ComPtr@UIUnknown@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":400624,"/size":860,"/vaddr":6442851568,"@id":"?ParseIsolationConfigProducesElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
+{"/rva":546624,"/size":0,"/vaddr":6442997568,"@id":"??_C@_1BC@KNLDMOEJ@?$AAS?$AA?9?$AA1?$AA?9?$AA3?$AA?9?$AA0?$AA?$AA?$AA?$AA@"}
+{"/rva":407744,"/size":112,"/vaddr":6442858688,"@id":"??_G?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@MEAAPEAXI@Z"}
+{"/rva":339264,"/size":216,"/vaddr":6442790208,"@id":"?EtwpAddSystemExtendedItems@@YAXKPEAU_EVENT_RECORD@@PEAXPEAK@Z"}
+{"/rva":417352,"/size":0,"/vaddr":6442868296,"@id":"?InternalRelease@?$ComPtr@UIUnknown@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":399760,"/size":860,"/vaddr":6442850704,"@id":"?ParseIsolationConfigProducesElement@@YAHPEAVXmlNode@@PEAVIsolationContainer@@@Z"}
 {"/rva":5680,"/size":720,"/vaddr":6442456624,"@id":"BuildSecurityDescriptorForSharingAccessInternal"}
-{"/procedure_size":38,"/rva":418332,"/size":38,"/vaddr":6442869276,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>::InternalRelease"}
-{"/rva":543424,"/size":0,"/vaddr":6442994368,"@id":"TcpIpGuid"}
-{"/rva":495880,"/size":0,"/vaddr":6442946824,"@id":"__imp_RtlEqualUnicodeString"}
-{"/rva":493400,"/size":0,"/vaddr":6442944344,"@id":"__imp_wcscat_s"}
+{"/procedure_size":38,"/rva":417468,"/size":38,"/vaddr":6442868412,"@id":"Microsoft::WRL::ComPtr<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>::InternalRelease"}
+{"/rva":543296,"/size":0,"/vaddr":6442994240,"@id":"TcpIpGuid"}
+{"/rva":495832,"/size":0,"/vaddr":6442946776,"@id":"__imp_RtlEqualUnicodeString"}
+{"/rva":493352,"/size":0,"/vaddr":6442944296,"@id":"__imp_wcscat_s"}

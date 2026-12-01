@@ -1,9 +1,9 @@
-{"/rva":420480,"/size":16,"/vaddr":6442871424,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
-{"/rva":330588,"/size":284,"/vaddr":6442781532,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
-{"/rva":382684,"/size":0,"/vaddr":6442833628,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":419616,"/size":16,"/vaddr":6442870560,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
+{"/rva":329724,"/size":284,"/vaddr":6442780668,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
+{"/rva":381820,"/size":0,"/vaddr":6442832764,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/rva":612120,"/size":0,"/vaddr":6443063064,"@id":"?g_SccLocalNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/procedure_size":34,"/rva":319174,"/size":34,"/vaddr":6442770118,"@id":"CreateServiceEx$filt$3"}
-{"/procedure_size":28,"/rva":320916,"/size":28,"/vaddr":6442771860,"@id":"I_ScReparseServiceDatabase$filt$0"}
-{"/rva":424732,"/size":644,"/vaddr":6442875676,"@id":"RpcpBindRpc"}
-{"/rva":495264,"/size":0,"/vaddr":6442946208,"@id":"__imp_RtlLengthSecurityDescriptor"}
-{"/rva":312624,"/size":256,"/vaddr":6442763568,"@id":"wil_details_SetPropertyCacheOpportunityCallback"}
+{"/procedure_size":34,"/rva":318310,"/size":34,"/vaddr":6442769254,"@id":"CreateServiceEx$filt$3"}
+{"/procedure_size":28,"/rva":320052,"/size":28,"/vaddr":6442770996,"@id":"I_ScReparseServiceDatabase$filt$0"}
+{"/rva":423868,"/size":644,"/vaddr":6442874812,"@id":"RpcpBindRpc"}
+{"/rva":495216,"/size":0,"/vaddr":6442946160,"@id":"__imp_RtlLengthSecurityDescriptor"}
+{"/rva":311760,"/size":256,"/vaddr":6442762704,"@id":"wil_details_SetPropertyCacheOpportunityCallback"}
