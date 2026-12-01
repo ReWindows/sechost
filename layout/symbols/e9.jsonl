@@ -1,8 +1,8 @@
 {"/rva":125116,"/size":0,"/vaddr":6442576060,"@id":"??$assign_null_to_opt_param@PEBD@wil@@YAXPEAPEBD@Z"}
-{"/rva":475016,"/size":0,"/vaddr":6442925960,"@id":"??_7?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@6B@"}
-{"/rva":488204,"/size":0,"/vaddr":6442939148,"@id":"??_C@_15EGPOFAKI@?$AAF?$AAL@"}
-{"/rva":488220,"/size":0,"/vaddr":6442939164,"@id":"??_C@_15FCDDCLFG@?$AAX?$AAU@"}
-{"/rva":542432,"/size":0,"/vaddr":6442993376,"@id":"??_C@_19DHKNKHAD@?$AAT?$AAe?$AAx?$AAt@"}
+{"/rva":475176,"/size":0,"/vaddr":6442926120,"@id":"??_7?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@6B@"}
+{"/rva":488364,"/size":0,"/vaddr":6442939308,"@id":"??_C@_15EGPOFAKI@?$AAF?$AAL@"}
+{"/rva":488380,"/size":0,"/vaddr":6442939324,"@id":"??_C@_15FCDDCLFG@?$AAX?$AAU@"}
+{"/rva":542688,"/size":0,"/vaddr":6442993632,"@id":"??_C@_19DHKNKHAD@?$AAT?$AAe?$AAx?$AAt@"}
 {"/rva":391328,"/size":0,"/vaddr":6442842272,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":602736,"/size":0,"/vaddr":6443053680,"@id":"?EtwpTracelogHandleNumber@@3KA"}
 {"/rva":406724,"/size":104,"/vaddr":6442857668,"@id":"?LogRacProcessCreationFailure@TelemetryHelper@IsolationApi@@SAXJPEBG@Z"}
@@ -12,6 +12,6 @@
 {"/rva":69808,"/size":112,"/vaddr":6442520752,"@id":"ConvertStringSecurityDescriptorToSecurityDescriptorW"}
 {"/rva":345168,"/size":128,"/vaddr":6442796112,"@id":"CredpEncodeCredential"}
 {"/rva":33328,"/size":144,"/vaddr":6442484272,"@id":"OpenSCManagerA"}
-{"/rva":479208,"/size":0,"/vaddr":6442930152,"@id":"__imp_NtSetSystemInformation"}
+{"/rva":479368,"/size":0,"/vaddr":6442930312,"@id":"__imp_NtSetSystemInformation"}
 {"/rva":119800,"/size":18,"/vaddr":6442570744,"@id":"__imp_load_CreateAppContainerProfile"}
-{"/rva":477688,"/size":0,"/vaddr":6442928632,"@id":"api-ms-win-core-memory-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":477848,"/size":0,"/vaddr":6442928792,"@id":"api-ms-win-core-memory-l1-1-0_NULL_THUNK_DATA"}

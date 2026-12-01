@@ -1,4 +1,4 @@
-{"/rva":528768,"/size":0,"/vaddr":6442979712,"@id":"??_C@_15JMMBCOHI@?$AAW?$AAO@"}
+{"/rva":529024,"/size":0,"/vaddr":6442979968,"@id":"??_C@_15JMMBCOHI@?$AAW?$AAO@"}
 {"/rva":125340,"/size":404,"/vaddr":6442576284,"@id":"?CreateAcProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_ISOLATION_MANIFSET_PROPERTIES@@PEAU_PROCESS_INFORMATION@@@Z"}
 {"/rva":353548,"/size":0,"/vaddr":6442804492,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@@Z"}
 {"/rva":607448,"/size":0,"/vaddr":6443058392,"@id":"?id@?$num_put@DV?$back_insert_iterator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@@std@@2V0locale@2@A"}
@@ -6,10 +6,10 @@
 {"/procedure_size":34,"/rva":331930,"/size":34,"/vaddr":6442782874,"@id":"LsaRetrievePrivateData_Old$filt$1"}
 {"/rva":329184,"/size":300,"/vaddr":6442780128,"@id":"LsapCreateBindingHandleForLookup"}
 {"/rva":608160,"/size":0,"/vaddr":6443059104,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUhvxfirgbUrhlozgrlmUoryUrhlozgrlmklorxbUlyquivUznwGEUrhlozgrlmkxsOlyq@IsolationPolicy"}
-{"/rva":477264,"/size":0,"/vaddr":6442928208,"@id":"__imp__initterm_e"}
+{"/rva":477424,"/size":0,"/vaddr":6442928368,"@id":"__imp__initterm_e"}
 {"/rva":119625,"/size":18,"/vaddr":6442570569,"@id":"__imp_load_SystemFunction041"}
 {"/rva":117744,"/size":336,"/vaddr":6442568688,"@id":"__report_gsfailure"}
-{"/rva":479712,"/size":0,"/vaddr":6442930656,"@id":"__xc_z"}
+{"/rva":479872,"/size":0,"/vaddr":6442930816,"@id":"__xc_z"}
 {"/procedure_size":619,"/rva":95712,"/size":619,"/vaddr":6442546656,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> >,0> >::_Insert<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > > >"}
 {"/procedure_size":44,"/rva":4912,"/size":44,"/vaddr":6442455856,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
 {"/rva":630824,"/size":0,"/vaddr":6443081768,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLA"}

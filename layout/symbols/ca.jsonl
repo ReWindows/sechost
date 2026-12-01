@@ -1,7 +1,7 @@
-{"/rva":528900,"/size":0,"/vaddr":6442979844,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU@"}
-{"/rva":528832,"/size":0,"/vaddr":6442979776,"@id":"??_C@_15MBOGIADG@?$AAF?$AAW@"}
-{"/rva":542360,"/size":0,"/vaddr":6442993304,"@id":"??_C@_19KLMLHLJG@?$AAN?$AAo?$AAn?$AAe@"}
-{"/rva":542488,"/size":0,"/vaddr":6442993432,"@id":"??_C@_1BG@OBKGGCBE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA7?$AA?$CJ@"}
+{"/rva":529156,"/size":0,"/vaddr":6442980100,"@id":"??_C@_15HGOKHIAF@?$AAA?$AAU@"}
+{"/rva":529088,"/size":0,"/vaddr":6442980032,"@id":"??_C@_15MBOGIADG@?$AAF?$AAW@"}
+{"/rva":542616,"/size":0,"/vaddr":6442993560,"@id":"??_C@_19KLMLHLJG@?$AAN?$AAo?$AAn?$AAe@"}
+{"/rva":542744,"/size":0,"/vaddr":6442993688,"@id":"??_C@_1BG@OBKGGCBE@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA7?$AA?$CJ@"}
 {"/rva":377620,"/size":224,"/vaddr":6442828564,"@id":"?AddOptionDataOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K0@Z"}
 {"/rva":131488,"/size":16,"/vaddr":6442582432,"@id":"?QueryInterface@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":176932,"/size":44,"/vaddr":6442627876,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
@@ -9,5 +9,5 @@
 {"/rva":298320,"/size":162,"/vaddr":6442749264,"@id":"I_ScRegisterPreshutdownRestart"}
 {"/rva":313840,"/size":240,"/vaddr":6442764784,"@id":"RemoveTraceCallback"}
 {"/procedure_size":37,"/rva":134672,"/size":37,"/vaddr":6442585616,"@id":"__DllMainCRTStartup$filt$4"}
-{"/rva":477600,"/size":0,"/vaddr":6442928544,"@id":"__imp_LoadLibraryExW"}
-{"/rva":476936,"/size":0,"/vaddr":6442927880,"@id":"__imp_RpcSsDestroyClientContext"}
+{"/rva":477760,"/size":0,"/vaddr":6442928704,"@id":"__imp_LoadLibraryExW"}
+{"/rva":477096,"/size":0,"/vaddr":6442928040,"@id":"__imp_RpcSsDestroyClientContext"}
