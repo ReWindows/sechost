@@ -1,9 +1,9 @@
-{"/rva":533404,"/size":0,"/vaddr":6442984348,"@id":"??_C@_15GBPBABGA@?$AAO?$AAL@"}
-{"/procedure_size":34,"/rva":457140,"/size":34,"/vaddr":6442908084,"@id":"ControlServiceExA$filt$0"}
-{"/rva":157136,"/size":0,"/vaddr":6442608080,"@id":"CredFree"}
-{"/rva":346384,"/size":816,"/vaddr":6442797328,"@id":"EventAccessQuery"}
-{"/rva":157200,"/size":32,"/vaddr":6442608144,"@id":"I_RegisterSvchostNotificationCallback"}
-{"/rva":583744,"/size":0,"/vaddr":6443034688,"@id":"_GUID_07e1dc01_18ba_596a_b745_79f9cde44ccc"}
+{"/rva":533388,"/size":0,"/vaddr":6442984332,"@id":"??_C@_15GBPBABGA@?$AAO?$AAL@"}
+{"/procedure_size":34,"/rva":455748,"/size":34,"/vaddr":6442906692,"@id":"ControlServiceExA$filt$0"}
+{"/rva":157104,"/size":0,"/vaddr":6442608048,"@id":"CredFree"}
+{"/rva":346288,"/size":816,"/vaddr":6442797232,"@id":"EventAccessQuery"}
+{"/rva":157168,"/size":32,"/vaddr":6442608112,"@id":"I_RegisterSvchostNotificationCallback"}
+{"/rva":583728,"/size":0,"/vaddr":6443034672,"@id":"_GUID_07e1dc01_18ba_596a_b745_79f9cde44ccc"}
 {"/rva":515432,"/size":0,"/vaddr":6442966376,"@id":"__imp_strstr"}
-{"/rva":649504,"/size":0,"/vaddr":6443100448,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
-{"/rva":453939,"/size":13,"/vaddr":6442904883,"@id":"wcscmp"}
+{"/rva":649488,"/size":0,"/vaddr":6443100432,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
+{"/rva":452547,"/size":13,"/vaddr":6442903491,"@id":"wcscmp"}

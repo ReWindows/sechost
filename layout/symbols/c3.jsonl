@@ -1,10 +1,10 @@
-{"/rva":529560,"/size":0,"/vaddr":6442980504,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
-{"/rva":582192,"/size":0,"/vaddr":6443033136,"@id":"??_C@_1GE@LMKLFLDP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
-{"/rva":422612,"/size":280,"/vaddr":6442873556,"@id":"?CreateIsolatedProcessToken@@YAJPEAU_ISOLATION_CONTAINER@@PEAPEAX@Z"}
-{"/rva":425732,"/size":248,"/vaddr":6442876676,"@id":"?GenerateStringCapabilityVector@@YAJPEAU_ISOLATION_CONTAINER@@AEAV?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@@Z"}
-{"/rva":390204,"/size":0,"/vaddr":6442841148,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerPrivate@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":529544,"/size":0,"/vaddr":6442980488,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
+{"/rva":582176,"/size":0,"/vaddr":6443033120,"@id":"??_C@_1GE@LMKLFLDP@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa@"}
+{"/rva":422516,"/size":280,"/vaddr":6442873460,"@id":"?CreateIsolatedProcessToken@@YAJPEAU_ISOLATION_CONTAINER@@PEAPEAX@Z"}
+{"/rva":425636,"/size":248,"/vaddr":6442876580,"@id":"?GenerateStringCapabilityVector@@YAJPEAU_ISOLATION_CONTAINER@@AEAV?$ComPtr@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@@WRL@Microsoft@@@Z"}
+{"/rva":390108,"/size":0,"/vaddr":6442841052,"@id":"?InternalRelease@?$ComPtr@UIRestrictedAppContainerPrivate@Core@ApplicationModel@Windows@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":648876,"/size":0,"/vaddr":6443099820,"@id":"?g_allApplicationPackagesPolicy@@3KA"}
-{"/rva":444948,"/size":1772,"/vaddr":6442895892,"@id":"?parsePassive@XmlTagPair@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
+{"/rva":443556,"/size":1772,"/vaddr":6442894500,"@id":"?parsePassive@XmlTagPair@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@P6AHPEAVObjBase@@PEAVXmlNode@@@Z2@Z"}
 {"/rva":518048,"/size":0,"/vaddr":6442968992,"@id":"__guard_xfg_check_icall_fptr"}
 {"/rva":667680,"/size":0,"/vaddr":6443118624,"@id":"__imp_SystemFunction040"}
-{"/rva":169300,"/size":16,"/vaddr":6442620244,"@id":"_decode_pointer"}
+{"/rva":169268,"/size":16,"/vaddr":6442620212,"@id":"_decode_pointer"}

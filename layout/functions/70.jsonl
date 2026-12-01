@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65972,"/size":180,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175456,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328140,"/size":116,"@id":"?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141952,"/size":288,"@id":"I_ScValidatePnPService"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306992,"/size":160,"@id":"QueryUserServiceNameForContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455256,"/size":38,"@id":"SetServiceStatus$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172282,"/size":18,"@id":"__imp_load_BCryptHashData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170057,"/size":18,"@id":"__imp_load_RpcRevertToSelfEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65940,"/size":180,"@id":"?EtwpCopyInfoToProperties@@YAXPEAU_WMI_LOGGER_INFORMATION@@PEAU_EVENT_TRACE_PROPERTIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175424,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328108,"/size":116,"@id":"?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141920,"/size":288,"@id":"I_ScValidatePnPService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306960,"/size":160,"@id":"QueryUserServiceNameForContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453864,"/size":38,"@id":"SetServiceStatus$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172250,"/size":18,"@id":"__imp_load_BCryptHashData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170025,"/size":18,"@id":"__imp_load_RpcRevertToSelfEx"}

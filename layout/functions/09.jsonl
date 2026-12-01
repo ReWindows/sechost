@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6672,"/size":160,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperArray@$0BA@@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperArray@$0BA@@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323048,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333548,"/size":100,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196048,"/size":32,"@id":"GetOperatorCodeAtIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147748,"/size":236,"@id":"GetStringOperandValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190528,"/size":248,"@id":"GtbpSplitNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370040,"/size":224,"@id":"LsapSetSecretAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323016,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333476,"/size":92,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196016,"/size":32,"@id":"GetOperatorCodeAtIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147716,"/size":236,"@id":"GetStringOperandValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190496,"/size":248,"@id":"GtbpSplitNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369944,"/size":224,"@id":"LsapSetSecretAes"}
