@@ -39,7 +39,7 @@ pub unsafe fn ScSvcctrlThreadW(p0: *mut ::core::ffi::c_void) -> u32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScCloseServiceChannelHandle@@YAKPEAPEAX@Z
 pub unsafe fn ScCloseServiceChannelHandle(p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x1117c);
+    let address = crate::resolve(0x1119c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0)
@@ -47,7 +47,7 @@ pub unsafe fn ScCloseServiceChannelHandle(p0: *mut ::core::ffi::c_void) -> u32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScConvertToUnicode@@YAHPEAPEAGPEBD@Z
 pub unsafe fn ScConvertToUnicode(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x115ec);
+    let address = crate::resolve(0x1160c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -55,7 +55,7 @@ pub unsafe fn ScConvertToUnicode(p0: *mut ::core::ffi::c_void, p1: *mut ::core::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScCreateDispatchTableW@@YAKPEBU_SERVICE_TABLE_ENTRYW@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z
 pub unsafe fn ScCreateDispatchTableW(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x11858);
+    let address = crate::resolve(0x11878);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -63,7 +63,7 @@ pub unsafe fn ScCreateDispatchTableW(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScCheckServiceSids@@YAKXZ
 pub unsafe fn ScCheckServiceSids() -> u32 {
-    let address = crate::resolve(0x118fc);
+    let address = crate::resolve(0x1191c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> u32 = ::core::mem::transmute(address);
     f()
@@ -71,7 +71,7 @@ pub unsafe fn ScCheckServiceSids() -> u32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScOpenServiceChannelHandle@@YAKPEAPEAX@Z
 pub unsafe fn ScOpenServiceChannelHandle(p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x11ba8);
+    let address = crate::resolve(0x11bc8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0)
@@ -79,7 +79,7 @@ pub unsafe fn ScOpenServiceChannelHandle(p0: *mut ::core::ffi::c_void) -> u32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScNotifyServiceStatusChange@@YAKPEAUSC_HANDLE__@@HKPEAU_SERVICE_NOTIFY_2W@@@Z
 pub unsafe fn ScNotifyServiceStatusChange(p0: *mut ::core::ffi::c_void, p1: i32, p2: u32, p3: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x11c54);
+    let address = crate::resolve(0x11c74);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, u32, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -87,7 +87,7 @@ pub unsafe fn ScNotifyServiceStatusChange(p0: *mut ::core::ffi::c_void, p1: i32,
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScGetClientProcessIdentifier@@YAKPEAUSC_HANDLE__@@PEAT_USERVICE_NOTIFY_CLIENT_IDENTIFIERS@@PEAH@Z
 pub unsafe fn ScGetClientProcessIdentifier(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x120d8);
+    let address = crate::resolve(0x120f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -95,7 +95,7 @@ pub unsafe fn ScGetClientProcessIdentifier(p0: *mut ::core::ffi::c_void, p1: *mu
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScClientBindToServer@@YAKPEAGPEAPEAX@Z
 pub unsafe fn ScClientBindToServer(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x121c0);
+    let address = crate::resolve(0x121e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -103,7 +103,7 @@ pub unsafe fn ScClientBindToServer(p0: *mut ::core::ffi::c_void, p1: *mut ::core
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScNotifyServiceStatusChangeLight@@YAKPEAUSC_HANDLE__@@KPEAU_SERVICE_NOTIFY_2W@@@Z
 pub unsafe fn ScNotifyServiceStatusChangeLight(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x124f8);
+    let address = crate::resolve(0x12518);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -111,7 +111,7 @@ pub unsafe fn ScNotifyServiceStatusChangeLight(p0: *mut ::core::ffi::c_void, p1:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScInitOnceSQMServiceList@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z
 pub unsafe fn ScInitOnceSQMServiceList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x130b0);
+    let address = crate::resolve(0x130d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -119,7 +119,7 @@ pub unsafe fn ScInitOnceSQMServiceList(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScDispatcherLoop@@YAXPEAPEAX@Z
 pub unsafe fn ScDispatcherLoop(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x134d0);
+    let address = crate::resolve(0x134f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -127,7 +127,7 @@ pub unsafe fn ScDispatcherLoop(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScGetDispatchEntry@@YAKPEAPEAU_INTERNAL_DISPATCH_ENTRY@@PEAG@Z
 pub unsafe fn ScGetDispatchEntry(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x13c70);
+    let address = crate::resolve(0x13c90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -135,7 +135,7 @@ pub unsafe fn ScGetDispatchEntry(p0: *mut ::core::ffi::c_void, p1: *mut ::core::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScQueryServiceConfigEx@@YAHPEAUSC_HANDLE__@@KPEAEKPEAK@Z
 pub unsafe fn ScQueryServiceConfigEx(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x14b6c);
+    let address = crate::resolve(0x14b8c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -143,7 +143,7 @@ pub unsafe fn ScQueryServiceConfigEx(p0: *mut ::core::ffi::c_void, p1: u32, p2: 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScProcessServiceHandleClose@@YAKPEAPEAUSC_HANDLE__@@PEAH@Z
 pub unsafe fn ScProcessServiceHandleClose(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x14d84);
+    let address = crate::resolve(0x14da4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -151,7 +151,7 @@ pub unsafe fn ScProcessServiceHandleClose(p0: *mut ::core::ffi::c_void, p1: *mut
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScCloseNotifyServiceStatusChangeLight@@YAXPEAUSC_HANDLE__@@@Z
 pub unsafe fn ScCloseNotifyServiceStatusChangeLight(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x14e00);
+    let address = crate::resolve(0x14e20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -159,7 +159,7 @@ pub unsafe fn ScCloseNotifyServiceStatusChangeLight(p0: *mut ::core::ffi::c_void
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScSQMServiceList@@YAXPEBGK@Z
 pub unsafe fn ScSQMServiceList(p0: *mut ::core::ffi::c_void, p1: u32) -> () {
-    let address = crate::resolve(0x14f50);
+    let address = crate::resolve(0x14f70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -167,7 +167,7 @@ pub unsafe fn ScSQMServiceList(p0: *mut ::core::ffi::c_void, p1: u32) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScFreeTriggerInfo@@YAXPEAPEAU_SERVICE_TRIGGER_INFO@@@Z
 pub unsafe fn ScFreeTriggerInfo(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x150a4);
+    let address = crate::resolve(0x150c4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -175,7 +175,7 @@ pub unsafe fn ScFreeTriggerInfo(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScCopyTriggerInfo@@YAKPEAU_SERVICE_TRIGGER_INFO@@PEAEKPEAK@Z
 pub unsafe fn ScCopyTriggerInfo(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x15168);
+    let address = crate::resolve(0x15188);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -183,7 +183,7 @@ pub unsafe fn ScCopyTriggerInfo(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScWaitForStart@@YAKXZ
 pub unsafe fn ScWaitForStart() -> u32 {
-    let address = crate::resolve(0x15370);
+    let address = crate::resolve(0x15390);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> u32 = ::core::mem::transmute(address);
     f()
@@ -191,7 +191,7 @@ pub unsafe fn ScWaitForStart() -> u32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScAdjustServiceMainThreadPriority@@YAKPEAUSC_HANDLE__@@@Z
 pub unsafe fn ScAdjustServiceMainThreadPriority(p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x1548c);
+    let address = crate::resolve(0x154ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0)
@@ -199,7 +199,7 @@ pub unsafe fn ScAdjustServiceMainThreadPriority(p0: *mut ::core::ffi::c_void) ->
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScAdjustSidState@@YAKPEAU_INTERNAL_DISPATCH_ENTRY@@HPEAH@Z
 pub unsafe fn ScAdjustSidState(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x15578);
+    let address = crate::resolve(0x15598);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -207,7 +207,7 @@ pub unsafe fn ScAdjustSidState(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut :
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScRemoveDispatchEntry@@YAKPEAUSC_HANDLE__@@PEAPEAX1@Z
 pub unsafe fn ScRemoveDispatchEntry(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x15cb0);
+    let address = crate::resolve(0x15cd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -215,7 +215,7 @@ pub unsafe fn ScRemoveDispatchEntry(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScLowerThreadPriorityAndResume@@YAKPEAXPEAU_INTERNAL_DISPATCH_ENTRY@@@Z
 pub unsafe fn ScLowerThreadPriorityAndResume(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x15d68);
+    let address = crate::resolve(0x15d88);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -223,7 +223,7 @@ pub unsafe fn ScLowerThreadPriorityAndResume(p0: *mut ::core::ffi::c_void, p1: *
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScMapRpcError@@YAKKK@Z
 pub unsafe fn ScMapRpcError(p0: u32, p1: u32) -> u32 {
-    let address = crate::resolve(0x16554);
+    let address = crate::resolve(0x16574);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32) -> u32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -231,7 +231,7 @@ pub unsafe fn ScMapRpcError(p0: u32, p1: u32) -> u32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScNotifyServiceStatusChangeApc@@YAXPEAX00@Z
 pub unsafe fn ScNotifyServiceStatusChangeApc(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x18cd0);
+    let address = crate::resolve(0x18cf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -239,7 +239,7 @@ pub unsafe fn ScNotifyServiceStatusChangeApc(p0: *mut ::core::ffi::c_void, p1: *
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScNotifyNdr@@YAKXZ
 pub unsafe fn ScNotifyNdr() -> u32 {
-    let address = crate::resolve(0x19298);
+    let address = crate::resolve(0x192b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> u32 = ::core::mem::transmute(address);
     f()
@@ -247,7 +247,7 @@ pub unsafe fn ScNotifyNdr() -> u32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScGetNotifyList@@YAKPEAU_GUID@@PEAU_SCC_NOTIFY_BLOCK@@HPEAPEAU_SCC_SERVER_NOTIFY_LIST@@PEAH@Z
 pub unsafe fn ScGetNotifyList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x1975c);
+    let address = crate::resolve(0x1977c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -255,7 +255,7 @@ pub unsafe fn ScGetNotifyList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScInitializeNotify@@YAKXZ
 pub unsafe fn ScInitializeNotify() -> u32 {
-    let address = crate::resolve(0x199b4);
+    let address = crate::resolve(0x199d4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> u32 = ::core::mem::transmute(address);
     f()

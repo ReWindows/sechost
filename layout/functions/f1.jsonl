@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198272,"/size":141,"@id":"AuditQuerySecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108607,"/size":45,"@id":"EtwpDoEventCallbacks$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108639,"/size":45,"@id":"EtwpDoEventCallbacks$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28288,"/size":864,"@id":"InitializeSidLookupTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105974,"/size":12,"@id":"RtlVirtualUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106006,"/size":12,"@id":"RtlVirtualUnwind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10164,"/size":64,"@id":"ScWStrArraySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48540,"/size":132,"@id":"StringCbCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172047,"/size":28,"@id":"`ScCommonNotifyCallback'::`1'::filt$0"}

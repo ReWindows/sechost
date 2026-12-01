@@ -2,6 +2,6 @@
 {"/rva":57920,"/size":624,"/vaddr":6442508864,"@id":"EtwpAdvanceToNewEventEx"}
 {"/procedure_size":28,"/rva":195083,"/size":28,"/vaddr":6442646027,"@id":"LsaRetrievePrivateData_Old$filt$0"}
 {"/rva":195736,"/size":271,"/vaddr":6442646680,"@id":"LsaStorePrivateData_Old"}
-{"/rva":48540,"/size":132,"/vaddr":6442499484,"@id":"StringCbCopyW#1"}
+{"/procedure_size":70,"/rva":81984,"/size":70,"/vaddr":6442532928,"@id":"StringCbCopyW#1"}
 {"/rva":209504,"/size":0,"/vaddr":6442660448,"@id":"__imp_GetLogicalDriveStringsW"}
-{"/procedure_size":28,"/rva":109241,"/size":28,"/vaddr":6442560185,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":109273,"/size":28,"/vaddr":6442560217,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}

@@ -2,5 +2,5 @@
 {"/rva":49584,"/size":44,"/vaddr":6442500528,"@id":"EtwpLookupTracelogContextLocked"}
 {"/rva":176816,"/size":80,"/vaddr":6442627760,"@id":"EventAccessControl"}
 {"/rva":211168,"/size":0,"/vaddr":6442662112,"@id":"__imp_NtWaitForMultipleObjects"}
-{"/procedure_size":28,"/rva":109139,"/size":28,"/vaddr":6442560083,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/rva":318800,"/size":0,"/vaddr":6442769744,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":28,"/rva":109171,"/size":28,"/vaddr":6442560115,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/rva":318760,"/size":0,"/vaddr":6442769704,"@id":"CRYPTBASE_NULL_THUNK_DATA_DLB"}

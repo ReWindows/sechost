@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204464,"/size":112,"@id":"CredMarshalCredentialA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37348,"/size":588,"@id":"GetNormalizedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192928,"/size":514,"@id":"LsaICLookupSidsWithCreds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96884,"/size":108,"@id":"LsaLookupClientInitializeSidCacheLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96916,"/size":108,"@id":"LsaLookupClientInitializeSidCacheLock"}

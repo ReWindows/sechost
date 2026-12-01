@@ -2,7 +2,7 @@
 {"/rva":18160,"/size":144,"/vaddr":6442469104,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
 {"/procedure_size":34,"/rva":167155,"/size":34,"/vaddr":6442618099,"@id":"CreateServiceA$filt$0"}
 {"/rva":13320,"/size":96,"/vaddr":6442464264,"@id":"LsapVerifyReturnedNames"}
-{"/rva":83616,"/size":80,"/vaddr":6442534560,"@id":"QueryServiceStatus"}
+{"/rva":83648,"/size":80,"/vaddr":6442534592,"@id":"QueryServiceStatus"}
 {"/rva":211384,"/size":0,"/vaddr":6442662328,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
 {"/rva":345824,"/size":0,"/vaddr":6442796768,"@id":"gDomainSidLookup"}
 {"/rva":346032,"/size":0,"/vaddr":6442796976,"@id":"gbDnsDomainSidCached"}

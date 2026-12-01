@@ -4,5 +4,5 @@
 {"/rva":204464,"/size":112,"/vaddr":6442655408,"@id":"CredMarshalCredentialA"}
 {"/rva":37348,"/size":588,"/vaddr":6442488292,"@id":"GetNormalizedObjectPath"}
 {"/rva":192928,"/size":514,"/vaddr":6442643872,"@id":"LsaICLookupSidsWithCreds"}
-{"/rva":96884,"/size":108,"/vaddr":6442547828,"@id":"LsaLookupClientInitializeSidCacheLock"}
+{"/rva":96916,"/size":108,"/vaddr":6442547860,"@id":"LsaLookupClientInitializeSidCacheLock"}
 {"/rva":344184,"/size":0,"/vaddr":6442795128,"@id":"g_hIdpCacheChangeEvent"}

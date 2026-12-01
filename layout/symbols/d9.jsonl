@@ -1,7 +1,7 @@
 {"/rva":297384,"/size":0,"/vaddr":6442748328,"@id":"??_C@_1CC@MOINOGFA@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAW?$AAn?$AAf?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
 {"/rva":297424,"/size":0,"/vaddr":6442748368,"@id":"??_C@_1CK@IFMCBIOB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAP?$AAr?$AAi?$AAv?$AAa?$AAt?$AAe?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
-{"/rva":74176,"/size":0,"/vaddr":6442525120,"@id":"?ScClientBindToServer@@YAKPEAGPEAPEAX@Z"}
-{"/rva":100576,"/size":208,"/vaddr":6442551520,"@id":"CapabilityCheck"}
+{"/rva":74208,"/size":0,"/vaddr":6442525152,"@id":"?ScClientBindToServer@@YAKPEAGPEAPEAX@Z"}
+{"/rva":100608,"/size":208,"/vaddr":6442551552,"@id":"CapabilityCheck"}
 {"/rva":63368,"/size":188,"/vaddr":6442514312,"@id":"EtwpGetCurrentBuffer"}
-{"/procedure_size":28,"/rva":108879,"/size":28,"/vaddr":6442559823,"@id":"StartServiceA$filt$0"}
+{"/procedure_size":28,"/rva":108911,"/size":28,"/vaddr":6442559855,"@id":"StartServiceA$filt$0"}
 {"/rva":210312,"/size":0,"/vaddr":6442661256,"@id":"__imp_AddAccessDeniedAce"}

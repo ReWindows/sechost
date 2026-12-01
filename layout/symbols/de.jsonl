@@ -4,5 +4,5 @@
 {"/rva":31676,"/size":336,"/vaddr":6442482620,"@id":"SddlAddMandatoryAce"}
 {"/rva":209008,"/size":0,"/vaddr":6442659952,"@id":"__imp_RpcStringFreeW"}
 {"/rva":211064,"/size":0,"/vaddr":6442662008,"@id":"__imp_RtlImpersonateSelf"}
-{"/rva":106672,"/size":32,"/vaddr":6442557616,"@id":"__imp_load_SystemFunction040"}
+{"/rva":106704,"/size":32,"/vaddr":6442557648,"@id":"__imp_load_SystemFunction040"}
 {"/rva":210432,"/size":0,"/vaddr":6442661376,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

@@ -2,9 +2,9 @@
 {"/rva":35204,"/size":36,"/vaddr":6442486148,"@id":"BaseSetLastNTError"}
 {"/rva":201872,"/size":75,"/vaddr":6442652816,"@id":"CredProfileLoaded"}
 {"/rva":202576,"/size":283,"/vaddr":6442653520,"@id":"CredReadDomainCredentialsA"}
-{"/procedure_size":53,"/rva":71088,"/size":53,"/vaddr":6442522032,"@id":"DeferredUnregisterCallback"}
+{"/procedure_size":53,"/rva":71120,"/size":53,"/vaddr":6442522064,"@id":"DeferredUnregisterCallback"}
 {"/rva":180648,"/size":1148,"/vaddr":6442631592,"@id":"EtwpGetLogicalDiskRecord"}
-{"/rva":96992,"/size":88,"/vaddr":6442547936,"@id":"LsaLookupClientDeleteSidCache"}
+{"/rva":97024,"/size":88,"/vaddr":6442547968,"@id":"LsaLookupClientDeleteSidCache"}
 {"/rva":210584,"/size":0,"/vaddr":6442661528,"@id":"__imp_DbgPrintEx"}
 {"/rva":210248,"/size":0,"/vaddr":6442661192,"@id":"__imp_IsWow64Process"}
 {"/rva":299496,"/size":0,"/vaddr":6442750440,"@id":"__pfnDliFailureHook2"}

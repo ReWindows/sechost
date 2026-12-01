@@ -2,7 +2,7 @@
 {"/rva":44028,"/size":500,"/vaddr":6442494972,"@id":"EtwpGenerateLogHeaderForRealtime"}
 {"/rva":183956,"/size":604,"/vaddr":6442634900,"@id":"EtwpSetWmiGuidSecurity"}
 {"/rva":153512,"/size":68,"/vaddr":6442604456,"@id":"GetDigitFromChar"}
-{"/procedure_size":28,"/rva":108280,"/size":28,"/vaddr":6442559224,"@id":"LsaInternalClientLookupSids$filt$0"}
+{"/procedure_size":28,"/rva":108312,"/size":28,"/vaddr":6442559256,"@id":"LsaInternalClientLookupSids$filt$0"}
 {"/rva":13320,"/size":0,"/vaddr":6442464264,"@id":"LsapLookupVerifyReturnedNames"}
 {"/rva":48944,"/size":640,"/vaddr":6442499888,"@id":"ProcessTrace"}
 {"/rva":211312,"/size":0,"/vaddr":6442662256,"@id":"__imp_RtlUnicodeToMultiByteSize"}
