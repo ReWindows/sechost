@@ -18,9 +18,7 @@ extern "C" {
 #  define WINDISSECT_C_STANDARD __STDC_VERSION__
 #endif
 
-// Export: LsaCreateSecret (ABI unverified)
 // Export: LsaSetInformationPolicy (ABI unverified)
-// Export: LsaOpenSecret (ABI unverified)
 // Export: CredReadW (ABI unverified)
 // Export: LsaLookupNames2 (ABI unverified)
 // Export: LsaICLookupNames (ABI unverified)
@@ -29,6 +27,8 @@ extern "C" {
 // Export: CredFree (ABI unverified)
 // Export: MIDL_user_free (ABI unverified)
 // Export: SC_MIDL_user_free (ABI unverified)
+// Export: LsaCreateSecret (ABI unverified)
+// Export: LsaOpenSecret (ABI unverified)
 // Export: StartServiceCtrlDispatcherA (ABI unverified)
 // Export: RegisterServiceCtrlHandlerA (ABI unverified)
 // Export: CreateServiceW (ABI unverified)

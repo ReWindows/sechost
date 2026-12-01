@@ -1,6 +1,6 @@
-{"/rva":93104,"/size":304,"/vaddr":6442544048,"@id":"CredMarshalCredentialW"}
-{"/rva":167344,"/size":149,"/vaddr":6442618288,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/rva":173920,"/size":272,"/vaddr":6442624864,"@id":"RemoveTraceCallback"}
-{"/rva":209688,"/size":0,"/vaddr":6442660632,"@id":"__imp_LoadLibraryExW"}
-{"/rva":208952,"/size":0,"/vaddr":6442659896,"@id":"__imp_RpcSsDestroyClientContext"}
-{"/rva":209752,"/size":0,"/vaddr":6442660696,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":93360,"/size":304,"/vaddr":6442544304,"@id":"CredMarshalCredentialW"}
+{"/rva":167616,"/size":149,"/vaddr":6442618560,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/rva":174192,"/size":272,"/vaddr":6442625136,"@id":"RemoveTraceCallback"}
+{"/rva":217888,"/size":0,"/vaddr":6442668832,"@id":"__imp_LoadLibraryExW"}
+{"/rva":217152,"/size":0,"/vaddr":6442668096,"@id":"__imp_RpcSsDestroyClientContext"}
+{"/rva":217960,"/size":0,"/vaddr":6442668904,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

@@ -1,8 +1,8 @@
-{"/rva":297744,"/size":0,"/vaddr":6442748688,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":18160,"/size":144,"/vaddr":6442469104,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/procedure_size":34,"/rva":167155,"/size":34,"/vaddr":6442618099,"@id":"CreateServiceA$filt$0"}
-{"/rva":13320,"/size":96,"/vaddr":6442464264,"@id":"LsapVerifyReturnedNames"}
-{"/rva":83648,"/size":80,"/vaddr":6442534592,"@id":"QueryServiceStatus"}
-{"/rva":211384,"/size":0,"/vaddr":6442662328,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
-{"/rva":345824,"/size":0,"/vaddr":6442796768,"@id":"gDomainSidLookup"}
-{"/rva":346032,"/size":0,"/vaddr":6442796976,"@id":"gbDnsDomainSidCached"}
+{"/rva":308816,"/size":0,"/vaddr":6442759760,"@id":"??_C@_1EC@DGAEKDHP@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
+{"/rva":18352,"/size":144,"/vaddr":6442469296,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
+{"/procedure_size":34,"/rva":167427,"/size":34,"/vaddr":6442618371,"@id":"CreateServiceA$filt$0"}
+{"/rva":13512,"/size":96,"/vaddr":6442464456,"@id":"LsapVerifyReturnedNames"}
+{"/rva":83904,"/size":80,"/vaddr":6442534848,"@id":"QueryServiceStatus"}
+{"/rva":219704,"/size":0,"/vaddr":6442670648,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}
+{"/rva":358112,"/size":0,"/vaddr":6442809056,"@id":"gDomainSidLookup"}
+{"/rva":358320,"/size":0,"/vaddr":6442809264,"@id":"gbDnsDomainSidCached"}

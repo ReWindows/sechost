@@ -1,6 +1,7 @@
-{"/rva":153132,"/size":296,"/vaddr":6442604076,"@id":"EncodeAttributeName"}
-{"/rva":97264,"/size":112,"/vaddr":6442548208,"@id":"GetDefaultIdentityProvider"}
-{"/rva":210408,"/size":0,"/vaddr":6442661352,"@id":"__imp_AdjustTokenPrivileges"}
-{"/rva":209656,"/size":0,"/vaddr":6442660600,"@id":"__imp_DeviceIoControl"}
-{"/rva":211224,"/size":0,"/vaddr":6442662168,"@id":"__imp_RtlFreeAnsiString"}
-{"/rva":209384,"/size":0,"/vaddr":6442660328,"@id":"__imp_memcpy"}
+{"/rva":153404,"/size":296,"/vaddr":6442604348,"@id":"EncodeAttributeName"}
+{"/rva":97520,"/size":112,"/vaddr":6442548464,"@id":"GetDefaultIdentityProvider"}
+{"/rva":212224,"/size":472,"/vaddr":6442663168,"@id":"LsapCrGenerateHMACWithSHA512"}
+{"/rva":218608,"/size":0,"/vaddr":6442669552,"@id":"__imp_AdjustTokenPrivileges"}
+{"/rva":217864,"/size":0,"/vaddr":6442668808,"@id":"__imp_DeviceIoControl"}
+{"/rva":219608,"/size":0,"/vaddr":6442670552,"@id":"__imp_RtlFreeAnsiString"}
+{"/rva":217600,"/size":0,"/vaddr":6442668544,"@id":"__imp_memcpy"}

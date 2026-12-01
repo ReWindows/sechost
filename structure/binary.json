@@ -1,13 +1,14 @@
 {
   "dependencies": [
     "RPCRT4.dll",
+    "bcrypt.dll",
     "ntdll.dll"
   ],
   "file": "sechost.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "25CDABB828BD4787BE58E4ACB016D34D",
+  "pdb_guid": "3FF682D7959E4D6DBB45FCBFFB3DEB85",
   "pdb_name": "sechost.pdb",
-  "sha256": "2f945f74065b0cd2bc9f8dd2e55eac72ffa53c30992d73de4598eae35ebaf338",
-  "timestamp": "1680158064"
+  "sha256": "4c83e43c58b1a778404760637e21dbbc09e570ac936869b7a1cf0a7b2e7f6468",
+  "timestamp": "1702963246"
 }

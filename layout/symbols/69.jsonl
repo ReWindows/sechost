@@ -1,3 +1,4 @@
-{"/procedure_size":34,"/rva":110279,"/size":34,"/vaddr":6442561223,"@id":"CreateServiceW$filt$1"}
-{"/rva":92628,"/size":476,"/vaddr":6442543572,"@id":"CredpDecodeSecretEx"}
-{"/rva":325052,"/size":0,"/vaddr":6442775996,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-1"}
+{"/procedure_size":34,"/rva":110555,"/size":34,"/vaddr":6442561499,"@id":"CreateServiceW$filt$1"}
+{"/rva":92884,"/size":476,"/vaddr":6442543828,"@id":"CredpDecodeSecretEx"}
+{"/rva":336576,"/size":0,"/vaddr":6442787520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-1"}
+{"/rva":218712,"/size":0,"/vaddr":6442669656,"@id":"__imp_BCryptSetProperty"}
