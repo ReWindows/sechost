@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":67708,"/size":48,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27620,"/size":76,"@id":"?_Inside@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_NPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396404,"/size":84,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81744,"/size":240,"@id":"CapabilityCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306800,"/size":34,"@id":"StartServiceA$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106673,"/size":18,"@id":"__DllMainCRTStartup$filt$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98520,"/size":139,"@id":"__imp_load_CoTaskMemAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405104,"/size":96,"@id":"std::_Transform<unsigned short *,std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,<lambda_b3b9020762cf5de7af0fe5a5188853dd> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67564,"/size":48,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27476,"/size":76,"@id":"?_Inside@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_NPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398692,"/size":84,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81392,"/size":240,"@id":"CapabilityCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310448,"/size":34,"@id":"StartServiceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110513,"/size":18,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98168,"/size":139,"@id":"__imp_load_CoTaskMemAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407392,"/size":96,"@id":"std::_Transform<unsigned short *,std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > >,<lambda_b3b9020762cf5de7af0fe5a5188853dd> >"}

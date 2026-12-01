@@ -1,12 +1,13 @@
 {
   "dependencies": [
+    "bcrypt.dll",
     "ntdll.dll"
   ],
   "file": "sechost.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "290A88FA7A0439D8B3625692D953C3AE",
+  "pdb_guid": "5FD93925D45C9ECB75E80AF3E7626419",
   "pdb_name": "sechost.pdb",
-  "sha256": "b879ad734ee51401835c45ac83346c074dab1759a827478e42818016e669225e",
-  "timestamp": "2804282636"
+  "sha256": "a88d3486774be92acdafe40873e3a55b68972fa5a45595e7a071318f40f9aa79",
+  "timestamp": "1932274990"
 }
