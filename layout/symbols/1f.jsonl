@@ -1,0 +1,15 @@
+{"/rva":382844,"/size":40,"/vaddr":6442833788,"@id":"??1?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAA@XZ"}
+{"/rva":168188,"/size":36,"/vaddr":6442619132,"@id":"??1last_error_context@wil@@QEAA@XZ"}
+{"/rva":339408,"/size":180,"/vaddr":6442790352,"@id":"?ExtractIsolationManifestFromImage@@YAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@PEAH@Z"}
+{"/rva":343392,"/size":116,"/vaddr":6442794336,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
+{"/rva":391056,"/size":48,"/vaddr":6442842000,"@id":"?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAPEAUHSTRING__@@@Z"}
+{"/rva":363580,"/size":0,"/vaddr":6442814524,"@id":"?_End@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAA?AV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@_K@Z"}
+{"/rva":397600,"/size":80,"/vaddr":6442848544,"@id":"?get_Size@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@UEAAJPEAI@Z"}
+{"/rva":413792,"/size":32,"/vaddr":6442864736,"@id":"?output@XmlText@@UEAAHP6AHPEBG@Z@Z"}
+{"/rva":286800,"/size":310,"/vaddr":6442737744,"@id":"ControlServiceExA"}
+{"/rva":332112,"/size":280,"/vaddr":6442783056,"@id":"CredFindBestCredentialW"}
+{"/rva":15364,"/size":224,"/vaddr":6442466308,"@id":"EtwpGetNextEventOffsetType"}
+{"/rva":31680,"/size":256,"/vaddr":6442482624,"@id":"OpenSCManagerW"}
+{"/rva":464976,"/size":0,"/vaddr":6442915920,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":466128,"/size":0,"/vaddr":6442917072,"@id":"__imp_RtlCreateServiceSid"}
+{"/rva":464288,"/size":0,"/vaddr":6442915232,"@id":"__imp_memcpy_s"}

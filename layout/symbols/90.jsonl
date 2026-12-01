@@ -1,0 +1,11 @@
+{"/rva":8484,"/size":0,"/vaddr":6442459428,"@id":"?EtwpMapEventToEventTrace@@YAKPEAU_TRACELOG_CONTEXT@@PEAXPEAU_EVENT_TRACE@@KPEAU_WMI_BUFFER_HEADER@@@Z"}
+{"/rva":19812,"/size":0,"/vaddr":6442470756,"@id":"?ScCreateDispatchTableW@@YAKPEBU_SERVICE_TABLE_ENTRYW@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
+{"/rva":54864,"/size":0,"/vaddr":6442505808,"@id":"?ScSvcctrlThreadA@@YAKPEAU_THREAD_STARTUP_PARMSA@@@Z"}
+{"/rva":345248,"/size":340,"/vaddr":6442796192,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/rva":375968,"/size":0,"/vaddr":6442826912,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@$0A@@std@@@std@@IEBA_KAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z"}
+{"/rva":103008,"/size":16,"/vaddr":6442553952,"@id":"?getType@XmlTagPair@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/rva":36912,"/size":864,"/vaddr":6442487856,"@id":"EnableTraceEx2"}
+{"/procedure_size":374,"/rva":46524,"/size":374,"/vaddr":6442497468,"@id":"EtwpSendUmLogRequest"}
+{"/rva":71648,"/size":3184,"/vaddr":6442522592,"@id":"LocalConvertAclToString"}
+{"/rva":465432,"/size":0,"/vaddr":6442916376,"@id":"__imp_EventWriteTransfer"}
+{"/rva":463896,"/size":0,"/vaddr":6442914840,"@id":"__imp_RpcBindingServerFromClient"}

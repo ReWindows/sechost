@@ -1,0 +1,17 @@
+{"/rva":490756,"/size":0,"/vaddr":6442941700,"@id":"??_C@_15GMCFJACC@?$AAA?$AAI@"}
+{"/rva":512368,"/size":0,"/vaddr":6442963312,"@id":"??_C@_15LEJEIIHF@?$AAF?$AAA@"}
+{"/rva":516560,"/size":0,"/vaddr":6442967504,"@id":"??_C@_1GC@MIJCAPDC@?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9@"}
+{"/rva":6572,"/size":0,"/vaddr":6442457516,"@id":"?EtwpCalculateMaxStreams@@YAKKPEAPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/rva":339588,"/size":228,"/vaddr":6442790532,"@id":"?ExtractIsolationManifestResource@@YAJPEAUHINSTANCE__@@_KAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAH@Z"}
+{"/rva":579312,"/size":0,"/vaddr":6443030256,"@id":"?SccCritsec@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":171564,"/size":156,"/vaddr":6442622508,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/rva":372524,"/size":56,"/vaddr":6442823468,"@id":"?_Incsize@?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":171900,"/size":104,"/vaddr":6442622844,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/procedure_size":14,"/rva":15704,"/size":14,"/vaddr":6442466648,"@id":"EtwpIsQpcDeltaEvent"}
+{"/procedure_size":34,"/rva":123478,"/size":34,"/vaddr":6442574422,"@id":"GetServiceRegistryStateKey$filt$0"}
+{"/procedure_size":633,"/rva":20540,"/size":633,"/vaddr":6442471484,"@id":"ScCheckServiceSids"}
+{"/rva":473816,"/size":0,"/vaddr":6442924760,"@id":"SystemTraceControlGuid"}
+{"/rva":614456,"/size":0,"/vaddr":6443065400,"@id":"__imp_DeleteAppContainerProfile"}
+{"/rva":465904,"/size":0,"/vaddr":6442916848,"@id":"__imp_RtlAddAccessAllowedObjectAce"}
+{"/rva":466576,"/size":0,"/vaddr":6442917520,"@id":"__imp_RtlGUIDFromString"}
+{"/rva":121520,"/size":80,"/vaddr":6442572464,"@id":"_alloca_probe"}

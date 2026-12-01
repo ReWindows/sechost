@@ -1,0 +1,16 @@
+{"/rva":93584,"/size":0,"/vaddr":6442544528,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEBG@Z"}
+{"/rva":525632,"/size":0,"/vaddr":6442976576,"@id":"??_C@_1DC@PPAFKDJK@?$AAU?$AAn?$AAe?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AAA?$AAt?$AAt?$AAr?$AAi@"}
+{"/rva":389520,"/size":128,"/vaddr":6442840464,"@id":"?GetIids@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/rva":121760,"/size":0,"/vaddr":6442572704,"@id":"?GetTrustLevel@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/procedure_size":34,"/rva":332844,"/size":34,"/vaddr":6442783788,"@id":"CredGetTargetInfoA$filt$0"}
+{"/rva":99324,"/size":484,"/vaddr":6442550268,"@id":"FormatSecurityDescriptor"}
+{"/procedure_size":34,"/rva":123598,"/size":34,"/vaddr":6442574542,"@id":"GetServiceKeyNameW$filt$0"}
+{"/rva":322352,"/size":248,"/vaddr":6442773296,"@id":"LsaSetInformationPolicy"}
+{"/rva":326928,"/size":93,"/vaddr":6442777872,"@id":"LspUpdatePrivateData"}
+{"/rva":116450,"/size":12,"/vaddr":6442567394,"@id":"RpcBindingBind"}
+{"/rva":511200,"/size":0,"/vaddr":6442962144,"@id":"SplitIoGuid"}
+{"/rva":464480,"/size":0,"/vaddr":6442915424,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":464544,"/size":0,"/vaddr":6442915488,"@id":"__imp_GetFullPathNameW"}
+{"/rva":116188,"/size":44,"/vaddr":6442567132,"@id":"_onexit"}
+{"/rva":119112,"/size":332,"/vaddr":6442570056,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/rva":464680,"/size":0,"/vaddr":6442915624,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

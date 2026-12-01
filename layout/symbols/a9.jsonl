@@ -1,0 +1,7 @@
+{"/rva":365768,"/size":100,"/vaddr":6442816712,"@id":"?_Tidy@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAXXZ"}
+{"/rva":415936,"/size":40,"/vaddr":6442866880,"@id":"?release@ObjBase@@UEAAXXZ"}
+{"/procedure_size":34,"/rva":329729,"/size":34,"/vaddr":6442780673,"@id":"AuditSetSecurity$filt$0"}
+{"/rva":186608,"/size":140,"/vaddr":6442637552,"@id":"GetFlags"}
+{"/rva":464928,"/size":0,"/vaddr":6442915872,"@id":"__imp_GetCurrentProcess"}
+{"/rva":464888,"/size":0,"/vaddr":6442915832,"@id":"__imp_GetThreadPriority"}
+{"/rva":119444,"/size":144,"/vaddr":6442570388,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
