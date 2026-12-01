@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176684,"/size":160,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385112,"/size":240,"@id":"??$_IteratorGetMany@U?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IIterator_impl@PEAUHSTRING__@@$00@123@IPEAPEAUHSTRING__@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176988,"/size":160,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385432,"/size":240,"@id":"??$_IteratorGetMany@U?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IIterator_impl@PEAUHSTRING__@@$00@123@IPEAPEAUHSTRING__@@PEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45956,"/size":444,"@id":"?EtwpCleanupTraceLog@@YAXPEAU_TRACELOG_CONTEXT@@E@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98724,"/size":73,"@id":"?_Grow@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_N_K_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337152,"/size":189,"@id":"CredDeleteA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71616,"/size":896,"@id":"LsaICLookupNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93776,"/size":88,"@id":"LsaLookupTranslateNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86372,"/size":73,"@id":"?_Grow@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_N_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337472,"/size":189,"@id":"CredDeleteA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60000,"/size":896,"@id":"LsaICLookupNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81424,"/size":88,"@id":"LsaLookupTranslateNames"}
