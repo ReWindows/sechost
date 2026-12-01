@@ -1,3 +1,6 @@
-{"/rva":295100,"/size":0,"/vaddr":6442746044,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
-{"/rva":296120,"/size":0,"/vaddr":6442747064,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":170816,"/size":1248,"/vaddr":6442621760,"@id":"StartTraceA"}
+{"/rva":527980,"/size":0,"/vaddr":6442978924,"@id":"??_C@_15KFBNENJD@?$AAI?$AAO?$AA?$AA@"}
+{"/rva":493544,"/size":0,"/vaddr":6442944488,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/procedure_size":211,"/rva":396792,"/size":211,"/vaddr":6442847736,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64>,Windows::Foundation::IAsyncOperation<Windows::ApplicationModel::Core::RestrictedAppContainer * __ptr64> >'::`2'::FTMEventDelegate>"}
+{"/rva":329328,"/size":1248,"/vaddr":6442780272,"@id":"StartTraceA"}
+{"/rva":481488,"/size":0,"/vaddr":6442932432,"@id":"__imp_EventSetInformation"}
+{"/rva":128467,"/size":18,"/vaddr":6442579411,"@id":"__imp_load_WindowsCreateStringReference"}

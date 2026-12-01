@@ -1,4 +1,10 @@
-{"/rva":260336,"/size":0,"/vaddr":6442711280,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
-{"/rva":204632,"/size":48,"/vaddr":6442655576,"@id":"CredpMarshalSize"}
-{"/procedure_size":23,"/rva":71396,"/size":23,"/vaddr":6442522340,"@id":"EtwpGetEventSequence"}
-{"/procedure_size":199,"/rva":50564,"/size":199,"/vaddr":6442501508,"@id":"ScSQMServiceList"}
+{"/rva":362680,"/size":232,"/vaddr":6442813624,"@id":"??$_Insert@AEAU?$pair@$$CB_KK@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CB_KK@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KK@std@@@std@@@std@@@1@@Z"}
+{"/rva":490552,"/size":0,"/vaddr":6442941496,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
+{"/rva":428064,"/size":96,"/vaddr":6442879008,"@id":"??_GXmlDocument@@UEAAPEAXI@Z"}
+{"/rva":402452,"/size":180,"/vaddr":6442853396,"@id":"?CreateAc@@YAJPEAU_ISOLATION_CONTAINER@@@Z"}
+{"/rva":375200,"/size":0,"/vaddr":6442826144,"@id":"?_Hashval@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@IEBA_KAEB_K@Z"}
+{"/rva":95808,"/size":128,"/vaddr":6442546752,"@id":"?wil_details_ModifyFeatureData@@YAHPEATwil_details_FeaturePropertyCache@@P6AH0PEAX@Z1@Z"}
+{"/rva":119260,"/size":52,"/vaddr":6442570204,"@id":"CredpMarshalSize"}
+{"/procedure_size":23,"/rva":63780,"/size":23,"/vaddr":6442514724,"@id":"EtwpGetEventSequence"}
+{"/procedure_size":333,"/rva":48320,"/size":333,"/vaddr":6442499264,"@id":"ScSQMServiceList"}
+{"/rva":305152,"/size":236,"/vaddr":6442756096,"@id":"wil_details_FeaturePropertyCache_ReportUsageToServiceDirect#1"}

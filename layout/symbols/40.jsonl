@@ -1,5 +1,9 @@
-{"/rva":180252,"/size":72,"/vaddr":6442631196,"@id":"?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z"}
-{"/rva":265400,"/size":0,"/vaddr":6442716344,"@id":"HeapGuid"}
-{"/rva":21472,"/size":44,"/vaddr":6442472416,"@id":"LookupAccountNameLocalW"}
-{"/rva":189160,"/size":160,"/vaddr":6442640104,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
-{"/rva":257896,"/size":0,"/vaddr":6442708840,"@id":"__imp_EtwDeliverDataBlock"}
+{"/rva":336364,"/size":76,"/vaddr":6442787308,"@id":"?EtwpSysConfigRundown@@YAJKPEAU_PERFINFO_GROUPMASK@@@Z"}
+{"/rva":409072,"/size":48,"/vaddr":6442860016,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":130448,"/size":16,"/vaddr":6442581392,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@WBA@EAAJPEAW4TrustLevel@@@Z"}
+{"/rva":490896,"/size":0,"/vaddr":6442941840,"@id":"HeapGuid"}
+{"/rva":29392,"/size":48,"/vaddr":6442480336,"@id":"LookupAccountNameLocalW"}
+{"/rva":342460,"/size":168,"/vaddr":6442793404,"@id":"LsapCreatePrivateSecretHandleFromPrivateHandle"}
+{"/rva":482360,"/size":0,"/vaddr":6442933304,"@id":"__imp_EtwDeliverDataBlock"}
+{"/procedure_size":198,"/rva":91096,"/size":198,"/vaddr":6442542040,"@id":"std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > >,std::_Wrap_alloc<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > > > > >::_Reallocate"}
+{"/procedure_size":166,"/rva":36532,"/size":166,"/vaddr":6442487476,"@id":"wil::details::EnabledStateManager::SubscribeFeaturePropertyCacheToEnabledStateChanges"}

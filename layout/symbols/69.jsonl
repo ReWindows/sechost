@@ -1,3 +1,6 @@
-{"/rva":72736,"/size":584,"/vaddr":6442523680,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
-{"/procedure_size":34,"/rva":153172,"/size":34,"/vaddr":6442604116,"@id":"CreateServiceW$filt$1"}
-{"/rva":202612,"/size":684,"/vaddr":6442653556,"@id":"CredpDecodeSecretEx"}
+{"/rva":59120,"/size":0,"/vaddr":6442510064,"@id":"?EtwpAdvanceToNewEventEx@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
+{"/rva":406744,"/size":520,"/vaddr":6442857688,"@id":"?GenerateThreadProcAttributeList@@YAJPEAU_ISOLATION_CONTAINER@@PEAU_ISO_ISOLATION_OPTIONS@@PEAU_STARTUPINFOEXW@@@Z"}
+{"/rva":372728,"/size":320,"/vaddr":6442823672,"@id":"?SidString@Capability@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ"}
+{"/rva":380508,"/size":252,"/vaddr":6442831452,"@id":"?insert@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0G@Z"}
+{"/procedure_size":34,"/rva":313652,"/size":34,"/vaddr":6442764596,"@id":"CreateServiceW$filt$1"}
+{"/rva":121156,"/size":484,"/vaddr":6442572100,"@id":"CredpDecodeSecretEx"}

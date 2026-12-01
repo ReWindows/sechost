@@ -1,5 +1,10 @@
-{"/rva":299024,"/size":0,"/vaddr":6442749968,"@id":"??_C@_1EK@PENFFGPM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/procedure_size":34,"/rva":153206,"/size":34,"/vaddr":6442604150,"@id":"CreateServiceW$filt$2"}
-{"/rva":119616,"/size":596,"/vaddr":6442570560,"@id":"LsaLookupClientUpdateCacheUsingNames"}
-{"/rva":208864,"/size":44,"/vaddr":6442659808,"@id":"LsapCrFreeMemoryValue"}
-{"/rva":258144,"/size":0,"/vaddr":6442709088,"@id":"__imp_RtlCaptureContext"}
+{"/procedure_size":30,"/rva":353616,"/size":30,"/vaddr":6442804560,"@id":"<lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>"}
+{"/rva":542560,"/size":0,"/vaddr":6442993504,"@id":"??_C@_1CG@LKFAGOHO@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAA?$AAs?$AAy?$AAn?$AAc?$AA2?$AA?$AA@"}
+{"/rva":532384,"/size":0,"/vaddr":6442983328,"@id":"??_C@_1EK@PENFFGPM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
+{"/rva":32784,"/size":0,"/vaddr":6442483728,"@id":"?wil_details_RecordUsageInPropertyCache@@YA?AUwil_details_RecordUsageResult@@PEATwil_details_FeaturePropertyCache@@W4wil_details_ServiceReportingKind@@II@Z"}
+{"/procedure_size":34,"/rva":313686,"/size":34,"/vaddr":6442764630,"@id":"CreateServiceW$filt$2"}
+{"/rva":185644,"/size":600,"/vaddr":6442636588,"@id":"LsaLookupClientUpdateCacheUsingNames"}
+{"/rva":419096,"/size":48,"/vaddr":6442870040,"@id":"LsapCrFreeMemoryValue"}
+{"/rva":482600,"/size":0,"/vaddr":6442933544,"@id":"__imp_RtlCaptureContext"}
+{"/procedure_size":565,"/rva":89120,"/size":565,"/vaddr":6442540064,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum OptionIds,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> >,0> >::_Insert<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,enum OptionIds> > > > >"}
+{"/procedure_size":88,"/rva":92080,"/size":88,"/vaddr":6442543024,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Tidy"}

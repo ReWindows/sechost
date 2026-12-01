@@ -1,5 +1,10 @@
-{"/rva":200144,"/size":432,"/vaddr":6442651088,"@id":"CredMarshalCredentialW"}
-{"/rva":154128,"/size":149,"/vaddr":6442605072,"@id":"I_ScRegisterPreshutdownRestart"}
-{"/rva":166304,"/size":224,"/vaddr":6442617248,"@id":"RemoveTraceCallback"}
-{"/rva":256536,"/size":0,"/vaddr":6442707480,"@id":"__imp_LoadLibraryExW"}
-{"/rva":255776,"/size":0,"/vaddr":6442706720,"@id":"__imp_RpcSsDestroyClientContext"}
+{"/rva":130544,"/size":16,"/vaddr":6442581488,"@id":"?QueryInterface@?$SimpleVectorView@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":179036,"/size":28,"/vaddr":6442629980,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/rva":375888,"/size":0,"/vaddr":6442826832,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@std@@@std@@@2@0_K@Z"}
+{"/rva":118560,"/size":300,"/vaddr":6442569504,"@id":"CredMarshalCredentialW"}
+{"/rva":313968,"/size":149,"/vaddr":6442764912,"@id":"I_ScRegisterPreshutdownRestart"}
+{"/rva":325152,"/size":224,"/vaddr":6442776096,"@id":"RemoveTraceCallback"}
+{"/procedure_size":37,"/rva":133478,"/size":37,"/vaddr":6442584422,"@id":"__DllMainCRTStartup$filt$4"}
+{"/rva":480744,"/size":0,"/vaddr":6442931688,"@id":"__imp_LoadLibraryExW"}
+{"/rva":480040,"/size":0,"/vaddr":6442930984,"@id":"__imp_RpcSsDestroyClientContext"}
+{"/rva":306512,"/size":80,"/vaddr":6442757456,"@id":"wil_details_SetPropertyFlagCallback"}

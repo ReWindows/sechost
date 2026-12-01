@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178604,"/size":172,"@id":"?EtwpGuidToString@@YAPEAGPEAGKPEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176680,"/size":64,"@id":"?EtwpRealTimeDisconnect@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36172,"/size":535,"@id":"?ScCheckServiceSids@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7088,"/size":72,"@id":"I_ScPnPGetServiceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334696,"/size":176,"@id":"?EtwpGuidToString@@YAPEAGPEAGKPEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5200,"/size":80,"@id":"?EtwpRealTimeDisconnect@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411168,"/size":176,"@id":"?Make@?$SimpleVectorIterator@PEAUHSTRING__@@V?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@UIntVersionTag@XWinRT@@$0A@@Internal@Collections@Foundation@Windows@@SAJPEAV?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@2345@PEAPEAV12345@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70568,"/size":535,"@id":"?ScCheckServiceSids@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89040,"/size":80,"@id":"?_Hash_seq@std@@YA_KPEBE_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379188,"/size":104,"@id":"?_Tidy@?$vector@VInterface@@V?$allocator@VInterface@@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101136,"/size":80,"@id":"I_ScPnPGetServiceName"}

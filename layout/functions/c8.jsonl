@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193286,"/size":28,"@id":"AuditQueryPerUserPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57168,"/size":40,"@id":"LsaLookupSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78760,"/size":28,"@id":"LsaLookupUserAccountType$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78196,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38500,"/size":96,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110800,"/size":16,"@id":"?getParent@XmlNode@@UEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132522,"/size":28,"@id":"AuditQueryPerUserPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107344,"/size":44,"@id":"LsaLookupSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132176,"/size":28,"@id":"LsaLookupUserAccountType$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129892,"/size":36,"@id":"__GSHandlerCheck"}

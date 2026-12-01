@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":199037,"/size":28,"@id":"CredRestoreCredentials$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187863,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185348,"/size":252,"@id":"LsapCreateBindingHandleForLookup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77955,"/size":12,"@id":"__imp_load_SystemFunction041"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76576,"/size":328,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379824,"/size":116,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350468,"/size":28,"@id":"CredRestoreCredentials$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341271,"/size":28,"@id":"LsaRetrievePrivateData_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338984,"/size":260,"@id":"LsapCreateBindingHandleForLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362060,"/size":156,"@id":"_TlgWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127785,"/size":18,"@id":"__imp_load_SystemFunction041"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125968,"/size":336,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4160,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

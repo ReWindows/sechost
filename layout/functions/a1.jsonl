@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64928,"/size":265,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@E@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74536,"/size":362,"@id":"?EtwpCleanupTraceLog@@YAXPEAU_TRACELOG_CONTEXT@@E@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195232,"/size":170,"@id":"CredDeleteA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181712,"/size":2096,"@id":"LsaICLookupNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115216,"/size":84,"@id":"LsaLookupTranslateNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398692,"/size":208,"@id":"??$_IteratorGetMany@U?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@PEAUHSTRING__@@@Detail@Collections@Foundation@Windows@@YAJPEAU?$IIterator_impl@PEAUHSTRING__@@$00@123@IPEAPEAUHSTRING__@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403468,"/size":148,"@id":"?CreateIsolationContainerInternal@@YAJPEBG0PEAU_ISO_ISOLATION_OPTIONS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80568,"/size":285,"@id":"?EtwpAllocateTraceHandle@@YAPEAU_TRACELOG_CONTEXT@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77700,"/size":378,"@id":"?EtwpCleanupTraceLog@@YAXPEAU_TRACELOG_CONTEXT@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359400,"/size":136,"@id":"?_Grow@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA_N_K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346464,"/size":170,"@id":"CredDeleteA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106208,"/size":880,"@id":"LsaICLookupNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122864,"/size":96,"@id":"LsaLookupTranslateNames"}

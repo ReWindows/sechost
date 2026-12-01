@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128856,"/size":60,"@id":"GetDigitFromChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78648,"/size":28,"@id":"LsaInternalClientLookupSids$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23900,"/size":100,"@id":"LsapLookupVerifyReturnedNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65280,"/size":488,"@id":"ProcessTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399496,"/size":196,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401792,"/size":96,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374548,"/size":156,"@id":"?_Copy@?$_Hash@V?$_Umap_traits@_KKV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KK@std@@@2@$0A@@std@@@std@@IEAAXAEBV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381408,"/size":120,"@id":"?stoul@std@@YAKAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@PEA_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193868,"/size":68,"@id":"GetDigitFromChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130852,"/size":28,"@id":"LsaInternalClientLookupSids$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31860,"/size":108,"@id":"LsapLookupVerifyReturnedNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79024,"/size":644,"@id":"ProcessTrace"}

@@ -1,6 +1,14 @@
-{"/procedure_size":28,"/rva":197219,"/size":28,"/vaddr":6442648163,"@id":"CredGetTargetInfoW$filt$0"}
-{"/rva":197488,"/size":254,"/vaddr":6442648432,"@id":"CredReadA"}
-{"/rva":37008,"/size":12,"/vaddr":6442487952,"@id":"RegisterServiceCtrlHandlerExW"}
-{"/rva":256992,"/size":0,"/vaddr":6442707936,"@id":"__imp_CreateThreadpoolWork"}
-{"/rva":257696,"/size":0,"/vaddr":6442708640,"@id":"__imp_RtlAddAccessAllowedAceEx"}
-{"/rva":257384,"/size":0,"/vaddr":6442708328,"@id":"__imp_RtlRunOnceExecuteOnce"}
+{"/rva":396732,"/size":60,"/vaddr":6442847676,"@id":"??$GetActivationFactory@V?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIRestrictedAppContainerStatics@Core@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
+{"/rva":547264,"/size":0,"/vaddr":6442998208,"@id":"??_C@_19LCAMPGPM@?$AA?$DM?$AA?$CB?$AA?9?$AA?9?$AA?$AA@"}
+{"/rva":428256,"/size":0,"/vaddr":6442879200,"@id":"??_EXmlProcInst@@UEAAPEAXI@Z"}
+{"/rva":101884,"/size":44,"/vaddr":6442552828,"@id":"?free@XWinRT@@YAXPEAX@Z"}
+{"/procedure_size":28,"/rva":348451,"/size":28,"/vaddr":6442799395,"@id":"CredGetTargetInfoW$filt$0"}
+{"/rva":348608,"/size":254,"/vaddr":6442799552,"@id":"CredReadA"}
+{"/procedure_size":211,"/rva":397012,"/size":211,"/vaddr":6442847956,"@id":"Microsoft::WRL::Details::MakeAndInitialize<`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate,`WaitForCompletion<Windows::Foundation::IAsyncOperationCompletedHandler<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult>,Windows::Foundation::IAsyncOperation<enum Windows::ApplicationModel::ExtendedExecution::Foreground::ExtendedExecutionForegroundResult> >'::`2'::FTMEventDelegate>"}
+{"/rva":71808,"/size":32,"/vaddr":6442522752,"@id":"RegisterServiceCtrlHandlerExW"}
+{"/rva":572544,"/size":0,"/vaddr":6443023488,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_base_private_l1_1_1_dll"}
+{"/rva":481416,"/size":0,"/vaddr":6442932360,"@id":"__imp_CreateThreadpoolWork"}
+{"/rva":481880,"/size":0,"/vaddr":6442932824,"@id":"__imp_RtlAddAccessAllowedAceEx"}
+{"/rva":482160,"/size":0,"/vaddr":6442933104,"@id":"__imp_RtlRunOnceExecuteOnce"}
+{"/rva":128485,"/size":139,"/vaddr":6442579429,"@id":"__imp_load_RoGetActivationFactory"}
+{"/rva":481104,"/size":0,"/vaddr":6442932048,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}

@@ -1,4 +1,10 @@
-{"/rva":199904,"/size":128,"/vaddr":6442650848,"@id":"CredIsProtectedA"}
-{"/rva":136256,"/size":72,"/vaddr":6442587200,"@id":"LocalGetReferencedTokenTypesForCondition"}
-{"/rva":189620,"/size":168,"/vaddr":6442640564,"@id":"LsapFallBackIsAllowed"}
-{"/rva":256152,"/size":0,"/vaddr":6442707096,"@id":"__imp_wcsrchr"}
+{"/rva":479392,"/size":0,"/vaddr":6442930336,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@6B?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@@"}
+{"/rva":542688,"/size":0,"/vaddr":6442993632,"@id":"??_C@_1DO@PCPABAGI@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAu?$AAl?$AAt?$AAs?$AA?$CI?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAA?$AAs?$AAy?$AAn?$AAc?$AA2?$AA?$CJ?$AA?$AA@"}
+{"/rva":401216,"/size":64,"/vaddr":6442852160,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":409072,"/size":0,"/vaddr":6442860016,"@id":"?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVector@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z"}
+{"/rva":356984,"/size":256,"/vaddr":6442807928,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/rva":90948,"/size":0,"/vaddr":6442541892,"@id":"?_Init@?$_Hash@V?$_Umap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@V?$_Uhash_compare@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V12@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":351344,"/size":128,"/vaddr":6442802288,"@id":"CredIsProtectedA"}
+{"/rva":197056,"/size":76,"/vaddr":6442648000,"@id":"LocalGetReferencedTokenTypesForCondition"}
+{"/rva":342628,"/size":176,"/vaddr":6442793572,"@id":"LsapFallBackIsAllowed"}
+{"/rva":480192,"/size":0,"/vaddr":6442931136,"@id":"__imp_wcsrchr"}

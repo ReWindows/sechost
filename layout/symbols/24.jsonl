@@ -1,6 +1,9 @@
-{"/rva":165144,"/size":276,"/vaddr":6442616088,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
-{"/rva":337288,"/size":0,"/vaddr":6442788232,"@id":"?g_SccLocalNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/procedure_size":34,"/rva":152070,"/size":34,"/vaddr":6442603014,"@id":"CreateServiceEx$filt$3"}
-{"/procedure_size":28,"/rva":154452,"/size":28,"/vaddr":6442605396,"@id":"I_ScReparseServiceDatabase$filt$0"}
-{"/rva":205396,"/size":640,"/vaddr":6442656340,"@id":"RpcpBindRpc"}
-{"/rva":257560,"/size":0,"/vaddr":6442708504,"@id":"__imp_RtlLengthSecurityDescriptor"}
+{"/rva":413120,"/size":16,"/vaddr":6442864064,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
+{"/rva":323964,"/size":284,"/vaddr":6442774908,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
+{"/rva":375564,"/size":0,"/vaddr":6442826508,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":595736,"/size":0,"/vaddr":6443046680,"@id":"?g_SccLocalNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
+{"/procedure_size":34,"/rva":312550,"/size":34,"/vaddr":6442763494,"@id":"CreateServiceEx$filt$3"}
+{"/procedure_size":28,"/rva":314292,"/size":28,"/vaddr":6442765236,"@id":"I_ScReparseServiceDatabase$filt$0"}
+{"/rva":417372,"/size":644,"/vaddr":6442868316,"@id":"RpcpBindRpc"}
+{"/rva":482016,"/size":0,"/vaddr":6442932960,"@id":"__imp_RtlLengthSecurityDescriptor"}
+{"/rva":306000,"/size":256,"/vaddr":6442756944,"@id":"wil_details_SetPropertyCacheOpportunityCallback"}

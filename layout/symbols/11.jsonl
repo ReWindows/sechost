@@ -1,6 +1,6 @@
-{"/rva":295036,"/size":0,"/vaddr":6442745980,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL?$AA?$AA@"}
-{"/procedure_size":28,"/rva":198363,"/size":28,"/vaddr":6442649307,"@id":"CredReadDomainCredentialsA$filt$0"}
-{"/rva":159904,"/size":8,"/vaddr":6442610848,"@id":"I_ScRpcBindA"}
-{"/rva":145984,"/size":256,"/vaddr":6442596928,"@id":"RpcClientCapabilityCheck"}
-{"/rva":256800,"/size":0,"/vaddr":6442707744,"@id":"__imp_CompareStringW"}
-{"/procedure_size":28,"/rva":79584,"/size":28,"/vaddr":6442530528,"@id":"`ScConvertOffsets64'::`1'::filt$0"}
+{"/rva":527916,"/size":0,"/vaddr":6442978860,"@id":"??_C@_15FLPLGABA@?$AAA?$AAL?$AA?$AA@"}
+{"/procedure_size":28,"/rva":349483,"/size":28,"/vaddr":6442800427,"@id":"CredReadDomainCredentialsA$filt$0"}
+{"/rva":318928,"/size":12,"/vaddr":6442769872,"@id":"I_ScRpcBindA"}
+{"/rva":97712,"/size":192,"/vaddr":6442548656,"@id":"RpcClientCapabilityCheck"}
+{"/rva":481112,"/size":0,"/vaddr":6442932056,"@id":"__imp_CompareStringW"}
+{"/procedure_size":28,"/rva":131584,"/size":28,"/vaddr":6442582528,"@id":"`ScConvertOffsets64'::`1'::filt$0"}

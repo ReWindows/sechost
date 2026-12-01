@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":63220,"/size":44,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40664,"/size":401,"@id":"?ScClientBindToServer@@YAKPEAGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62208,"/size":240,"@id":"CapabilityCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156579,"/size":28,"@id":"StartServiceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399300,"/size":196,"@id":"??0?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79668,"/size":44,"@id":"?EtwpLookupTracelogContextLocked@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65120,"/size":401,"@id":"?ScClientBindToServer@@YAKPEAGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378248,"/size":84,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97904,"/size":240,"@id":"CapabilityCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316643,"/size":28,"@id":"StartServiceA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133444,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128099,"/size":139,"@id":"__imp_load_CoTaskMemAlloc"}

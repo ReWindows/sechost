@@ -1,4 +1,8 @@
-{"/rva":168144,"/size":1568,"/vaddr":6442619088,"@id":"ControlTraceA"}
-{"/rva":199264,"/size":227,"/vaddr":6442650208,"@id":"CredWriteDomainCredentialsA"}
-{"/rva":255784,"/size":0,"/vaddr":6442706728,"@id":"__imp_I_RpcMapWin32Status"}
-{"/rva":257432,"/size":0,"/vaddr":6442708376,"@id":"__imp_RtlCheckTokenMembershipEx"}
+{"/rva":394560,"/size":160,"/vaddr":6442845504,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
+{"/rva":101884,"/size":0,"/vaddr":6442552828,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":36436,"/size":96,"/vaddr":6442487380,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":426012,"/size":424,"/vaddr":6442876956,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/rva":326656,"/size":1568,"/vaddr":6442777600,"@id":"ControlTraceA"}
+{"/rva":350704,"/size":227,"/vaddr":6442801648,"@id":"CredWriteDomainCredentialsA"}
+{"/rva":480032,"/size":0,"/vaddr":6442930976,"@id":"__imp_I_RpcMapWin32Status"}
+{"/rva":482112,"/size":0,"/vaddr":6442933056,"@id":"__imp_RtlCheckTokenMembershipEx"}

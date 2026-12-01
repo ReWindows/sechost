@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":124992,"/size":100,"@id":"ConvertStringSDToSDRootDomainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164076,"/size":412,"@id":"EtwpDoEventRecordCallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157456,"/size":96,"@id":"RegisterServiceCtrlHandlerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60816,"/size":32,"@id":"ReleaseIdentityProviderEnumContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428064,"/size":96,"@id":"??_EXmlDocument@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110864,"/size":16,"@id":"?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191088,"/size":104,"@id":"ConvertStringSDToSDRootDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323136,"/size":413,"@id":"EtwpDoEventRecordCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113088,"/size":80,"@id":"RegisterServiceCtrlHandlerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93568,"/size":40,"@id":"ReleaseIdentityProviderEnumContext"}
