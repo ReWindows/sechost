@@ -1,0 +1,13 @@
+{"/procedure_size":103,"/rva":321420,"/size":103,"/vaddr":6442772364,"@id":"<lambda_3db02ee13336660231ee5febeeb32f7d>::operator()"}
+{"/procedure_size":103,"/rva":162736,"/size":103,"/vaddr":6442613680,"@id":"<lambda_b1e5182d2cc269ceadd9f9329cd3dffb>::operator()"}
+{"/rva":395048,"/size":232,"/vaddr":6442845992,"@id":"??$_Insert@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@2@@?$_Hash@V?$_Umap_traits@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@std@@_N@1@AEAU?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@1@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@std@@@std@@@1@@Z"}
+{"/rva":522720,"/size":0,"/vaddr":6442973664,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
+{"/rva":424320,"/size":108,"/vaddr":6442875264,"@id":"?LogCreateNormalProcessError@TelemetryHelper@IsolationApi@@SAXJ@Z"}
+{"/rva":383444,"/size":256,"/vaddr":6442834388,"@id":"?ParseIsolationManifest@@YAJPEBU_UNICODE_STRING@@PEAVIsolationConfig@@PEAH@Z"}
+{"/rva":313072,"/size":204,"/vaddr":6442764016,"@id":"?ScClientRetrieveTCPConnectTimeoutOnceCallback@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/rva":189496,"/size":312,"/vaddr":6442640440,"@id":"LsaLookupClientUpdateCacheUsingSids"}
+{"/rva":139456,"/size":44,"/vaddr":6442590400,"@id":"SVCCTL_HANDLEW_unbind"}
+{"/rva":109008,"/size":100,"/vaddr":6442559952,"@id":"SddlBaseInitialize"}
+{"/rva":520280,"/size":0,"/vaddr":6442971224,"@id":"UdpIpGuid"}
+{"/rva":522432,"/size":0,"/vaddr":6442973376,"@id":"__sz_ext_ms_win_security_chambers_l1_1_0_dll"}
+{"/procedure_size":25,"/rva":125616,"/size":25,"/vaddr":6442576560,"@id":"`dynamic initializer for 'PredefinedIsolationManifests::m_singleton''"}

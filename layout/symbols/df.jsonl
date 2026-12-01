@@ -1,0 +1,13 @@
+{"/rva":526488,"/size":0,"/vaddr":6442977432,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO@"}
+{"/rva":521008,"/size":0,"/vaddr":6442971952,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
+{"/rva":401552,"/size":76,"/vaddr":6442852496,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
+{"/rva":164396,"/size":0,"/vaddr":6442615340,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@_K@Z"}
+{"/rva":409768,"/size":40,"/vaddr":6442860712,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXXZ"}
+{"/procedure_size":34,"/rva":449593,"/size":34,"/vaddr":6442900537,"@id":"ControlServiceExW$filt$0"}
+{"/rva":360288,"/size":268,"/vaddr":6442811232,"@id":"LsaRetrievePrivateData"}
+{"/procedure_size":112,"/rva":52452,"/size":112,"/vaddr":6442503396,"@id":"NotifyEventSubscriber"}
+{"/procedure_size":116,"/rva":146472,"/size":116,"/vaddr":6442597416,"@id":"RtlStringCopyWorkerW"}
+{"/rva":660000,"/size":0,"/vaddr":6443110944,"@id":"__imp_BCryptOpenAlgorithmProvider"}
+{"/rva":510064,"/size":0,"/vaddr":6442961008,"@id":"__imp_CloseThreadpoolWork"}
+{"/rva":171355,"/size":18,"/vaddr":6442622299,"@id":"__imp_load_RpcImpersonateClient"}
+{"/rva":171391,"/size":18,"/vaddr":6442622335,"@id":"__imp_load_RpcRevertToSelf"}
