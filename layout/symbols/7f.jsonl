@@ -4,7 +4,7 @@
 {"/rva":559680,"/size":0,"/vaddr":6443010624,"@id":"??_C@_1GE@LKDJAGBC@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAp?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?9?$AA?$DO?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAW?$AAa?$AAt?$AAc@"}
 {"/rva":61732,"/size":0,"/vaddr":6442512676,"@id":"?EtwpValidateBuffer@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":14016,"/size":144,"/vaddr":6442464960,"@id":"ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/procedure_size":34,"/rva":316891,"/size":34,"/vaddr":6442767835,"@id":"CreateServiceA$filt$0"}
+{"/procedure_size":34,"/rva":317099,"/size":34,"/vaddr":6442768043,"@id":"CreateServiceA$filt$0"}
 {"/rva":31860,"/size":108,"/vaddr":6442482804,"@id":"LsapVerifyReturnedNames"}
 {"/rva":45744,"/size":80,"/vaddr":6442496688,"@id":"QueryServiceStatus"}
 {"/rva":495216,"/size":0,"/vaddr":6442946160,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}

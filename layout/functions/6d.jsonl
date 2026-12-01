@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":404300,"/size":396,"@id":"??$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404604,"/size":396,"@id":"??$WaitForCompletion@UIAsyncActionCompletedHandler@Foundation@Windows@@UIAsyncAction@23@@@YAJPEAUIAsyncAction@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35656,"/size":376,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93692,"/size":164,"@id":"?Release@MitigationOptionNames@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134008,"/size":40,"@id":"?Reset@?$SP@EV?$SP_MEM@E@@@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353168,"/size":254,"@id":"CredFindBestCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355775,"/size":28,"@id":"CredReadDomainCredentialsW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357904,"/size":160,"@id":"CredUnmarshalCredentialA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346687,"/size":28,"@id":"LsaQuerySecret_Old$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134020,"/size":40,"@id":"?Reset@?$SP@EV?$SP_MEM@E@@@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353472,"/size":254,"@id":"CredFindBestCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356079,"/size":28,"@id":"CredReadDomainCredentialsW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358208,"/size":160,"@id":"CredUnmarshalCredentialA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346967,"/size":28,"@id":"LsaQuerySecret_Old$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106560,"/size":288,"@id":"_GetUserSid"}

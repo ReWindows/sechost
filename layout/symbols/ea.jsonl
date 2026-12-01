@@ -1,11 +1,13 @@
 {"/rva":556992,"/size":0,"/vaddr":6443007936,"@id":"??_C@_1BG@NIBOEEAH@?$AAs?$AAo?$AAm?$AAe?$AAt?$AAh?$AAi?$AAn?$AAg?$AAs?$AA?$AA@"}
 {"/rva":53072,"/size":88,"/vaddr":6442504016,"@id":"?EtwpCacheMaxLogger@@YAXXZ"}
-{"/rva":182884,"/size":616,"/vaddr":6442633828,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
-{"/rva":414032,"/size":16,"/vaddr":6442864976,"@id":"?GetMany@?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@PEAI@Z"}
+{"/rva":183092,"/size":616,"/vaddr":6442634036,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/rva":414336,"/size":16,"/vaddr":6442865280,"@id":"?GetMany@?$IIterator_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@PEAI@Z"}
 {"/rva":48480,"/size":0,"/vaddr":6442499424,"@id":"?ScConvertOffsets64@@YAHW4SC_API_NUMBER@@PEAUSC_HANDLE__@@KKPEAEKPEAK33PEAX3@Z"}
-{"/rva":364572,"/size":288,"/vaddr":6442815516,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
-{"/rva":126624,"/size":292,"/vaddr":6442577568,"@id":"CredEnumerateW"}
-{"/procedure_size":28,"/rva":132656,"/size":28,"/vaddr":6442583600,"@id":"LsaStorePrivateDataAes$filt$0"}
+{"/rva":364876,"/size":288,"/vaddr":6442815820,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
+{"/rva":619312,"/size":0,"/vaddr":6443070256,"@id":"?nEncryptionKey@?1??WarbirdUmGetEncryptionKey@@9@4_KA"}
+{"/rva":126640,"/size":292,"/vaddr":6442577584,"@id":"CredEnumerateW"}
+{"/procedure_size":28,"/rva":132668,"/size":28,"/vaddr":6442583612,"@id":"LsaStorePrivateDataAes$filt$0"}
 {"/rva":6892,"/size":268,"/vaddr":6442457836,"@id":"RtlStringCbPrintfExW"}
+{"/rva":624480,"/size":0,"/vaddr":6443075424,"@id":"g_Feature_Servicing_ADSD_SecretsMemoryLeak_48817645_cachedstate"}
 {"/procedure_size":245,"/rva":36644,"/size":245,"/vaddr":6442487588,"@id":"wil::details_abi::RawUsageIndex::RecordUsage"}
 {"/procedure_size":37,"/rva":104128,"/size":37,"/vaddr":6442555072,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this"}

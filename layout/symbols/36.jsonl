@@ -1,11 +1,11 @@
 {"/rva":520308,"/size":0,"/vaddr":6442971252,"@id":"??_C@_13MGDFOILI@?$AA?$CB?$AA?$AA@"}
 {"/rva":557512,"/size":0,"/vaddr":6443008456,"@id":"??_C@_1DI@IMODMOEB@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAC?$AAo?$AAn?$AAv?$AAe?$AAr?$AAt?$AAS?$AAi?$AAd?$AAT?$AAo?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAS?$AAi?$AAd?$AA?$AA@"}
 {"/rva":561360,"/size":0,"/vaddr":6443012304,"@id":"??_C@_1FC@DNIAKPDG@?$AAE?$AAx?$AAp?$AAe?$AAc?$AAt?$AAe?$AAd?$AA?5?$AAl?$AAe?$AAs?$AAs?$AA?9?$AAt?$AAh?$AAa?$AAn?$AA?5?$AAs?$AAy?$AAm?$AAb?$AAo?$AAl?$AA?5?$AAi?$AAn?$AA?5?$AAo?$AAp?$AAe@"}
-{"/rva":413664,"/size":0,"/vaddr":6442864608,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/rva":426032,"/size":52,"/vaddr":6442876976,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
-{"/rva":398252,"/size":1316,"/vaddr":6442849196,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
-{"/rva":363608,"/size":232,"/vaddr":6442814552,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
-{"/rva":363944,"/size":136,"/vaddr":6442814888,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
-{"/rva":196096,"/size":128,"/vaddr":6442647040,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/rva":413968,"/size":0,"/vaddr":6442864912,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/rva":426336,"/size":52,"/vaddr":6442877280,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
+{"/rva":398556,"/size":1316,"/vaddr":6442849500,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
+{"/rva":363912,"/size":232,"/vaddr":6442814856,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/rva":364248,"/size":136,"/vaddr":6442815192,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
+{"/rva":196304,"/size":128,"/vaddr":6442647248,"@id":"ConvertSDToStringSDRootDomainW"}
 {"/procedure_size":229,"/rva":78220,"/size":229,"/vaddr":6442529164,"@id":"EtwpStartLogger"}
 {"/rva":543856,"/size":0,"/vaddr":6442994800,"@id":"_TraceLoggingMetadata"}

@@ -1,9 +1,9 @@
-{"/rva":419424,"/size":16,"/vaddr":6442870368,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
-{"/rva":329580,"/size":284,"/vaddr":6442780524,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
-{"/rva":381628,"/size":0,"/vaddr":6442832572,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":419728,"/size":16,"/vaddr":6442870672,"@id":"?ReplaceAll@?$IVector_impl@PEAUHSTRING__@@$00@Collections@Foundation@Windows@@UEAAJIPEAPEAUHSTRING__@@@Z"}
+{"/rva":329788,"/size":284,"/vaddr":6442780732,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
+{"/rva":381932,"/size":0,"/vaddr":6442832876,"@id":"?_Init@?$_Hash@V?$_Umap_traits@_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@2@V?$allocator@U?$pair@$$CB_KV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@2@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/rva":612120,"/size":0,"/vaddr":6443063064,"@id":"?g_SccLocalNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/procedure_size":34,"/rva":318166,"/size":34,"/vaddr":6442769110,"@id":"CreateServiceEx$filt$3"}
-{"/procedure_size":28,"/rva":319908,"/size":28,"/vaddr":6442770852,"@id":"I_ScReparseServiceDatabase$filt$0"}
-{"/rva":423676,"/size":644,"/vaddr":6442874620,"@id":"RpcpBindRpc"}
+{"/procedure_size":34,"/rva":318374,"/size":34,"/vaddr":6442769318,"@id":"CreateServiceEx$filt$3"}
+{"/procedure_size":28,"/rva":320116,"/size":28,"/vaddr":6442771060,"@id":"I_ScReparseServiceDatabase$filt$0"}
+{"/rva":423980,"/size":644,"/vaddr":6442874924,"@id":"RpcpBindRpc"}
 {"/rva":494464,"/size":0,"/vaddr":6442945408,"@id":"__imp_RtlLengthSecurityDescriptor"}
-{"/rva":311616,"/size":256,"/vaddr":6442762560,"@id":"wil_details_SetPropertyCacheOpportunityCallback"}
+{"/rva":311824,"/size":256,"/vaddr":6442762768,"@id":"wil_details_SetPropertyCacheOpportunityCallback"}
