@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":332520,"/size":236,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61588,"/size":423,"@id":"?EtwpReadSpecialHeaderEvents@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377644,"/size":1220,"@id":"?ParseIsolationConfigCapabilityElement@@YAHPEAVXmlNode@@_NPEA_KPEAVCapability@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395108,"/size":92,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@0_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404208,"/size":156,"@id":"?swap@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXAEAV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347265,"/size":34,"@id":"LsaICLookupSidsWithCreds$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72320,"/size":112,"@id":"LsaLookupNames2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347586,"/size":34,"@id":"LsaSetInformationPolicy$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406612,"/size":156,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61444,"/size":423,"@id":"?EtwpReadSpecialHeaderEvents@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373404,"/size":1220,"@id":"?ParseIsolationConfigCapabilityElement@@YAHPEAVXmlNode@@_NPEA_KPEAVCapability@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390868,"/size":92,"@id":"?_Insert_bucket@?$_Hash@V?$_Umap_traits@W4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@V?$_Uhash_compare@W4OptionIds@@U?$hash@W4OptionIds@@@std@@U?$equal_to@W4OptionIds@@@3@@3@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@3@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@std@@@std@@@2@0_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399968,"/size":156,"@id":"?swap@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXAEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343025,"/size":34,"@id":"LsaICLookupSidsWithCreds$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72176,"/size":112,"@id":"LsaLookupNames2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343346,"/size":34,"@id":"LsaSetInformationPolicy$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402372,"/size":156,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
