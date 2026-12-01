@@ -1,9 +1,9 @@
 {"/rva":162848,"/size":104,"/vaddr":6442613792,"@id":"??$ReportFailure_HrMsg@$02@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
-{"/rva":583024,"/size":0,"/vaddr":6443033968,"@id":"??_C@_1EA@OFJHOIGH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi@"}
+{"/rva":583008,"/size":0,"/vaddr":6443033952,"@id":"??_C@_1EA@OFJHOIGH@?$AAC?$AAa?$AAl?$AAl?$AA?3?$AA?5?$AAa?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi@"}
 {"/rva":178168,"/size":192,"/vaddr":6442629112,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/rva":374832,"/size":96,"/vaddr":6442825776,"@id":"AuditSetPerUserPolicy"}
-{"/procedure_size":34,"/rva":457196,"/size":34,"/vaddr":6442908140,"@id":"CredWriteA$filt$0"}
-{"/rva":648644,"/size":0,"/vaddr":6443099588,"@id":"LsaLookupClientSidCacheEnabled"}
+{"/rva":374816,"/size":96,"/vaddr":6442825760,"@id":"AuditSetPerUserPolicy"}
+{"/procedure_size":34,"/rva":457180,"/size":34,"/vaddr":6442908124,"@id":"CredWriteA$filt$0"}
+{"/rva":648740,"/size":0,"/vaddr":6443099684,"@id":"LsaLookupClientSidCacheEnabled"}
 {"/rva":92112,"/size":412,"/vaddr":6442543056,"@id":"SetServiceStatus"}
 {"/rva":622552,"/size":0,"/vaddr":6443073496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":517856,"/size":0,"/vaddr":6442968800,"@id":"__imp_NtSetEvent"}

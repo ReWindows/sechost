@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":423076,"/size":228,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358144,"/size":340,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423060,"/size":228,"@id":"?CreateNormalProcess@@YAJPEAU_ISOLATION_CONTAINER@@PEBGPEAU_ISO_ISOLATION_OPTIONS@@PEAU_ISO_PROCESS_CREATION_OPTIONS@@PEAU_PROCESS_INFORMATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358136,"/size":340,"@id":"?EtwpChangePrivs@@YAKEPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106336,"/size":64,"@id":"?EtwpIsQpcDeltaEvent@@YAEPEAU_EVENT_RECORD@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195848,"/size":56,"@id":"GetDigitFromChar2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360976,"/size":208,"@id":"LsaEnumerateAccountRights"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368236,"/size":184,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360960,"/size":208,"@id":"LsaEnumerateAccountRights"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368220,"/size":184,"@id":"LsapClientDecryptRPCUnicodeStringAes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151600,"/size":128,"@id":"OpenServiceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372192,"/size":64,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372176,"/size":64,"@id":"PAUTHZ_AUDIT_EVENT_TYPE_OLD_bind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194388,"/size":224,"@id":"SddlpAnsiStringToUnicodeString"}

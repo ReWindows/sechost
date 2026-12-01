@@ -1,8 +1,8 @@
-{"/rva":412084,"/size":76,"/vaddr":6442863028,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@1@0@Z"}
+{"/rva":412068,"/size":76,"/vaddr":6442863012,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@1@0@Z"}
 {"/rva":540408,"/size":0,"/vaddr":6442991352,"@id":"??_C@_1CG@MNIOEOCG@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAI@"}
-{"/rva":578688,"/size":0,"/vaddr":6443029632,"@id":"??_C@_1CI@BGMIMNEG@?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi@"}
+{"/rva":578672,"/size":0,"/vaddr":6443029616,"@id":"??_C@_1CI@BGMIMNEG@?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi@"}
 {"/rva":636968,"/size":0,"/vaddr":6443087912,"@id":"?EtwpTraceHandleList@@3U_LIST_ENTRY@@A"}
-{"/procedure_size":34,"/rva":457920,"/size":34,"/vaddr":6442908864,"@id":"CredBackupCredentials$filt$0"}
+{"/procedure_size":34,"/rva":457904,"/size":34,"/vaddr":6442908848,"@id":"CredBackupCredentials$filt$0"}
 {"/rva":201772,"/size":128,"/vaddr":6442652716,"@id":"GetCurrentProcessAppUserSID"}
 {"/rva":50624,"/size":1408,"/vaddr":6442501568,"@id":"LocalpConvertStringSidToSid"}
 {"/rva":185104,"/size":96,"/vaddr":6442636048,"@id":"LsaLookupClientFreeTranslatedSids"}

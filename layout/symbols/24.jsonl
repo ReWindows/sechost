@@ -1,9 +1,9 @@
 {"/rva":172416,"/size":12,"/vaddr":6442623360,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/rva":530344,"/size":0,"/vaddr":6442981288,"@id":"??_C@_1BC@KNLDMOEJ@?$AAS?$AA?9?$AA1?$AA?9?$AA3?$AA?9?$AA0?$AA?$AA@"}
-{"/rva":577192,"/size":0,"/vaddr":6443028136,"@id":"??_C@_1BI@LCJOIMOH@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA0?$AA?$CJ@"}
+{"/rva":577176,"/size":0,"/vaddr":6443028120,"@id":"??_C@_1BI@LCJOIMOH@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$CI?$AA1?$AA0?$AA?$CJ@"}
 {"/rva":335312,"/size":292,"/vaddr":6442786256,"@id":"?_HashBytes@utl@@YA_KPEBX_K@Z"}
 {"/rva":636792,"/size":0,"/vaddr":6443087736,"@id":"?g_SccLocalNotifyListsHead@@3U_SCC_NOTIFY_LISTS_HEAD@@A"}
-{"/procedure_size":40,"/rva":457528,"/size":40,"/vaddr":6442908472,"@id":"CreateServiceEx$filt$3"}
-{"/procedure_size":34,"/rva":457196,"/size":34,"/vaddr":6442908140,"@id":"I_ScReparseServiceDatabase$filt$0"}
+{"/procedure_size":40,"/rva":457512,"/size":40,"/vaddr":6442908456,"@id":"CreateServiceEx$filt$3"}
+{"/procedure_size":34,"/rva":457180,"/size":34,"/vaddr":6442908124,"@id":"I_ScReparseServiceDatabase$filt$0"}
 {"/rva":131088,"/size":736,"/vaddr":6442582032,"@id":"RpcpBindRpc"}
 {"/rva":517336,"/size":0,"/vaddr":6442968280,"@id":"__imp_RtlLengthSecurityDescriptor"}

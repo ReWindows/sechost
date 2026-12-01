@@ -2,8 +2,8 @@
 {"/rva":354444,"/size":404,"/vaddr":6442805388,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
 {"/rva":58820,"/size":220,"/vaddr":6442509764,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
 {"/rva":178000,"/size":168,"/vaddr":6442628944,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":395260,"/size":2328,"/vaddr":6442846204,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
-{"/rva":407804,"/size":56,"/vaddr":6442858748,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
-{"/rva":367520,"/size":172,"/vaddr":6442818464,"@id":"LsaStorePrivateData"}
-{"/rva":370892,"/size":264,"/vaddr":6442821836,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/rva":395244,"/size":2328,"/vaddr":6442846188,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/rva":407788,"/size":56,"/vaddr":6442858732,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":367504,"/size":172,"/vaddr":6442818448,"@id":"LsaStorePrivateData"}
+{"/rva":370876,"/size":264,"/vaddr":6442821820,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
 {"/procedure_size":12,"/rva":9312,"/size":12,"/vaddr":6442460256,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

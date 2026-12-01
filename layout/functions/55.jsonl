@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":321352,"/size":48,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409516,"/size":188,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409500,"/size":188,"@id":"?GetContainer@IsolationConfig@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0PEAVIsolationContainer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336996,"/size":36,"@id":"?hex_to_u4@tlx@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371288,"/size":60,"@id":"CredrGetTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371272,"/size":60,"@id":"CredrGetTargetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187172,"/size":400,"@id":"LsaLookupClientUpdateCacheNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169955,"/size":18,"@id":"__imp_load_RpcBindingCreateW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320808,"/size":21,"@id":"tlx::_UndoSolo<<lambda_7d0c0d9654657427bf73b5117c843595> >::~_UndoSolo<<lambda_7d0c0d9654657427bf73b5117c843595> >"}

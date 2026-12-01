@@ -1,12 +1,12 @@
 {"/rva":540272,"/size":0,"/vaddr":6442991216,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
 {"/rva":521076,"/size":0,"/vaddr":6442972020,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
 {"/rva":526816,"/size":0,"/vaddr":6442977760,"@id":"??_C@_1EC@GGFNFADD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAS?$AAv?$AAc?$AAc?$AAt?$AAr?$AAl?$AAS@"}
-{"/rva":360012,"/size":124,"/vaddr":6442810956,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":360004,"/size":124,"/vaddr":6442810948,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":335668,"/size":60,"/vaddr":6442786612,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
-{"/procedure_size":34,"/rva":457196,"/size":34,"/vaddr":6442908140,"@id":"DeleteService$filt$0"}
+{"/procedure_size":34,"/rva":457180,"/size":34,"/vaddr":6442908124,"@id":"DeleteService$filt$0"}
 {"/rva":94400,"/size":160,"/vaddr":6442545344,"@id":"LsaLookupGetDomainInfo"}
-{"/procedure_size":34,"/rva":455024,"/size":34,"/vaddr":6442905968,"@id":"OpenSCManagerW$filt$0"}
-{"/rva":648672,"/size":0,"/vaddr":6443099616,"@id":"WellKnownSidPrefixes"}
+{"/procedure_size":34,"/rva":455008,"/size":34,"/vaddr":6442905952,"@id":"OpenSCManagerW$filt$0"}
+{"/rva":648768,"/size":0,"/vaddr":6443099712,"@id":"WellKnownSidPrefixes"}
 {"/rva":168880,"/size":68,"/vaddr":6442619824,"@id":"_DllMainCRTStartup"}
 {"/rva":622472,"/size":0,"/vaddr":6443073416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":516728,"/size":0,"/vaddr":6442967672,"@id":"__imp_IsWow64Process2"}

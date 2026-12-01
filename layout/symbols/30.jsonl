@@ -1,11 +1,11 @@
 {"/rva":8264,"/size":176,"/vaddr":6442459208,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapSz@G@@@Z"}
-{"/rva":577464,"/size":0,"/vaddr":6443028408,"@id":"??_C@_1CG@CCEHAMNI@?$AAc?$AAo?$AAd?$AAe?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AAg?$AAu@"}
-{"/rva":390220,"/size":0,"/vaddr":6442841164,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":449600,"/size":16,"/vaddr":6442900544,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"}
+{"/rva":577448,"/size":0,"/vaddr":6443028392,"@id":"??_C@_1CG@CCEHAMNI@?$AAc?$AAo?$AAd?$AAe?$AAi?$AAn?$AAt?$AAe?$AAg?$AAr?$AAi?$AAt?$AAy?$AAg?$AAu@"}
+{"/rva":390204,"/size":0,"/vaddr":6442841148,"@id":"?InternalRelease@?$ComPtr@U?$IAsyncOperation@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":449584,"/size":16,"/vaddr":6442900528,"@id":"?addContents@XmlDocument@@UEAAHPEAVXmlNodeSet@@@Z"}
 {"/procedure_size":177,"/rva":135312,"/size":177,"/vaddr":6442586256,"@id":"DeviceNotifyEventCallback"}
 {"/rva":95692,"/size":404,"/vaddr":6442546636,"@id":"LsaInternalClientLookupNames"}
-{"/rva":365132,"/size":384,"/vaddr":6442816076,"@id":"LsaQuerySecretAes"}
-{"/rva":649824,"/size":0,"/vaddr":6443100768,"@id":"RootDomSidBuf"}
+{"/rva":365116,"/size":384,"/vaddr":6442816060,"@id":"LsaQuerySecretAes"}
+{"/rva":649920,"/size":0,"/vaddr":6443100864,"@id":"RootDomSidBuf"}
 {"/rva":516304,"/size":0,"/vaddr":6442967248,"@id":"__imp_RegNotifyChangeKeyValue"}
 {"/rva":667824,"/size":0,"/vaddr":6443118768,"@id":"__imp_UuidEqual"}
 {"/rva":515640,"/size":0,"/vaddr":6442966584,"@id":"__imp__wcsicmp"}

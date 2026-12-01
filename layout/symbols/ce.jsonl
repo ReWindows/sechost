@@ -2,8 +2,8 @@
 {"/rva":148956,"/size":28,"/vaddr":6442599900,"@id":"??0?$vector@PEBU_WMI_BUFFER_HEADER@@V?$allocator@PEBU_WMI_BUFFER_HEADER@@@utl@@@utl@@QEAA@XZ"}
 {"/rva":174908,"/size":52,"/vaddr":6442625852,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":178832,"/size":80,"/vaddr":6442629776,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/rva":648384,"/size":0,"/vaddr":6443099328,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
-{"/rva":363376,"/size":16,"/vaddr":6442814320,"@id":"LsaLookupSids2"}
+{"/rva":648480,"/size":0,"/vaddr":6443099424,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
+{"/rva":363360,"/size":16,"/vaddr":6442814304,"@id":"LsaLookupSids2"}
 {"/rva":540720,"/size":0,"/vaddr":6442991664,"@id":"NullGuid"}
 {"/rva":515840,"/size":0,"/vaddr":6442966784,"@id":"__imp_GetFileAttributesExW"}
 {"/rva":667792,"/size":0,"/vaddr":6443118736,"@id":"__imp_RpcRevertToSelf"}
