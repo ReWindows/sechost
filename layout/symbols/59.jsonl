@@ -1,7 +1,7 @@
-{"/rva":89984,"/size":156,"/vaddr":6442540928,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KU?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAAEA_K$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
-{"/rva":44232,"/size":0,"/vaddr":6442495176,"@id":"?EtwpCopyFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAU_WMI_LOGGER_INFORMATION@@K@Z"}
-{"/procedure_size":34,"/rva":126142,"/size":34,"/vaddr":6442577086,"@id":"ControlService$filt$0"}
+{"/rva":89632,"/size":156,"/vaddr":6442540576,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_KU?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAAAEA_K$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
+{"/rva":43896,"/size":0,"/vaddr":6442494840,"@id":"?EtwpCopyFlagExtensions@@YAKPEAU_EVENT_TRACE_PROPERTIES@@PEAU_WMI_LOGGER_INFORMATION@@K@Z"}
+{"/procedure_size":34,"/rva":125646,"/size":34,"/vaddr":6442576590,"@id":"ControlService$filt$0"}
 {"/rva":579520,"/size":0,"/vaddr":6443030464,"@id":"SddlSidLookupCritical_DEBUG"}
-{"/rva":57264,"/size":256,"/vaddr":6442508208,"@id":"SubscribeServiceChangeNotifications"}
-{"/rva":564360,"/size":0,"/vaddr":6443015304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":56928,"/size":256,"/vaddr":6442507872,"@id":"SubscribeServiceChangeNotifications"}
+{"/rva":563544,"/size":0,"/vaddr":6443014488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":464088,"/size":0,"/vaddr":6442915032,"@id":"__imp_ApiSetQueryApiSetPresence"}

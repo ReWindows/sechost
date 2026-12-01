@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":383032,"/size":80,"@id":"<lambda_6089f78501fa2a700e048392a9efae9d>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382968,"/size":80,"@id":"<lambda_6089f78501fa2a700e048392a9efae9d>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8144,"/size":608,"@id":"??$guid_to_string_upper@G@tlx@@YAIPEAGAEBU_GUID@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391616,"/size":208,"@id":"?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414304,"/size":16,"@id":"?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64700,"/size":88,"@id":"CredpNtStatusToWinStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320992,"/size":116,"@id":"LsaDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108764,"/size":232,"@id":"LsapDuplicateSecretName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105984,"/size":100,"@id":"RegisterServiceCtrlHandlerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315752,"/size":24,"@id":"TraceSetInformation$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391456,"/size":208,"@id":"?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413984,"/size":16,"@id":"?shallowCopy@XmlDocument@@UEAAPEAVXmlNode@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64364,"/size":88,"@id":"CredpNtStatusToWinStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320928,"/size":116,"@id":"LsaDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108476,"/size":232,"@id":"LsapDuplicateSecretName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105696,"/size":100,"@id":"RegisterServiceCtrlHandlerExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315704,"/size":24,"@id":"TraceSetInformation$fin$0"}

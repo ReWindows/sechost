@@ -1,16 +1,15 @@
-{"/rva":469680,"/size":0,"/vaddr":6442920624,"@id":"??_C@_0CC@BIGIMOGP@System?2CurrentControlSet?2Servic@"}
-{"/rva":513056,"/size":0,"/vaddr":6442964000,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP@"}
-{"/rva":531888,"/size":0,"/vaddr":6442982832,"@id":"??_C@_19LCAMPGPM@?$AA?$DM?$AA?$CB?$AA?9?$AA?9@"}
-{"/rva":526104,"/size":0,"/vaddr":6442977048,"@id":"??_C@_1BO@FMGJDMCA@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAg?$AAr?$AAo?$AAu?$AAp@"}
-{"/rva":394380,"/size":32,"/vaddr":6442845324,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
-{"/rva":397984,"/size":128,"/vaddr":6442848928,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/rva":333600,"/size":294,"/vaddr":6442784544,"@id":"CredReadByTokenHandle"}
+{"/rva":468880,"/size":0,"/vaddr":6442919824,"@id":"??_C@_0CC@BIGIMOGP@System?2CurrentControlSet?2Servic@"}
+{"/rva":512240,"/size":0,"/vaddr":6442963184,"@id":"??_C@_15JELLGJLB@?$AAW?$AAP@"}
+{"/rva":531072,"/size":0,"/vaddr":6442982016,"@id":"??_C@_19LCAMPGPM@?$AA?$DM?$AA?$CB?$AA?9?$AA?9@"}
+{"/rva":525288,"/size":0,"/vaddr":6442976232,"@id":"??_C@_1BO@FMGJDMCA@?$AAc?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAg?$AAr?$AAo?$AAu?$AAp@"}
+{"/rva":394172,"/size":32,"/vaddr":6442845116,"@id":"?RaiseEvent@?$VectorOptions@PEAUHSTRING__@@$0A@$0A@$0A@@Internal@Collections@Foundation@Windows@@SAJZZ"}
+{"/rva":397664,"/size":128,"/vaddr":6442848608,"@id":"?reset@?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/rva":333536,"/size":294,"/vaddr":6442784480,"@id":"CredReadByTokenHandle"}
 {"/rva":590392,"/size":0,"/vaddr":6443041336,"@id":"HotPatchSpareGlobal14"}
-{"/procedure_size":34,"/rva":126924,"/size":34,"/vaddr":6442577868,"@id":"LsaOpenPolicy$filt$0"}
-{"/rva":59776,"/size":32,"/vaddr":6442510720,"@id":"RegisterServiceCtrlHandlerW"}
-{"/rva":466760,"/size":0,"/vaddr":6442917704,"@id":"__guard_eh_cont_table"}
+{"/procedure_size":34,"/rva":126428,"/size":34,"/vaddr":6442577372,"@id":"LsaOpenPolicy$filt$0"}
+{"/rva":59440,"/size":32,"/vaddr":6442510384,"@id":"RegisterServiceCtrlHandlerW"}
 {"/rva":465624,"/size":0,"/vaddr":6442916568,"@id":"__imp_GetSecurityDescriptorSacl"}
 {"/rva":466560,"/size":0,"/vaddr":6442917504,"@id":"__imp_RtlAnsiStringToUnicodeString"}
-{"/procedure_size":34,"/rva":125697,"/size":34,"/vaddr":6442576641,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
-{"/procedure_size":119,"/rva":90584,"/size":119,"/vaddr":6442541528,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::lower_bound"}
+{"/procedure_size":34,"/rva":125201,"/size":34,"/vaddr":6442576145,"@id":"`ScProcessServiceHandleClose'::`1'::filt$0"}
+{"/procedure_size":119,"/rva":90232,"/size":119,"/vaddr":6442541176,"@id":"std::_Hash<std::_Umap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,unsigned __int64,std::_Uhash_compare<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::hash<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::equal_to<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,unsigned __int64> >,0> >::lower_bound"}
 {"/rva":464648,"/size":0,"/vaddr":6442915592,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

@@ -110,9 +110,6 @@ pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__Runtime
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_Windows__Foundation__IAsyncOperationCompletedHandler_enum_Windows__ApplicationModel__ExtendedExecution__Foreground__ExtendedExecutionForegroundResult___class_Microsoft__WRL__FtmBase { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Details_StrongReference { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_Details_WeakReferenceImpl { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -174,9 +171,6 @@ pub struct SP_unsigned_short__class_SP_MEM_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TRACELOG_CONTEXT { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct WARBIRD_DELAY_LOAD { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Windows_Foundation { _opaque: [u8; 0] }
