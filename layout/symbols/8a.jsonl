@@ -1,6 +1,6 @@
 {"/rva":511976,"/size":0,"/vaddr":6442962920,"@id":"??_7FTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00U?$ImplementsMarker@VFtmBase@WRL@Microsoft@@@Details@23@@Details@WRL@Microsoft@@@"}
-{"/rva":401076,"/size":96,"/vaddr":6442852020,"@id":"?SetMitigationOption@IsolationContainer@@CA_NEW4_PS_MITIGATION_OPTION@@_NPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
-{"/rva":402684,"/size":0,"/vaddr":6442853628,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
+{"/rva":401268,"/size":96,"/vaddr":6442852212,"@id":"?SetMitigationOption@IsolationContainer@@CA_NEW4_PS_MITIGATION_OPTION@@_NPEAU_PS_MITIGATION_OPTIONS_MAP@@@Z"}
+{"/rva":402876,"/size":0,"/vaddr":6442853820,"@id":"?_Reallocate@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@2@@std@@IEAAX_K@Z"}
 {"/rva":39456,"/size":132,"/vaddr":6442490400,"@id":"CloseServiceHandle"}
-{"/rva":314592,"/size":312,"/vaddr":6442765536,"@id":"StartServiceCtrlDispatcherA"}
+{"/rva":314672,"/size":312,"/vaddr":6442765616,"@id":"StartServiceCtrlDispatcherA"}
 {"/rva":516608,"/size":0,"/vaddr":6442967552,"@id":"__imp_RtlCopyUnicodeString"}

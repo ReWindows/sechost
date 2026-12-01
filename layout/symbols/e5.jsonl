@@ -4,8 +4,8 @@
 {"/rva":109936,"/size":0,"/vaddr":6442560880,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":78152,"/size":68,"/vaddr":6442529096,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
 {"/rva":644212,"/size":0,"/vaddr":6443095156,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
-{"/rva":309808,"/size":192,"/vaddr":6442760752,"@id":"GetServiceDisplayNameW"}
-{"/rva":202656,"/size":464,"/vaddr":6442653600,"@id":"SddlpGetRootDomainSid"}
+{"/rva":309888,"/size":192,"/vaddr":6442760832,"@id":"GetServiceDisplayNameW"}
+{"/rva":202736,"/size":464,"/vaddr":6442653680,"@id":"SddlpGetRootDomainSid"}
 {"/rva":97258,"/size":12,"/vaddr":6442548202,"@id":"SetLastError"}
 {"/rva":584688,"/size":0,"/vaddr":6443035632,"@id":"_GUID_00000036_0000_0000_c000_000000000046"}
 {"/rva":579440,"/size":0,"/vaddr":6443030384,"@id":"_GUID_a4ed5c81_76c9_40bd_8be6_b1d90fb20ae7"}

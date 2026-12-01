@@ -1,9 +1,9 @@
 {"/rva":528096,"/size":0,"/vaddr":6442979040,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
 {"/rva":520516,"/size":0,"/vaddr":6442971460,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
 {"/rva":525872,"/size":0,"/vaddr":6442976816,"@id":"??_C@_1EC@GGFNFADD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAS?$AAv?$AAc?$AAc?$AAt?$AAr?$AAl?$AAS@"}
-{"/rva":350844,"/size":124,"/vaddr":6442801788,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":326252,"/size":60,"/vaddr":6442777196,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
-{"/procedure_size":34,"/rva":309160,"/size":34,"/vaddr":6442760104,"@id":"DeleteService$filt$0"}
+{"/rva":351040,"/size":124,"/vaddr":6442801984,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":326332,"/size":60,"/vaddr":6442777276,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
+{"/procedure_size":34,"/rva":309240,"/size":34,"/vaddr":6442760184,"@id":"DeleteService$filt$0"}
 {"/rva":23424,"/size":160,"/vaddr":6442474368,"@id":"LsaLookupGetDomainInfo"}
 {"/procedure_size":34,"/rva":111535,"/size":34,"/vaddr":6442562479,"@id":"OpenSCManagerW$filt$0"}
 {"/procedure_size":34,"/rva":43624,"/size":34,"/vaddr":6442494568,"@id":"StringCchCopyW"}

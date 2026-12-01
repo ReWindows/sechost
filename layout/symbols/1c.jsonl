@@ -3,11 +3,11 @@
 {"/rva":556888,"/size":0,"/vaddr":6443007832,"@id":"??_C@_15LEJEIIHF@?$AAF?$AAA@"}
 {"/rva":571392,"/size":0,"/vaddr":6443022336,"@id":"??_C@_1GC@MIJCAPDC@?$AA?$CF?$AA0?$AA8?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAx?$AA?9@"}
 {"/rva":67984,"/size":0,"/vaddr":6442518928,"@id":"?EtwpCalculateMaxStreams@@YAKKPEAPEAU_TRACELOG_CONTEXT@@@Z"}
-{"/rva":381772,"/size":228,"/vaddr":6442832716,"@id":"?ExtractIsolationManifestResource@@YAJPEAUHINSTANCE__@@_KAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAH@Z"}
-{"/rva":383928,"/size":0,"/vaddr":6442834872,"@id":"?InternalRelease@?$ComPtr@VFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":381964,"/size":228,"/vaddr":6442832908,"@id":"?ExtractIsolationManifestResource@@YAJPEAUHINSTANCE__@@_KAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAH@Z"}
+{"/rva":384120,"/size":0,"/vaddr":6442835064,"@id":"?InternalRelease@?$ComPtr@VFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":632560,"/size":0,"/vaddr":6443083504,"@id":"?SccCritsec@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":173784,"/size":196,"/vaddr":6442624728,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
-{"/rva":409808,"/size":56,"/vaddr":6442860752,"@id":"?_Incsize@?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":173864,"/size":196,"/vaddr":6442624808,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/rva":410000,"/size":56,"/vaddr":6442860944,"@id":"?_Incsize@?$list@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@V?$allocator@U?$pair@$$CBW4OptionIds@@V?$unordered_map@_KEU?$hash@_K@std@@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KE@std@@@2@@std@@@std@@@2@@std@@QEAAX_K@Z"}
 {"/procedure_size":14,"/rva":58532,"/size":14,"/vaddr":6442509476,"@id":"EtwpIsQpcDeltaEvent"}
 {"/procedure_size":34,"/rva":112979,"/size":34,"/vaddr":6442563923,"@id":"GetServiceRegistryStateKey$filt$0"}
 {"/procedure_size":633,"/rva":32312,"/size":633,"/vaddr":6442483256,"@id":"ScCheckServiceSids"}

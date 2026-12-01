@@ -1,11 +1,11 @@
-{"/rva":455236,"/size":112,"/vaddr":6442906180,"@id":"??1XmlTagPair@@UEAA@XZ"}
+{"/rva":455428,"/size":112,"/vaddr":6442906372,"@id":"??1XmlTagPair@@UEAA@XZ"}
 {"/rva":463696,"/size":0,"/vaddr":6442914640,"@id":"??_7XmlAttr@@6B@"}
 {"/rva":527376,"/size":0,"/vaddr":6442978320,"@id":"??_C@_1EI@BJBMJNAD@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAe?$AAc?$AAu@"}
-{"/rva":348808,"/size":100,"/vaddr":6442799752,"@id":"?EtwpRealtimeTransition@@YAKPEAU_WMI_LOGGER_INFORMATION@@@Z"}
-{"/rva":384200,"/size":308,"/vaddr":6442835144,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
-{"/rva":383984,"/size":116,"/vaddr":6442834928,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@@Z"}
+{"/rva":349004,"/size":100,"/vaddr":6442799948,"@id":"?EtwpRealtimeTransition@@YAKPEAU_WMI_LOGGER_INFORMATION@@@Z"}
+{"/rva":384392,"/size":308,"/vaddr":6442835336,"@id":"?ParseIsolationConfig@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEAVIsolationConfig@@@Z"}
+{"/rva":384176,"/size":116,"/vaddr":6442835120,"@id":"?erase@?$list@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@2@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_K@std@@@std@@@std@@@2@@Z"}
 {"/procedure_size":34,"/rva":110983,"/size":34,"/vaddr":6442561927,"@id":"LsaLookupClose$filt$0"}
-{"/rva":359208,"/size":412,"/vaddr":6442810152,"@id":"LsapRetrievePrivateData2"}
-{"/rva":332176,"/size":32,"/vaddr":6442783120,"@id":"QueryAllTracesW"}
+{"/rva":359400,"/size":412,"/vaddr":6442810344,"@id":"LsapRetrievePrivateData2"}
+{"/rva":332256,"/size":32,"/vaddr":6442783200,"@id":"QueryAllTracesW"}
 {"/procedure_size":34,"/rva":112659,"/size":34,"/vaddr":6442563603,"@id":"`ScQueryServiceConfigEx'::`1'::filt$0"}
 {"/rva":609256,"/size":0,"/vaddr":6443060200,"@id":"USERENV_NULL_THUNK_DATA_DLN"}

@@ -2,10 +2,10 @@
 {"/rva":59040,"/size":0,"/vaddr":6442509984,"@id":"?EtwpDecompressBufferInPlace@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_WMI_BUFFER_HEADER@@@Z"}
 {"/rva":69656,"/size":0,"/vaddr":6442520600,"@id":"?EtwpGetTimeZoneInformation@@YAJPEAU_TIME_ZONE_INFORMATION@@@Z"}
 {"/rva":60932,"/size":164,"/vaddr":6442511876,"@id":"?EtwpSynchReadFile@@YAHPEAX0KPEAKPEAU_OVERLAPPED@@_K@Z"}
-{"/rva":170912,"/size":220,"/vaddr":6442621856,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":389268,"/size":2532,"/vaddr":6442840212,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
-{"/rva":401764,"/size":56,"/vaddr":6442852708,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
+{"/rva":170992,"/size":220,"/vaddr":6442621936,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/rva":389460,"/size":2532,"/vaddr":6442840404,"@id":"?ParseIsolationConfigContainerGroupElement@@YAHPEAVXmlNode@@PEAVIsolationConfig@@PEBVIsolationContainer@@@Z"}
+{"/rva":401956,"/size":56,"/vaddr":6442852900,"@id":"?_Incsize@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAX_K@Z"}
 {"/procedure_size":570,"/rva":49104,"/size":570,"/vaddr":6442500048,"@id":"EtwpSetupLogFileStreams"}
-{"/rva":357680,"/size":184,"/vaddr":6442808624,"@id":"LsaStorePrivateData"}
-{"/rva":360292,"/size":248,"/vaddr":6442811236,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
+{"/rva":357872,"/size":184,"/vaddr":6442808816,"@id":"LsaStorePrivateData"}
+{"/rva":360484,"/size":248,"/vaddr":6442811428,"@id":"LspVerifyResponse_RPC_LspReadPrivateData"}
 {"/procedure_size":12,"/rva":4960,"/size":12,"/vaddr":6442455904,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

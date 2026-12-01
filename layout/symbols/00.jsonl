@@ -1,10 +1,10 @@
 {"/rva":586440,"/size":0,"/vaddr":6443037384,"@id":"??_C@_1DA@FFJPCCBA@?$AAc?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?5?$AAr?$AAe?$AAt?$AAu?$AAr?$AAn@"}
-{"/rva":362992,"/size":112,"/vaddr":6442813936,"@id":"AuditQueryGlobalSaclW"}
-{"/rva":203120,"/size":32,"/vaddr":6442654064,"@id":"BuildSecurityDescriptorForSharingAccess"}
+{"/rva":363184,"/size":112,"/vaddr":6442814128,"@id":"AuditQueryGlobalSaclW"}
+{"/rva":203200,"/size":32,"/vaddr":6442654144,"@id":"BuildSecurityDescriptorForSharingAccess"}
 {"/rva":35116,"/size":516,"/vaddr":6442486060,"@id":"I_ScQueryServiceTagInfo"}
-{"/rva":178256,"/size":444,"/vaddr":6442629200,"@id":"LsaLookupClientInsertCacheEntry"}
+{"/rva":178336,"/size":444,"/vaddr":6442629280,"@id":"LsaLookupClientInsertCacheEntry"}
 {"/rva":645641,"/size":0,"/vaddr":6443096585,"@id":"LsaLookupClientSidCacheInitialized"}
-{"/rva":332160,"/size":16,"/vaddr":6442783104,"@id":"QueryAllTracesA"}
+{"/rva":332240,"/size":16,"/vaddr":6442783184,"@id":"QueryAllTracesA"}
 {"/rva":79560,"/size":532,"/vaddr":6442530504,"@id":"SecpLoadIdpCache"}
 {"/rva":643456,"/size":0,"/vaddr":6443094400,"@id":"__hmod__api_ms_win_core_winrt_l1_1_0_dll"}
 {"/rva":515624,"/size":0,"/vaddr":6442966568,"@id":"__imp_BCryptDecrypt"}
