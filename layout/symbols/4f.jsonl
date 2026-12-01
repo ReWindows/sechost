@@ -1,8 +1,8 @@
-{"/rva":256176,"/size":0,"/vaddr":6442707120,"@id":"??_C@_1DC@DDKCDPFO@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAF?$AAi?$AAl?$AAe?$AAM?$AAa?$AAp?$AAp?$AAi?$AAn?$AAg?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
-{"/rva":189872,"/size":284,"/vaddr":6442640816,"@id":"AuditEnumerateSubCategories"}
-{"/procedure_size":28,"/rva":165477,"/size":28,"/vaddr":6442616421,"@id":"I_ScRegisterPreshutdownRestart$filt$0"}
-{"/rva":187696,"/size":364,"/vaddr":6442638640,"@id":"LsaSetSecret_Old"}
+{"/rva":256056,"/size":0,"/vaddr":6442707000,"@id":"??_C@_1DC@DDKCDPFO@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAF?$AAi?$AAl?$AAe?$AAM?$AAa?$AAp?$AAp?$AAi?$AAn?$AAg?$AA?$CF?$AA5?$AAC?$AA?$AA@"}
+{"/rva":189216,"/size":284,"/vaddr":6442640160,"@id":"AuditEnumerateSubCategories"}
+{"/procedure_size":28,"/rva":164821,"/size":28,"/vaddr":6442615765,"@id":"I_ScRegisterPreshutdownRestart$filt$0"}
+{"/rva":187040,"/size":364,"/vaddr":6442637984,"@id":"LsaSetSecret_Old"}
 {"/rva":248296,"/size":0,"/vaddr":6442699240,"@id":"__imp_AdjustTokenGroups"}
 {"/rva":247544,"/size":0,"/vaddr":6442698488,"@id":"__imp_ResolveDelayLoadedAPI"}
 {"/rva":247168,"/size":0,"/vaddr":6442698112,"@id":"__imp_RpcAsyncCompleteCall"}
-{"/rva":101212,"/size":140,"/vaddr":6442552156,"@id":"__report_securityfailure"}
+{"/rva":102588,"/size":140,"/vaddr":6442553532,"@id":"__report_securityfailure"}

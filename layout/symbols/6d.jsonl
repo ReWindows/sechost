@@ -1,9 +1,9 @@
 {"/rva":250984,"/size":0,"/vaddr":6442701928,"@id":"??_C@_1DO@EIIFEDGL@?$AAC?$AAi?$AAr?$AAc?$AAu?$AAl?$AAa?$AAr?$AA?5?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?5?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?5?$AAL?$AAo?$AAg?$AAg?$AAe?$AAr?$AA?$AA@"}
 {"/rva":250416,"/size":0,"/vaddr":6442701360,"@id":"??_C@_1O@KEANMPML@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAw?$AAc?$AA?$AA@"}
-{"/rva":193296,"/size":254,"/vaddr":6442644240,"@id":"CredFindBestCredentialA"}
-{"/procedure_size":28,"/rva":196015,"/size":28,"/vaddr":6442646959,"@id":"CredReadDomainCredentialsW$filt$0"}
-{"/rva":197744,"/size":160,"/vaddr":6442648688,"@id":"CredUnmarshalCredentialA"}
-{"/rva":50064,"/size":432,"/vaddr":6442501008,"@id":"EtwpCopyLogfileInfo"}
-{"/procedure_size":28,"/rva":187159,"/size":28,"/vaddr":6442638103,"@id":"LsaQuerySecret_Old$filt$1"}
-{"/rva":82368,"/size":288,"/vaddr":6442533312,"@id":"_GetUserSid"}
+{"/rva":192640,"/size":254,"/vaddr":6442643584,"@id":"CredFindBestCredentialA"}
+{"/procedure_size":28,"/rva":195359,"/size":28,"/vaddr":6442646303,"@id":"CredReadDomainCredentialsW$filt$0"}
+{"/rva":197088,"/size":160,"/vaddr":6442648032,"@id":"CredUnmarshalCredentialA"}
+{"/rva":36684,"/size":436,"/vaddr":6442487628,"@id":"EtwpCopyLogfileInfo"}
+{"/procedure_size":28,"/rva":186503,"/size":28,"/vaddr":6442637447,"@id":"LsaQuerySecret_Old$filt$1"}
+{"/rva":83264,"/size":288,"/vaddr":6442534208,"@id":"_GetUserSid"}
 {"/rva":247312,"/size":0,"/vaddr":6442698256,"@id":"__imp__wcsnicmp"}

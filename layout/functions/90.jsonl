@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59660,"/size":157,"@id":"?ScCreateDispatchTableW@@YAKPEBU_SERVICE_TABLE_ENTRYW@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81584,"/size":80,"@id":"?ScSvcctrlThreadA@@YAKPEAU_THREAD_STARTUP_PARMSA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47456,"/size":872,"@id":"EnableTraceEx2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52468,"/size":364,"@id":"EtwpSendUmLogRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41564,"/size":157,"@id":"?ScCreateDispatchTableW@@YAKPEBU_SERVICE_TABLE_ENTRYW@@PEAPEAU_INTERNAL_DISPATCH_TABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82720,"/size":80,"@id":"?ScSvcctrlThreadA@@YAKPEAU_THREAD_STARTUP_PARMSA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":872,"@id":"EnableTraceEx2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82344,"/size":376,"@id":"EtwpSendUmLogRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16112,"/size":2912,"@id":"LocalConvertAclToString"}
