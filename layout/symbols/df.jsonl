@@ -1,5 +1,5 @@
-{"/rva":526488,"/size":0,"/vaddr":6442977432,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO@"}
-{"/rva":520992,"/size":0,"/vaddr":6442971936,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
+{"/rva":527080,"/size":0,"/vaddr":6442978024,"@id":"??_C@_15PFNANMCA@?$AAL?$AAO@"}
+{"/rva":521584,"/size":0,"/vaddr":6442972528,"@id":"??_C@_1CK@LMDPKLKD@?$AAN?$AAo?$AAt?$AA_?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA_?$AAM?$AAe?$AAm?$AAb@"}
 {"/rva":401872,"/size":76,"/vaddr":6442852816,"@id":"?_Buynode0@?$_List_alloc@$0A@U?$_List_base_types@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@PEAX@2@PEAU32@0@Z"}
 {"/rva":164300,"/size":0,"/vaddr":6442615244,"@id":"?allocate@?$_Wrap_alloc@U?$_Wrap_alloc@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@2@_K@Z"}
 {"/rva":410088,"/size":40,"/vaddr":6442861032,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXXZ"}
@@ -8,6 +8,6 @@
 {"/procedure_size":112,"/rva":53384,"/size":112,"/vaddr":6442504328,"@id":"NotifyEventSubscriber"}
 {"/procedure_size":116,"/rva":143976,"/size":116,"/vaddr":6442594920,"@id":"RtlStringCopyWorkerW"}
 {"/rva":660000,"/size":0,"/vaddr":6443110944,"@id":"__imp_BCryptOpenAlgorithmProvider"}
-{"/rva":510064,"/size":0,"/vaddr":6442961008,"@id":"__imp_CloseThreadpoolWork"}
+{"/rva":510648,"/size":0,"/vaddr":6442961592,"@id":"__imp_CloseThreadpoolWork"}
 {"/rva":171259,"/size":18,"/vaddr":6442622203,"@id":"__imp_load_RpcImpersonateClient"}
 {"/rva":171295,"/size":18,"/vaddr":6442622239,"@id":"__imp_load_RpcRevertToSelf"}

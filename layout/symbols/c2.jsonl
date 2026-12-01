@@ -4,7 +4,7 @@
 {"/rva":165604,"/size":288,"/vaddr":6442616548,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
 {"/procedure_size":34,"/rva":450235,"/size":34,"/vaddr":6442901179,"@id":"QueryLocalUserServiceName$filt$0"}
 {"/rva":125180,"/size":436,"/vaddr":6442576124,"@id":"SecpReferenceIdpCache"}
-{"/rva":575168,"/size":0,"/vaddr":6443026112,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
+{"/rva":576080,"/size":0,"/vaddr":6443027024,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
 {"/rva":659960,"/size":0,"/vaddr":6443110904,"@id":"__imp_BCryptGenRandom"}
 {"/rva":169064,"/size":40,"/vaddr":6442620008,"@id":"__raise_securityfailure"}
 {"/procedure_size":89,"/rva":153968,"/size":89,"/vaddr":6442604912,"@id":"`dynamic atexit destructor for 'EtwpGlobalBufferReferenceTable''"}

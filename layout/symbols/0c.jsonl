@@ -1,4 +1,4 @@
-{"/rva":533688,"/size":0,"/vaddr":6442984632,"@id":"??_C@_0DE@CJFIKLJI@RtlUnregisterFeatureConfigurati@"}
+{"/rva":534280,"/size":0,"/vaddr":6442985224,"@id":"??_C@_0DE@CJFIKLJI@RtlUnregisterFeatureConfigurati@"}
 {"/rva":27076,"/size":564,"/vaddr":6442478020,"@id":"?EtwpGetNextBuffer@@YAKPEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":345412,"/size":92,"/vaddr":6442796356,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
 {"/rva":148556,"/size":116,"/vaddr":6442599500,"@id":"?_Assign_rv@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX$$QEAV12@@Z"}
@@ -8,5 +8,5 @@
 {"/rva":318300,"/size":120,"/vaddr":6442769244,"@id":"REnumServiceGroupW"}
 {"/rva":128464,"/size":1620,"/vaddr":6442579408,"@id":"TraceQueryInformation"}
 {"/rva":660032,"/size":0,"/vaddr":6443110976,"@id":"__imp_EtwLogSysConfigRundown"}
-{"/rva":508816,"/size":0,"/vaddr":6442959760,"@id":"__imp_strnlen"}
+{"/rva":509400,"/size":0,"/vaddr":6442960344,"@id":"__imp_strnlen"}
 {"/rva":638048,"/size":0,"/vaddr":6443088992,"@id":"svcctl_handle"}
