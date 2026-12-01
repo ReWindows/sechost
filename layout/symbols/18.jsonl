@@ -1,10 +1,10 @@
-{"/rva":393572,"/size":0,"/vaddr":6442844516,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":124704,"/size":16,"/vaddr":6442575648,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":107184,"/size":144,"/vaddr":6442558128,"@id":"AuditQueryPerUserPolicy"}
-{"/rva":61108,"/size":316,"/vaddr":6442512052,"@id":"CredpConvertCredentials"}
-{"/rva":185688,"/size":452,"/vaddr":6442636632,"@id":"DecodeAttributeName"}
-{"/rva":284176,"/size":432,"/vaddr":6442735120,"@id":"LocalRpcBindingCreateWithSecurity"}
-{"/rva":60340,"/size":104,"/vaddr":6442511284,"@id":"LsapCreateNullTerminatedServerName"}
+{"/rva":393604,"/size":0,"/vaddr":6442844548,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@W4ExtendedExecutionForegroundResult@Foreground@ExtendedExecution@ApplicationModel@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":124720,"/size":16,"/vaddr":6442575664,"@id":"?QueryInterface@?$Vector@PEAUHSTRING__@@U?$DefaultEqualityPredicate@PEAUHSTRING__@@@Internal@Collections@Foundation@Windows@@U?$DefaultLifetimeTraits@PEAUHSTRING__@@@3456@U?$DefaultVectorOptions@PEAUHSTRING__@@@3456@@Internal@Collections@Foundation@Windows@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":107200,"/size":144,"/vaddr":6442558144,"@id":"AuditQueryPerUserPolicy"}
+{"/rva":61124,"/size":316,"/vaddr":6442512068,"@id":"CredpConvertCredentials"}
+{"/rva":185704,"/size":452,"/vaddr":6442636648,"@id":"DecodeAttributeName"}
+{"/rva":284192,"/size":432,"/vaddr":6442735136,"@id":"LocalRpcBindingCreateWithSecurity"}
+{"/rva":60356,"/size":104,"/vaddr":6442511300,"@id":"LsapCreateNullTerminatedServerName"}
 {"/rva":595756,"/size":0,"/vaddr":6443046700,"@id":"RootDomInited"}
 {"/rva":593976,"/size":0,"/vaddr":6443044920,"@id":"__hmod__ext_ms_win_eventing_rundown_l1_1_0_dll"}
 {"/rva":466576,"/size":0,"/vaddr":6442917520,"@id":"__imp__ultow_s"}

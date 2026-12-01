@@ -1,12 +1,12 @@
-{"/rva":94928,"/size":0,"/vaddr":6442545872,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@QEAAAEAW4OptionIds@@$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
+{"/rva":94944,"/size":0,"/vaddr":6442545888,"@id":"??A?$unordered_map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@U?$hash@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@U?$equal_to@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4OptionIds@@@std@@@2@@std@@QEAAAEAW4OptionIds@@$$QEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z"}
 {"/rva":517552,"/size":0,"/vaddr":6442968496,"@id":"??_C@_1CO@GMCGHMFJ@?$AAl?$AAp?$AAa?$AAc?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AAs?$AAM?$AAa?$AAn@"}
 {"/rva":519672,"/size":0,"/vaddr":6442970616,"@id":"??_C@_1CO@JBEJANPM@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAS?$AAe?$AAm?$AAa?$AAp@"}
 {"/rva":478368,"/size":0,"/vaddr":6442929312,"@id":"??_C@_1FI@IEHKMDDJ@?$AAd?$AAe?$AAp?$AAe?$AAn?$AAd?$AAe?$AAn?$AAt?$AAm?$AAo?$AAd?$AAu?$AAl?$AAe@"}
-{"/rva":365932,"/size":124,"/vaddr":6442816876,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
+{"/rva":365964,"/size":124,"/vaddr":6442816908,"@id":"?_Reserve@?$vector@_KV?$allocator@_K@std@@@std@@IEAAX_K@Z"}
 {"/rva":594640,"/size":0,"/vaddr":6443045584,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":107520,"/size":128,"/vaddr":6442558464,"@id":"AuditQuerySystemPolicy"}
-{"/procedure_size":78,"/rva":58016,"/size":78,"/vaddr":6442508960,"@id":"ScWaitServiceStateCallback"}
+{"/rva":107536,"/size":128,"/vaddr":6442558480,"@id":"AuditQuerySystemPolicy"}
+{"/procedure_size":78,"/rva":58032,"/size":78,"/vaddr":6442508976,"@id":"ScWaitServiceStateCallback"}
 {"/rva":533536,"/size":0,"/vaddr":6442984480,"@id":"_GUID_98b9acc1_4b56_532e_ac73_03d5291cca90"}
 {"/rva":466448,"/size":0,"/vaddr":6442917392,"@id":"__imp_UuidToStringW"}
-{"/rva":119241,"/size":0,"/vaddr":6442570185,"@id":"__tailMerge_userenv_dll"}
+{"/rva":119257,"/size":0,"/vaddr":6442570201,"@id":"__tailMerge_userenv_dll"}
 {"/rva":594448,"/size":0,"/vaddr":6443045392,"@id":"g_hkeyIdpRoot"}
