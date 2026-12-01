@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":323936,"/size":320,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339184,"/size":544,"@id":"EventAccessControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443858,"/size":34,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318968,"/size":21,"@id":"tlx::_UndoSolo<<lambda_2e7fb4f197e87187578723c2e158430c> >::~_UndoSolo<<lambda_2e7fb4f197e87187578723c2e158430c> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323252,"/size":320,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352168,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ProcessTraceZeroFillPartialReads@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339984,"/size":544,"@id":"EventAccessControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452258,"/size":34,"@id":"`ScNotifyServiceStatusChange'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317856,"/size":21,"@id":"tlx::_UndoSolo<<lambda_2e7fb4f197e87187578723c2e158430c> >::~_UndoSolo<<lambda_2e7fb4f197e87187578723c2e158430c> >"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":400184,"/size":76,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@1@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445528,"/size":34,"@id":"CredBackupCredentials$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207228,"/size":128,"@id":"GetCurrentProcessAppUserSID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59968,"/size":1408,"@id":"LocalpConvertStringSidToSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191464,"/size":88,"@id":"LsaLookupClientFreeTranslatedSids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192028,"/size":72,"@id":"LsaLookupClientInitializeReferencedDomains"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408584,"/size":76,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@1@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453928,"/size":34,"@id":"CredBackupCredentials$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206092,"/size":128,"@id":"GetCurrentProcessAppUserSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83344,"/size":1408,"@id":"LocalpConvertStringSidToSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190328,"/size":88,"@id":"LsaLookupClientFreeTranslatedSids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190892,"/size":72,"@id":"LsaLookupClientInitializeReferencedDomains"}

@@ -1,10 +1,11 @@
 {"/rva":5592,"/size":156,"/vaddr":6442456536,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33@Z"}
-{"/rva":520928,"/size":0,"/vaddr":6442971872,"@id":"??_C@_1CO@HMLGKNBE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAJ?$AAo?$AAb?$AAO?$AAb@"}
-{"/rva":564152,"/size":0,"/vaddr":6443015096,"@id":"??_C@_1CO@KFLIOHML@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAe?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo@"}
-{"/rva":415968,"/size":32,"/vaddr":6442866912,"@id":"?RaiseException@Details@WRL@Microsoft@@YAXJK@Z"}
-{"/rva":509432,"/size":0,"/vaddr":6442960376,"@id":"CKCLGuid"}
-{"/rva":149344,"/size":672,"/vaddr":6442600288,"@id":"CredUnmarshalCredentialW"}
-{"/rva":64200,"/size":1800,"/vaddr":6442515144,"@id":"LocalpGetStringForCondition"}
-{"/rva":635808,"/size":0,"/vaddr":6443086752,"@id":"__hmod__RPCRT4_dll"}
-{"/rva":505104,"/size":0,"/vaddr":6442956048,"@id":"__xc_a"}
-{"/procedure_size":21,"/rva":319024,"/size":21,"/vaddr":6442769968,"@id":"tlx::_UndoSolo<<lambda_ae199c4cbd516efe9fef4918c1262e31> >::~_UndoSolo<<lambda_ae199c4cbd516efe9fef4918c1262e31> >"}
+{"/rva":529312,"/size":0,"/vaddr":6442980256,"@id":"??_C@_1CO@HMLGKNBE@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAJ?$AAo?$AAb?$AAO?$AAb@"}
+{"/rva":572712,"/size":0,"/vaddr":6443023656,"@id":"??_C@_1CO@KFLIOHML@?$AAd?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAe?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo@"}
+{"/rva":424368,"/size":32,"/vaddr":6442875312,"@id":"?RaiseException@Details@WRL@Microsoft@@YAXJK@Z"}
+{"/rva":516480,"/size":0,"/vaddr":6442967424,"@id":"CKCLGuid"}
+{"/rva":146672,"/size":672,"/vaddr":6442597616,"@id":"CredUnmarshalCredentialW"}
+{"/rva":645496,"/size":0,"/vaddr":6443096440,"@id":"Feature_LocPerfVal__private_cppFeatureState"}
+{"/rva":87576,"/size":1800,"/vaddr":6442538520,"@id":"LocalpGetStringForCondition"}
+{"/rva":644000,"/size":0,"/vaddr":6443094944,"@id":"__hmod__RPCRT4_dll"}
+{"/rva":513448,"/size":0,"/vaddr":6442964392,"@id":"__xc_a"}
+{"/procedure_size":21,"/rva":317912,"/size":21,"/vaddr":6442768856,"@id":"tlx::_UndoSolo<<lambda_ae199c4cbd516efe9fef4918c1262e31> >::~_UndoSolo<<lambda_ae199c4cbd516efe9fef4918c1262e31> >"}

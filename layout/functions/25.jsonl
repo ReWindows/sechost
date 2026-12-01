@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":389872,"/size":100,"@id":"??0?$unordered_map@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@U?$hash@_K@2@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436496,"/size":64,"@id":"??_EXmlDocument@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438000,"/size":16,"@id":"?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198752,"/size":112,"@id":"ConvertStringSDToSDRootDomainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306960,"/size":112,"@id":"RegisterServiceCtrlHandlerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150240,"/size":32,"@id":"ReleaseIdentityProviderEnumContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177348,"/size":18,"@id":"__imp_load_BCryptFinishHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398272,"/size":100,"@id":"??0?$unordered_map@_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@U?$hash@_K@2@U?$equal_to@_K@2@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444896,"/size":64,"@id":"??_EXmlDocument@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352028,"/size":140,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446400,"/size":16,"@id":"?getType@XmlProcInst@@UEAA?AW4_XML_TYPE@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197616,"/size":112,"@id":"ConvertStringSDToSDRootDomainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305824,"/size":112,"@id":"RegisterServiceCtrlHandlerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147568,"/size":32,"@id":"ReleaseIdentityProviderEnumContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176212,"/size":18,"@id":"__imp_load_BCryptFinishHash"}
