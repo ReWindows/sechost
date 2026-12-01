@@ -1,5 +1,5 @@
 {"/rva":305088,"/size":0,"/vaddr":6442756032,"@id":"DpcGuid"}
-{"/procedure_size":28,"/rva":193794,"/size":28,"/vaddr":6442644738,"@id":"LsaICLookupSidsWithCreds$filt$0"}
+{"/procedure_size":28,"/rva":193698,"/size":28,"/vaddr":6442644642,"@id":"LsaICLookupSidsWithCreds$filt$0"}
 {"/rva":4576,"/size":112,"/vaddr":6442455520,"@id":"LsaLookupNames2"}
-{"/procedure_size":28,"/rva":107910,"/size":28,"/vaddr":6442558854,"@id":"LsaSetInformationPolicy$filt$0"}
-{"/rva":330264,"/size":0,"/vaddr":6442781208,"@id":"ext-ms-win-security-chambers-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":28,"/rva":107926,"/size":28,"/vaddr":6442558870,"@id":"LsaSetInformationPolicy$filt$0"}
+{"/rva":330256,"/size":0,"/vaddr":6442781200,"@id":"ext-ms-win-security-chambers-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,5 +1,5 @@
-{"/rva":201680,"/size":214,"/vaddr":6442652624,"@id":"AuditpQueryGlobalSacl"}
-{"/rva":52896,"/size":184,"/vaddr":6442503840,"@id":"EtwpCalculateCurrentTime"}
-{"/rva":41592,"/size":32,"/vaddr":6442492536,"@id":"EtwpCheckFlagExtensions"}
-{"/procedure_size":255,"/rva":70656,"/size":255,"/vaddr":6442521600,"@id":"ScNotifyServiceStatusChangeCallback"}
+{"/rva":201088,"/size":214,"/vaddr":6442652032,"@id":"AuditpQueryGlobalSacl"}
+{"/rva":52928,"/size":184,"/vaddr":6442503872,"@id":"EtwpCalculateCurrentTime"}
+{"/rva":41624,"/size":32,"/vaddr":6442492568,"@id":"EtwpCheckFlagExtensions"}
+{"/procedure_size":255,"/rva":70672,"/size":255,"/vaddr":6442521616,"@id":"ScNotifyServiceStatusChangeCallback"}
 {"/rva":336612,"/size":0,"/vaddr":6442787556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}

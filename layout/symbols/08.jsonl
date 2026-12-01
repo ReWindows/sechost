@@ -1,5 +1,5 @@
-{"/procedure_size":34,"/rva":110425,"/size":34,"/vaddr":6442561369,"@id":"ChangeServiceConfigW$filt$0"}
-{"/rva":174140,"/size":132,"/vaddr":6442625084,"@id":"EtwpGetCallbackRoutine"}
-{"/rva":156564,"/size":284,"/vaddr":6442607508,"@id":"GetValueType"}
-{"/procedure_size":54,"/rva":110872,"/size":54,"/vaddr":6442561816,"@id":"TraceQueryInformation$fin$0"}
+{"/procedure_size":34,"/rva":110441,"/size":34,"/vaddr":6442561385,"@id":"ChangeServiceConfigW$filt$0"}
+{"/rva":174044,"/size":132,"/vaddr":6442624988,"@id":"EtwpGetCallbackRoutine"}
+{"/rva":156468,"/size":284,"/vaddr":6442607412,"@id":"GetValueType"}
+{"/procedure_size":54,"/rva":110888,"/size":54,"/vaddr":6442561832,"@id":"TraceQueryInformation$fin$0"}
 {"/rva":219016,"/size":0,"/vaddr":6442669960,"@id":"__imp_RtlSetGroupSecurityDescriptor"}

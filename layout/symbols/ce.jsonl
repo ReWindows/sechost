@@ -1,9 +1,9 @@
 {"/rva":307356,"/size":0,"/vaddr":6442758300,"@id":"??_C@_15IOAPDDI@?$AAT?$AAL?$AA?$AA@"}
 {"/rva":227992,"/size":0,"/vaddr":6442678936,"@id":"??_C@_1CA@NDPDKCGP@?$AAC?$AAh?$AAa?$AAi?$AAn?$AAi?$AAn?$AAg?$AAM?$AAo?$AAd?$AAe?$AAC?$AAB?$AAC?$AA?$AA@"}
-{"/rva":189308,"/size":148,"/vaddr":6442640252,"@id":"EtwpLogSystemCodeIntegrityInfo"}
-{"/rva":193840,"/size":12,"/vaddr":6442644784,"@id":"LsaLookupSids2"}
+{"/rva":189212,"/size":148,"/vaddr":6442640156,"@id":"EtwpLogSystemCodeIntegrityInfo"}
+{"/rva":193744,"/size":12,"/vaddr":6442644688,"@id":"LsaLookupSids2"}
 {"/rva":227792,"/size":0,"/vaddr":6442678736,"@id":"NullGuid"}
-{"/rva":17280,"/size":24,"/vaddr":6442468224,"@id":"RtlULongAdd"}
+{"/rva":17312,"/size":24,"/vaddr":6442468256,"@id":"RtlULongAdd"}
 {"/rva":217720,"/size":0,"/vaddr":6442668664,"@id":"__imp_GetFileAttributesExW"}
 {"/rva":217256,"/size":0,"/vaddr":6442668200,"@id":"__imp_RpcRevertToSelf"}
 {"/rva":219472,"/size":0,"/vaddr":6442670416,"@id":"__imp_RtlInterlockedClearBitRun"}
