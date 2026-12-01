@@ -173,6 +173,9 @@ pub struct SP_unsigned_short__class_SP_MEM_unsigned_short { _opaque: [u8; 0] }
 pub struct TRACELOG_CONTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct WARBIRD_DELAY_LOAD { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Windows_Foundation { _opaque: [u8; 0] }
 
 #[repr(C)]

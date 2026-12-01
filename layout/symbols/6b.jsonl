@@ -1,6 +1,6 @@
-{"/rva":478656,"/size":0,"/vaddr":6442929600,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
-{"/rva":474404,"/size":0,"/vaddr":6442925348,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
-{"/rva":473728,"/size":0,"/vaddr":6442924672,"@id":"??_C@_1EC@GGFNFADD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAS?$AAv?$AAc?$AAc?$AAt?$AAr?$AAl?$AAS@"}
+{"/rva":479456,"/size":0,"/vaddr":6442930400,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
+{"/rva":475204,"/size":0,"/vaddr":6442926148,"@id":"??_C@_15INEIOLJO@?$AAX?$AAA@"}
+{"/rva":474528,"/size":0,"/vaddr":6442925472,"@id":"??_C@_1EC@GGFNFADD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AA?2?$AAS?$AAv?$AAc?$AAc?$AAt?$AAr?$AAl?$AAS@"}
 {"/rva":45544,"/size":0,"/vaddr":6442496488,"@id":"?EtwpGenerateLogHeaderForRealtime@@YAKPEAGPEAU_TRACE_LOGFILE_HEADER@@PEAK@Z"}
 {"/rva":319196,"/size":136,"/vaddr":6442770140,"@id":"?StringCbPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":305984,"/size":60,"/vaddr":6442756928,"@id":"?_InitBuckets@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAAXXZ"}
@@ -11,7 +11,7 @@
 {"/procedure_size":125,"/rva":40136,"/size":125,"/vaddr":6442491080,"@id":"StringCchCopyW"}
 {"/rva":591344,"/size":0,"/vaddr":6443042288,"@id":"WellKnownSidPrefixes"}
 {"/rva":117808,"/size":68,"/vaddr":6442568752,"@id":"_DllMainCRTStartup"}
-{"/rva":563304,"/size":0,"/vaddr":6443014248,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":564136,"/size":0,"/vaddr":6443015080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":465416,"/size":0,"/vaddr":6442916360,"@id":"__imp_IsWow64Process2"}
 {"/rva":54864,"/size":96,"/vaddr":6442505808,"@id":"_tlgEnableCallback"}
 {"/rva":283024,"/size":56,"/vaddr":6442733968,"@id":"wil_details_GetNtDllModuleHandle"}

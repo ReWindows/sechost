@@ -5,7 +5,7 @@
 {"/rva":95968,"/size":0,"/vaddr":6442546912,"@id":"?_Copy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_K0@Z"}
 {"/procedure_size":34,"/rva":292936,"/size":34,"/vaddr":6442743880,"@id":"QueryLocalUserServiceName$filt$0"}
 {"/rva":51672,"/size":408,"/vaddr":6442502616,"@id":"SecpReferenceIdpCache"}
-{"/rva":528896,"/size":0,"/vaddr":6442979840,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
+{"/rva":529712,"/size":0,"/vaddr":6442980656,"@id":"_GUID_94ea2b94_e9cc_49e0_c0ff_ee64ca8f5b90"}
 {"/rva":116804,"/size":44,"/vaddr":6442567748,"@id":"__raise_securityfailure"}
 {"/rva":590576,"/size":0,"/vaddr":6443041520,"@id":"gbDomainSidCached"}
 {"/procedure_size":248,"/rva":95712,"/size":248,"/vaddr":6442546656,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >"}

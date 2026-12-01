@@ -1,5 +1,5 @@
-{"/rva":512540,"/size":0,"/vaddr":6442963484,"@id":"??_C@_15BCCPBLBP@?$AAT?$AAP@"}
-{"/rva":512288,"/size":0,"/vaddr":6442963232,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT@"}
+{"/rva":513356,"/size":0,"/vaddr":6442964300,"@id":"??_C@_15BCCPBLBP@?$AAT?$AAP@"}
+{"/rva":513104,"/size":0,"/vaddr":6442964048,"@id":"??_C@_15JOJLIOND@?$AAD?$AAT@"}
 {"/rva":305304,"/size":88,"/vaddr":6442756248,"@id":"?EtwpLookupTracelogContext@@YAPEAU_TRACELOG_CONTEXT@@_K@Z"}
 {"/rva":26832,"/size":0,"/vaddr":6442477776,"@id":"?I_ScOpenServiceStatusHandle@@YAPEAUSC_HANDLE__@@PEAU1@PEAG_K@Z"}
 {"/rva":398588,"/size":92,"/vaddr":6442849532,"@id":"?LogAppContainerCreationFailure@TelemetryHelper@IsolationApi@@SAXJ@Z"}
@@ -9,4 +9,4 @@
 {"/rva":180996,"/size":680,"/vaddr":6442631940,"@id":"RtlDeleteElementGenericTable2"}
 {"/procedure_size":206,"/rva":378044,"/size":206,"/vaddr":6442828988,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ *>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ *> >,XWinRT::IntVersionTag>::Do<<lambda_638ec6f2f4d459186b103734064e4f8e>,<lambda_733c2e4cfdf718b1cf39189056f9595e> >"}
 {"/rva":466400,"/size":0,"/vaddr":6442917344,"@id":"__imp_RtlInitializeBitMap"}
-{"/rva":477712,"/size":0,"/vaddr":6442928656,"@id":"__sz_api_ms_win_core_winrt_l1_1_0_dll"}
+{"/rva":478512,"/size":0,"/vaddr":6442929456,"@id":"__sz_api_ms_win_core_winrt_l1_1_0_dll"}
