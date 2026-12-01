@@ -1,7 +1,7 @@
-{"/rva":540576,"/size":0,"/vaddr":6442991520,"@id":"??_C@_19DHKNKHAD@?$AAT?$AAe?$AAx?$AAt?$AA?$AA@"}
+{"/rva":544496,"/size":0,"/vaddr":6442995440,"@id":"??_C@_19DHKNKHAD@?$AAT?$AAe?$AAx?$AAt?$AA?$AA@"}
 {"/rva":65808,"/size":24,"/vaddr":6442516752,"@id":"?ETL_VER_LESS_THAN_1_3@@YAEPEAU_EVENT_TRACE_LOGFILEW@@@Z"}
-{"/rva":419420,"/size":68,"/vaddr":6442870364,"@id":"?IsValidChar@@YAHG@Z"}
-{"/rva":359856,"/size":428,"/vaddr":6442810800,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
-{"/procedure_size":28,"/rva":135484,"/size":28,"/vaddr":6442586428,"@id":"LsaQueryInformationPolicy$filt$0"}
-{"/rva":481984,"/size":0,"/vaddr":6442932928,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
+{"/rva":419724,"/size":68,"/vaddr":6442870668,"@id":"?IsValidChar@@YAHG@Z"}
+{"/rva":360160,"/size":428,"/vaddr":6442811104,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
+{"/procedure_size":28,"/rva":135802,"/size":28,"/vaddr":6442586746,"@id":"LsaQueryInformationPolicy$filt$0"}
+{"/rva":484560,"/size":0,"/vaddr":6442935504,"@id":"__imp_RtlGetDaclSecurityDescriptor"}
 {"/procedure_size":71,"/rva":4208,"/size":71,"/vaddr":6442455152,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

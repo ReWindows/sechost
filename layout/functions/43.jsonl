@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":83648,"/size":128,"@id":"?EtwpFreeTraceContextWithLock@@YAXPEAU_TRACELOG_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65732,"/size":23,"@id":"?EtwpGetEventSequence@@YAEPEAU_TRACELOG_CONTEXT@@PEAU_ETW_EVENT_INFO@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355768,"/size":248,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379108,"/size":96,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344349,"/size":28,"@id":"AuditQuerySecurity$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356072,"/size":248,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379412,"/size":96,"@id":"?clear@?$list@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@V?$allocator@U?$pair@$$CB_KV?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@@std@@@2@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344653,"/size":28,"@id":"AuditQuerySecurity$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10432,"/size":284,"@id":"ConvertSidToStringSidW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135224,"/size":28,"@id":"CredEnumerateW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118656,"/size":312,"@id":"CredpConvertOneCredentialSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135542,"/size":28,"@id":"CredEnumerateW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118816,"/size":312,"@id":"CredpConvertOneCredentialSize"}
