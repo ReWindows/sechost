@@ -1,13 +1,13 @@
-{"/rva":401104,"/size":0,"/vaddr":6442852048,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
-{"/rva":133152,"/size":0,"/vaddr":6442584096,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":352828,"/size":40,"/vaddr":6442803772,"@id":"?Reset@?$SH@PEAXVSH_HANDLE@@@@QEAAXXZ"}
-{"/rva":377500,"/size":84,"/vaddr":6442828444,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
-{"/rva":429392,"/size":68,"/vaddr":6442880336,"@id":"?deleteList@XmlListNode@@QEAAXXZ"}
+{"/rva":401120,"/size":0,"/vaddr":6442852064,"@id":"??_EFTMEventDelegate@?1???$WaitForCompletion@U?$IAsyncOperationCompletedHandler@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@U?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@23@@@YAJPEAU?$IAsyncOperation@PEAVRestrictedAppContainer@Core@ApplicationModel@Windows@@@Foundation@Windows@@W4tagCOWAIT_FLAGS@@PEAX@Z@EEAAPEAXI@Z"}
+{"/rva":133232,"/size":0,"/vaddr":6442584176,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IVectorView@PEAUHSTRING__@@@Collections@Foundation@Windows@@U?$IIterable@PEAUHSTRING__@@@567@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":352844,"/size":40,"/vaddr":6442803788,"@id":"?Reset@?$SH@PEAXVSH_HANDLE@@@@QEAAXXZ"}
+{"/rva":377516,"/size":84,"/vaddr":6442828460,"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@IEAAXXZ"}
+{"/rva":429408,"/size":68,"/vaddr":6442880352,"@id":"?deleteList@XmlListNode@@QEAAXXZ"}
 {"/rva":611032,"/size":0,"/vaddr":6443061976,"@id":"?g_wil_details_pfnRtlSubscribeWnfStateChangeNotification@@3P6AJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@ZEA"}
-{"/rva":186628,"/size":516,"/vaddr":6442637572,"@id":"GtbpDeleteFromSubTree"}
-{"/rva":111008,"/size":128,"/vaddr":6442561952,"@id":"LsaClose"}
-{"/procedure_size":183,"/rva":395280,"/size":183,"/vaddr":6442846224,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_64545435d07db0a0d6bc5959ef40a139>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}
-{"/rva":575912,"/size":0,"/vaddr":6443026856,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
-{"/rva":485168,"/size":0,"/vaddr":6442936112,"@id":"__imp_RtlLookupFunctionEntry"}
+{"/rva":186644,"/size":516,"/vaddr":6442637588,"@id":"GtbpDeleteFromSubTree"}
+{"/rva":111088,"/size":128,"/vaddr":6442562032,"@id":"LsaClose"}
+{"/procedure_size":183,"/rva":395296,"/size":183,"/vaddr":6442846240,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_64545435d07db0a0d6bc5959ef40a139>,<lambda_211b860ae9b8bd7eab4096e517a40138> >"}
+{"/rva":576176,"/size":0,"/vaddr":6443027120,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_0_dll"}
+{"/rva":485424,"/size":0,"/vaddr":6442936368,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":612400,"/size":0,"/vaddr":6443063344,"@id":"g_wil_details_recordFeatureUsage"}
 {"/procedure_size":263,"/rva":38940,"/size":263,"/vaddr":6442489884,"@id":"wil::details_abi::RawUsageIndex::SetBuffer"}

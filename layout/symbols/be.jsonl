@@ -1,8 +1,8 @@
-{"/rva":487648,"/size":0,"/vaddr":6442938592,"@id":"??_C@_1BG@ILPAMDME@?$AA?$EA?$AAR?$AAE?$AAS?$AAO?$AAU?$AAR?$AAC?$AAE?$AA?4?$AA?$AA@"}
-{"/rva":131604,"/size":0,"/vaddr":6442582548,"@id":"?MemoryAlloc@@YAPEAX_K@Z"}
+{"/rva":487904,"/size":0,"/vaddr":6442938848,"@id":"??_C@_1BG@ILPAMDME@?$AA?$EA?$AAR?$AAE?$AAS?$AAO?$AAU?$AAR?$AAC?$AAE?$AA?4?$AA?$AA@"}
+{"/rva":131684,"/size":0,"/vaddr":6442582628,"@id":"?MemoryAlloc@@YAPEAX_K@Z"}
 {"/rva":611780,"/size":0,"/vaddr":6443062724,"@id":"?machineStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@@Z@4Twil_details_FeaturePropertyCache@@A"}
-{"/procedure_size":28,"/rva":340651,"/size":28,"/vaddr":6442791595,"@id":"LsaRetrievePrivateData_Old$filt$0"}
-{"/rva":341416,"/size":271,"/vaddr":6442792360,"@id":"LsaStorePrivateData_Old"}
-{"/rva":427356,"/size":196,"/vaddr":6442878300,"@id":"XmlDocumentFromString"}
-{"/procedure_size":28,"/rva":134701,"/size":28,"/vaddr":6442585645,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}
+{"/procedure_size":28,"/rva":340667,"/size":28,"/vaddr":6442791611,"@id":"LsaRetrievePrivateData_Old$filt$0"}
+{"/rva":341432,"/size":271,"/vaddr":6442792376,"@id":"LsaStorePrivateData_Old"}
+{"/rva":427372,"/size":196,"/vaddr":6442878316,"@id":"XmlDocumentFromString"}
+{"/procedure_size":28,"/rva":134781,"/size":28,"/vaddr":6442585725,"@id":"`I_ScOpenServiceStatusHandle'::`1'::filt$0"}
 {"/procedure_size":23,"/rva":50836,"/size":23,"/vaddr":6442501780,"@id":"wil::details::ReleaseMutex"}

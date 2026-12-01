@@ -1,8 +1,8 @@
-{"/rva":496336,"/size":0,"/vaddr":6442947280,"@id":"??_C@_1GA@HDKOBHDM@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":413360,"/size":96,"/vaddr":6442864304,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
-{"/rva":121120,"/size":476,"/vaddr":6442572064,"@id":"CredpEncodeSecretEx"}
+{"/rva":496592,"/size":0,"/vaddr":6442947536,"@id":"??_C@_1GA@HDKOBHDM@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
+{"/rva":413376,"/size":96,"/vaddr":6442864320,"@id":"?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z"}
+{"/rva":121200,"/size":476,"/vaddr":6442572144,"@id":"CredpEncodeSecretEx"}
 {"/procedure_size":105,"/rva":59756,"/size":105,"/vaddr":6442510700,"@id":"EtwpFreeBuffer"}
 {"/rva":599752,"/size":0,"/vaddr":6443050696,"@id":"SddlSidLookupCritical"}
-{"/procedure_size":181,"/rva":395668,"/size":181,"/vaddr":6442846612,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_b3918e991161c8caa0299c7fe5f8102e>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}
-{"/rva":487620,"/size":0,"/vaddr":6442938564,"@id":"__guard_iat_table"}
-{"/rva":131294,"/size":18,"/vaddr":6442582238,"@id":"__imp_load_SystemFunction005"}
+{"/procedure_size":181,"/rva":395684,"/size":181,"/vaddr":6442846628,"@id":"XWinRT::detail::InvalidationChecker<Windows::Foundation::Collections::Internal::Vector<HSTRING__ * __ptr64,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<HSTRING__ * __ptr64>,Windows::Foundation::Collections::Internal::DefaultVectorOptions<HSTRING__ * __ptr64> >,XWinRT::IntVersionTag>::Do<<lambda_b3918e991161c8caa0299c7fe5f8102e>,<lambda_3f145d7acd662f9a1ca8f3a7d9b943e4> >"}
+{"/rva":487876,"/size":0,"/vaddr":6442938820,"@id":"__guard_iat_table"}
+{"/rva":131374,"/size":18,"/vaddr":6442582318,"@id":"__imp_load_SystemFunction005"}
