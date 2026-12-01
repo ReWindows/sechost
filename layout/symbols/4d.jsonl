@@ -1,7 +1,8 @@
 {"/rva":447096,"/size":0,"/vaddr":6442898040,"@id":"??_7XmlNodeSet@@6B@"}
-{"/rva":352984,"/size":192,"/vaddr":6442803928,"@id":"?AddOptionAuditOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
+{"/rva":355000,"/size":192,"/vaddr":6442805944,"@id":"?AddOptionAuditOnly@MitigationOptions@@QEAA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N_K@Z"}
 {"/rva":574016,"/size":0,"/vaddr":6443024960,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
-{"/procedure_size":28,"/rva":115910,"/size":28,"/vaddr":6442566854,"@id":"LsaICLookupNames$filt$0"}
+{"/procedure_size":28,"/rva":118246,"/size":28,"/vaddr":6442569190,"@id":"LsaICLookupNames$filt$0"}
+{"/rva":498056,"/size":0,"/vaddr":6442949000,"@id":"__WIL_WNF_WIL_MACHINE_FEATURE_STORE_MODIFIED"}
 {"/rva":448856,"/size":0,"/vaddr":6442899800,"@id":"__imp_CreateMutexExW"}
 {"/rva":448680,"/size":0,"/vaddr":6442899624,"@id":"__imp_RtlCompareMemory"}
 {"/rva":449608,"/size":0,"/vaddr":6442900552,"@id":"__imp_RtlCopySecurityDescriptor"}
