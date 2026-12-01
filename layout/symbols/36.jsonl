@@ -1,8 +1,8 @@
-{"/rva":418416,"/size":0,"/vaddr":6442869360,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
-{"/rva":435068,"/size":44,"/vaddr":6442886012,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
-{"/rva":382396,"/size":1664,"/vaddr":6442833340,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
-{"/rva":331644,"/size":248,"/vaddr":6442782588,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
-{"/rva":317068,"/size":164,"/vaddr":6442768012,"@id":"?_InsertAt@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_InsertPosResult@12@PEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
-{"/rva":175504,"/size":128,"/vaddr":6442626448,"@id":"ConvertSDToStringSDRootDomainW"}
-{"/procedure_size":233,"/rva":31296,"/size":233,"/vaddr":6442482240,"@id":"EtwpStartLogger"}
-{"/rva":551760,"/size":0,"/vaddr":6443002704,"@id":"_TraceLoggingMetadata"}
+{"/rva":422640,"/size":0,"/vaddr":6442873584,"@id":"?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IIterator@PEAUHSTRING__@@@Collections@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z"}
+{"/rva":439292,"/size":44,"/vaddr":6442890236,"@id":"?IsValidFirstIdChar@@YAHG@Z"}
+{"/rva":386620,"/size":1664,"/vaddr":6442837564,"@id":"?ParseIsolationConfigOptionElement@@YAHPEAVXmlNode@@PEAVMitigationOptions@@@Z"}
+{"/rva":335144,"/size":248,"/vaddr":6442786088,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/rva":320092,"/size":164,"/vaddr":6442771036,"@id":"?_InsertAt@?$_HashTable@U_GUID@@U?$pair@$$CBU_GUID@@U1@@utl@@UEtwpGuidHash@@U?$equal_to@U_GUID@@@3@V?$allocator@U?$pair@$$CBU_GUID@@U1@@utl@@@3@$0A@@utl@@AEAA?AV?$_DlistIt@U?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@utl@@U?$pair@$$CBU_GUID@@U1@@2@@2@AEBU_InsertPosResult@12@PEAU?$_HashNode@U?$pair@$$CBU_GUID@@U1@@utl@@@2@@Z"}
+{"/rva":178528,"/size":128,"/vaddr":6442629472,"@id":"ConvertSDToStringSDRootDomainW"}
+{"/procedure_size":233,"/rva":31440,"/size":233,"/vaddr":6442482384,"@id":"EtwpStartLogger"}
+{"/rva":556216,"/size":0,"/vaddr":6443007160,"@id":"_TraceLoggingMetadata"}
