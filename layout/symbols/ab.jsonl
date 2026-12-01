@@ -4,6 +4,6 @@
 {"/rva":187724,"/size":160,"/vaddr":6442638668,"@id":"LsaLookupClientInvalidateNamesByEntry"}
 {"/rva":146736,"/size":208,"/vaddr":6442597680,"@id":"LsaLookupUserAccountType"}
 {"/rva":659952,"/size":0,"/vaddr":6443110896,"@id":"__imp_BCryptCloseAlgorithmProvider"}
-{"/rva":511352,"/size":0,"/vaddr":6442962296,"@id":"__imp_RtlCreateAcl"}
-{"/rva":510824,"/size":0,"/vaddr":6442961768,"@id":"__imp_SetSecurityDescriptorDacl"}
-{"/rva":510152,"/size":0,"/vaddr":6442961096,"@id":"__imp_TlsSetValue"}
+{"/rva":511512,"/size":0,"/vaddr":6442962456,"@id":"__imp_RtlCreateAcl"}
+{"/rva":510984,"/size":0,"/vaddr":6442961928,"@id":"__imp_SetSecurityDescriptorDacl"}
+{"/rva":510312,"/size":0,"/vaddr":6442961256,"@id":"__imp_TlsSetValue"}

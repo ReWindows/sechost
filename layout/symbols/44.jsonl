@@ -1,9 +1,9 @@
 {"/rva":7372,"/size":204,"/vaddr":6442458316,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapSz@G@@@Z"}
-{"/rva":527696,"/size":0,"/vaddr":6442978640,"@id":"??_C@_1CG@KNKKKOAB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAE?$AAv?$AAe?$AAn?$AAt@"}
+{"/rva":527888,"/size":0,"/vaddr":6442978832,"@id":"??_C@_1CG@KNKKKOAB@?$AA?$CF?$AA5?$AAC?$AA?$CF?$AA5?$AAC?$AA?4?$AA?$CF?$AA5?$AAC?$AAE?$AAv?$AAe?$AAn?$AAt@"}
 {"/rva":51184,"/size":708,"/vaddr":6442502128,"@id":"?EtwpCheckForEnoughFreeSpace@@YAKPEBGKKKK@Z"}
 {"/rva":22512,"/size":444,"/vaddr":6442473456,"@id":"?EtwpHeapPush@@YAXPEAU_TRACE_STREAM_HEAP@@PEAU_TRACE_STREAM_CONTEXT@@@Z"}
 {"/rva":29184,"/size":368,"/vaddr":6442480128,"@id":"?EtwpInsertBuffer@@YAXPEAU_TRACELOG_CONTEXT@@PEAU_TRACE_BUFFER_LIST_ENTRY@@@Z"}
 {"/rva":382192,"/size":0,"/vaddr":6442833136,"@id":"?getName@XmlNode@@UEAAPEBGXZ"}
-{"/rva":511376,"/size":0,"/vaddr":6442962320,"@id":"__imp_NtOpenKey"}
-{"/rva":511464,"/size":0,"/vaddr":6442962408,"@id":"__imp_NtSetInformationThread"}
-{"/rva":522656,"/size":0,"/vaddr":6442973600,"@id":"__sz_USERENV_dll"}
+{"/rva":511536,"/size":0,"/vaddr":6442962480,"@id":"__imp_NtOpenKey"}
+{"/rva":511624,"/size":0,"/vaddr":6442962568,"@id":"__imp_NtSetInformationThread"}
+{"/rva":522816,"/size":0,"/vaddr":6442973760,"@id":"__sz_USERENV_dll"}

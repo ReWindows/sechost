@@ -5,6 +5,6 @@
 {"/rva":138660,"/size":140,"/vaddr":6442589604,"@id":"LsapCreateNullTerminatedServerName"}
 {"/rva":640588,"/size":0,"/vaddr":6443091532,"@id":"RootDomInited"}
 {"/rva":639600,"/size":0,"/vaddr":6443090544,"@id":"__hmod__ext_ms_win_eventing_rundown_l1_1_0_dll"}
-{"/rva":511600,"/size":0,"/vaddr":6442962544,"@id":"__imp_NtQueryLicenseValue"}
-{"/rva":509608,"/size":0,"/vaddr":6442960552,"@id":"__imp__ultow_s"}
+{"/rva":511760,"/size":0,"/vaddr":6442962704,"@id":"__imp_NtQueryLicenseValue"}
+{"/rva":509768,"/size":0,"/vaddr":6442960712,"@id":"__imp__ultow_s"}
 {"/rva":641152,"/size":0,"/vaddr":6443092096,"@id":"gDnsDomainSidLookup"}

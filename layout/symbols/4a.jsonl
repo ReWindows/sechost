@@ -1,6 +1,6 @@
 {"/rva":406644,"/size":76,"/vaddr":6442857588,"@id":"??$insert@V?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@std@@@?$_Hash@V?$_Umap_traits@_KEV?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KE@std@@@2@$0A@@std@@@std@@QEAAXV?$_List_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KE@std@@@std@@@std@@@1@0@Z"}
-{"/rva":534000,"/size":0,"/vaddr":6442984944,"@id":"??_C@_1CG@MNIOEOCG@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAI@"}
-{"/rva":571504,"/size":0,"/vaddr":6443022448,"@id":"??_C@_1CI@BGMIMNEG@?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi@"}
+{"/rva":534192,"/size":0,"/vaddr":6442985136,"@id":"??_C@_1CG@MNIOEOCG@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAI@"}
+{"/rva":571680,"/size":0,"/vaddr":6443022624,"@id":"??_C@_1CI@BGMIMNEG@?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AAa?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs?$AAf?$AAi@"}
 {"/rva":628776,"/size":0,"/vaddr":6443079720,"@id":"?EtwpTraceHandleList@@3U_LIST_ENTRY@@A"}
 {"/procedure_size":34,"/rva":451151,"/size":34,"/vaddr":6442902095,"@id":"CredBackupCredentials$filt$0"}
 {"/rva":202908,"/size":128,"/vaddr":6442653852,"@id":"GetCurrentProcessAppUserSID"}
@@ -8,6 +8,6 @@
 {"/rva":186240,"/size":96,"/vaddr":6442637184,"@id":"LsaLookupClientFreeTranslatedSids"}
 {"/rva":186812,"/size":72,"/vaddr":6442637756,"@id":"LsaLookupClientInitializeReferencedDomains"}
 {"/rva":136960,"/size":0,"/vaddr":6442587904,"@id":"PLSA_LOOKPR_SERVER_NAME_unbind"}
-{"/rva":509896,"/size":0,"/vaddr":6442960840,"@id":"__imp_LocalAlloc"}
+{"/rva":510056,"/size":0,"/vaddr":6442961000,"@id":"__imp_LocalAlloc"}
 {"/rva":659560,"/size":0,"/vaddr":6443110504,"@id":"__imp_RpcServerRegisterIf3"}
-{"/rva":509544,"/size":0,"/vaddr":6442960488,"@id":"__imp__wcstoi64"}
+{"/rva":509704,"/size":0,"/vaddr":6442960648,"@id":"__imp__wcstoi64"}
