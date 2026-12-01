@@ -1,9 +1,8 @@
-{"/rva":394080,"/size":160,"/vaddr":6442845024,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
-{"/rva":104508,"/size":0,"/vaddr":6442555452,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/rva":113344,"/size":0,"/vaddr":6442564288,"@id":"?OffsetRect@WARBIRD_DELAY_LOAD@@YAHPEAUtagRECT@@HH@Z"}
+{"/rva":394384,"/size":160,"/vaddr":6442845328,"@id":"??$ActivateInstance@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Foundation@Windows@@YAJPEAUHSTRING__@@V?$ComPtrRef@V?$ComPtr@UIExtendedExecutionForegroundSession@Foreground@ExtendedExecution@ApplicationModel@Windows@@@WRL@Microsoft@@@Details@WRL@Microsoft@@@Z"}
+{"/rva":105468,"/size":0,"/vaddr":6442556412,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":36612,"/size":96,"/vaddr":6442487556,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":425772,"/size":424,"/vaddr":6442876716,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
-{"/rva":326160,"/size":1568,"/vaddr":6442777104,"@id":"ControlTraceA"}
-{"/rva":350224,"/size":227,"/vaddr":6442801168,"@id":"CredWriteDomainCredentialsA"}
-{"/rva":480032,"/size":0,"/vaddr":6442930976,"@id":"__imp_I_RpcMapWin32Status"}
-{"/rva":482112,"/size":0,"/vaddr":6442933056,"@id":"__imp_RtlCheckTokenMembershipEx"}
+{"/rva":426076,"/size":424,"/vaddr":6442877020,"@id":"?parsePassive@XmlText@@SAHPEAVXmlInputBuffer@@PEAVXmlParserState@@@Z"}
+{"/rva":326464,"/size":1568,"/vaddr":6442777408,"@id":"ControlTraceA"}
+{"/rva":350528,"/size":227,"/vaddr":6442801472,"@id":"CredWriteDomainCredentialsA"}
+{"/rva":482608,"/size":0,"/vaddr":6442933552,"@id":"__imp_I_RpcMapWin32Status"}
+{"/rva":484688,"/size":0,"/vaddr":6442935632,"@id":"__imp_RtlCheckTokenMembershipEx"}

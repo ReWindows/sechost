@@ -1,8 +1,8 @@
-{"/rva":527848,"/size":0,"/vaddr":6442978792,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX?$AA?$AA@"}
+{"/rva":531768,"/size":0,"/vaddr":6442982712,"@id":"??_C@_15JJIFJAGA@?$AAF?$AAX?$AA?$AA@"}
 {"/rva":82016,"/size":0,"/vaddr":6442532960,"@id":"?EtwpCopyLogfileInfo@@YAKPEAU_TRACELOG_CONTEXT@@PEAU_EVENT_TRACE_LOGFILEW@@@Z"}
-{"/rva":595888,"/size":0,"/vaddr":6443046832,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":130202,"/size":12,"/vaddr":6442581146,"@id":"GetLastError"}
-{"/rva":108592,"/size":48,"/vaddr":6442559536,"@id":"UnsubscribeServiceChangeNotifications"}
-{"/rva":480600,"/size":0,"/vaddr":6442931544,"@id":"__imp_HeapAlloc"}
-{"/rva":480648,"/size":0,"/vaddr":6442931592,"@id":"__imp_LocalReAlloc"}
-{"/rva":481320,"/size":0,"/vaddr":6442932264,"@id":"__imp_WaitForSingleObjectEx"}
+{"/rva":599984,"/size":0,"/vaddr":6443050928,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
+{"/rva":130362,"/size":12,"/vaddr":6442581306,"@id":"GetLastError"}
+{"/rva":109552,"/size":48,"/vaddr":6442560496,"@id":"UnsubscribeServiceChangeNotifications"}
+{"/rva":483176,"/size":0,"/vaddr":6442934120,"@id":"__imp_HeapAlloc"}
+{"/rva":483224,"/size":0,"/vaddr":6442934168,"@id":"__imp_LocalReAlloc"}
+{"/rva":483896,"/size":0,"/vaddr":6442934840,"@id":"__imp_WaitForSingleObjectEx"}
