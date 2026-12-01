@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":321772,"/size":124,"@id":"?EtwpGetCallbackRoutine@@YAPEAU_EVENT_TRACE_CALLBACK@@PEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178692,"/size":140,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323680,"/size":64,"@id":"?_InitBuckets@?$_HashTable@PEBUETW_BUFFER_HEADER@@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@U?$hash@PEBUETW_BUFFER_HEADER@@@3@U?$equal_to@PEBUETW_BUFFER_HEADER@@@3@V?$allocator@U?$pair@QEBUETW_BUFFER_HEADER@@UPROCESS_TRACE_BUFFER_REF_ENTRY@@@utl@@@3@$0A@@utl@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410392,"/size":148,"@id":"?_Reserve@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379568,"/size":224,"@id":"CredGetTargetInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386304,"/size":52,"@id":"CredpEncodeSecret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409016,"/size":148,"@id":"?_Reserve@?$vector@VCapability@@V?$allocator@VCapability@@@std@@@std@@IEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378192,"/size":224,"@id":"CredGetTargetInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384928,"/size":52,"@id":"CredpEncodeSecret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192740,"/size":44,"@id":"RtlRestartKeyByIndexGenericTable2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433272,"/size":436,"@id":"ScEncryptPassword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431896,"/size":436,"@id":"ScEncryptPassword"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61296,"/size":624,"@id":"SddlFilterSacl"}

@@ -1,13 +1,13 @@
 {"/rva":319916,"/size":32,"/vaddr":6442770860,"@id":"??0?$_CharSpan@G@tlx@@QEAA@PEAG@Z"}
 {"/rva":137232,"/size":148,"/vaddr":6442588176,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":531052,"/size":0,"/vaddr":6442981996,"@id":"??_C@_13GEEGGHPK@?$AA?$DM@"}
-{"/rva":537076,"/size":0,"/vaddr":6442988020,"@id":"??_C@_15MNFENLNH@?$AAT?$AAD@"}
-{"/rva":579640,"/size":0,"/vaddr":6443030584,"@id":"??_C@_1BG@NIBOEEAH@?$AAs?$AAo?$AAm?$AAe?$AAt?$AAh?$AAi?$AAn?$AAg?$AAs@"}
-{"/rva":346988,"/size":52,"/vaddr":6442797932,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":354092,"/size":252,"/vaddr":6442805036,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/rva":419064,"/size":60,"/vaddr":6442870008,"@id":"?_Xinvalid_argument@std@@YAXPEBD@Z"}
-{"/rva":381152,"/size":352,"/vaddr":6442832096,"@id":"CredRestoreCredentials"}
-{"/procedure_size":34,"/rva":457322,"/size":34,"/vaddr":6442908266,"@id":"EnumServicesStatusExW$filt$0"}
-{"/rva":520120,"/size":0,"/vaddr":6442971064,"@id":"__imp_CreateEventExW"}
-{"/rva":530072,"/size":0,"/vaddr":6442981016,"@id":"__real@43e0000000000000"}
+{"/rva":526956,"/size":0,"/vaddr":6442977900,"@id":"??_C@_13GEEGGHPK@?$AA?$DM@"}
+{"/rva":532980,"/size":0,"/vaddr":6442983924,"@id":"??_C@_15MNFENLNH@?$AAT?$AAD@"}
+{"/rva":575544,"/size":0,"/vaddr":6443026488,"@id":"??_C@_1BG@NIBOEEAH@?$AAs?$AAo?$AAm?$AAe?$AAt?$AAh?$AAi?$AAn?$AAg?$AAs@"}
+{"/rva":345968,"/size":52,"/vaddr":6442796912,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":352796,"/size":252,"/vaddr":6442803740,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/rva":417688,"/size":60,"/vaddr":6442868632,"@id":"?_Xinvalid_argument@std@@YAXPEBD@Z"}
+{"/rva":379776,"/size":352,"/vaddr":6442830720,"@id":"CredRestoreCredentials"}
+{"/procedure_size":34,"/rva":455946,"/size":34,"/vaddr":6442906890,"@id":"EnumServicesStatusExW$filt$0"}
+{"/rva":516024,"/size":0,"/vaddr":6442966968,"@id":"__imp_CreateEventExW"}
+{"/rva":525976,"/size":0,"/vaddr":6442976920,"@id":"__real@43e0000000000000"}
 {"/procedure_size":32,"/rva":8960,"/size":32,"/vaddr":6442459904,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

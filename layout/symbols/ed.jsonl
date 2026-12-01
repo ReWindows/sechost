@@ -1,9 +1,9 @@
 {"/rva":7208,"/size":164,"/vaddr":6442458152,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@4@Z"}
 {"/rva":127604,"/size":0,"/vaddr":6442578548,"@id":"??1?$TraceLoggingActivity@$1?g_hEtwUmDiagnosticProvider@@3QEBU_tlgProvider_t@@EB$0BA@$04U_TlgReflectorTag_Param0IsHProvider@@@@QEAA@XZ"}
-{"/rva":429376,"/size":128,"/vaddr":6442880320,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":443032,"/size":164,"/vaddr":6442893976,"@id":"?eatString@XmlInputBuffer@@QEAAPEAGXZ"}
-{"/rva":382112,"/size":48,"/vaddr":6442833056,"@id":"CredEncryptAndMarshalBinaryBlob"}
+{"/rva":428000,"/size":128,"/vaddr":6442878944,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIAsyncActionCompletedHandler@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":441656,"/size":164,"/vaddr":6442892600,"@id":"?eatString@XmlInputBuffer@@QEAAPEAGXZ"}
+{"/rva":380736,"/size":48,"/vaddr":6442831680,"@id":"CredEncryptAndMarshalBinaryBlob"}
 {"/rva":136880,"/size":352,"/vaddr":6442587824,"@id":"GetEmbeddedImageMitigationPolicy"}
-{"/rva":652972,"/size":0,"/vaddr":6443103916,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUvgdUxlmgiloUwzbglmzUlyquivUznwGEUgizxvkOlyq@etwcontroller"}
-{"/rva":521096,"/size":0,"/vaddr":6442972040,"@id":"__imp_NtQueryInformationThread"}
-{"/rva":617224,"/size":0,"/vaddr":6443068168,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":648876,"/size":0,"/vaddr":6443099820,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUvgdUxlmgiloUwzbglmzUlyquivUznwGEUgizxvkOlyq@etwcontroller"}
+{"/rva":517000,"/size":0,"/vaddr":6442967944,"@id":"__imp_NtQueryInformationThread"}
+{"/rva":613024,"/size":0,"/vaddr":6443063968,"@id":"api-ms-win-core-winrt-l1-1-0_NULL_THUNK_DATA_DLB"}
